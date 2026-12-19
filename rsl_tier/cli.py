@@ -47,6 +47,7 @@ def do_scrape(url, cfg, fetch_override=None):
         ratings.upsert(r)
     print(
         f"Saved: {char.get('name')} | overall rating: {char.get('overall_rating', 'not found')} | "
+        f"fetch: {result.get('fetch_method', 'unknown')} | "
         f"stages: {len(result['stages'])} | ratings: {len(result['ratings'])} | ids: {result['ids']}")
     return result
 

@@ -2,6 +2,9 @@ import re
 import time
 import requests
 from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
+
+OVERALL_RATING_SELECTOR = "#overall-rating .raid-rating span"
 
 
 def slugify(text):
@@ -14,6 +17,25 @@ def fetch_html(url, user_agent):
     r = requests.get(url, headers=headers, timeout=20)
     r.raise_for_status()
     return r.text
+
+
+def fetch_rendered_html(url, user_agent):
+    """Return browser-rendered HTML after the champion rating is visible."""
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        try:
+            context = browser.new_context(user_agent=user_agent)
+            try:
+                page = context.new_page()
+                page.goto(url, wait_until="domcontentloaded", timeout=20_000)
+                page.locator(OVERALL_RATING_SELECTOR).wait_for(
+                    state="visible", timeout=15_000
+                )
+                return page.content()
+            finally:
+                context.close()
+        finally:
+            browser.close()
 
 
 def extract_ids(html):
@@ -100,10 +122,20 @@ def parse_ratings_api(ratings_id, user_agent):
     return []
 
 
-def scrape_champion(url, fetch):
+def _scrape_champion(url, fetch):
     cfg_agent = fetch.get("_user_agent", "rsl-tier/0.1")
     html = fetch_html(url, cfg_agent)
     soup = BeautifulSoup(html, "html.parser")
+    fetch_method = "static"
+    if soup.select_one(OVERALL_RATING_SELECTOR) is None:
+        try:
+            html = fetch_rendered_html(url, cfg_agent)
+            soup = BeautifulSoup(html, "html.parser")
+            fetch_method = "rendered"
+        except Exception as error:
+            print(f"Warning: rendered page fetch failed; continuing with static HTML: {error}")
+        if soup.select_one(OVERALL_RATING_SELECTOR) is None:
+            print("Warning: overall rating was not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -125,7 +157,7 @@ def scrape_champion(url, fetch):
 
     # The overall champion rating is separate from the basic-info fields and
     # should be captured even when the user disables the basic fetch section.
-    overall_rating = soup.select_one("#overall-rating .raid-rating span")
+    overall_rating = soup.select_one(OVERALL_RATING_SELECTOR)
     if overall_rating:
         try:
             character["overall_rating"] = float(overall_rating.get_text(strip=True))
@@ -165,5 +197,13 @@ def scrape_champion(url, fetch):
             ratings.append({"character_id": char_id, "stage_id": stage_id,
                            "stage_name": item["stage_name"], "group": item["group"], "score": item["score"], "source_url": url})
 
-    time.sleep(fetch.get("_delay", 1.0))
-    return {"character": character, "stages": stages, "ratings": ratings, "ids": ids}
+    return {"character": character, "stages": stages, "ratings": ratings,
+            "ids": ids, "fetch_method": fetch_method}
+
+
+def scrape_champion(url, fetch):
+    """Scrape one champion and honor the configured delay even on failure."""
+    try:
+        return _scrape_champion(url, fetch)
+    finally:
+        time.sleep(fetch.get("_delay", 1.0))
