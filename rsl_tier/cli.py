@@ -140,7 +140,7 @@ def do_list():
         ("Name", lambda c, score: c.get("name") or c.get("id") or ""),
         ("Rating", lambda c, score: f"{score:.2f}" if score is not None else "N/A"),
         ("Affinity", lambda c, score: c.get("affinity", "")),
-        ("Type", lambda c, score: c.get("type") or c.get("role") or ""),
+        ("Faction", lambda c, score: c.get("faction", "")),
     ]
     widths = [len(title) for title, _ in columns]
     for character, score in rows:

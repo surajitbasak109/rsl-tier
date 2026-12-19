@@ -74,6 +74,44 @@ def find_text_after(soup, needle):
 
 
 def parse_ratings_from_html(soup):
+    # Current Hell Hades markup groups each stage under a section heading and
+    # represents its score with full or half-star icons.
+    content_sections = soup.select(".raid-ratings-content")
+    content_ratings = []
+    for section in content_sections:
+        heading = section.find("h3")
+        group = heading.get_text(" ", strip=True) if heading else ""
+        if not group:
+            continue
+        for row in section.select(".raid-ratings-list .raid-rating"):
+            label = row.select_one(".raid-rating-label")
+            stars = row.select_one(".star-ratings")
+            # Rows with .raid-meta-value are counts or other metadata, not stars.
+            if not label or not stars:
+                continue
+            stage_name = label.get_text(" ", strip=True).rstrip(":").strip()
+            if not stage_name:
+                continue
+
+            score = 0.0
+            has_star = False
+            for star in stars.find_all("i"):
+                classes = set(star.get("class", []))
+                if "fa-star-half" in classes or "fa-star-half-alt" in classes:
+                    score += 0.5
+                    has_star = True
+                elif "fa-star" in classes:
+                    score += 1.0
+                    has_star = True
+            if has_star and score <= 5:
+                content_ratings.append(
+                    {"group": group, "stage_name": stage_name, "score": score}
+                )
+
+    if content_ratings:
+        return content_ratings
+
+    # Older Hell Hades markup used tables or lists beneath group headings.
     # Hell Hades groups ratings under headings like Core Areas, Dungeons, Doom Tower, Hard Mode, Grim Forest
     groups = ["Core Areas", "Grim Forest",
               "Dungeons", "Doom Tower", "Hard Mode"]
