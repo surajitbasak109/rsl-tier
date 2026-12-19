@@ -22,7 +22,15 @@ def fetch_html(url, user_agent):
 def fetch_rendered_html(url, user_agent):
     """Return browser-rendered HTML after the champion rating is visible."""
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
+        try:
+            browser = playwright.chromium.launch()
+        except Exception as error:
+            if "executable doesn't exist" in str(error).casefold():
+                raise RuntimeError(
+                    "Playwright Chromium is not installed. Run "
+                    "'python -m playwright install chromium'."
+                ) from error
+            raise
         try:
             context = browser.new_context(user_agent=user_agent)
             try:
@@ -153,6 +161,14 @@ def _scrape_champion(url, fetch):
             val = find_text_after(soup, label)
             if val:
                 character[label.lower()] = val
+
+        affinity_icon = soup.select_one("img.affinity-icon[alt]")
+        if affinity_icon:
+            affinity = re.sub(
+                r"\s+affinity\s*$", "", affinity_icon.get("alt", ""), flags=re.I
+            ).strip()
+            if affinity:
+                character["affinity"] = affinity
 
 
     # The overall champion rating is separate from the basic-info fields and
