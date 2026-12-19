@@ -5,6 +5,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 OVERALL_RATING_SELECTOR = "#overall-rating .raid-rating span"
+SUMMARY_SELECTOR = ".fusion-alert-content-wrapper .fusion-alert-content"
 
 
 def slugify(text):
@@ -135,7 +136,9 @@ def _scrape_champion(url, fetch):
     html = fetch_html(url, cfg_agent)
     soup = BeautifulSoup(html, "html.parser")
     fetch_method = "static"
-    if soup.select_one(OVERALL_RATING_SELECTOR) is None:
+    rating_missing = soup.select_one(OVERALL_RATING_SELECTOR) is None
+    summary_missing = fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None
+    if rating_missing or summary_missing:
         try:
             html = fetch_rendered_html(url, cfg_agent)
             soup = BeautifulSoup(html, "html.parser")
@@ -145,6 +148,8 @@ def _scrape_champion(url, fetch):
                 f"Warning: rendered page fetch failed; continuing with static HTML: {error}")
         if soup.select_one(OVERALL_RATING_SELECTOR) is None:
             print("Warning: overall rating was not found in static or rendered HTML.")
+        if fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None:
+            print("Warning: champion summary was not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -193,6 +198,13 @@ def _scrape_champion(url, fetch):
                 overall_rating.get_text(strip=True))
         except ValueError:
             pass
+
+    if fetch.get("summary"):
+        summary = soup.select_one(SUMMARY_SELECTOR)
+        if summary:
+            text = summary.get_text(" ", strip=True)
+            if text:
+                character["summary"] = text
 
     if fetch.get("tip"):
         tip = find_text_after(soup, r"Tip")

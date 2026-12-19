@@ -48,6 +48,8 @@ rsl-tier show mithrala-lifebane
 
 The menu's **Sync** option re-scrapes saved champions from their stored source URLs. Scraping tries a normal HTTP request first. If the overall rating is absent from that HTML, it opens the page with Playwright and reads the rendered HTML. Requests are sequential and use the configured delay.
 
+Champion records include a `summary` field with the Hell Hades overview text when available. The `summary` fetch option is enabled by default and can be switched off with `rsl-tier config`.
+
 The equivalent Python module entry point is:
 
 ```bash

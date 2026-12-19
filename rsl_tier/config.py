@@ -7,6 +7,7 @@ CONFIG_PATH = DEFAULT_DIR / "config.json"
 DEFAULT_CONFIG = {
     "fetch": {
         "basic": True,
+        "summary": True,
         "tip": True,
         "ratings": True,
         "arena_roles": True,
