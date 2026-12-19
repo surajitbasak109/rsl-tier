@@ -64,7 +64,7 @@ def extract_ids(html):
 
 
 def find_text_after(soup, needle):
-    tag = soup.find(string=re.compile(needle, re.I))
+    tag = soup.find(string=re.compile(needle, re.IGNORECASE))
     if not tag:
         return ""
     parent = tag.parent
@@ -141,7 +141,8 @@ def _scrape_champion(url, fetch):
             soup = BeautifulSoup(html, "html.parser")
             fetch_method = "rendered"
         except Exception as error:
-            print(f"Warning: rendered page fetch failed; continuing with static HTML: {error}")
+            print(
+                f"Warning: rendered page fetch failed; continuing with static HTML: {error}")
         if soup.select_one(OVERALL_RATING_SELECTOR) is None:
             print("Warning: overall rating was not found in static or rendered HTML.")
     ids = extract_ids(html)
@@ -156,27 +157,40 @@ def _scrape_champion(url, fetch):
     ratings = []
 
     if fetch.get("basic"):
-        # Fallback: search page text for Faction and Affinity labels
-        for label in ["Faction", "Affinity"]:
-            val = find_text_after(soup, label)
-            if val:
-                character[label.lower()] = val
+        faction_icon = None
+        affinity_icon = None
+        for icon in soup.select(".raid-affinity-icon img.affinity-icon[alt]"):
+            alt_value = icon.get("alt", "")
+            if isinstance(alt_value, list):
+                alt_value = " ".join(alt_value)
+            if not isinstance(alt_value, str):
+                continue
+            alt = alt_value.strip()
+            if re.search(r"\s+faction\s*$", alt, re.IGNORECASE):
+                faction_icon = re.sub(
+                    r"\s+faction\s*$", "", alt, flags=re.IGNORECASE).strip()
+            elif re.search(r"\s+affinity\s*$", alt, re.IGNORECASE):
+                affinity_icon = re.sub(
+                    r"\s+affinity\s*$", "", alt, flags=re.IGNORECASE).strip()
 
-        affinity_icon = soup.select_one("img.affinity-icon[alt]")
+        if faction_icon:
+            character["faction"] = faction_icon
+        else:
+            faction = find_text_after(soup, "Faction")
+            if faction:
+                character["faction"] = re.sub(
+                    r"\s+faction\s*$", "", faction, flags=re.IGNORECASE
+                ).strip()
         if affinity_icon:
-            affinity = re.sub(
-                r"\s+affinity\s*$", "", affinity_icon.get("alt", ""), flags=re.I
-            ).strip()
-            if affinity:
-                character["affinity"] = affinity
-
+            character["affinity"] = affinity_icon
 
     # The overall champion rating is separate from the basic-info fields and
     # should be captured even when the user disables the basic fetch section.
     overall_rating = soup.select_one(OVERALL_RATING_SELECTOR)
     if overall_rating:
         try:
-            character["overall_rating"] = float(overall_rating.get_text(strip=True))
+            character["overall_rating"] = float(
+                overall_rating.get_text(strip=True))
         except ValueError:
             pass
 
@@ -197,7 +211,7 @@ def _scrape_champion(url, fetch):
 
     if fetch.get("skills"):
         skills = []
-        for tag in soup.find_all(string=re.compile(r"Skill \d+:", re.I)):
+        for tag in soup.find_all(string=re.compile(r"Skill \d+:", re.IGNORECASE)):
             skills.append(tag.strip())
         if skills:
             character["skills_text"] = skills
