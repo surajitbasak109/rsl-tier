@@ -11,6 +11,7 @@ DEFAULT_CONFIG = {
         "tip": True,
         "ratings": True,
         "arena_roles": True,
+        "live_arena": False,
         "skills": True,
         "aura": True,
         "gear": True,

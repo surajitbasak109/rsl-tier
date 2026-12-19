@@ -20,8 +20,8 @@ def fetch_html(url, user_agent):
     return r.text
 
 
-def fetch_rendered_html(url, user_agent):
-    """Return browser-rendered HTML after the champion rating is visible."""
+def fetch_rendered_html(url, user_agent, wait_selector=OVERALL_RATING_SELECTOR):
+    """Return rendered page HTML after the requested selector is visible."""
     with sync_playwright() as playwright:
         try:
             browser = playwright.chromium.launch()
@@ -37,7 +37,7 @@ def fetch_rendered_html(url, user_agent):
             try:
                 page = context.new_page()
                 page.goto(url, wait_until="domcontentloaded", timeout=20_000)
-                page.locator(OVERALL_RATING_SELECTOR).wait_for(
+                page.locator(wait_selector).wait_for(
                     state="visible", timeout=15_000
                 )
                 return page.content()
@@ -152,6 +152,125 @@ def parse_ratings_from_html(soup):
     return out
 
 
+def parse_star_score(container):
+    """Count full and half-star icons inside a rating container."""
+    score = 0.0
+    has_star = False
+    for star in container.select("i"):
+        classes = star.get("class", [])
+        if not isinstance(classes, (list, tuple, set)):
+            classes = str(classes).split()
+        classes = set(classes)
+        if "fa-star-half" in classes or "fa-star-half-alt" in classes:
+            score += 0.5
+            has_star = True
+        elif "fa-star" in classes:
+            score += 1.0
+            has_star = True
+    return score if has_star and score <= 5 else None
+
+
+def parse_arena_roles(soup):
+    roles = []
+    for container in soup.select("#roles .arena-class-container"):
+        stars = container.select_one(".star-ratings")
+        score = parse_star_score(stars) if stars else None
+        if score is None:
+            continue
+        for image in container.select("img[alt]"):
+            label = image.get("alt", "")
+            if isinstance(label, list):
+                label = " ".join(label)
+            if not isinstance(label, str):
+                continue
+            label = label.strip()
+            if not label or label.casefold() == "undefined":
+                continue
+            roles.append({"name": label, "score": score})
+    return roles
+
+
+def parse_live_arena(soup):
+    stats = soup.select_one("#stats .optimiser-data-stats")
+    if not stats:
+        return None
+
+    selected_rank = soup.select_one("#stats #optimiserRank option[selected]")
+    rank = selected_rank.get_text(" ", strip=True) if selected_rank else ""
+    result = {"rank": rank}
+    for row in stats.find_all("div", recursive=False):
+        match = re.search(
+            r"([^:]+):\s*([0-9]+(?:\.[0-9]+)?)\s*%",
+            row.get_text(" ", strip=True),
+        )
+        if match:
+            key = match.group(1).strip().lower().replace(" ", "_")
+            result[f"{key}_percent"] = float(match.group(2))
+    return result if len(result) > 1 else None
+
+
+def parse_masteries(soup):
+    masteries = {}
+    for container in soup.select(".msb-container[id]"):
+        container_id = container.get("id")
+        if not isinstance(container_id, str) or not container_id:
+            continue
+        trees = {}
+        for tree in ("offense", "defense", "support"):
+            selected = []
+            for mastery in container.select(f".msb-{tree} .msb-mastery-image"):
+                classes = mastery.get("class", [])
+                if "rslm-disabled" in classes:
+                    continue
+                image = mastery.select_one("img[title]")
+                title = image.get("title", "") if image else ""
+                if isinstance(title, str) and title.strip():
+                    selected.append(title.strip())
+            if selected:
+                trees[tree] = selected
+        if trees:
+            masteries[container_id] = trees
+    return masteries
+
+
+def parse_blessings(soup):
+    blessings = []
+    for card in soup.select(".raid-blessing-container .raid-blessing"):
+        heading = card.find("h3")
+        image = card.select_one("img.blessing_icon[alt]")
+        name = image.get("alt", "") if image else ""
+        if not isinstance(name, str):
+            name = ""
+        name = re.sub(r"\s+blessing\s*$", "", name, flags=re.IGNORECASE).strip()
+        rank = heading.get_text(" ", strip=True) if heading else ""
+        if name or rank:
+            blessings.append({"rank": rank, "name": name})
+    return blessings
+
+
+def parse_relics(soup):
+    relics = []
+    for card in soup.select(".raid-relics-container .raid-relic"):
+        title = card.select_one(".raid-relic-title")
+        name = title.get_text(" ", strip=True) if title else ""
+        if not name:
+            continue
+        gemstones = []
+        for item in card.select(".raid-relic-gemstone[title]"):
+            gemstone = item.get("title", "")
+            if isinstance(gemstone, list):
+                gemstone = " ".join(gemstone)
+            if isinstance(gemstone, str) and gemstone.strip():
+                gemstones.append(gemstone.strip())
+        sources = []
+        for image in card.select(".relic-source-img[title]"):
+            source = image.get("title", "")
+            if isinstance(source, str) and source.strip() and source not in sources:
+                sources.append(source.strip())
+        relics.append({"name": name, "gemstones": gemstones, "sources": sources})
+    return relics
+
+
 def parse_ratings_api(ratings_id, user_agent):
     if not ratings_id:
         return []
@@ -176,9 +295,30 @@ def _scrape_champion(url, fetch):
     fetch_method = "static"
     rating_missing = soup.select_one(OVERALL_RATING_SELECTOR) is None
     summary_missing = fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None
-    if rating_missing or summary_missing:
+    optional_sections = (
+        ("ratings", ".raid-ratings-content .raid-rating-label"),
+        ("arena_roles", "#roles .arena-class-container"),
+        ("live_arena", "#stats .optimiser-data-stats"),
+        ("masteries", ".msb-container[id]"),
+        ("blessings", ".raid-blessing-container .raid-blessing"),
+        ("relics", ".raid-relics-container .raid-relic"),
+    )
+    missing_sections = [
+        key for key, selector in optional_sections
+        if fetch.get(key) and soup.select_one(selector) is None
+    ]
+    if rating_missing or summary_missing or missing_sections:
         try:
-            html = fetch_rendered_html(url, cfg_agent)
+            wait_selector = OVERALL_RATING_SELECTOR
+            if not rating_missing:
+                if summary_missing:
+                    wait_selector = SUMMARY_SELECTOR
+                elif missing_sections:
+                    wait_selector = next(
+                        selector for key, selector in optional_sections
+                        if key == missing_sections[0]
+                    )
+            html = fetch_rendered_html(url, cfg_agent, wait_selector)
             soup = BeautifulSoup(html, "html.parser")
             fetch_method = "rendered"
         except Exception as error:
@@ -188,6 +328,9 @@ def _scrape_champion(url, fetch):
             print("Warning: overall rating was not found in static or rendered HTML.")
         if fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None:
             print("Warning: champion summary was not found in static or rendered HTML.")
+        for key, selector in optional_sections:
+            if fetch.get(key) and soup.select_one(selector) is None:
+                print(f"Warning: {key.replace('_', ' ')} section was not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -243,6 +386,31 @@ def _scrape_champion(url, fetch):
             text = summary.get_text(" ", strip=True)
             if text:
                 character["summary"] = text
+
+    if fetch.get("arena_roles"):
+        arena_roles = parse_arena_roles(soup)
+        if arena_roles:
+            character["arena_roles"] = arena_roles
+
+    if fetch.get("live_arena"):
+        live_arena = parse_live_arena(soup)
+        if live_arena:
+            character["live_arena"] = live_arena
+
+    if fetch.get("masteries"):
+        masteries = parse_masteries(soup)
+        if masteries:
+            character["masteries"] = masteries
+
+    if fetch.get("blessings"):
+        blessings = parse_blessings(soup)
+        if blessings:
+            character["blessings"] = blessings
+
+    if fetch.get("relics"):
+        relics = parse_relics(soup)
+        if relics:
+            character["relics"] = relics
 
     if fetch.get("tip"):
         tip = find_text_after(soup, r"Tip")
