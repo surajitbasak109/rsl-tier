@@ -1,0 +1,169 @@
+import re
+import time
+import requests
+from bs4 import BeautifulSoup
+
+
+def slugify(text):
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return s or "unknown"
+
+
+def fetch_html(url, user_agent):
+    headers = {"User-Agent": user_agent}
+    r = requests.get(url, headers=headers, timeout=20)
+    r.raise_for_status()
+    return r.text
+
+
+def extract_ids(html):
+    ids = {}
+    m = re.search(r"/ratings/(\d+)", html)
+    if m:
+        ids["ratings_id"] = m.group(1)
+    m = re.search(r"/meta/(\d+)", html)
+    if m:
+        ids["meta_id"] = m.group(1)
+    m = re.search(r"heroTypeId=(\d+)", html)
+    if m:
+        ids["hero_type_id"] = m.group(1)
+    m = re.search(r"/forms/(\d+)", html)
+    if m:
+        ids["form_id"] = m.group(1)
+    return ids
+
+
+def find_text_after(soup, needle):
+    tag = soup.find(string=re.compile(needle, re.I))
+    if not tag:
+        return ""
+    parent = tag.parent
+    nxt = parent.find_next(["p", "div", "span", "li"])
+    return nxt.get_text(" ", strip=True) if nxt else ""
+
+
+def parse_ratings_from_html(soup):
+    # Hell Hades groups ratings under headings like Core Areas, Dungeons, Doom Tower, Hard Mode, Grim Forest
+    groups = ["Core Areas", "Grim Forest",
+              "Dungeons", "Doom Tower", "Hard Mode"]
+    out = []
+    for h in soup.find_all(["h2", "h3", "h4"]):
+        title = h.get_text(" ", strip=True)
+        group = None
+        for g in groups:
+            if g.lower() in title.lower():
+                group = g
+        if not group:
+            continue
+        # Look for the next table or list after this heading
+        nxt = h.find_next(["table", "ul", "ol"])
+        if not nxt:
+            continue
+        if nxt.name == "table":
+            for row in nxt.find_all("tr"):
+                cells = [c.get_text(" ", strip=True)
+                         for c in row.find_all(["td", "th"])]
+                if len(cells) >= 2:
+                    try:
+                        score = float(cells[1])
+                    except ValueError:
+                        continue
+                    out.append(
+                        {"group": group, "stage_name": cells[0], "score": score})
+        else:
+            for li in nxt.find_all("li"):
+                text = li.get_text(" ", strip=True)
+                if ":" in text:
+                    name, val = text.rsplit(":", 1)
+                    try:
+                        out.append(
+                            {"group": group, "stage_name": name.strip(), "score": float(val.strip())})
+                    except ValueError:
+                        pass
+    return out
+
+
+def parse_ratings_api(ratings_id, user_agent):
+    if not ratings_id:
+        return []
+    url = f"https://hellhades.com/wp-json/hh-api/v3/raid/ratings/{ratings_id}"
+    try:
+        r = requests.get(url, headers={"User-Agent": user_agent}, timeout=20)
+        r.raise_for_status()
+        data = r.json()
+    except Exception as e:
+        print(f"Ratings API failed: {e}")
+        return []
+    # API shape can change, handle dict or list generically
+    print(
+        f"Ratings API keys: {list(data.keys()) if isinstance(data, dict) else type(data)}")
+    return []
+
+
+def scrape_champion(url, fetch):
+    cfg_agent = fetch.get("_user_agent", "rsl-tier/0.1")
+    html = fetch_html(url, cfg_agent)
+    soup = BeautifulSoup(html, "html.parser")
+    ids = extract_ids(html)
+
+    h1 = soup.find("h1")
+    name = h1.get_text(" ", strip=True) if h1 else slugify(url)
+    char_id = slugify(name)
+
+    character = {"id": char_id, "name": name,
+                 "source_url": url, "scrape_ids": ids}
+    stages = []
+    ratings = []
+
+    if fetch.get("basic"):
+        # Fallback: search page text for Faction and Affinity labels
+        for label in ["Faction", "Affinity"]:
+            val = find_text_after(soup, label)
+            if val:
+                character[label.lower()] = val
+
+
+    # The overall champion rating is separate from the basic-info fields and
+    # should be captured even when the user disables the basic fetch section.
+    overall_rating = soup.select_one("#overall-rating .raid-rating span")
+    if overall_rating:
+        try:
+            character["overall_rating"] = float(overall_rating.get_text(strip=True))
+        except ValueError:
+            pass
+
+    if fetch.get("tip"):
+        tip = find_text_after(soup, r"Tip")
+        if tip:
+            character["tip"] = tip
+
+    if fetch.get("aura"):
+        aura = find_text_after(soup, r"Aura")
+        if aura:
+            character["aura"] = aura
+
+    if fetch.get("gear"):
+        pve_stats = find_text_after(soup, r"Recommended PVE Stats")
+        pvp_stats = find_text_after(soup, r"Recommended PVP Stats")
+        character["gear"] = {"pve_stats": pve_stats, "pvp_stats": pvp_stats}
+
+    if fetch.get("skills"):
+        skills = []
+        for tag in soup.find_all(string=re.compile(r"Skill \d+:", re.I)):
+            skills.append(tag.strip())
+        if skills:
+            character["skills_text"] = skills
+
+    if fetch.get("ratings"):
+        parsed = parse_ratings_from_html(soup)
+        parse_ratings_api(ids.get("ratings_id"), cfg_agent)
+        for item in parsed:
+            # Disambiguate same dungeon name in different groups
+            stage_id = slugify(f"{item['group']}-{item['stage_name']}")
+            stages.append({"id": stage_id, "name": item["stage_name"], "category": item["group"],
+                          "display_name": f"{item['group']}: {item['stage_name']}"})
+            ratings.append({"character_id": char_id, "stage_id": stage_id,
+                           "stage_name": item["stage_name"], "group": item["group"], "score": item["score"], "source_url": url})
+
+    time.sleep(fetch.get("_delay", 1.0))
+    return {"character": character, "stages": stages, "ratings": ratings, "ids": ids}

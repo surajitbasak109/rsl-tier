@@ -1,0 +1,259 @@
+import argparse
+import json
+from datetime import datetime, timezone
+
+from .config import interactive_config, load_config, prompt_yes_no, save_config
+from .scraper import scrape_champion
+from .store import CharacterStore, JobStore, RatingStore, StageStore
+
+
+def ask_url():
+    while True:
+        url = input("Champion URL: ").strip()
+        if url.startswith("http"):
+            return url
+        print("Please paste a full https URL.")
+
+
+def ask_fetch_override(cfg):
+    if not prompt_yes_no("Use saved fetch config for this run?", True):
+        out = {}
+        for k, v in cfg["fetch"].items():
+            out[k] = prompt_yes_no(f"Fetch {k} this time?", v)
+        return out
+    return dict(cfg["fetch"])
+
+
+def do_scrape(url, cfg, fetch_override=None):
+    fetch = fetch_override or dict(cfg["fetch"])
+    fetch["_user_agent"] = cfg.get("user_agent", "rsl-tier/0.1")
+    fetch["_delay"] = cfg.get("delay_seconds", 1.0)
+    print(f"Scraping {url}")
+    result = scrape_champion(url, fetch)
+    char = result["character"]
+    chars = CharacterStore()
+    stages = StageStore()
+    ratings = RatingStore()
+    # Respect fetch config on update: do not wipe disabled fields
+    old = chars.get_by_id(char["id"])
+    if old:
+        for k in list(cfg["fetch"].keys()):
+            if not fetch.get(k) and k in old:
+                char[k] = old[k]
+    chars.upsert(char)
+    for s in result["stages"]:
+        stages.upsert(s)
+    for r in result["ratings"]:
+        ratings.upsert(r)
+    print(
+        f"Saved: {char.get('name')} | overall rating: {char.get('overall_rating', 'not found')} | "
+        f"stages: {len(result['stages'])} | ratings: {len(result['ratings'])} | ids: {result['ids']}")
+    return result
+
+
+def do_add_job():
+    cfg = load_config()
+    url = ask_url()
+    fetch = ask_fetch_override(cfg)
+    jobs = JobStore()
+    job = {"id": url, "url": url, "fetch": fetch, "created_at": datetime.now(
+        timezone.utc).isoformat(), "last_run": None, "status": "pending"}
+    jobs.upsert(job)
+    print(f"Added scrape job for {url}")
+
+
+def do_run_jobs():
+    cfg = load_config()
+    jobs = JobStore()
+    all_jobs = jobs.load()
+    if not all_jobs:
+        print("No scrape jobs. Use add first.")
+        return
+    for job in all_jobs:
+        try:
+            do_scrape(job["url"], cfg, job.get("fetch"))
+            job["status"] = "done"
+            job["last_run"] = datetime.now(timezone.utc).isoformat()
+        except Exception as e:
+            job["status"] = f"error: {e}"
+        jobs.upsert(job)
+
+
+def do_sync():
+    """Re-scrape every saved character from its stored source URL."""
+    cfg = load_config()
+    characters = CharacterStore().load()
+    if not characters:
+        print("No champions saved to sync.")
+        return
+
+    synced = 0
+    failed = 0
+    for character in characters:
+        url = character.get("source_url")
+        name = character.get("name") or character.get("id") or "Unknown champion"
+        if not url:
+            failed += 1
+            print(f"Skipped {name}: no source URL saved.")
+            continue
+        try:
+            do_scrape(url, cfg)
+            synced += 1
+        except Exception as error:
+            failed += 1
+            print(f"Failed to sync {name}: {error}")
+    print(f"Sync complete: {synced} synced, {failed} failed or skipped.")
+
+
+def do_list():
+    characters = CharacterStore().load()
+    if not characters:
+        print("No champions saved yet.")
+        return
+
+    # Summarize each champion with the mean of their stored stage ratings.
+    scores_by_character = {}
+    for rating in RatingStore().load():
+        try:
+            score = float(rating["score"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        scores_by_character.setdefault(rating.get("character_id"), []).append(score)
+
+    rows = []
+    for character in characters:
+        scores = scores_by_character.get(character.get("id"), [])
+        average = sum(scores) / len(scores) if scores else None
+        try:
+            overall_rating = float(character.get("overall_rating"))
+        except (TypeError, ValueError):
+            overall_rating = None
+        rows.append((character, overall_rating if overall_rating is not None else average))
+    rows.sort(key=lambda row: (
+        row[1] is None,
+        -(row[1] or 0),
+        (row[0].get("name") or "").casefold(),
+    ))
+
+    columns = [
+        ("Name", lambda c, score: c.get("name") or c.get("id") or ""),
+        ("Rating", lambda c, score: f"{score:.2f}" if score is not None else "N/A"),
+        ("Affinity", lambda c, score: c.get("affinity", "")),
+        ("Type", lambda c, score: c.get("type") or c.get("role") or ""),
+    ]
+    widths = [len(title) for title, _ in columns]
+    for character, score in rows:
+        for index, (_, value) in enumerate(columns):
+            widths[index] = max(widths[index], len(str(value(character, score))))
+
+    def print_table(page):
+        print(" | ".join(title.ljust(widths[i]) for i, (title, _) in enumerate(columns)))
+        print("-+-".join("-" * width for width in widths))
+        for character, score in page:
+            print(" | ".join(
+                str(value(character, score)).ljust(widths[i])
+                for i, (_, value) in enumerate(columns)
+            ))
+
+    page_size = 10
+    for start in range(0, len(rows), page_size):
+        page = rows[start:start + page_size]
+        print(f"\nChampions {start + 1}-{start + len(page)} of {len(rows)} (sorted by rating)")
+        print_table(page)
+        if start + page_size < len(rows):
+            choice = input("Press Enter or n for next 10, or q to stop: ").strip().casefold()
+            if choice == "q":
+                break
+
+
+def do_show(name):
+    chars = CharacterStore()
+    ratings = RatingStore()
+    stages = StageStore()
+    c = chars.get_by_id(name) or next(
+        (x for x in chars.load() if x.get("name", "").lower() == name.lower()), None)
+    if not c:
+        print("Not found.")
+        return
+    print(json.dumps(c, indent=2))
+    for r in ratings.load():
+        if r.get("character_id") == c["id"]:
+            st = stages.get_by_id(r["stage_id"])
+            label = st.get("display_name") if st else r["stage_id"]
+            print(f"{label}: {r.get('score')}")
+
+
+def interactive_menu():
+    while True:
+        print("\nrsl-tier")
+        print("1. Scrape champion now")
+        print("2. Sync (Update existing characters)")
+        print("3. Add scrape job")
+        print("4. Run all scrape jobs")
+        print("5. Config what to fetch")
+        print("6. List champions")
+        print("7. Show champion")
+        print("0. Exit")
+        choice = input("Choice: ").strip()
+        cfg = load_config()
+        if choice == "1":
+            url = ask_url()
+            fetch = ask_fetch_override(cfg)
+            do_scrape(url, cfg, fetch)
+        elif choice == "2":
+            do_sync()
+        elif choice == "3":
+            do_add_job()
+        elif choice == "4":
+            do_run_jobs()
+        elif choice == "5":
+            interactive_config()
+        elif choice == "6":
+            do_list()
+        elif choice == "7":
+            name = input("Champion id or name: ").strip()
+            do_show(name)
+        elif choice == "0":
+            break
+        else:
+            print("Pick 0 to 7.")
+
+
+def main():
+    parser = argparse.ArgumentParser(prog="rsl-tier")
+    sub = parser.add_subparsers(dest="cmd")
+    p_scrape = sub.add_parser("scrape")
+    p_scrape.add_argument("url", nargs="?", default=None)
+    p_scrape.add_argument("--interactive", action="store_true")
+    sub.add_parser("add")
+    sub.add_parser("run")
+    sub.add_parser("sync")
+    sub.add_parser("config")
+    sub.add_parser("list")
+    p_show = sub.add_parser("show")
+    p_show.add_argument("name")
+    args = parser.parse_args()
+    cfg = load_config()
+    if args.cmd is None:
+        interactive_menu()
+    elif args.cmd == "scrape":
+        url = args.url or ask_url()
+        fetch = ask_fetch_override(
+            cfg) if args.interactive else dict(cfg["fetch"])
+        do_scrape(url, cfg, fetch)
+    elif args.cmd == "add":
+        do_add_job()
+    elif args.cmd == "run":
+        do_run_jobs()
+    elif args.cmd == "sync":
+        do_sync()
+    elif args.cmd == "config":
+        interactive_config()
+    elif args.cmd == "list":
+        do_list()
+    elif args.cmd == "show":
+        do_show(args.name)
+
+
+if __name__ == "__main__":
+    main()

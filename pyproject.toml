@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsl-tier"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["requests", "beautifulsoup4", "lxml", "playwright"]
+
+[project.scripts]
+rsl-tier = "rsl_tier.cli:main"
+
+[tool.setuptools]
+packages = ["rsl_tier"]
