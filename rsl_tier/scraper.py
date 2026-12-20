@@ -1,11 +1,13 @@
 import re
 import time
+
 import requests
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 OVERALL_RATING_SELECTOR = "#overall-rating .raid-rating span"
 SUMMARY_SELECTOR = ".fusion-alert-content-wrapper .fusion-alert-content"
+AURA_SELECTOR = ".raid-aura-description"
 
 
 def slugify(text):
@@ -241,7 +243,8 @@ def parse_blessings(soup):
         name = image.get("alt", "") if image else ""
         if not isinstance(name, str):
             name = ""
-        name = re.sub(r"\s+blessing\s*$", "", name, flags=re.IGNORECASE).strip()
+        name = re.sub(r"\s+blessing\s*$", "", name,
+                      flags=re.IGNORECASE).strip()
         rank = heading.get_text(" ", strip=True) if heading else ""
         if name or rank:
             blessings.append({"rank": rank, "name": name})
@@ -267,7 +270,8 @@ def parse_relics(soup):
             source = image.get("title", "")
             if isinstance(source, str) and source.strip() and source not in sources:
                 sources.append(source.strip())
-        relics.append({"name": name, "gemstones": gemstones, "sources": sources})
+        relics.append(
+            {"name": name, "gemstones": gemstones, "sources": sources})
     return relics
 
 
@@ -294,9 +298,11 @@ def _scrape_champion(url, fetch):
     soup = BeautifulSoup(html, "html.parser")
     fetch_method = "static"
     rating_missing = soup.select_one(OVERALL_RATING_SELECTOR) is None
-    summary_missing = fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None
+    summary_missing = fetch.get("summary") and soup.select_one(
+        SUMMARY_SELECTOR) is None
     optional_sections = (
         ("ratings", ".raid-ratings-content .raid-rating-label"),
+        ("aura", AURA_SELECTOR),
         ("arena_roles", "#roles .arena-class-container"),
         ("live_arena", "#stats .optimiser-data-stats"),
         ("masteries", ".msb-container[id]"),
@@ -330,7 +336,8 @@ def _scrape_champion(url, fetch):
             print("Warning: champion summary was not found in static or rendered HTML.")
         for key, selector in optional_sections:
             if fetch.get(key) and soup.select_one(selector) is None:
-                print(f"Warning: {key.replace('_', ' ')} section was not found in static or rendered HTML.")
+                print(
+                    f"Warning: {key.replace('_', ' ')} section was not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -343,6 +350,11 @@ def _scrape_champion(url, fetch):
     ratings = []
 
     if fetch.get("basic"):
+        image_meta = soup.find("meta", attrs={"property": "og:image"})
+        image_url = image_meta.get("content", "") if image_meta else ""
+        if isinstance(image_url, str) and image_url.strip():
+            character["image_url"] = image_url.strip()
+
         faction_icon = None
         affinity_icon = None
         for icon in soup.select(".raid-affinity-icon img.affinity-icon[alt]"):
@@ -418,9 +430,11 @@ def _scrape_champion(url, fetch):
             character["tip"] = tip
 
     if fetch.get("aura"):
-        aura = find_text_after(soup, r"Aura")
+        aura = soup.select_one(AURA_SELECTOR)
         if aura:
-            character["aura"] = aura
+            text = aura.get_text(" ", strip=True)
+            if text:
+                character["aura"] = text
 
     if fetch.get("gear"):
         pve_stats = find_text_after(soup, r"Recommended PVE Stats")

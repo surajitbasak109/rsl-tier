@@ -44,11 +44,28 @@ rsl-tier scrape https://hellhades.com/raid/champions/mithrala-lifebane
 rsl-tier sync
 rsl-tier list
 rsl-tier show mithrala-lifebane
+rsl-tier gui
 ```
 
 The menu's **Sync** option re-scrapes saved champions from their stored source URLs. Scraping tries a normal HTTP request first. If the overall rating is absent from that HTML, it opens the page with Playwright and reads the rendered HTML. Requests are sequential and use the configured delay.
 
 Champion records include a `summary` field with the Hell Hades overview text when available. Arena roles, optional Live Arena rates, selected masteries, blessings, and relic recommendations are also stored in separate fields when present. The `summary` fetch option is enabled by default; use `rsl-tier config` to adjust fetch options.
+
+## Local champion viewer
+
+Generate and open a standalone HTML snapshot of your saved champions:
+
+```bash
+rsl-tier gui
+```
+
+The viewer supports name search, faction and affinity filters, sorting, and champion details. Run the command again after scraping or syncing to refresh the snapshot. To choose another output file or generate it without opening a browser:
+
+```bash
+rsl-tier gui --output ./tier-list.html --no-open
+```
+
+The page and its data work offline. Champion portraits use the saved Hell Hades image URL and need an internet connection; champions without a saved portrait show initials instead.
 
 The equivalent Python module entry point is:
 

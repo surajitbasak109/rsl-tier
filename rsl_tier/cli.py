@@ -3,6 +3,7 @@ import json
 from datetime import datetime, timezone
 
 from .config import interactive_config, load_config, prompt_yes_no, save_config
+from .gui import generate_gui
 from .scraper import scrape_champion
 from .store import CharacterStore, JobStore, RatingStore, StageStore
 
@@ -233,7 +234,24 @@ def main():
     sub.add_parser("list")
     p_show = sub.add_parser("show")
     p_show.add_argument("name")
+    p_gui = sub.add_parser("gui", help="Generate and open the local champion viewer")
+    p_gui.add_argument("--output", help="HTML output path (default: config directory)")
+    p_gui.add_argument("--no-open", action="store_true", help="Generate the HTML without opening a browser")
     args = parser.parse_args()
+    if args.cmd == "gui":
+        output_path, champion_count, opened = generate_gui(
+            args.output, open_browser=not args.no_open
+        )
+        if champion_count:
+            print(f"Generated champion viewer for {champion_count} champions: {output_path}")
+        else:
+            print(f"No champions are saved. Generated an empty collection view: {output_path}")
+        if args.no_open:
+            print("Browser not opened (--no-open).")
+        elif not opened:
+            print("Could not open a browser automatically; open the HTML file shown above.")
+        return
+
     cfg = load_config()
     if args.cmd is None:
         interactive_menu()
