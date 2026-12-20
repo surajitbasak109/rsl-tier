@@ -1,6 +1,6 @@
 # rsl-tier
 
-A command-line viewer for Raid: Shadow Legends champion ratings. Champion pages are scraped from Hell Hades and saved as JSON under `~/.config/rsl-tier`.
+A champion scraper and static frontend for Raid: Shadow Legends. Champion data is saved as JSON under `frontend/public/data`, where the Vite frontend can load it directly and Netlify includes it in the published site. User settings and scrape jobs remain under `~/.config/rsl-tier`.
 
 ## Install
 
@@ -46,6 +46,22 @@ rsl-tier list
 rsl-tier show mithrala-lifebane
 rsl-tier gui
 ```
+
+Each scrape writes a champion file such as `frontend/public/data/gnut.json` and updates `frontend/public/data/champions.json`, the manifest used by the frontend. Existing `characters.json`, `ratings.json`, and `stages.json` records under the old config directory are copied into the new data directory the first time their stores are opened.
+
+## Netlify frontend
+
+The frontend uses React and Vite. Start it locally from the project root:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+The collection is at `/`. Selecting a champion opens `/champions/<champion-id>` (for example `/champions/gnut`). Unknown champion IDs and unknown routes show a 404 screen. Champion details are split into reusable components for the profile, ratings, gear, skills, masteries, arena information, blessings, relics, aura, and tip.
+
+Netlify uses the included `netlify.toml` to build `frontend/dist`. Scrape champions before deploying so the files in `frontend/public/data` are included in the published site. Re-run the build and deploy after updating champion JSON; a deployed static site does not update itself when local files change.
 
 The menu's **Sync** option re-scrapes saved champions from their stored source URLs. Scraping tries a normal HTTP request first. If the overall rating is absent from that HTML, it opens the page with Playwright and reads the rendered HTML. Requests are sequential and use the configured delay.
 

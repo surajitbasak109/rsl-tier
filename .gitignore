@@ -5,3 +5,5 @@ __pycache__/
 *.py[cod]
 build/
 dist/
+frontend/node_modules/
+frontend/dist/

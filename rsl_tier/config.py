@@ -8,7 +8,6 @@ DEFAULT_CONFIG = {
     "fetch": {
         "basic": True,
         "summary": True,
-        "tip": True,
         "ratings": True,
         "arena_roles": True,
         "live_arena": False,
@@ -37,6 +36,7 @@ def load_config():
     merged = dict(DEFAULT_CONFIG)
     merged.update(data)
     merged["fetch"] = {**DEFAULT_CONFIG["fetch"], **data.get("fetch", {})}
+    merged["fetch"].pop("tip", None)
     return merged
 
 

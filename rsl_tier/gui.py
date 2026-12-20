@@ -6,10 +6,10 @@ import tempfile
 import webbrowser
 from pathlib import Path
 
-from .store import DEFAULT_DIR, CharacterStore, RatingStore, StageStore
+from .store import CONFIG_DIR, CharacterStore, RatingStore, StageStore
 
 
-DEFAULT_GUI_PATH = DEFAULT_DIR / "tier-list.html"
+DEFAULT_GUI_PATH = CONFIG_DIR / "tier-list.html"
 
 
 HTML_TEMPLATE = """<!doctype html>

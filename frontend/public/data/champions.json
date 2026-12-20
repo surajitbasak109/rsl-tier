@@ -1,0 +1,52 @@
+[
+  {
+    "id": "anax",
+    "name": "Anax",
+    "file": "anax.json"
+  },
+  {
+    "id": "ezio-auditore",
+    "name": "Ezio Auditore",
+    "file": "ezio-auditore.json"
+  },
+  {
+    "id": "gnut",
+    "name": "Gnut",
+    "file": "gnut.json"
+  },
+  {
+    "id": "leminisi-the-gold-wing",
+    "name": "Leminisi the Gold-wing",
+    "file": "leminisi-the-gold-wing.json"
+  },
+  {
+    "id": "loki-the-deceiver",
+    "name": "Loki the Deceiver",
+    "file": "loki-the-deceiver.json"
+  },
+  {
+    "id": "lydia-the-deathsiren",
+    "name": "Lydia the Deathsiren",
+    "file": "lydia-the-deathsiren.json"
+  },
+  {
+    "id": "michelangelo",
+    "name": "Michelangelo",
+    "file": "michelangelo.json"
+  },
+  {
+    "id": "mithrala-lifebane",
+    "name": "Mithrala Lifebane",
+    "file": "mithrala-lifebane.json"
+  },
+  {
+    "id": "skeletor",
+    "name": "Skeletor",
+    "file": "skeletor.json"
+  },
+  {
+    "id": "xenomorph",
+    "name": "Xenomorph",
+    "file": "xenomorph.json"
+  }
+]

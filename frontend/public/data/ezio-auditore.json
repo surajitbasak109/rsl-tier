@@ -1,0 +1,522 @@
+{
+  "id": "ezio-auditore",
+  "name": "Ezio Auditore",
+  "source_url": "https://hellhades.com/raid/champions/ezio-auditore",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2026/01/Ezio-Auditore-Splash-Artwork.jpg",
+  "faction": "Sacred Order",
+  "affinity": "Spirit",
+  "overall_rating": 4.5,
+  "summary": "Ezio is a Sacred Order hybrid damage dealer who thrives under Veil, landing debuffs without Accuracy, stripping buffs, ignoring defence, and enabling Poison or Bomb based pressure, making him effective across both PvE and PvP, especially alongside other Assassins.\n\nEzio Auditore joins Teleria as part of the Raid x Assassin’s Creed collaboration, bringing the legendary Assassin’s legacy into Raid: Shadow Legends. Both new and existing players will have the opportunity to obtain him through a special 14-day Loyalty Program, making his chase open to all who choose to follow the Creed.\n\nEzio is part of the Sacred Order faction, with a hybrid kit built around damage and debuffs that performs well across both PvE and PvP. While under Veil or Perfect Veil – applied passively each round or set up by allies in longer fights – he doesn’t require Accuracy to land his effects. His passive also gives him a 35% chance to counterattack or block incoming damage, providing strong retaliation and self-sustain when taking hits that would deal more than 50% of his MAX HP.\n\nThrough his A3, Hidden Gun, Ezio unleashes a single target attack that steals all buffs from the enemy, then ignores 35% DEF along with Shield and Strengthen. This puts his target in a vulnerable state, making it much easier to take them down – especially enemies protected by buffs that can’t be stolen. His A1 offers another single-target option, with a 100% chance to apply Decrease DEF, helping Ezio and his allies deal increased damage against both enemies and bosses.\n\nThe debuff side of his kit comes from his AoE A2, which applies two Poisons and Poison Sensitivity to enemies. These Poisons are instantly activated on targets with four or more debuffs, making him a strong enabler for Poison Explosion teams when paired with the right set up. In PvP, this debuff interaction shifts further – against enemies under Stoneskin, the Poisons are converted into Bombs, with the detonation countdown reduced by one turn if all enemies are under this buff. This gives Ezio flexibility across different matchups and situations.\n\nAdditionally, when enemies drop below 25% HP after taking damage from another Assassin, Ezio deals bonus damage proportional to his ATK, adding extra pressure to targets that survive initial hits.",
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Shield Breaker - Increases damage inflicted to targets under [Shield], buffs by 25%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    }
+  },
+  "tip": "Log In Clan vs Clan Starts in 8d 15:16:12 X2 Summon Starts in 4d 13:16:12 Search for: Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Ezio Auditore Last Updated: April 6, 2026 4.5 Overall Rating Overview | Ratings | Skills | Masteries | Blessings | Gear | Video Guide Search for: Ezio Auditore Overview Ezio is a Sacred Order hybrid damage dealer who thrives under Veil, landing debuffs without Accuracy, stripping buffs, ignoring defence, and enabling Poison or Bomb based pressure, making him effective across both PvE and PvP, especially alongside other Assassins. Ezio Auditore joins Teleria as part of the Raid x Assassin’s Creed collaboration, bringing the legendary Assassin’s legacy into Raid: Shadow Legends. Both new and existing players will have the opportunity to obtain him through a special 14-day Loyalty Program, making his chase open to all who choose to follow the Creed. Ezio is part of the Sacred Order faction, with a hybrid kit built around damage and debuffs that performs well across both PvE and PvP. While under Veil or Perfect Veil – applied passively each round or set up by allies in longer fights – he doesn’t require Accuracy to land his effects. His passive also gives him a 35% chance to counterattack or block incoming damage, providing strong retaliation and self-sustain when taking hits that would deal more than 50% of his MAX HP. Through his A3, Hidden Gun, Ezio unleashes a single target attack that steals all buffs from the enemy, then ignores 35% DEF along with Shield and Strengthen . This puts his target in a vulnerable state, making it much easier to take them down – especially enemies protected by buffs that can’t be stolen. His A1 offers another single-target option, with a 100% chance to apply Decrease DEF , helping Ezio and his allies deal increased damage against both enemies and bosses. The debuff side of his kit comes from his AoE A2, which applies two Poisons and Poison Sensitivity to enemies. These Poisons are instantly activated on targets with four or more debuffs, making him a strong enabler for Poison Explosion teams when paired with the right set up. In PvP, this debuff interaction shifts further – against enemies under Stoneskin, the Poisons are converted into Bombs , with the detonation countdown reduced by one turn if all enemies are under this buff. This gives Ezio flexibility across different matchups and situations. Additionally, when enemies drop below 25% HP after taking damage from another Assassin, Ezio deals bonus damage proportional to his ATK, adding extra pressure to targets that survive initial hits. Check out our Ezio Auditore Champion Spotlight Ezio Auditore Ratings View Faction Wars Tier List Here Core Areas Demon Lord: Hydra: Waves: Chimera: Amius: Chimera Trials: 6 Sintranos Hard Stages: 53 Grim Forest Leshun: Draugnell: Isheth: Maximoz: Tauraze: Mimic: Phrygius: Dungeons Spider: Fire Knight: Dragon: Ice Golem: Iron Twins: Sand Devil: Shogun Grove: Doom Tower Magma Dragon: Scarab King: Nether Spider: Frost Spider: Celestial Griffin: Eternal Dragon: Dreadhorn: Dark Fae: Hard Mode Spider: Fire Knight: Dragon: Ice Golem: Arena Roles Understanding Arena Roles × Champions normally form specific roles within an arena team. Our ratings define the roles that the champion fits and rates them on their ability to perform the roles. Below you can see a breakdown of all of our roles. Cleanser Champions with the Cleanser role will use their skills to remove debuffs and keep them from being re-applied. Crowd Control Champions with the Crowd Control role will use their skills to place soft (i.e. Provoke or Taunt) and hard (i.e Freeze or Stun) debuffs to disable enemy champions. Damage Champions with the Damage role will have skills that deal significant damage and are designed to defeat enemy champions. Damage Absorption Champions with the Damage Absorption role will have skills or effects that reduce the incoming damage your team takes. This can be through passive damage reduction or by applying skills such as Strengthen or Shields. Healer Champions with the Healer role will have skills that restore your champion's Health including Continuous Heals. Debuffer Champions with the Debuffer role will have skills that place debuffs that don't fall into Crowd Control or Skill Manipulator roles i.e. Decrease Defence. These champions may also have skills that remove Buffs. Revive Champions with the Revive role will have skills that bring your ally champions back from the dead including Revive on Death buffs. Skill Manipulator Champions with the Skill Manipulator role will have skills that increase enemy skill cooldowns or reduce your ally skill cooldowns. Speed Manipulator Champions with the Speed Manipulator role will have skills that affect the turn meter of your allies or enemies. This includes speed buffs and debuffs aswell as direct turn meter effects. Live Arena Select an Arena Tier to retrieve stats Bronze 1 Bronze 2 Bronze 3 Bronze 4 Silver 1 Silver 2 Silver 3 Silver 4 Gold 1 Gold 2 Gold 3 Gold 4 Ezio Auditore Skills 10/10 Book Value A2, A3 Book Priority Ezio Auditore PVE Masteries General PVE (Waves & Bosses) Nuker (Perfect Veil Support) Offense Defense Support Offense Defense Support Ezio Auditore PVP Masteries Nuker Offense Defense Support Dungeon and Boss Blessings Show Arena Blessings Ezio Auditore Relics Ezio Auditore Gear Recommendations Recommended PVE Stats ATK%, C.RATE, C.DMG, SPD, ACC Recommended PVE Artifact Sets Lethal/Savage, Cruel, Merciless, Perception (No Veil) Recommended PVP Stats ATK%, C.RATE, C.DMG, SPD, ACC Recommended PVP Artifact Sets Lethal/Savage, Stoneskin, Speed, Feral/Pinpoint (No Veil) Search for: Video Guide Join Our Newsletter Latest News Champion Tier List Gear Tier List Factions New Player Guide Dungeon Boss Guides Useful Tools Raid: Shadow Legends – Champion Skills: Champion Auras Champion Buffs Champion Debuffs Champion Instant Effect Raid Champion Index Champion Tier List Promo Codes New Player Guide Raid Hub Games Etheria: Restart Void Hunters Dragonheir Godforge Tools Raid Optimiser Pricing All Raid Tools Raid Stages Tool Takeovers News All News Raid News Godforge News Dragonheir News Void Hunters News Company About HH Gaming Meet the team Contact us Advertise with us Merch Store Copyright HellHades.com 2020-2026 all rights reserved  | Terms and Conditions | Disclaimer | Privacy Policy | Refund Policy",
+  "gear": {
+    "pve_stats": "ATK%, C.RATE, C.DMG, SPD, ACC",
+    "pve_sets": "Lethal/Savage, Cruel, Merciless, Perception (No Veil)",
+    "pvp_stats": "ATK%, C.RATE, C.DMG, SPD, ACC",
+    "pvp_sets": "Lethal/Savage, Stoneskin, Speed, Feral/Pinpoint (No Veil)"
+  },
+  "aura": null,
+  "ratings": [
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    },
+    {
+      "character_id": "ezio-auditore",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ezio-auditore"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

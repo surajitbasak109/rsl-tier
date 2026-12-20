@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from .config import interactive_config, load_config, prompt_yes_no, save_config
 from .gui import generate_gui
 from .scraper import scrape_champion
-from .store import CharacterStore, JobStore, RatingStore, StageStore
+from .store import ChampionFileStore, CharacterStore, JobStore, RatingStore, StageStore
 
 
 def ask_url():
@@ -32,6 +32,8 @@ def do_scrape(url, cfg, fetch_override=None):
     print(f"Scraping {url}")
     result = scrape_champion(url, fetch)
     char = result["character"]
+    # Old Tip parsing could capture page navigation text. Clear it on refresh.
+    char["tip"] = None
     chars = CharacterStore()
     stages = StageStore()
     ratings = RatingStore()
@@ -40,7 +42,6 @@ def do_scrape(url, cfg, fetch_override=None):
     fetch_fields = {
         "basic": ("faction", "affinity", "image_url"),
         "summary": ("summary",),
-        "tip": ("tip",),
         "arena_roles": ("arena_roles",),
         "live_arena": ("live_arena",),
         "skills": ("skills_text",),
@@ -64,6 +65,12 @@ def do_scrape(url, cfg, fetch_override=None):
         stages.upsert(s)
     for r in result["ratings"]:
         ratings.upsert(r)
+    ChampionFileStore().upsert(
+        char,
+        result["ratings"],
+        result["stages"],
+        fetch_ratings=fetch.get("ratings", False),
+    )
     print(
         f"Saved: {char.get('name')} | overall rating: {char.get('overall_rating', 'not found')} | "
         f"fetch: {result.get('fetch_method', 'unknown')} | "

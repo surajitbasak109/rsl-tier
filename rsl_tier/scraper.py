@@ -6,9 +6,9 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 OVERALL_RATING_SELECTOR = "#overall-rating .raid-rating span"
-SUMMARY_SELECTOR = ".fusion-alert-content-wrapper .fusion-alert-content"
+SUMMARY_SELECTOR = 'h2:has-text("Overview")'
 AURA_SELECTOR = ".raid-aura-description"
-GEAR_SELECTOR = 'h3:has-text("Recommended PVE Stats")'
+GEAR_SELECTOR = 'h3:has-text("Recommended PVP Artifact Sets")'
 
 
 def slugify(text):
@@ -74,6 +74,36 @@ def find_text_after(soup, needle):
     parent = tag.parent
     nxt = parent.find_next(["p", "div", "span", "li"])
     return nxt.get_text(" ", strip=True) if nxt else ""
+
+
+def parse_overview(soup):
+    """Extract overview copy only from the champion's Overview section."""
+    heading = next(
+        (
+            item for item in soup.find_all(["h2", "h3", "h4"])
+            if re.search(r"\boverview\b", item.get_text(" ", strip=True), re.IGNORECASE)
+        ),
+        None,
+    )
+    if not heading:
+        return ""
+    section = heading.find_parent(class_=re.compile(r"\bfusion-layout-column\b"))
+    if not section:
+        section = heading.find_parent(class_=re.compile(r"\bfusion-column-wrapper\b"))
+    if not section:
+        return ""
+
+    parts = []
+    alert = section.select_one(".fusion-alert-content-wrapper .fusion-alert-content")
+    if alert:
+        text = re.sub(r"\s+([,.;:!?])", r"\1", alert.get_text(" ", strip=True))
+        if text:
+            parts.append(text)
+    for paragraph in section.find_all("p"):
+        text = re.sub(r"\s+([,.;:!?])", r"\1", paragraph.get_text(" ", strip=True))
+        if text and text not in parts:
+            parts.append(text)
+    return "\n\n".join(parts)
 
 
 def parse_gear(soup):
@@ -326,8 +356,7 @@ def _scrape_champion(url, fetch):
     soup = BeautifulSoup(html, "html.parser")
     fetch_method = "static"
     rating_missing = soup.select_one(OVERALL_RATING_SELECTOR) is None
-    summary_missing = fetch.get("summary") and soup.select_one(
-        SUMMARY_SELECTOR) is None
+    summary_missing = fetch.get("summary") and not parse_overview(soup)
     optional_sections = (
         ("ratings", ".raid-ratings-content .raid-rating-label"),
         ("aura", AURA_SELECTOR),
@@ -341,7 +370,10 @@ def _scrape_champion(url, fetch):
         key for key, selector in optional_sections
         if fetch.get(key) and soup.select_one(selector) is None
     ]
-    gear_missing = fetch.get("gear") and not parse_gear(soup)
+    parsed_gear = parse_gear(soup) if fetch.get("gear") else {}
+    gear_missing = fetch.get("gear") and not {
+        "pve_sets", "pvp_sets"
+    }.issubset(parsed_gear)
     if rating_missing or summary_missing or missing_sections or gear_missing:
         try:
             wait_selector = OVERALL_RATING_SELECTOR
@@ -363,14 +395,17 @@ def _scrape_champion(url, fetch):
                 f"Warning: rendered page fetch failed; continuing with static HTML: {error}")
         if soup.select_one(OVERALL_RATING_SELECTOR) is None:
             print("Warning: overall rating was not found in static or rendered HTML.")
-        if fetch.get("summary") and soup.select_one(SUMMARY_SELECTOR) is None:
+        if fetch.get("summary") and not parse_overview(soup):
             print("Warning: champion summary was not found in static or rendered HTML.")
         for key, selector in optional_sections:
             if fetch.get(key) and soup.select_one(selector) is None:
                 print(
                     f"Warning: {key.replace('_', ' ')} section was not found in static or rendered HTML.")
-        if fetch.get("gear") and not parse_gear(soup):
-            print("Warning: gear recommendations were not found in static or rendered HTML.")
+        if fetch.get("gear"):
+            parsed_gear = parse_gear(soup)
+            missing_sets = {"pve_sets", "pvp_sets"} - set(parsed_gear)
+            if missing_sets:
+                print("Warning: recommended artifact sets were not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -426,11 +461,9 @@ def _scrape_champion(url, fetch):
             pass
 
     if fetch.get("summary"):
-        summary = soup.select_one(SUMMARY_SELECTOR)
+        summary = parse_overview(soup)
         if summary:
-            text = summary.get_text(" ", strip=True)
-            if text:
-                character["summary"] = text
+            character["summary"] = summary
 
     if fetch.get("arena_roles"):
         arena_roles = parse_arena_roles(soup)
@@ -456,11 +489,6 @@ def _scrape_champion(url, fetch):
         relics = parse_relics(soup)
         if relics:
             character["relics"] = relics
-
-    if fetch.get("tip"):
-        tip = find_text_after(soup, r"Tip")
-        if tip:
-            character["tip"] = tip
 
     if fetch.get("aura"):
         aura = soup.select_one(AURA_SELECTOR)

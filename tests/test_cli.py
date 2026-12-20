@@ -40,7 +40,8 @@ class CliScrapeMergeTests(unittest.TestCase):
         with patch.object(cli, "scrape_champion", return_value=result), \
                 patch.object(cli, "CharacterStore", return_value=character_store), \
                 patch.object(cli, "StageStore", return_value=stage_store), \
-                patch.object(cli, "RatingStore", return_value=rating_store):
+                patch.object(cli, "RatingStore", return_value=rating_store), \
+                patch.object(cli, "ChampionFileStore"):
             cli.do_scrape("https://example.test/gnut", {"fetch": fetch, "delay_seconds": 0})
         return character_store.record
 
@@ -67,9 +68,17 @@ class CliScrapeMergeTests(unittest.TestCase):
         with patch.object(cli, "scrape_champion", return_value=result), \
                 patch.object(cli, "CharacterStore", return_value=character_store), \
                 patch.object(cli, "StageStore", return_value=MemoryStore()), \
-                patch.object(cli, "RatingStore", return_value=MemoryStore()):
+                patch.object(cli, "RatingStore", return_value=MemoryStore()), \
+                patch.object(cli, "ChampionFileStore"):
             cli.do_scrape("https://example.test/gnut", {"fetch": {"aura": True}, "delay_seconds": 0})
         self.assertEqual(character_store.record["aura"], "Increases Ally ACC in Dungeons by 80")
+
+    def test_scrape_clears_old_tip_content(self):
+        saved = self._run_scrape(
+            {"aura": True},
+            {"id": "gnut", "tip": "Log In Clan vs Clan Starts soon"},
+        )
+        self.assertIsNone(saved["tip"])
 
     def test_menu_option_three_opens_gui(self):
         output = StringIO()

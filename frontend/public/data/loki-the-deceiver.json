@@ -1,0 +1,564 @@
+{
+  "id": "loki-the-deceiver",
+  "name": "Loki the Deceiver",
+  "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2024/09/Loki-the-Deceiver-Splash-Artwork.jpg",
+  "faction": "Barbarians",
+  "affinity": "Spirit",
+  "overall_rating": 4.0,
+  "summary": "Loki is a disruptive control specialist who thrives under Veil, using buff and Turn Meter steals, debuff spreading, and debuff extension to shut down key enemies, making him especially potent in Arena, waves, and boss encounters where control matters.\n\nAsgard, the great realm of the Fae-gods has come under attack from the Deceiver. Loki has learnt of the Gods involvement in Teleria and seeks to subvert the will of Odin by destroying the gods intentions and create eternal conflict. Will Freyja and Thor fall for the latest trickery of the Deceiver or will they see through these schemes and outwit Loki?\n\nThis powerful trickster will find a place in many players teams although not always your farming dungeon teams. Naturally, Loki brings a bag of tricks to his skills starting first with his Mist Step passive that brings a brand new effect – Evade. This effect will allow Loki to completely ignore the damage and effects of an incoming skill. He operates significantly around Veil and Perfect Veil which boosts this chance further. The Passive active component depending on its implementation could also protect him from being instantly killed by a single ability but we will need testing to confirm how this works.\n\nOnce he is under Veil, Loki begins impacting the battle with his Bandit Flash (A3) that will steal all the buffs from a single target and all of their turn meter. This will be incredibly powerful against Bosses that Turn Meter is crucial such as Fire Knight normal or the Dark Fae alongside being powerful in Arena (providing you can avoid Polymorph). These affects also do not require accuracy when he is under Veil, perfect for all states of account progression. Additionally he will also provide an Increase ATK buff to all your team.\n\nHis Deceiver’s Gambit is a complex ability. Conceptually, the goal is to place the Block Active Skills and Block Debuffs then spread them to all enemies if he is under veil. This is powerful against Mythicals as the only method to stop their Metamorph is to block their active skills. Alternatively, you can target your team, provide a huge heal that scales of Loki’s HP and spread buffs instead. The core issue is that only 2 random buffs or debuffs will be spread therefore if you require a specific effect to spread then this could be frustrating to realise its potential.\n\nAs it is custom targeting, we will also need to see how the AI treats the targeting on auto which could affect his Hydra and dungeon running roles. Finally, his Flames of Mischief (A1) is a very competent 70% chance to extend the duration of all enemy debuffs whilst attacking All Enemies. This is incredibly powerful with a Stun Set or in places like Hydra where you really want to sustain debuffs for a long time.",
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Mighty Endurance - Decreases the damage received by 10% if this Champion has [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs.",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Harvest Despair - Has a 60% chance of placing a [Leech], debuff for 1 turn when placing [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs.",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Fearsome Presence - Increases the chances of placing a [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Sheep], debuff from Skills or Artifacts by 5%"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-3": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Exalt in Death - Heals this Champion by 10% of their MAX HP the first time an enemy is killed in each round",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pvp-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Unshakeable - RESIST +50"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    }
+  },
+  "tip": "Log In Clan vs Clan Starts in 8d 12:31:11 X2 Summon Starts in 4d 10:31:11 Search for: Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Toggle Navigation Articles Raid Shadow Legends New Player Guides New Player Link Generator Getting Started in Raid Guide to Affinity Guide to Champion Ascension Buffs and Debuffs Who should I 60 next? Daily Login Champions Arbiter Missions Ramantu Missions Marius Missions Promo Codes Guides and Tier Lists Champion Tier List Faction Wars Tier Lists Blessings Tier List Blessings Team Builder Relic Tier list Artifact Tier Lists Past Guaranteed Champions Past Fusion Events Preparing for Fusions Defining Your Progress Dungeon & Clan Boss Guide to Clan Boss Guide to Chimera Boss What is a Speed Tuned Team? Dragon Dungeon Boss Guide Fire-Knight Dungeon Boss Guide Spider Dungeon Boss Guide Ice-Golem Dungeon Boss Guide Minotaur Dungeon Boss Guide Iron Twins Dungeon Boss Guide Phantom Grove Dungeon Boss Guide Sand Devil Dungeon Boss Guide Event Dungeon Guide Factions Banner Lords High Elves Sacred Order Barbarians Ogryn Tribes Lizardmen Skinwalkers Orcs Demonspawn Undead Hordes Dark Elves Knights Revenant Dwarves Shadowkin Sylvan Watchers Argonites Doom Tower Doom Tower Guide Doom Tower Rotations Doom Tower Secret Rooms Doom Tower Bosses Doom Tower Artifact Sets Hydra Clan Boss Hydra Clan Boss Guide Getting Started With Hydra Hydra Clan Boss Heads Hydra Clan Boss Rewards The Best Blessings for Hydra Cursed City Sintranos Tour Guide Normal Mode Restriction List Hard Mode Restriction List Amius Boss Guide Tools Raid Tools Raid Stages Tool Pack Offer Calculator Clan vs Clan Calculator EHP Efficiency Calculator Damage Efficiency Tool Clan Boss Chest Simulator Godforge Optimiser Raid Optimiser Optimiser Guide Troubleshooting Membership Member Signup Membership FAQ Takeovers Loki the Deceiver Last Updated: April 6, 2026 4 Overall Rating Overview | Ratings | Skills | Masteries | Blessings | Gear | Video Guide Search for: Loki the Deceiver Overview Loki is a disruptive control specialist who thrives under Veil, using buff and Turn Meter steals, debuff spreading, and debuff extension to shut down key enemies, making him especially potent in Arena, waves, and boss encounters where control matters. Asgard, the great realm of the Fae-gods has come under attack from the Deceiver. Loki has learnt of the Gods involvement in Teleria and seeks to subvert the will of Odin by destroying the gods intentions and create eternal conflict. Will Freyja and Thor fall for the latest trickery of the Deceiver or will they see through these schemes and outwit Loki? This powerful trickster will find a place in many players teams although not always your farming dungeon teams. Naturally, Loki brings a bag of tricks to his skills starting first with his Mist Step passive that brings a brand new effect – Evade. This effect will allow Loki to completely ignore the damage and effects of an incoming skill. He operates significantly around Veil and Perfect Veil which boosts this chance further. The Passive active component depending on its implementation could also protect him from being instantly killed by a single ability but we will need testing to confirm how this works. Once he is under Veil, Loki begins impacting the battle with his Bandit Flash (A3) that will steal all the buffs from a single target and all of their turn meter . This will be incredibly powerful against Bosses that Turn Meter is crucial such as Fire Knight normal or the Dark Fae alongside being powerful in Arena (providing you can avoid Polymorph). These affects also do not require accuracy when he is under Veil, perfect for all states of account progression. Additionally he will also provide an Increase ATK buff to all your team. His Deceiver’s Gambit is a complex ability. Conceptually, the goal is to place the Block Active Skills and Block Debuffs then spread them to all enemies if he is under veil. This is powerful against Mythicals as the only method to stop their Metamorph is to block their active skills. Alternatively, you can target your team, provide a huge heal that scales of Loki’s HP and spread buffs instead. The core issue is that only 2 random buffs or debuffs will be spread therefore if you require a specific effect to spread then this could be frustrating to realise its potential. As it is custom targeting, we will also need to see how the AI treats the targeting on auto which could affect his Hydra and dungeon running roles. Finally, his Flames of Mischief (A1) is a very competent 70% chance to extend the duration of all enemy debuffs whilst attacking All Enemies. This is incredibly powerful with a Stun Set or in places like Hydra where you really want to sustain debuffs for a long time. Check out our Loki the Deceiver Champion Spotlight Loki the Deceiver Ratings View Faction Wars Tier List Here Core Areas Demon Lord: Hydra: Waves: Chimera: Amius: Chimera Trials: 5 Sintranos Hard Stages: 54 Grim Forest Leshun: Draugnell: Isheth: Maximoz: Tauraze: Mimic: Phrygius: Dungeons Spider: Fire Knight: Dragon: Ice Golem: Iron Twins: Sand Devil: Shogun Grove: Doom Tower Magma Dragon: Scarab King: Nether Spider: Frost Spider: Celestial Griffin: Eternal Dragon: Dreadhorn: Dark Fae: Hard Mode Spider: Fire Knight: Dragon: Ice Golem: Arena Roles Understanding Arena Roles × Champions normally form specific roles within an arena team. Our ratings define the roles that the champion fits and rates them on their ability to perform the roles. Below you can see a breakdown of all of our roles. Cleanser Champions with the Cleanser role will use their skills to remove debuffs and keep them from being re-applied. Crowd Control Champions with the Crowd Control role will use their skills to place soft (i.e. Provoke or Taunt) and hard (i.e Freeze or Stun) debuffs to disable enemy champions. Damage Champions with the Damage role will have skills that deal significant damage and are designed to defeat enemy champions. Damage Absorption Champions with the Damage Absorption role will have skills or effects that reduce the incoming damage your team takes. This can be through passive damage reduction or by applying skills such as Strengthen or Shields. Healer Champions with the Healer role will have skills that restore your champion's Health including Continuous Heals. Debuffer Champions with the Debuffer role will have skills that place debuffs that don't fall into Crowd Control or Skill Manipulator roles i.e. Decrease Defence. These champions may also have skills that remove Buffs. Revive Champions with the Revive role will have skills that bring your ally champions back from the dead including Revive on Death buffs. Skill Manipulator Champions with the Skill Manipulator role will have skills that increase enemy skill cooldowns or reduce your ally skill cooldowns. Speed Manipulator Champions with the Speed Manipulator role will have skills that affect the turn meter of your allies or enemies. This includes speed buffs and debuffs aswell as direct turn meter effects. Live Arena Select an Arena Tier to retrieve stats Bronze 1 Bronze 2 Bronze 3 Bronze 4 Silver 1 Silver 2 Silver 3 Silver 4 Gold 1 Gold 2 Gold 3 Gold 4 Loki the Deceiver Skills 10/10 Book Value A2, A3 Book Priority Loki the Deceiver PVE Masteries General PVE Waves (Stun Set) Late Game (Bosses) Offense Defense Support Offense Defense Support Offense Defense Support Loki the Deceiver PVP Masteries Debuffer Buff Support Offense Defense Support Offense Defense Support Dungeon and Boss Blessings Show Arena Blessings Loki the Deceiver Relics Loki the Deceiver Gear Recommendations Recommended PVE Stats SPD, ACC, HP, DEF Recommended PVE Artifact Sets Feral, Perception, Speed, Supersonic, Reflex/Merciless(4) Recommended PVP Stats SPD, ACC, HP, RES Recommended PVP Artifact Sets Stoneskin, Supersonic, Feral, Perception, Speed Search for: Video Guide Join Our Newsletter Latest News Champion Tier List Gear Tier List Factions New Player Guide Dungeon Boss Guides Useful Tools Raid: Shadow Legends – Champion Skills: Champion Auras Champion Buffs Champion Debuffs Champion Instant Effect Raid Champion Index Champion Tier List Promo Codes New Player Guide Raid Hub Games Etheria: Restart Void Hunters Dragonheir Godforge Tools Raid Optimiser Pricing All Raid Tools Raid Stages Tool Takeovers News All News Raid News Godforge News Dragonheir News Void Hunters News Company About HH Gaming Meet the team Contact us Advertise with us Merch Store Copyright HellHades.com 2020-2026 all rights reserved  | Terms and Conditions | Disclaimer | Privacy Policy | Refund Policy",
+  "gear": {
+    "pve_stats": "SPD, ACC, HP, DEF",
+    "pve_sets": "Feral, Perception, Speed, Supersonic, Reflex/Merciless(4)",
+    "pvp_stats": "SPD, ACC, HP, RES",
+    "pvp_sets": "Stoneskin, Supersonic, Feral, Perception, Speed"
+  },
+  "aura": null,
+  "ratings": [
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    },
+    {
+      "character_id": "loki-the-deceiver",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/loki-the-deceiver/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}
