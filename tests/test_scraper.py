@@ -20,6 +20,29 @@ def page_html(name="Test Champion", rating="5"):
 
 
 class ScraperTests(unittest.TestCase):
+    def test_gear_scrape_includes_stats_and_recommended_sets(self):
+        recommendation = "".join(
+            f'<div class="fusion-column-wrapper"><div class="fusion-title"><h3>{title}</h3></div>'
+            f'<div class="fusion-text"><p>{value}</p></div></div>'
+            for title, value in (
+                ("Recommended PVE Stats", "ACC, SPD, C.RATE, C.DMG, DEF%"),
+                ("Recommended PVE Artifact Sets", "Relentless, Perception, Reflex"),
+                ("Recommended PVP Stats", "C.RATE, C.DMG, DEF%, SPD"),
+                ("Recommended PVP Artifact Sets", "Stoneskin, Savage/Lethal"),
+            )
+        )
+        html = page_html() + recommendation
+        with patch.object(scraper, "fetch_html", return_value=html), \
+                patch.object(scraper.time, "sleep"):
+            result = scraper.scrape_champion(URL, {**FETCH, "gear": True})
+
+        self.assertEqual(result["character"]["gear"], {
+            "pve_stats": "ACC, SPD, C.RATE, C.DMG, DEF%",
+            "pve_sets": "Relentless, Perception, Reflex",
+            "pvp_stats": "C.RATE, C.DMG, DEF%, SPD",
+            "pvp_sets": "Stoneskin, Savage/Lethal",
+        })
+
     def test_static_rating_skips_browser(self):
         with patch.object(scraper, "fetch_html", return_value=page_html()), \
                 patch.object(scraper, "fetch_rendered_html") as browser, \

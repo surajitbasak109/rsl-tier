@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright
 OVERALL_RATING_SELECTOR = "#overall-rating .raid-rating span"
 SUMMARY_SELECTOR = ".fusion-alert-content-wrapper .fusion-alert-content"
 AURA_SELECTOR = ".raid-aura-description"
+GEAR_SELECTOR = 'h3:has-text("Recommended PVE Stats")'
 
 
 def slugify(text):
@@ -73,6 +74,33 @@ def find_text_after(soup, needle):
     parent = tag.parent
     nxt = parent.find_next(["p", "div", "span", "li"])
     return nxt.get_text(" ", strip=True) if nxt else ""
+
+
+def parse_gear(soup):
+    """Read each gear recommendation from its heading and adjacent content."""
+    labels = {
+        "recommended pve stats": "pve_stats",
+        "recommended pve artifact sets": "pve_sets",
+        "recommended pvp stats": "pvp_stats",
+        "recommended pvp artifact sets": "pvp_sets",
+    }
+    gear = {}
+    for heading in soup.find_all(["h2", "h3", "h4"]):
+        label = " ".join(heading.get_text(" ", strip=True).split()).casefold()
+        key = labels.get(label)
+        if not key:
+            continue
+        title = heading.find_parent(class_=re.compile(r"\bfusion-title\b"))
+        if not title:
+            continue
+        content = title.find_next_sibling(
+            "div", class_=re.compile(r"\bfusion-text\b")
+        )
+        if content:
+            value = content.get_text(" ", strip=True)
+            if value:
+                gear[key] = value
+    return gear
 
 
 def parse_ratings_from_html(soup):
@@ -313,7 +341,8 @@ def _scrape_champion(url, fetch):
         key for key, selector in optional_sections
         if fetch.get(key) and soup.select_one(selector) is None
     ]
-    if rating_missing or summary_missing or missing_sections:
+    gear_missing = fetch.get("gear") and not parse_gear(soup)
+    if rating_missing or summary_missing or missing_sections or gear_missing:
         try:
             wait_selector = OVERALL_RATING_SELECTOR
             if not rating_missing:
@@ -324,6 +353,8 @@ def _scrape_champion(url, fetch):
                         selector for key, selector in optional_sections
                         if key == missing_sections[0]
                     )
+                elif gear_missing:
+                    wait_selector = GEAR_SELECTOR
             html = fetch_rendered_html(url, cfg_agent, wait_selector)
             soup = BeautifulSoup(html, "html.parser")
             fetch_method = "rendered"
@@ -338,6 +369,8 @@ def _scrape_champion(url, fetch):
             if fetch.get(key) and soup.select_one(selector) is None:
                 print(
                     f"Warning: {key.replace('_', ' ')} section was not found in static or rendered HTML.")
+        if fetch.get("gear") and not parse_gear(soup):
+            print("Warning: gear recommendations were not found in static or rendered HTML.")
     ids = extract_ids(html)
 
     h1 = soup.find("h1")
@@ -437,9 +470,9 @@ def _scrape_champion(url, fetch):
                 character["aura"] = text
 
     if fetch.get("gear"):
-        pve_stats = find_text_after(soup, r"Recommended PVE Stats")
-        pvp_stats = find_text_after(soup, r"Recommended PVP Stats")
-        character["gear"] = {"pve_stats": pve_stats, "pvp_stats": pvp_stats}
+        gear = parse_gear(soup)
+        if gear:
+            character["gear"] = gear
 
     if fetch.get("skills"):
         skills = []

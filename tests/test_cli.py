@@ -1,4 +1,6 @@
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
 from unittest.mock import patch
 
 from rsl_tier import cli
@@ -68,6 +70,18 @@ class CliScrapeMergeTests(unittest.TestCase):
                 patch.object(cli, "RatingStore", return_value=MemoryStore()):
             cli.do_scrape("https://example.test/gnut", {"fetch": {"aura": True}, "delay_seconds": 0})
         self.assertEqual(character_store.record["aura"], "Increases Ally ACC in Dungeons by 80")
+
+    def test_menu_option_three_opens_gui(self):
+        output = StringIO()
+        with patch.object(cli, "load_config", return_value={"fetch": {}}), \
+                patch.object(cli, "do_gui") as open_gui, \
+                patch("builtins.input", side_effect=["3", "0"]), \
+                redirect_stdout(output):
+            cli.interactive_menu()
+
+        open_gui.assert_called_once_with()
+        self.assertIn("3. Open GUI viewer", output.getvalue())
+        self.assertIn("8. Show champion", output.getvalue())
 
 
 if __name__ == "__main__":

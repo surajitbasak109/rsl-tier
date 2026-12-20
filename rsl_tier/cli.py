@@ -203,16 +203,31 @@ def do_show(name):
             print(f"{label}: {r.get('score')}")
 
 
+def do_gui(output_path=None, open_browser=True):
+    output_path, champion_count, opened = generate_gui(
+        output_path, open_browser=open_browser
+    )
+    if champion_count:
+        print(f"Generated champion viewer for {champion_count} champions: {output_path}")
+    else:
+        print(f"No champions are saved. Generated an empty collection view: {output_path}")
+    if not open_browser:
+        print("Browser not opened.")
+    elif not opened:
+        print("Could not open a browser automatically; open the HTML file shown above.")
+
+
 def interactive_menu():
     while True:
         print("\nrsl-tier")
         print("1. Scrape champion now")
         print("2. Sync (Update existing characters)")
-        print("3. Add scrape job")
-        print("4. Run all scrape jobs")
-        print("5. Config what to fetch")
-        print("6. List champions")
-        print("7. Show champion")
+        print("3. Open GUI viewer")
+        print("4. Add scrape job")
+        print("5. Run all scrape jobs")
+        print("6. Config what to fetch")
+        print("7. List champions")
+        print("8. Show champion")
         print("0. Exit")
         choice = input("Choice: ").strip()
         cfg = load_config()
@@ -223,20 +238,22 @@ def interactive_menu():
         elif choice == "2":
             do_sync()
         elif choice == "3":
-            do_add_job()
+            do_gui()
         elif choice == "4":
-            do_run_jobs()
+            do_add_job()
         elif choice == "5":
-            interactive_config()
+            do_run_jobs()
         elif choice == "6":
-            do_list()
+            interactive_config()
         elif choice == "7":
+            do_list()
+        elif choice == "8":
             name = input("Champion id or name: ").strip()
             do_show(name)
         elif choice == "0":
             break
         else:
-            print("Pick 0 to 7.")
+            print("Pick 0 to 8.")
 
 
 def main():
@@ -257,17 +274,7 @@ def main():
     p_gui.add_argument("--no-open", action="store_true", help="Generate the HTML without opening a browser")
     args = parser.parse_args()
     if args.cmd == "gui":
-        output_path, champion_count, opened = generate_gui(
-            args.output, open_browser=not args.no_open
-        )
-        if champion_count:
-            print(f"Generated champion viewer for {champion_count} champions: {output_path}")
-        else:
-            print(f"No champions are saved. Generated an empty collection view: {output_path}")
-        if args.no_open:
-            print("Browser not opened (--no-open).")
-        elif not opened:
-            print("Could not open a browser automatically; open the HTML file shown above.")
+        do_gui(args.output, open_browser=not args.no_open)
         return
 
     cfg = load_config()
