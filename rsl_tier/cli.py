@@ -35,12 +35,30 @@ def do_scrape(url, cfg, fetch_override=None):
     chars = CharacterStore()
     stages = StageStore()
     ratings = RatingStore()
-    # Respect fetch config on update: do not wipe disabled fields
+    # Keep disabled fields, but don't let an enabled fetch silently retain stale
+    # data when the page no longer contains that section.
+    fetch_fields = {
+        "basic": ("faction", "affinity", "image_url"),
+        "summary": ("summary",),
+        "tip": ("tip",),
+        "arena_roles": ("arena_roles",),
+        "live_arena": ("live_arena",),
+        "skills": ("skills_text",),
+        "aura": ("aura",),
+        "gear": ("gear",),
+        "masteries": ("masteries",),
+        "blessings": ("blessings",),
+        "relics": ("relics",),
+    }
     old = chars.get_by_id(char["id"])
     if old:
-        for k in list(cfg["fetch"].keys()):
-            if not fetch.get(k) and k in old:
-                char[k] = old[k]
+        for fetch_key, fields in fetch_fields.items():
+            for field in fields:
+                if not fetch.get(fetch_key):
+                    if field in old:
+                        char[field] = old[field]
+                elif field not in char and field in old:
+                    char[field] = None
     chars.upsert(char)
     for s in result["stages"]:
         stages.upsert(s)
