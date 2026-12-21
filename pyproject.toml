@@ -6,10 +6,11 @@ build-backend = "setuptools.build_meta"
 name = "rsl-tier"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["requests", "beautifulsoup4", "lxml", "playwright"]
+dependencies = ["requests", "beautifulsoup4", "lxml", "playwright", "vtracer>=0.6"]
 
 [project.scripts]
 rsl-tier = "rsl_tier.cli:main"
+png-to-svg = "rsl_tier.vectorize:main"
 
 [tool.setuptools]
 packages = ["rsl_tier"]

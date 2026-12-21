@@ -47,6 +47,27 @@ rsl-tier show mithrala-lifebane
 rsl-tier gui
 ```
 
+## Convert PNG images to SVG
+
+The `png-to-svg` command uses VTracer. Give it one PNG and an SVG output path:
+
+```powershell
+png-to-svg .\artwork.png .\out\artwork.svg
+```
+
+Or give it an input directory and an output directory. It searches subdirectories
+recursively and keeps the same relative directory structure:
+
+```powershell
+png-to-svg .\png-files .\svg-files
+```
+
+Useful options include `--mode spline|polygon|pixel`, `--filter-speckle 4`,
+`--max-colors 16`, `--simplify 1.5`, and `--optimize 0|1|2`. Smooth spline
+tracing, stacked layers, and SVG cleanup are the defaults. Run
+`png-to-svg --help` for all options. You can also run it without installing
+the console script using `python -m rsl_tier.vectorize INPUT OUTPUT`.
+
 Each scrape writes a champion file such as `frontend/public/data/gnut.json` and updates `frontend/public/data/champions.json`, the manifest used by the frontend. Existing `characters.json`, `ratings.json`, and `stages.json` records under the old config directory are copied into the new data directory the first time their stores are opened.
 
 ## Netlify frontend
