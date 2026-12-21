@@ -2675,5 +2675,157 @@
       "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
       "Wrongful Existence [P]: Whenever an enemy is killed, places one [Necrosis] stack on all other enemies. This works even if this Champion is dead. [Necrosis] stacks cannot be resisted or blocked. [Necrosis] stacks can only be removed by reviving dead allies. This effect does not work against Bosses and their minions. If there are multiple Champions on the team with this skill, this effect will only activate once. At the start and the end of this Champion's turn, instantly activates any [Necrosis] stacks on all enemies."
     ]
+  },
+  {
+    "id": "celeste-the-winterstar",
+    "name": "Celeste The Winterstar",
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/",
+    "scrape_ids": {},
+    "image_url": "https://assets.hellhades.com/blobs/c1/c1780eb2145f2cc7b2241301bdcdd204d96972412b9e7d135485c4e64e791f28.jpg",
+    "faction": "Sacred Order",
+    "affinity": "Spirit",
+    "overall_rating": 4.5,
+    "summary": "This is an initial review of Celeste the Winterstar. Ratings are subject to change following playtests.\n\nA chilling breeze sweeps across the lands of the Sacred Order, signalling the return of one of their mightiest warriors, ready to stop any intruders in their tracks. Celeste the Winterstar joins the faction as a powerful Speed manipulator and HP Burn enabler.\n\nPairing Celeste with a Freeze Champion, such as Gliseah Soulguide, helps unlock her full potential, although she remains a strong standalone Champion. Her A3 places Increase ACC on all allies before attacking all enemies, removing enemy buffs with the first hit before placing HP Burn and Decrease SPD. This combination is particularly valuable for areas lik Hydra, slowing down the heads, removing their buffs and helping allies overcome high Resistance thresholds.\n\nShe follows this with her A2, placing Increase SPD on all allies while stealing 50% Turn Meter instead of 25% from enemies under Freeze or HP Burn. This skill also places Ensnare, preventing affected enemies from benefiting from Turn Meter fills provided by their allies.\n\nHer passive brings further synergy to her kit, reducing the damage dealt by enemies under HP Burn by 25% while increasing the damage inflicted by her own HP Burns by 25%, or 50% against targets also under Freeze. Each time one of her HP Burns activates, she also reduces the target’s DEF by 2%, stacking up to 20%, helping improve her team’s damage output over longer encounters.\n\nCombined with a triple hitting A1 that has a chance to reduce Turn Meter with each hit, Celeste strikes a strong balance between Speed manipulation, HP Burn damage and Turn Meter control, making her a versatile Champion across a variety of content.",
+    "arena_roles": [
+      {
+        "name": "Debuffer",
+        "score": 4.5
+      },
+      {
+        "name": "Speed Manipulator",
+        "score": 4.5
+      }
+    ],
+    "masteries": {
+      "pve-1": {
+        "offense": [
+          "Deadly Precision - C. RATE +5%",
+          "Keen Strike - C. DMG +10%",
+          "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+          "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+          "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+          "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+        ],
+        "support": [
+          "Pinpoint Accuracy - ACC +10",
+          "Exalt in Death - Heals this Champion by 10% of their MAX HP the first time an enemy is killed in each round",
+          "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+          "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+          "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+          "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+          "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+          "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+          "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+        ]
+      },
+      "pvp-1": {
+        "defense": [
+          "Defiant - RES +10",
+          "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+          "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+          "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+          "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+          "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill"
+        ],
+        "support": [
+          "Pinpoint Accuracy - ACC +10",
+          "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+          "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+          "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+          "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+          "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+          "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+          "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+          "Eagle-Eye - ACC +50"
+        ]
+      }
+    },
+    "blessings": [
+      {
+        "rank": "1-5* Awakened",
+        "name": "cruelty"
+      },
+      {
+        "rank": "6* Awakened",
+        "name": "cruelty"
+      },
+      {
+        "rank": "Single Target Bosses",
+        "name": "brimstone"
+      }
+    ],
+    "aura": "Increases  Ally SPD in All Battles by 20%",
+    "gear": {
+      "pve_stats": "SPD, ACC, HP%, DEF%, RES",
+      "pve_sets": "Speed, Perception, Protection, Feral, Relentless, Cursed",
+      "pvp_stats": "SPD, ACC, HP%, DEF%, RES",
+      "pvp_sets": "Supersonic, Mecurial, Speed, Feral/Pinpoint, Stoneskin"
+    },
+    "skills": [
+      {
+        "name": "Frostburn",
+        "description": "Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target's Turn Meter by 10%. Decreases the target's Turn Meter by 20% instead if the target is under a [HP Burn] or a [Freeze] debuff.",
+        "books": [
+          "Level 1: Damage +10%",
+          "Level 2: Buff/Debuff Chance +10%",
+          "Level 3: Buff/Debuff Chance +15%"
+        ],
+        "multipliers": [
+          "Multiplier: 2.14*ATK",
+          "Rating: Strong - View Breakdown"
+        ]
+      },
+      {
+        "name": "Blinding Piety",
+        "description": "Attacks all enemies. Before attacking, places a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of stealing 25% of a target's Turn Meter. Steals 50% of a target’s Turn Meter instead if the target is under a [HP Burn] or a [Freeze] debuff. Also has a 75% chance of placing a 100% [Ensnare] debuff on all enemies for 2 turns.",
+        "cooldown": "4 Turns",
+        "effects": [
+          "Increase Speed",
+          "Ensnare"
+        ],
+        "books": [
+          "Level 1: Damage +10%",
+          "Level 2: Buff/Debuff Chance +10%",
+          "Level 3: Buff/Debuff Chance +15%",
+          "Level 4: Cooldown -1"
+        ],
+        "multipliers": [
+          "Multiplier: 5.9*ATK",
+          "Rating: Strong - View Breakdown"
+        ]
+      },
+      {
+        "name": "Winterstar's Radiance",
+        "description": "Attacks all enemies 2 times. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. The first hit has a 75% chance of removing all buffs from each target. The second hit has a 75% chance of placing a [HP Burn] debuff and a 30% [Decrease SPD] debuff for 2 turns.",
+        "cooldown": "5 Turns",
+        "effects": [
+          "Increase Accuracy",
+          "HP Burn",
+          "Decrease Speed"
+        ],
+        "books": [
+          "Level 1: Damage +10%",
+          "Level 2: Buff/Debuff Chance +10%",
+          "Level 3: Buff/Debuff Chance +15%",
+          "Level 4: Cooldown -1",
+          "Level 5: Cooldown -1"
+        ],
+        "multipliers": [
+          "Multiplier: 2.95*ATK",
+          "Rating: Strong - View Breakdown"
+        ]
+      },
+      {
+        "name": "Blazing Power [P]",
+        "description": "Enemies under [HP Burn] debuffs inflict 25% less damage. [HP Burn] debuffs placed by this Champion inflict 25% more damage. Inflicts 50% more damage instead, if the target is also under a [Freeze] debuff. Each time a [HP Burn] debuff placed by this Champion activates, decreases the target's DEF by 2% (stacks up to 20%)."
+      }
+    ],
+    "skills_text": [
+      "Frostburn: Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target's Turn Meter by 10%. Decreases the target's Turn Meter by 20% instead if the target is under a [HP Burn] or a [Freeze] debuff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.14*ATK; Rating: Strong - View Breakdown",
+      "Blinding Piety: Attacks all enemies. Before attacking, places a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of stealing 25% of a target's Turn Meter. Steals 50% of a target’s Turn Meter instead if the target is under a [HP Burn] or a [Freeze] debuff. Also has a 75% chance of placing a 100% [Ensnare] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.9*ATK; Rating: Strong - View Breakdown",
+      "Winterstar's Radiance: Attacks all enemies 2 times. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. The first hit has a 75% chance of removing all buffs from each target. The second hit has a 75% chance of placing a [HP Burn] debuff and a 30% [Decrease SPD] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 2.95*ATK; Rating: Strong - View Breakdown",
+      "Blazing Power [P]: Enemies under [HP Burn] debuffs inflict 25% less damage. [HP Burn] debuffs placed by this Champion inflict 25% more damage. Inflicts 50% more damage instead, if the target is also under a [Freeze] debuff. Each time a [HP Burn] debuff placed by this Champion activates, decreases the target's DEF by 2% (stacks up to 20%)."
+    ],
+    "tip": null
   }
 ]

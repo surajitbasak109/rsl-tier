@@ -3702,5 +3702,253 @@
     "group": "Hard Mode",
     "score": 3.5,
     "source_url": "https://hellhades.com/raid/champions/embrys-the-anomaly/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "core-areas-demon-lord",
+    "stage_name": "Demon Lord",
+    "group": "Core Areas",
+    "score": 3.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "core-areas-hydra",
+    "stage_name": "Hydra",
+    "group": "Core Areas",
+    "score": 5.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "core-areas-waves",
+    "stage_name": "Waves",
+    "group": "Core Areas",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "core-areas-chimera",
+    "stage_name": "Chimera",
+    "group": "Core Areas",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "core-areas-amius",
+    "stage_name": "Amius",
+    "group": "Core Areas",
+    "score": 3.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-leshun",
+    "stage_name": "Leshun",
+    "group": "Grim Forest",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-draugnell",
+    "stage_name": "Draugnell",
+    "group": "Grim Forest",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-isheth",
+    "stage_name": "Isheth",
+    "group": "Grim Forest",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-maximoz",
+    "stage_name": "Maximoz",
+    "group": "Grim Forest",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-tauraze",
+    "stage_name": "Tauraze",
+    "group": "Grim Forest",
+    "score": 3.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-mimic",
+    "stage_name": "Mimic",
+    "group": "Grim Forest",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "grim-forest-phrygius",
+    "stage_name": "Phrygius",
+    "group": "Grim Forest",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-spider",
+    "stage_name": "Spider",
+    "group": "Dungeons",
+    "score": 5.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-fire-knight",
+    "stage_name": "Fire Knight",
+    "group": "Dungeons",
+    "score": 5.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-dragon",
+    "stage_name": "Dragon",
+    "group": "Dungeons",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-ice-golem",
+    "stage_name": "Ice Golem",
+    "group": "Dungeons",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-iron-twins",
+    "stage_name": "Iron Twins",
+    "group": "Dungeons",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-sand-devil",
+    "stage_name": "Sand Devil",
+    "group": "Dungeons",
+    "score": 3.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "dungeons-shogun-grove",
+    "stage_name": "Shogun Grove",
+    "group": "Dungeons",
+    "score": 3.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-magma-dragon",
+    "stage_name": "Magma Dragon",
+    "group": "Doom Tower",
+    "score": 3.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-scarab-king",
+    "stage_name": "Scarab King",
+    "group": "Doom Tower",
+    "score": 3.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-nether-spider",
+    "stage_name": "Nether Spider",
+    "group": "Doom Tower",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-frost-spider",
+    "stage_name": "Frost Spider",
+    "group": "Doom Tower",
+    "score": 5.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-celestial-griffin",
+    "stage_name": "Celestial Griffin",
+    "group": "Doom Tower",
+    "score": 3.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-eternal-dragon",
+    "stage_name": "Eternal Dragon",
+    "group": "Doom Tower",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-dreadhorn",
+    "stage_name": "Dreadhorn",
+    "group": "Doom Tower",
+    "score": 2.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "doom-tower-dark-fae",
+    "stage_name": "Dark Fae",
+    "group": "Doom Tower",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "hard-mode-spider",
+    "stage_name": "Spider",
+    "group": "Hard Mode",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "hard-mode-fire-knight",
+    "stage_name": "Fire Knight",
+    "group": "Hard Mode",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "hard-mode-dragon",
+    "stage_name": "Dragon",
+    "group": "Hard Mode",
+    "score": 4.0,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
+  },
+  {
+    "character_id": "celeste-the-winterstar",
+    "stage_id": "hard-mode-ice-golem",
+    "stage_name": "Ice Golem",
+    "group": "Hard Mode",
+    "score": 4.5,
+    "source_url": "https://hellhades.com/raid/champions/celeste-the-winterstar/"
   }
 ]

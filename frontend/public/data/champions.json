@@ -10,6 +10,11 @@
     "file": "characters/anax.json"
   },
   {
+    "id": "celeste-the-winterstar",
+    "name": "Celeste The Winterstar",
+    "file": "characters/celeste-the-winterstar.json"
+  },
+  {
     "id": "dorothy-gale",
     "name": "Dorothy Gale",
     "file": "characters/dorothy-gale.json"
