@@ -14,7 +14,8 @@ export function useChampionData() {
         const entries = await response.json();
         if (!Array.isArray(entries)) throw new Error("Champion index must be a JSON array");
         const records = await Promise.all(entries.map(async (entry) => {
-          const result = await fetch(`/data/${encodeURIComponent(entry.file)}`, { signal: controller.signal });
+          const filePath = String(entry.file || "").split("/").map(encodeURIComponent).join("/");
+          const result = await fetch(`/data/${filePath}`, { signal: controller.signal });
           if (!result.ok) throw new Error(`Could not load ${entry.file} (${result.status})`);
           return result.json();
         }));

@@ -1,9 +1,13 @@
 import argparse
+import io
 import json
+import sys
+from contextlib import redirect_stdout
 from datetime import datetime, timezone
 
 from .config import interactive_config, load_config, prompt_yes_no, save_config
 from .gui import generate_gui
+from .images import sync_character_images
 from .scraper import scrape_champion
 from .store import ChampionFileStore, CharacterStore, JobStore, RatingStore, StageStore
 
@@ -25,13 +29,38 @@ def ask_fetch_override(cfg):
     return dict(cfg["fetch"])
 
 
-def do_scrape(url, cfg, fetch_override=None):
+def render_progress(label, phase, completed=0, total=1):
+    width = 24
+    fraction = completed / total if total else 0
+    filled = min(width, int(width * fraction))
+    bar = "█" * filled + "░" * (width - filled)
+    line = f"{label} [{bar}] {completed:.1f}/{total}  {phase}"[:160]
+    print(f"\r{line:<160}", end="", flush=True,
+          file=sys.__stdout__ or sys.stdout)
+
+
+def do_scrape(url, cfg, fetch_override=None, progress_label=None,
+              progress_current=1, progress_total=1):
+    if progress_label is None:
+        progress_label = f"Scrape {url.rstrip('/').rsplit('/', 1)[-1]}"
     fetch = fetch_override or dict(cfg["fetch"])
     fetch["_user_agent"] = cfg.get("user_agent", "rsl-tier/0.1")
     fetch["_delay"] = cfg.get("delay_seconds", 1.0)
-    print(f"Scraping {url}")
-    result = scrape_champion(url, fetch)
+    phases = {
+        "Fetching champion page": 0.1,
+        "Loading rendered sections": 0.35,
+        "Extracting champion data": 0.6,
+    }
+    fetch["_progress"] = lambda phase: render_progress(
+        progress_label, phase,
+        progress_current - 1 + phases.get(phase, 0.1), progress_total
+    )
+    with redirect_stdout(io.StringIO()):
+        result = scrape_champion(url, fetch)
     char = result["character"]
+    if progress_label:
+        render_progress(progress_label, "Saving records", progress_current - 1 + 0.85,
+                        progress_total)
     # Old Tip parsing could capture page navigation text. Clear it on refresh.
     char["tip"] = None
     chars = CharacterStore()
@@ -44,7 +73,7 @@ def do_scrape(url, cfg, fetch_override=None):
         "summary": ("summary",),
         "arena_roles": ("arena_roles",),
         "live_arena": ("live_arena",),
-        "skills": ("skills_text",),
+        "skills": ("skills", "skills_text"),
         "aura": ("aura",),
         "gear": ("gear",),
         "masteries": ("masteries",),
@@ -71,10 +100,14 @@ def do_scrape(url, cfg, fetch_override=None):
         result["stages"],
         fetch_ratings=fetch.get("ratings", False),
     )
-    print(
-        f"Saved: {char.get('name')} | overall rating: {char.get('overall_rating', 'not found')} | "
-        f"fetch: {result.get('fetch_method', 'unknown')} | "
-        f"stages: {len(result['stages'])} | ratings: {len(result['ratings'])} | ids: {result['ids']}")
+    if progress_label:
+        render_progress(progress_label, "Complete", progress_current, progress_total)
+        print()
+    else:
+        print(
+            f"Saved: {char.get('name')} | overall rating: {char.get('overall_rating', 'not found')} | "
+            f"fetch: {result.get('fetch_method', 'unknown')} | "
+            f"stages: {len(result['stages'])} | ratings: {len(result['ratings'])} | ids: {result['ids']}")
     return result
 
 
@@ -116,19 +149,29 @@ def do_sync():
 
     synced = 0
     failed = 0
-    for character in characters:
+    total = len(characters)
+    for index, character in enumerate(characters, 1):
         url = character.get("source_url")
         name = character.get("name") or character.get("id") or "Unknown champion"
         if not url:
             failed += 1
-            print(f"Skipped {name}: no source URL saved.")
+            render_progress("Sync", "No source URL", index, total)
+            print()
             continue
         try:
-            do_scrape(url, cfg)
+            label = f"Sync {index}/{total} {name}"
+            # Keep scraper warnings and details from breaking the progress display.
+            with redirect_stdout(io.StringIO()):
+                do_scrape(url, cfg, progress_label=label,
+                          progress_current=index, progress_total=total)
             synced += 1
         except Exception as error:
             failed += 1
-            print(f"Failed to sync {name}: {error}")
+            render_progress(f"Sync {index}/{total} {name}", f"Failed: {error}", index, total)
+            print()
+        else:
+            render_progress(f"Sync {index}/{total} {name}", "Saved", index, total)
+            print()
     print(f"Sync complete: {synced} synced, {failed} failed or skipped.")
 
 
@@ -235,6 +278,7 @@ def interactive_menu():
         print("6. Config what to fetch")
         print("7. List champions")
         print("8. Show champion")
+        print("9. Download champion images")
         print("0. Exit")
         choice = input("Choice: ").strip()
         cfg = load_config()
@@ -257,10 +301,12 @@ def interactive_menu():
         elif choice == "8":
             name = input("Champion id or name: ").strip()
             do_show(name)
+        elif choice == "9":
+            sync_character_images()
         elif choice == "0":
             break
         else:
-            print("Pick 0 to 8.")
+            print("Pick 0 to 9.")
 
 
 def main():
@@ -272,6 +318,7 @@ def main():
     sub.add_parser("add")
     sub.add_parser("run")
     sub.add_parser("sync")
+    sub.add_parser("images", help="Download local champion portraits from HellHades")
     sub.add_parser("config")
     sub.add_parser("list")
     p_show = sub.add_parser("show")
@@ -298,6 +345,8 @@ def main():
         do_run_jobs()
     elif args.cmd == "sync":
         do_sync()
+    elif args.cmd == "images":
+        sync_character_images()
     elif args.cmd == "config":
         interactive_config()
     elif args.cmd == "list":

@@ -11,11 +11,13 @@
 .hero-rating { min-width: 130px; padding: 13px 20px; border: 1px solid #51462f; background: #1b1b18; text-align: center; }
 .hero-rating span, .hero-rating small { display: block; color: var(--muted); font-size: .62rem; letter-spacing: .1em; }
 .hero-rating strong { display: block; margin: 3px 0; color: var(--gold); font: 600 2rem "Playfair Display", serif; }
-.detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; align-items: start; }
+.detail-grid { display: grid; grid-template-columns: 45% 45%; justify-content: space-between; gap: 12px; margin-top: 16px; align-items: start; }
 .detail-card { min-width: 0; padding: 20px; border: 1px solid var(--line); border-radius: 4px; background: linear-gradient(145deg, #1b1e20, #161819); }
 .detail-card > h2 { margin: 0 0 15px; font: 600 1.23rem "Playfair Display", serif; }
 .detail-eyebrow { margin-bottom: 6px; color: var(--gold); font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-.overview-card, .ratings-card { grid-column: 1 / -1; }
+.overview-card { grid-column: auto; }
+.skills-card { grid-column: 2; }
+.ratings-card { grid-column: 1 / -1; }
 .detail-copy { margin: 0; color: #d5d3cc; line-height: 1.7; }
 .gear-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
 .gear-item { padding: 13px; border: 1px solid #303335; background: #17191a; }
@@ -28,6 +30,11 @@
 .rating-row small { color: var(--muted); font-weight: 400; }
 .skills-list { margin: 0; padding-left: 19px; color: #d5d3cc; }
 .skills-list li { padding: 7px 0; border-bottom: 1px solid #2a2d2e; font-size: .82rem; line-height: 1.55; }
+.skills-list h3 { margin: 0 0 5px; color: var(--gold); font-size: .9rem; }
+.skills-list p { margin: 5px 0; color: #d5d3cc; }
+.skills-list small, .skills-list summary { color: var(--muted); font-size: .72rem; }
+.skills-list details { margin: 7px 0; }
+.skills-list details ul { margin: 5px 0; padding-left: 18px; color: #d5d3cc; }
 .mastery-grid, .relic-list { display: grid; gap: 12px; }
 .mastery-build { padding: 13px; border: 1px solid #303335; }
 .mastery-tree h4 { margin-top: 13px; }
@@ -57,6 +64,7 @@
   .hero-rating small { display: none; }
   .detail-grid { grid-template-columns: 1fr; }
   .overview-card, .ratings-card { grid-column: auto; }
+  .skills-card { grid-column: auto; }
   .ratings-groups { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 480px) {

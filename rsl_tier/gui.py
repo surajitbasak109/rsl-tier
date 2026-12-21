@@ -302,7 +302,17 @@ HTML_TEMPLATE = """<!doctype html>
       detailContent.append(ratingsSection);
 
       appendDetailSection("Aura", champion.aura ? [champion.aura] : []);
-      appendDetailSection("Skills", Array.isArray(champion.skills_text) ? champion.skills_text : []);
+      const skills = Array.isArray(champion.skills) ? champion.skills.map((skill) => {
+        if (typeof skill === "string") return skill;
+        return [
+          `${skill.name}: ${skill.description}`,
+          skill.cooldown,
+          skill.effects?.length ? `Effects: ${skill.effects.join(", ")}` : "",
+          skill.books?.length ? `Books: ${skill.books.join("; ")}` : "",
+          skill.multipliers?.join("; ") || ""
+        ].filter(Boolean).join(" · ");
+      }) : (Array.isArray(champion.skills_text) ? champion.skills_text : []);
+      appendDetailSection("Skills", skills);
       if (champion.arena_roles && champion.arena_roles.length) {
         appendDetailSection("Arena roles", champion.arena_roles.map((role) => `${role.name} (${role.score}/5)`));
       }

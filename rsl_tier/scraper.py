@@ -23,6 +23,30 @@ def fetch_html(url, user_agent):
     return r.text
 
 
+def search_champion_image(name, user_agent):
+    """Find a champion portrait from HellHades' search result tiles."""
+    query = requests.utils.quote(name)
+    try:
+        html = fetch_html(f"https://hellhades.com/?s={query}", user_agent)
+    except requests.RequestException:
+        return ""
+    soup = BeautifulSoup(html, "html.parser")
+    wanted = slugify(name)
+    tiles = soup.select("ul.hh-search__tiles a.hh-search__tile")
+    for tile in tiles:
+        title = tile.select_one(".hh-search__tile-name")
+        href = tile.get("href", "")
+        candidate = slugify(title.get_text(" ", strip=True)) if title else slugify(href.rstrip("/").rsplit("/", 1)[-1])
+        if candidate != wanted and wanted not in candidate and candidate not in wanted:
+            continue
+        image = tile.select_one(".hh-search__tile-art img")
+        if image:
+            url = image.get("src") or image.get("data-orig-src") or image.get("data-src")
+            if url and url.startswith("https://"):
+                return url
+    return ""
+
+
 def fetch_rendered_html(url, user_agent, wait_selector=OVERALL_RATING_SELECTOR):
     """Return rendered page HTML after the requested selector is visible."""
     with sync_playwright() as playwright:
@@ -43,6 +67,16 @@ def fetch_rendered_html(url, user_agent, wait_selector=OVERALL_RATING_SELECTOR):
                 page.locator(wait_selector).wait_for(
                     state="visible", timeout=15_000
                 )
+                # HellHades fills champion panels independently. Wait briefly for
+                # each requested panel before taking the rendered snapshot.
+                for selector in wait_selector.split(","):
+                    try:
+                        page.locator(selector.strip()).first.wait_for(
+                            state="visible", timeout=3_000
+                        )
+                    except Exception:
+                        pass
+                page.wait_for_timeout(1_000)
                 return page.content()
             finally:
                 context.close()
@@ -237,8 +271,8 @@ def parse_arena_roles(soup):
         score = parse_star_score(stars) if stars else None
         if score is None:
             continue
-        for image in container.select("img[alt]"):
-            label = image.get("alt", "")
+        for image in container.select("img[alt], img[title]"):
+            label = image.get("alt", "") or image.get("title", "")
             if isinstance(label, list):
                 label = " ".join(label)
             if not isinstance(label, str):
@@ -333,6 +367,60 @@ def parse_relics(soup):
     return relics
 
 
+def parse_skills(soup):
+    skills = []
+    for card in soup.select("#raid-skills .raid-skill"):
+        title = card.select_one(".raid-skill-title-row h4")
+        description = card.select_one(".raid-skill-description")
+        if not title or not description:
+            continue
+        name = title.get_text(" ", strip=True)
+        text = " ".join(description.get_text(" ", strip=True).split())
+        if not name or not text:
+            continue
+        cooldown = card.select_one(".raid-skill-cooldown")
+        effects = []
+        for image in card.select(".raid-skill-icons img[alt], .raid-skill-icons img[title]"):
+            effect = (image.get("alt") or image.get("title") or "").strip()
+            if effect and effect.casefold() != "undefined" and effect not in effects:
+                effects.append(effect)
+        books = [
+            " ".join(row.get_text(" ", strip=True).split())
+            for row in card.select(".raid-skill-book-row")
+            if row.get_text(" ", strip=True)
+        ]
+        multipliers = [
+            " ".join(item.get_text(" ", strip=True).split())
+            for item in card.select(".raid-skill-multipliers > div")
+            if item.get_text(" ", strip=True)
+        ]
+        skill = {"name": name, "description": text}
+        if cooldown:
+            skill["cooldown"] = " ".join(cooldown.get_text(" ", strip=True).split())
+        if effects:
+            skill["effects"] = effects
+        if books:
+            skill["books"] = books
+        if multipliers:
+            skill["multipliers"] = multipliers
+        skills.append(skill)
+    return skills
+
+
+def skill_text(skills):
+    lines = []
+    for skill in skills:
+        line = f"{skill['name']}: {skill['description']}"
+        if skill.get("cooldown"):
+            line += f" ({skill['cooldown']})"
+        if skill.get("books"):
+            line += " | Books: " + "; ".join(skill["books"])
+        if skill.get("multipliers"):
+            line += " | " + "; ".join(skill["multipliers"])
+        lines.append(line)
+    return lines
+
+
 def parse_ratings_api(ratings_id, user_agent):
     if not ratings_id:
         return []
@@ -351,6 +439,9 @@ def parse_ratings_api(ratings_id, user_agent):
 
 
 def _scrape_champion(url, fetch):
+    progress = fetch.get("_progress")
+    if progress:
+        progress("Fetching champion page")
     cfg_agent = fetch.get("_user_agent", "rsl-tier/0.1")
     html = fetch_html(url, cfg_agent)
     soup = BeautifulSoup(html, "html.parser")
@@ -365,6 +456,7 @@ def _scrape_champion(url, fetch):
         ("masteries", ".msb-container[id]"),
         ("blessings", ".raid-blessing-container .raid-blessing"),
         ("relics", ".raid-relics-container .raid-relic"),
+        ("skills", "#raid-skills .raid-skill"),
     )
     missing_sections = [
         key for key, selector in optional_sections
@@ -376,14 +468,16 @@ def _scrape_champion(url, fetch):
     }.issubset(parsed_gear)
     if rating_missing or summary_missing or missing_sections or gear_missing:
         try:
+            if progress:
+                progress("Loading rendered sections")
             wait_selector = OVERALL_RATING_SELECTOR
             if not rating_missing:
                 if summary_missing:
                     wait_selector = SUMMARY_SELECTOR
                 elif missing_sections:
-                    wait_selector = next(
+                    wait_selector = ", ".join(
                         selector for key, selector in optional_sections
-                        if key == missing_sections[0]
+                        if key in missing_sections
                     )
                 elif gear_missing:
                     wait_selector = GEAR_SELECTOR
@@ -408,6 +502,9 @@ def _scrape_champion(url, fetch):
                 print("Warning: recommended artifact sets were not found in static or rendered HTML.")
     ids = extract_ids(html)
 
+    if progress:
+        progress("Extracting champion data")
+
     h1 = soup.find("h1")
     name = h1.get_text(" ", strip=True) if h1 else slugify(url)
     char_id = slugify(name)
@@ -418,9 +515,13 @@ def _scrape_champion(url, fetch):
     ratings = []
 
     if fetch.get("basic"):
+        image_url = search_champion_image(name, cfg_agent)
+        if image_url:
+            character["image_url"] = image_url
         image_meta = soup.find("meta", attrs={"property": "og:image"})
-        image_url = image_meta.get("content", "") if image_meta else ""
-        if isinstance(image_url, str) and image_url.strip():
+        fallback_image_url = image_meta.get("content", "") if image_meta else ""
+        if not image_url and isinstance(fallback_image_url, str) and fallback_image_url.strip():
+            image_url = fallback_image_url
             character["image_url"] = image_url.strip()
 
         faction_icon = None
@@ -503,11 +604,10 @@ def _scrape_champion(url, fetch):
             character["gear"] = gear
 
     if fetch.get("skills"):
-        skills = []
-        for tag in soup.find_all(string=re.compile(r"Skill \d+:", re.IGNORECASE)):
-            skills.append(tag.strip())
+        skills = parse_skills(soup)
         if skills:
-            character["skills_text"] = skills
+            character["skills"] = skills
+            character["skills_text"] = skill_text(skills)
 
     if fetch.get("ratings"):
         parsed = parse_ratings_from_html(soup)

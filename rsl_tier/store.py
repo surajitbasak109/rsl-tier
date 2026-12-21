@@ -1,10 +1,25 @@
 import json
 import re
 import tempfile
+import time
 from pathlib import Path
 
 CONFIG_DIR = Path.home() / ".config" / "rsl-tier"
 DEFAULT_DIR = Path(__file__).resolve().parent.parent / "frontend" / "public" / "data"
+
+
+def _replace_with_retry(temporary_path, destination):
+    """Replace a data file, with a Windows-compatible lock fallback."""
+    for attempt in range(10):
+        try:
+            temporary_path.replace(destination)
+            return
+        except PermissionError:
+            if attempt < 9:
+                time.sleep(0.1 * (attempt + 1))
+    # Some Windows readers deny replace/delete sharing even after retries.
+    # Keep the fully written temp file as the source and update the destination.
+    destination.write_text(temporary_path.read_text(encoding="utf-8"), encoding="utf-8")
 
 
 class JsonStore:
@@ -43,7 +58,10 @@ class JsonStore:
         with tempfile.NamedTemporaryFile("w", dir=str(self.path.parent), delete=False, encoding="utf-8", suffix=".tmp") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
             tmp = Path(f.name)
-        tmp.replace(self.path)
+        try:
+            _replace_with_retry(tmp, self.path)
+        finally:
+            tmp.unlink(missing_ok=True)
 
     def get_by_id(self, item_id):
         for item in self.load():
@@ -100,7 +118,30 @@ class ChampionFileStore:
     def __init__(self, directory=None):
         self.directory = Path(directory) if directory else DEFAULT_DIR
         self.directory.mkdir(parents=True, exist_ok=True)
+        self.characters_directory = self.directory / "characters"
+        self.characters_directory.mkdir(parents=True, exist_ok=True)
         self.manifest_path = self.directory / "champions.json"
+        self._migrate_legacy_files()
+
+    def _migrate_legacy_files(self):
+        """Move champion records from data/ into data/characters/."""
+        manifest = self.load_manifest()
+        changed = False
+        for entry in manifest:
+            filename = entry.get("file")
+            if not filename:
+                continue
+            leaf = Path(filename).name
+            old_path = self.directory / leaf
+            new_path = self.characters_directory / leaf
+            if old_path.exists() and not new_path.exists():
+                old_path.replace(new_path)
+            new_file = f"characters/{leaf}"
+            if entry.get("file") != new_file:
+                entry["file"] = new_file
+                changed = True
+        if changed:
+            self._write_json(self.manifest_path, manifest)
 
     @staticmethod
     def filename_for(character):
@@ -110,7 +151,7 @@ class ChampionFileStore:
 
     def upsert(self, character, ratings=(), stages=(), fetch_ratings=True):
         filename = self.filename_for(character)
-        path = self.directory / filename
+        path = self.characters_directory / filename
         old = {}
         if path.exists():
             try:
@@ -129,8 +170,11 @@ class ChampionFileStore:
         self._write_json(path, record)
 
         manifest = self.load_manifest()
-        entry = {"id": character.get("id"), "name": character.get("name"), "file": filename}
-        manifest = [item for item in manifest if item.get("file") != filename]
+        entry = {"id": character.get("id"), "name": character.get("name"), "file": f"characters/{filename}"}
+        manifest = [
+            item for item in manifest
+            if Path(item.get("file", "")).name != filename
+        ]
         manifest.append(entry)
         manifest.sort(key=lambda item: (item.get("name") or "").casefold())
         self._write_json(self.manifest_path, manifest)
@@ -150,4 +194,7 @@ class ChampionFileStore:
         ) as output:
             json.dump(data, output, indent=2, ensure_ascii=False)
             temporary_path = Path(output.name)
-        temporary_path.replace(path)
+        try:
+            _replace_with_retry(temporary_path, path)
+        finally:
+            temporary_path.unlink(missing_ok=True)

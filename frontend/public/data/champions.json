@@ -1,52 +1,77 @@
 [
   {
+    "id": "acrizia",
+    "name": "Acrizia",
+    "file": "characters/acrizia.json"
+  },
+  {
     "id": "anax",
     "name": "Anax",
-    "file": "anax.json"
+    "file": "characters/anax.json"
+  },
+  {
+    "id": "dorothy-gale",
+    "name": "Dorothy Gale",
+    "file": "characters/dorothy-gale.json"
+  },
+  {
+    "id": "embrys-the-anomaly",
+    "name": "Embrys The Anomaly",
+    "file": "characters/embrys-the-anomaly.json"
   },
   {
     "id": "ezio-auditore",
     "name": "Ezio Auditore",
-    "file": "ezio-auditore.json"
+    "file": "characters/ezio-auditore.json"
   },
   {
     "id": "gnut",
     "name": "Gnut",
-    "file": "gnut.json"
+    "file": "characters/gnut.json"
   },
   {
     "id": "leminisi-the-gold-wing",
     "name": "Leminisi the Gold-wing",
-    "file": "leminisi-the-gold-wing.json"
+    "file": "characters/leminisi-the-gold-wing.json"
   },
   {
     "id": "loki-the-deceiver",
     "name": "Loki the Deceiver",
-    "file": "loki-the-deceiver.json"
+    "file": "characters/loki-the-deceiver.json"
   },
   {
     "id": "lydia-the-deathsiren",
     "name": "Lydia the Deathsiren",
-    "file": "lydia-the-deathsiren.json"
+    "file": "characters/lydia-the-deathsiren.json"
   },
   {
     "id": "michelangelo",
     "name": "Michelangelo",
-    "file": "michelangelo.json"
+    "file": "characters/michelangelo.json"
   },
   {
     "id": "mithrala-lifebane",
     "name": "Mithrala Lifebane",
-    "file": "mithrala-lifebane.json"
+    "file": "characters/mithrala-lifebane.json"
   },
   {
     "id": "skeletor",
     "name": "Skeletor",
-    "file": "skeletor.json"
+    "file": "characters/skeletor.json"
+  },
+  {
+    "id": "the-scarecrow",
+    "name": "The Scarecrow",
+    "file": "characters/the-scarecrow.json"
+  },
+  {
+    "id": "valeria",
+    "name": "Valeria",
+    "file": "characters/valeria.json"
   },
   {
     "id": "xenomorph",
     "name": "Xenomorph",
-    "file": "xenomorph.json"
+    "file": "characters/xenomorph.json"
   }
 ]

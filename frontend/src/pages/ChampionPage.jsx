@@ -21,10 +21,10 @@ export function ChampionPage({ champions }) {
     <div className="detail-grid">
       <TextCard title="Overview" text={champion.summary} className="overview-card" />
       <TextCard title="Aura" text={champion.aura} className="aura-card" />
+      <SkillsCard skills={champion.skills || champion.skills_text || []} />
       <GearCard gear={champion.gear} />
       <RatingsCard ratings={champion.ratings || []} />
       <ArenaCard roles={champion.arena_roles || []} liveArena={champion.live_arena} />
-      <SkillsCard skills={champion.skills_text || []} />
       <MasteriesCard masteries={champion.masteries} />
       <BlessingsCard blessings={champion.blessings || []} />
       <RelicsCard relics={champion.relics || []} />
