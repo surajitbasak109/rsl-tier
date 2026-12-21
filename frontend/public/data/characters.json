@@ -374,7 +374,7 @@
     "overall_rating": 5.0,
     "affinity": "Spirit",
     "summary": "Gnut is a Dwarves Legendary who excels at controlling and dismantling tough bosses, combining multi-hit Turn Meter control or Freeze, key debuffs, counterattack synergy, and powerful DEF-scaling damage that shines in Fire Knight, Clan Boss, and Hydra.\n\nThis Dwarven warrior doesn’t hold back, wielding an axe infused with fury of the king to bash the heads of enemies! Gnut is a Defence Spirit affinity Legendary champion, joining the Dwarves faction as a fusion to celebrate his appearance in Call Of The Arbiter episode 7.\n\nGnut is a powerful option to tackle some of Raid’s toughest encounters, with some highlights being the Fire Knight, Clan Boss & the Hydra! Starting with Dwarven Might [A1], he attacks a target enemy 3 times & decreases their Turn Meter by 15% on each hit, however when facing targets that are immune this will be substituted with Freeze Debuffs. The value of this skill goes beyond purely the Fire Knight [with examples being The Dark Fae or Spider’s Den progression], although placing Freeze Debuffs is a vital component for controlling the Turn Meter in the Hard mode, therefore making him the Legendary Alure in a sense.\n\nThis champion also has forms of AOE Decrease Attack & Weaken placement, coinciding with a counter attack buff on himself for potential mischief tanking [Which his passive deals 100% instead of 75% when Counter Attacking]. The synergy of this A2 can be utilised for mitigating damage enemies inflict, whilst also amplifying the damage you may deal. Last but not least, Gnut’s A3 attacks 3 times again, with each hit decreasing the target’s Defence by 3% [Stacks up to 30%], whilst each hit will also heals this Champion by 30% of the damage dealt. The synergy of this skill has great potential, as its damage scales on his defence and the Target’s Max HP, therefore optimising this can lead to deadly attacks!",
-    "image_url": "https://hellhades.com/wp-content/uploads/2023/06/gnut-splash-artwork.png",
+    "image_url": "/assets/images/gnut.png",
     "masteries": {
       "pve-1": {
         "offense": [
@@ -935,7 +935,7 @@
     "overall_rating": 4.5,
     "affinity": "Spirit",
     "summary": "Michelangelo is a Banner Lords hybrid who blends crowd control, debuff spreading, and solid damage, using Taunt, evasion, and turtle team-up attacks to disrupt enemies and add value across PvE waves, bosses, and select PvP encounters.\n\nThe Teenage Mutant Ninja Turtles have arrived in Teleria through a special collaboration event in Raid: Shadow Legends, bringing Leonardo, Raphael, Donatello, Michelangelo, April O’Neil, and the fearsome Shredder into the game. This time, April sets aside her journalism to rally the Turtles – not for pizza, but to face Shredder in a brand-new Event Dungeon before he seizes control of the kingdom. Let’s dive into what Michelangelo, the newest addition to the Banner Lords, brings to the table!\n\nThis champion’s kit offers a strong mix of control, debuffs, and damage, making him effective in many content areas. His A3 is an AoE that applies Decrease Attack and Leech, while ignoring 25% resistance if it lands as a critical hit, and also places Taunt on himself. These effects lower enemy damage, let allies heal from the damage they deal, and draw single-target attacks toward him. While this leaves him exposed, he has a built in chance to Evade enemy skills and their effects – rising to 30% when under Taunt – while also placing a Shield on himself whenever he’s hit.\n\nWhile Taunt has lost value in Hydra since the nerf, it’s still useful for PvE wave progression, The Phantom Shogun, and certain PvP enemies. His A2 adds even more utility: a single target hit that applies both Decrease Defence and Stun, then spreads all debuffs from that target onto the rest of the enemies. This is especially effective in situations where debuffs are scarce – for instance, in Hydra if a head respawns after decapitation, you can target a debuffed head to spread those effects across the others, or in Spider to turn a single target HP Burn into burns on all the spiderlings.\n\nLike the other Turtles, his passive lets him join attacks whenever they hit an enemy, while his default attack grants himself Increase Attack to boost his damage. Overall, Michelangelo offers solid damage, useful debuffs, and plenty of value – whether for progression or simply for the fun factor of his kit.",
-    "image_url": "https://hellhades.com/wp-content/uploads/2025/08/Michelangelo-Splash-Artwork.jpg",
+    "image_url": "/assets/images/michelangelo.png",
     "masteries": {
       "pve-1": {
         "offense": [
@@ -1112,7 +1112,7 @@
     "overall_rating": 4.0,
     "affinity": "Magic",
     "summary": "Xenomorph is a poison-focused legendary who combines crowd control, self-revival, and the unique Infest debuff to punish enemy deaths with splash damage, making him a strong pick for Dragon, Ice Golem, Clan Boss, and wave-based PvE content.\n\nBirthed in the depths of Alien Earth, the Xenomorph moves like a whisper of death – unseen until it’s far too late. Its acid blood, razor claws, and hive-driven instinct make it one of the most terrifying organisms ever to set foot in Teleria. Where this creature prowls, fear spreads faster than thought… and survival becomes a rare gift.\n\nXenomorph arrived in Raid as part of the Alien & Predator collaboration, with a design inspired by the horrors of Alien Earth. He is freely obtainable through the limited-time Login Loyalty Programme, and his skill set centers around applying Poisons, delivering crowd control, dealing damage, and using a new debuff: Infest.\n\nWhenever an enemy dies while under Infest, Xenomorph deals pure damage to all other living enemies equal to 50% of the afflicted target’s MAX HP. Against bosses and their minions, this splash damage is capped at 1% of their MAX HP. The same skill also places Stun on the primary target and True Fear on all others, becomes irresistible while he is under Perfect Veil, and passively revives Xenomorph whenever an Infested enemy is killed. It’s a brutal blend of damage, control, and self-sustain.\n\nHe can reliably set up Perfect Veil for himself through both his A1 and A3. His A3 increases his damage by 15% for each Poison on the enemy, while his A1 applies three Poisons on a critical hit – making him exceptionally strong for bosses like the Dragon, Ice Golem, and Demon Lord. He also has a passive chance to apply additional Poisons when hit, and enemies under his Poison have their DEF reduced by 20%.",
-    "image_url": "https://hellhades.com/wp-content/uploads/2025/11/Xenomorph-Splash-Artwork.jpg",
+    "image_url": "/assets/images/xenomorph.png",
     "masteries": {
       "pve-1": {
         "offense": [
@@ -1653,7 +1653,7 @@
     "overall_rating": 3.0,
     "affinity": "Spirit",
     "summary": "Skeletor is a disruptive control option who combines Petrification, buff stealing, Turn Meter reduction, and debuff extension to shut down enemies, making him a progression option for Arena, Chimera, Iron Twins, and buff heavy encounters.\n\n“Everything comes to he who waits… and I have waited so very long for this moment.” Skeletor, the iconic master of evil, has long sought the secrets of Castle Greyskull. Now, his ambitions extend beyond Eternia to the realm of Teleria, where a mysterious power protected by Queen Arbiter has drawn his attention. Upon learning of Skeletor’s evil plans, his eternal nemesis He-Man has joined forces with the Sacred Order, determined to thwart Skeletor’s path of destruction.\n\nWith his Skull Comet [A2], Skeletor now places Petrification, Decrease ATK, and Decrease SPD together without conditions, making him a stronger option for single target control and progression. In Arena, as seen with champions like Mithrala, Petrification is a powerful effect that strips buffs, prevents the target from receiving buffs, and forces them to skip their next turn. Against bosses, the combination of debuffs shines for reducing incoming damage and slowing encounters like Fire Knight or Iron Twins.\n\nTo synergise with his A2, Skeletor’s default ability now both increases the duration of two random debuffs and decreases the duration of two random buffs with each hit. This makes him more effective for maintaining debuffs while disrupting enemy buffs at the same time, especially in progression content.\n\nHis Begone, Fools! [A3] places Increase ACC on allies, steals Block Debuffs and two additional random buffs from enemies, before decreasing enemy Turn Meters by 15%, or 30% if they’re from the Telerian League, home to his archnemesis, He-Man. This ability not only helps allies reach Accuracy thresholds more easily, but also heavily disrupts enemy setups.\n\nLastly, his passive increases his Accuracy whenever he attempts certain effects on buffed targets, while also placing Decrease RES on enemies who attack him. Following his buffs, he can now also attempt to place Petrification on attackers whenever he loses 30% or more HP from a hit, with the chance increasing against champions from the Telerian League. Combined with his Increase ACC buff and passive Accuracy scaling, Skeletor becomes much more reliable at landing his effects.",
-    "image_url": "https://hellhades.com/wp-content/uploads/2024/11/Skeletor-Splash-Artwork.jpg",
+    "image_url": "/assets/images/skeletor.png",
     "masteries": {
       "pve-1": {
         "offense": [
@@ -1797,7 +1797,7 @@
     "name": "Anax",
     "source_url": "https://hellhades.com/raid/champions/anax/",
     "scrape_ids": {},
-    "image_url": "https://hellhades.com/wp-content/uploads/2021/01/Anax.jpg",
+    "image_url": "/assets/images/anax.png",
     "faction": "Undead Hordes",
     "affinity": "Spirit",
     "overall_rating": 3.5,
@@ -1971,7 +1971,7 @@
     "name": "Acrizia",
     "source_url": "https://hellhades.com/raid/champions/acrizia/",
     "scrape_ids": {},
-    "image_url": "https://hellhades.com/wp-content/uploads/2022/09/acrizia-splash.png",
+    "image_url": "/assets/images/acrizia.png",
     "faction": "Dwarves",
     "affinity": "Void",
     "overall_rating": 5.0,
@@ -2137,7 +2137,7 @@
     "name": "Valeria",
     "source_url": "https://hellhades.com/raid/champions/valeria/",
     "scrape_ids": {},
-    "image_url": "https://assets.hellhades.com/blobs/7e/7e7e2ce774acbb9d82ce9b20f0411c8e556ca0fbfe2f7d3644802106624753a8.jpg",
+    "image_url": "/assets/images/valeria.jpg",
     "faction": "Barbarians",
     "affinity": "Force",
     "overall_rating": 4.0,

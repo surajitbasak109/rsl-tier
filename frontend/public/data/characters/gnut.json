@@ -3,7 +3,7 @@
   "name": "Gnut",
   "source_url": "https://hellhades.com/raid/champions/gnut",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/06/gnut-splash-artwork.png",
+  "image_url": "/assets/images/gnut.png",
   "faction": "Dwarves",
   "affinity": "Spirit",
   "overall_rating": 5.0,

@@ -3,7 +3,7 @@
   "name": "Skeletor",
   "source_url": "https://hellhades.com/raid/champions/skeletor/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2024/11/Skeletor-Splash-Artwork.jpg",
+  "image_url": "/assets/images/skeletor.png",
   "faction": "Knight Revenant",
   "affinity": "Spirit",
   "overall_rating": 3.0,

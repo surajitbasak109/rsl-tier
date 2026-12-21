@@ -8,8 +8,8 @@ import { NotFoundPage } from "./pages/NotFoundPage.jsx";
 function RoutedApp() {
   const { champions, loading, error } = useChampionData();
   return <SiteLayout>
-    {loading ? <div className="page-message" role="status">Loading champion archive…</div> : error ? (
-      <div className="page-message error-message" role="alert">Champion data could not be loaded: {error}</div>
+    {loading ? <div className="py-20 text-muted" role="status">Loading champion archive…</div> : error ? (
+      <div className="py-20 text-[#e8a39a]" role="alert">Champion data could not be loaded: {error}</div>
     ) : <Routes>
       <Route path="/" element={<ChampionListPage champions={champions} />} />
       <Route path="/champions/:slug" element={<ChampionPage champions={champions} />} />
