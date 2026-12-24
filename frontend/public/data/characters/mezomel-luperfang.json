@@ -1,0 +1,545 @@
+{
+  "id": "mezomel-luperfang",
+  "name": "Mezomel Luperfang",
+  "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2023/09/mezomal_form1_splashart.jpg",
+  "faction": "Skinwalkers",
+  "affinity": "Spirit",
+  "overall_rating": 4.0,
+  "summary": "Mezomel is a Mythical damage dealer who self-buffs into lethal single-target kills in her base form, then transforms into an AoE menace that ignores key protections and controls waves, making her especially dangerous in Arena and Doom Tower.\n\nMezomel was a hard worker living in the Kingdom of Yakai, until being chased into the forest by her friend, leading her into a den full of wolves. Shrouded by the mists of moonlight, she defended herself by killing a member of the pack, and as the old Shadowkin myths would say… she was struck by the Skinwalker curse!! Mezomel Luperfang was released in the first batch of Mythical Champions, residing from the Skinwalkers Faction.\n\nAs a mythical champion, Mezomel is infused with the powers of two metamorph forms, primarily focused around inflicted damage on your foe. In her base form, she can place a 50% Increase Attack, a 30% Increase Critical Rate, and a 30% Increase Critical damage buff on this champion, followed by granting an extra turn. The 3 turn duration of these buffs is vital if you desire to switch forms without them wearing off. Leading in to Scarlet Crescent [A2], she ignores many conditions whilst placing a Block Revive when killing enemies with this skill. Although this is extremely powerful to demolish single targets in the Arena under protection, its worth noting she doesn’t Ignore Defence, therefore focusing on sets such as Savage & Lethal, coinciding with masteries such as Helmsmasher can really optimise its value. Last but not least, she has a default skill to apply Decrease Defence on a target, a passive to self heal, followed by placing a Revive On Death buff on herself whenever she kills an enemy!\n\nAs she embraces the beast, she forms herself into an AOE monster! Opening with the Life Shredder [A2], she attacks all enemies 2 times, followed by placing a True Fear on them whilst Ignoring Unkillable & Block Damage buffs. Not only can this be devastating in Arena, but also for The Doom Tower to crowd control waves, and can be a really strong counter against Leorius, Skullcrown & Helicath [As examples]. The default skill works very similar to the A2, as she places extra AOE attacks on enemies under True Fear, whilst also not triggering the Counter Attacks your enemies may have active. What king of Metamorph would this be without more damage? Well her passive increases her Attack & Crit Damage by 20%, further adding to the potential of your nukes! Last but not least, with book values she can Ignore 20% of enemy RES to alleviate intensive accuracy stats in your builds.",
+  "arena_roles": [
+    {
+      "name": "Debuffer",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "nature wrath"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    }
+  ],
+  "aura": "Increases  Ally C.RATE in All Battles by 27%",
+  "gear": {
+    "pve_stats": "SPD, C.RATE, C.DMG, ATK%, ACC",
+    "pve_sets": "Savage, Lethal, Cruel, Merciless, Perception, Speed",
+    "pvp_stats": "SPD, C.RATE, C.DMG, ATK%, ACC",
+    "pvp_sets": "Savage, Lethal, Merciless, Stoneskin"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    },
+    {
+      "character_id": "mezomel-luperfang",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/mezomel-luperfang/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

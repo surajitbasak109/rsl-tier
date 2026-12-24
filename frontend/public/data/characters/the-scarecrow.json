@@ -526,64 +526,6 @@
     }
   ],
   "aura": "Increases  Ally ACC in All Battles by 60",
-  "skills": [
-    {
-      "name": "Crow Hunter",
-      "description": "Attacks 1 enemy 2 times. The first hit has a 50% chance of placing a 50% [Decrease RES] debuff for 2 turns. The second hit has a 50% chance of placing a 50% [Decrease ACC] debuff for 2 turns. These debuffs cannot be resisted if any ally, including this Champion, has been killed at least once during the battle.",
-      "effects": [
-        "Decrease Resistance",
-        "Decrease Accuracy"
-      ],
-      "books": [
-        "Level 1: Damage +5%",
-        "Level 2: Damage +5%",
-        "Level 3: Buff/Debuff Chance +10%",
-        "Level 4: Buff/Debuff Chance +15%"
-      ],
-      "multipliers": [
-        "Multiplier: 2.85*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Smart Thinking",
-      "description": "Decreases the cooldowns of all ally skills, except this Champion’s, by 1 turn. Places a 50% [Increase RES] buff and a 50% [Increase ACC] buff on all allies for 2 turns.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Increase Resistance",
-        "Increase Accuracy"
-      ],
-      "books": [
-        "Level 1: Cooldown -1",
-        "Level 2: Cooldown -1"
-      ]
-    },
-    {
-      "name": "All Stitched Up",
-      "description": "Revives an ally with 50% HP and 50% Turn Meter, and places a [Block Damage] buff on that ally for 2 turns. Also places a 25% [Fortify] buff on all allies for 2 turns.",
-      "cooldown": "6 Turns",
-      "effects": [
-        "Block Damage",
-        "Fortify"
-      ],
-      "books": [
-        "Level 1: Cooldown -1",
-        "Level 2: Cooldown -1"
-      ]
-    },
-    {
-      "name": "True Brains [P]",
-      "description": "[Active Effect] Whenever this Champion is killed, revives them with 50% HP and 50% Turn Meter. Then removes all debuffs from all allies. [Passive Effect] This Champion becomes immune to [Fear] , [True Fear] , [Provoke] , and [Petrification] debuffs if any ally, including this Champion, has been killed at least once during the battle.",
-      "cooldown": "4 Turns",
-      "books": [
-        "Level 1: Cooldown -1"
-      ]
-    }
-  ],
-  "skills_text": [
-    "Crow Hunter: Attacks 1 enemy 2 times. The first hit has a 50% chance of placing a 50% [Decrease RES] debuff for 2 turns. The second hit has a 50% chance of placing a 50% [Decrease ACC] debuff for 2 turns. These debuffs cannot be resisted if any ally, including this Champion, has been killed at least once during the battle. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.85*ATK; Rating: Strong - View Breakdown",
-    "Smart Thinking: Decreases the cooldowns of all ally skills, except this Champion’s, by 1 turn. Places a 50% [Increase RES] buff and a 50% [Increase ACC] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
-    "All Stitched Up: Revives an ally with 50% HP and 50% Turn Meter, and places a [Block Damage] buff on that ally for 2 turns. Also places a 25% [Fortify] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
-    "True Brains [P]: [Active Effect] Whenever this Champion is killed, revives them with 50% HP and 50% Turn Meter. Then removes all debuffs from all allies. [Passive Effect] This Champion becomes immune to [Fear] , [True Fear] , [Provoke] , and [Petrification] debuffs if any ally, including this Champion, has been killed at least once during the battle. (4 Turns) | Books: Level 1: Cooldown -1"
-  ]
+  "skills": null,
+  "skills_text": null
 }

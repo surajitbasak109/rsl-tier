@@ -1,9 +1,11 @@
+import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArenaCard } from '../components/ArenaCard.jsx';
 import { BlessingsCard } from '../components/BlessingsCard.jsx';
 import { ChampionHero } from '../components/ChampionHero.jsx';
 import { GearCard } from '../components/GearCard.jsx';
 import { MasteriesCard } from '../components/MasteriesCard.jsx';
+import { OverviewCard } from '../components/OverviewCard.jsx';
 import { RatingsCard } from '../components/RatingsCard.jsx';
 import { RelicsCard } from '../components/RelicsCard.jsx';
 import { SkillsCard } from '../components/SkillsCard.jsx';
@@ -12,6 +14,7 @@ import { NotFoundPage } from './NotFoundPage.jsx';
 
 export function ChampionPage({ champions }) {
   const { slug } = useParams();
+  const [showOverview] = useState(false);
   const champion = champions.find((item) => item.id === slug);
   if (!champion)
     return (
@@ -29,17 +32,17 @@ export function ChampionPage({ champions }) {
       <ChampionHero champion={champion} />
       <div className="mt-4 grid grid-cols-2 items-start gap-3 max-[720px]:grid-cols-1">
         <section className="grid min-w-0 gap-3">
-          <TextCard title="Overview" text={champion.summary} />
+          <OverviewCard summary={champion.summary} showOverview={showOverview} />
           <BlessingsCard blessings={champion.blessings || []} />
-        </section>
-        <section className="col-start-2 grid min-w-0 gap-3 max-[720px]:col-auto">
-          <TextCard title="Aura" text={champion.aura} />
-          <SkillsCard skills={champion.skills || champion.skills_text || []} />
           <GearCard gear={champion.gear} />
           <ArenaCard
             roles={champion.arena_roles || []}
             liveArena={champion.live_arena}
           />
+        </section>
+        <section className="col-start-2 grid min-w-0 gap-3 max-[720px]:col-auto">
+          <TextCard title="Aura" text={champion.aura} />
+          <SkillsCard skills={champion.skills || champion.skills_text || []} />
         </section>
         <RatingsCard ratings={champion.ratings || []} />
         <MasteriesCard masteries={champion.masteries} />

@@ -1,0 +1,549 @@
+{
+  "id": "bambus-fourleaf",
+  "name": "Bambus Fourleaf",
+  "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2023/09/bambus-fourleaf-splashart.jpg",
+  "faction": "Skinwalkers",
+  "affinity": "Magic",
+  "overall_rating": 3.5,
+  "summary": "Bambus is a highly unique support who brings Enfeeble, massive shield growth, and debuff reflection, excelling at disrupting Arena threats and absorbing dangerous debuffs in content like Hydra when positioned and built correctly.\n\nIn the deepest woodlands of Teleria, a Sacred Shaman holds the secrets to the immortality of the Skinwalkers. Putting aside his Kung Fu tendencies, Bambus Fourleaf reveals himself to the world as part of the October 2023 Fusion Event.\n\nBambus is unique and at the time of his release is the only champion in the game that can place the new Enfeeble debuff (only the Shogun could do this before!). This is incredibly powerful at disabling high damage dealers in the arena as it’ll force the enemy to weak him when attacking however it cannot be used on bosses. Bambus also joins a very small list of champions that can grow the value of Shield buffs. For each buff duration on the enemy that Bambus reduces on the A2, he will grow the shield on all allies by 2% which could scale to an incredible level. As it is based on the percentage of the shield it has the potential to grow to a large amount if you are facing many enemies. He’ll also places a Shield buff on the same ability and extends all buffs on all allies. In addition to these abilities, Bambus also brings an All enemies Decrease Accuracy, an All Allies Increase Accuracy and Increase Attack and an A1 that has the ability to place Decrease Speed on an enemy but can attack all enemies if that enemy has 2 turns.\n\nThis powerful panda however needs a rest when he uses his abilities so after each turn he’ll place a Sleep debuff on himself which cannot be stopped. This enable his unique passive which will transfer debuffs to Bambus when he his asleep and if you wake the sleeping giant – he’ll send all the debuffs he holds to an enemy with the Highest Resistance and it cannot be resisted. This makes him exceptionally good in absorbing boss debuffs and sending them straight back. Team positioning will be important, you do not want Bambus in a high team position because Bosses will wake him before he has a chance to absorb the debuffs.\n\nThis supremely unique and powerful Panda will need extensive testing and we are certain there will be unique ways to utilise his abilities. Hydra will certainly be a powerful area with his A1 providing decrease speed and his supportive buffs, and Enfeeble could be very powerful in arena. Unfortunately, his enfeeble requires Accuracy and is not protected so it will face challenges when dealing with enemies that can Cleanse Debuffs, any enemies wearing Stoneskin or Immunity gear and requires you to build him with good levels of Accuracy (although his Increase Accuracy buff will help tremendously).",
+  "arena_roles": [
+    {
+      "name": "Cleanser",
+      "score": 3.5
+    },
+    {
+      "name": "Debuffer",
+      "score": 3.5
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Selfless Defender - Decreases the damage an ally receives from the first enemy hit in each round by 20%. This Champion will receive that damage instead",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Bulwark - Decreases the damage all allies receive by 5%. This Champion will receive that damage instead"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    },
+    "pvp-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "cruelty"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "cruelty"
+    }
+  ],
+  "aura": "Increases  Ally HP in All Battles by 25%",
+  "gear": {
+    "pve_stats": "SPD, ACC, HP%, DEF%",
+    "pve_sets": "Perception, Relentless, Guardian, Speed, Protection",
+    "pvp_stats": "ACC, SPD, HP%, DEF%",
+    "pvp_sets": "Stoneskin, Protection, Bolster, Righteous, Guardian"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    },
+    {
+      "character_id": "bambus-fourleaf",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/bambus-fourleaf/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

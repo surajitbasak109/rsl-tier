@@ -1,0 +1,496 @@
+{
+  "id": "shemnath",
+  "name": "Shemnath",
+  "source_url": "https://hellhades.com/raid/champions/shemnath/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2022/07/shemnath.png",
+  "faction": "Knight Revenant",
+  "affinity": "Magic",
+  "overall_rating": 4.0,
+  "summary": "Shemnath is a versatile Knights Revenant legendary who blends strong AoE damage with buff removal and defence ignore, scaling her Accuracy and Crit Damage through buffs and debuffs to deliver reliable impact across Arena, Hydra, and general PvE content.\n\nSwords & axes get shattered when enemies attack this sorceress, then she waves her staff turning her foe to stone! Shemnath is a Legendary Attack champion residing from the Knights Revenant Faction.\n\nThis hard hitting member of the Revenant can be universally used against many encounters, utilising Debuffs, transfer effects & pain to your enemies. Shemnath is Humbled And Broken [A3], so she attacks all enemies 2 times with the capabilities of Removing Buffs, or Ignoring their defence if no buffs are active. This ability has strong PVP potentials to wreck your opponents, whilst also having strong progression value for the Doom Tower, Dungeons or Hydra (as examples).\n\nLeading in with her single target skills, having the chance to place Decrease Defence Debuffs, Transferring them whilst also Increasing / Decreasing durations is great. These will be primarily for boss encounters such as the Hard Mode dragon to send debuffs back, or simply targets you wish to utilise these against. One tedious aspect of building Debuff / damage dealers is trying to optimise both stats, however the passive blends perfectly with her skills to Increase Accuracy by 10 for each buff on enemies, whilst also increasing Crit Damage by 5% for each debuff!",
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Shield Breaker - Increases damage inflicted to targets under [Shield], buffs by 25%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Blood Shield - Places a [Shield], buff on this Champion for 1 turn when this Champion kills an enemy. The value of the [Shield], is equal to 15% of this Champion's MAX HP. Occurs once per turn",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Blood Shield - Places a [Shield], buff on this Champion for 1 turn when this Champion kills an enemy. The value of the [Shield], is equal to 15% of this Champion's MAX HP. Occurs once per turn",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "phantom touch"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    }
+  ],
+  "gear": {
+    "pve_stats": "C.RATE, C.DMG, ATK, SPD",
+    "pve_sets": "Lethal, Savage, Cruel, Perception",
+    "pvp_stats": "C.RATE, C.DMG, ATK, SPD",
+    "pvp_sets": "Lethal, Savage, Cruel, Perception"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "shemnath",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 1.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    },
+    {
+      "character_id": "shemnath",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/shemnath/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

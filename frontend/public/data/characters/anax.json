@@ -3,7 +3,7 @@
   "name": "Anax",
   "source_url": "https://hellhades.com/raid/champions/anax/",
   "scrape_ids": {},
-  "image_url": "/assets/images/anax.png",
+  "image_url": "https://hellhades.com/wp-content/uploads/2021/01/Anax.jpg",
   "faction": "Undead Hordes",
   "affinity": "Spirit",
   "overall_rating": 3.5,
@@ -520,79 +520,6 @@
       "name": "crushing rend"
     }
   ],
-  "skills": [
-    {
-      "name": "Piercing Shotels",
-      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
-      "effects": [
-        "Decrease Defense"
-      ],
-      "books": [
-        "Level 1: Damage +5%",
-        "Level 2: Damage +5%",
-        "Level 3: Damage +5%",
-        "Level 4: Buff/Debuff Chance +5%"
-      ],
-      "multipliers": [
-        "Multiplier: 3.2*ATK",
-        "Rating: Legendary - View Breakdown"
-      ]
-    },
-    {
-      "name": "Deathly Ichors",
-      "description": "Attacks 1 enemy 2 times. Each hit has a 75% chance of placing a 50% [Decrease ACC] debuff and a 5% [Poison] debuff for 3 turns.",
-      "cooldown": "4 Turns",
-      "effects": [
-        "Decrease Accuracy",
-        "Poison"
-      ],
-      "books": [
-        "Level 1: Damage +5%",
-        "Level 2: Damage +5%",
-        "Level 3: Buff/Debuff Chance +5%",
-        "Level 4: Buff/Debuff Chance +10%",
-        "Level 5: Buff/Debuff Chance +10%",
-        "Level 6: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 2.8*ATK",
-        "Rating: Legendary - View Breakdown"
-      ]
-    },
-    {
-      "name": "Soul Feast",
-      "description": "Attacks 1 enemy. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Heals this Champion by 50% of the damage inflicted.",
-      "cooldown": "4 Turns",
-      "effects": [
-        "Weaken"
-      ],
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Buff/Debuff Chance +5%",
-        "Level 3: Buff/Debuff Chance +10%",
-        "Level 4: Buff/Debuff Chance +10%",
-        "Level 5: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 6*ATK",
-        "Rating: Legendary - View Breakdown",
-        "Heal Multiplier: 0.5*Damage Dealt"
-      ]
-    },
-    {
-      "name": "Revenant [P]",
-      "description": "[Passive Effect] Places a 60% [Increase DEF] buff on this Champion for 2 turns when their HP drops below 75%. Places a 50% [Increase ATK] buff on this Champion for 2 turns when their HP drops below 50%. [Active Effect] Grants an Extra Turn when this Champion's HP drops below 10%.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Increase Defence",
-        "Increase Attack"
-      ]
-    }
-  ],
-  "skills_text": [
-    "Piercing Shotels: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.2*ATK; Rating: Legendary - View Breakdown",
-    "Deathly Ichors: Attacks 1 enemy 2 times. Each hit has a 75% chance of placing a 50% [Decrease ACC] debuff and a 5% [Poison] debuff for 3 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 2.8*ATK; Rating: Legendary - View Breakdown",
-    "Soul Feast: Attacks 1 enemy. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Heals this Champion by 50% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 6*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.5*Damage Dealt",
-    "Revenant [P]: [Passive Effect] Places a 60% [Increase DEF] buff on this Champion for 2 turns when their HP drops below 75%. Places a 50% [Increase ATK] buff on this Champion for 2 turns when their HP drops below 50%. [Active Effect] Grants an Extra Turn when this Champion's HP drops below 10%. (5 Turns)"
-  ]
+  "skills": null,
+  "skills_text": null
 }

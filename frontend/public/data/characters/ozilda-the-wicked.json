@@ -1,0 +1,525 @@
+{
+  "id": "ozilda-the-wicked",
+  "name": "Ozilda the Wicked",
+  "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2026/08/Ozilda.png",
+  "faction": "Dark Elves",
+  "affinity": "Void",
+  "overall_rating": 4.5,
+  "summary": "According to Plarium’s reveal post: ‘Welcome Ozilda the Wicked – a ruthless Boss of the brand-new Echoes of Oz Event Dungeon. She is a relentlessly aggressive Support Champion who constantly puts pressure on your team with buff Strips and debuffs while empowering her allies to quickly take down crowd controlled opponents.’\n\nOzilda’s AoE attacks on her A1 and A3 open up the possibility of using a control set, such as Stun set, to double-down on her control capabilities. We expect her to be built with high SPD and ACC; the standard control champion priorities.\n\nMaster Seal is an incredibly unusual debuff: before Ozilda arrived, only the Isheth boss in Grim Forest had this debuff. Master Seal disables effects (but not stats) from Gear Sets, Masteries, Blessings, Relics, and Gemstones. Fun fact: they actually buffed this debuff to include Relics and Gemstones before it ever appeared on any character–it’s been in the game files since Cursed City released! This is obviously geared towards PvP (most PvE enemies don’t have these things) where we expect it to be one of the most crippling debuffs in the game–particularly for neutering enemy damage-dealers.\n\nAdding this to: an active way of placing AoE Sheep; AoE Block Active Skills; Ensnare (another rare debuff which disables bonus Fill Turn Meter effects); and passive True Fear debuffs; she has a truly disgusting number of ways to control enemies. The only concern is whether she will be able to land these debuffs and effects consistently against enemies with Mercurial or Stoneskin sets.\n\nOzilda’s passive will synergise with any damage-dealers who also place Fear (such as Arachoa, Ma’Shalled or Fortus ) as well as with any supports who place Fear (like Fabian or Lamasu ). There are actually quite a few hybrid damage-dealers with True Fear, but they are rarely part of the PvP meta–perhaps Ozilda will change that?\n\nPutting this all together, Ozilda looks to be a very specialised champion, bringing incredible control and offensive support to wave-based content (such as Grim Forest, Cursed City, or Faction Wars) and PvP, but bringing very little to boss fights. We expect her to be very difficult to pull, but to be an exceptionally strong champion in such content.",
+  "arena_roles": [
+    {
+      "name": "Crowd Control",
+      "score": 5.0
+    },
+    {
+      "name": "Debuffer",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Harvest Despair - Has a 60% chance of placing a [Leech], debuff for 1 turn when placing [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs.",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Fearsome Presence - Increases the chances of placing a [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Sheep], debuff from Skills or Artifacts by 5%"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Harvest Despair - Has a 60% chance of placing a [Leech], debuff for 1 turn when placing [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs.",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Fearsome Presence - Increases the chances of placing a [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Sheep], debuff from Skills or Artifacts by 5%"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "brimstone"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "brimstone"
+    },
+    {
+      "rank": "Already have Brimstone",
+      "name": "cruelty"
+    }
+  ],
+  "aura": "Increases  Ally ACC in All Battles by 70",
+  "gear": {
+    "pve_stats": "ACC (priority 1★★★) : Early-game = 200+; Mid-game = 350+; Late-game = 500+ SPD (priority 2★★) : Early-game = 250+; Mid-game = 300+; Late-game = 350+",
+    "pve_sets": "BEGINNER Speed : boosts the SPD stat. Accuracy : boosts the ACC stat. Perception : accessible option which gives both ACC and SPD stats. ADVANCED Pinpoint : flexible; good for a 2-set accessory SPD boost. Feral (★HH team pick) : flexible version of Perception, with added bonus damage at 9-piece. Relentless : Extra Turns to cycle through cooldowns quicker. SITUATIONAL Stun : AoE attacks can trigger it, enhancing control role. Provoke : AoE attacks can trigger it, enhancing control role.",
+    "pvp_stats": "ACC (priority 1★★★) : Early-game = 200+; Mid-game = 400+; Late-game = 700+ SPD (priority 2★★) : Early-game = 250+; Mid-game = 330+; Late-game = 400+",
+    "pvp_sets": "BEGINNER Speed : boosts the SPD stat. Accuracy : boosts the ACC stat. Perception : accessible option which gives both ACC and SPD stats. ADVANCED Impulse : an upgraded Speed set with cooldown reduction. Feral : flexible version of Perception. Pinpoint : flexible; good for a 2-set accessory SPD boost. Supersonic : flexible; 4-piece is useful for cutting in against enemy buffers. Deflection (★HH team pick) : flexible; 6-piece bonus is incredible for stripping Total Guard. SITUATIONAL Stoneskin : Strong defensive set, particularly at 4-pieces. Mercurial : Best defensive set, particularly strong at 9-pieces."
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    },
+    {
+      "character_id": "ozilda-the-wicked",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/ozilda-the-wicked/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

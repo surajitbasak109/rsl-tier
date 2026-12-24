@@ -1,0 +1,562 @@
+{
+  "id": "joan-the-luminant",
+  "name": "Joan The Luminant",
+  "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2025/11/Joan-the-Luminant-Splash-Artwork.jpg",
+  "faction": "Bannerlords",
+  "affinity": "Magic",
+  "overall_rating": 4.5,
+  "summary": "Joan is a Mythical Banner Lords champion who seamlessly shifts from high-impact team support and revives into a deadly RES-scaling damage dealer, punishing enemies with strong buffs, turn control, and brutal counterattacks once she transforms.\n\nJoan stands as a beacon of hope for the Banner Lords, wielding the power of Lumaya to restore the lives of her allies. But enemies often mistake her as merely a healer – until she transforms, unleashing the radiant blades that hover behind her to cut them down. Joan the Luminant is a Mythical champion whose kit blends powerful ally support with devastating offensive capabilities.\n\nIn this form, she focuses on both offensive and defensive team support, with a passive that boosts allies damage and triggers her A3 when an enemy revives. Her A2 is particularly strong, cleansing all allies of debuffs, placing Increase ATK and Increase RES, and boosting their Turn Meters by 15%. It’s an excellent way to counter debuff-heavy enemies and bosses while increasing your team’s damage output and helping them cycle turns more quickly.\n\nHer A3 provides a single target revive that grants the ally an Unkillable buff for protection and an Instant Turn so they can immediately act. Because her active effect can trigger this skill when an enemy revives, it can create a situation where enemies may hesitate to bring their team back, as doing so can place you in an even stronger position. If no allies are dead, the A2 activates instead.\n\nResistance is a major part of both of her forms, and through Increase RES she not only strengthens herself but also enables allies to deal 15% more damage against enemies with lower RES. Her A1 rounds out the kit with a teamwide heal based on their RES and 5% MAX HP, along with a chance to apply a random buff spread, adding even more support.\n\nAs mentioned earlier, Resistance is an important stat to consider in both of her forms, as her damage here scales from both RES and ATK. Passively, she now takes 15% reduced damage from enemies with lower RES than her, and she places Counterattack on herself at the end of each turn. This sets up strong potential in both PvP and PvE, especially with her A1 – as when counterattacking she Ignores DEF by 5%, up to 25%, and deals double damage, while treating the hits as individual single-target attacks rather than true AoE, allowing her to bypass certain passives.\n\nHer A3 follows up with a triple-hit single-target attack that ignores Shield, Block Damage, and Unkillable, then ignores 35% DEF and places Block Revive on enemies with lower RES. If the target survives, she gains an Extra Turn. This makes her extremely effective at eliminating enemies who rely on these protective buffs and lets her roll straight into her A2 if she doesn’t secure the kill.\n\nHer A2 is an AoE skill that steals 25% Turn Meter, deals 35% increased damage to enemies with lower RES, and places Block Damage on herself for protection. It’s excellent for controlling the pace of battle and taking down enemies, and the combination of Block Damage and her self-Counterattack can be very difficult for both PvE and PvP opponents to handle. You can even open with the base form’s A2 to apply Increase ATK and Increase RES, setting up the alternate form’s damage potential.",
+  "arena_roles": [
+    {
+      "name": "Cleanser",
+      "score": 4.5
+    },
+    {
+      "name": "Reviver",
+      "score": 4.5
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24",
+        "Timely Intervention - Increases this Champion's Turn Meter by 20% whenever an ally hero drops below 25% HP"
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Defiant - RES +10",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Bloodthirst - Heals this Champion by 10% of their MAX HP when they kill an enemy target. Cooldown: 1 turn",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24",
+        "Timely Intervention - Increases this Champion's Turn Meter by 20% whenever an ally hero drops below 25% HP"
+      ]
+    },
+    "pvp-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Shield Breaker - Increases damage inflicted to targets under [Shield], buffs by 25%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Defiant - RES +10",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Bloodthirst - Heals this Champion by 10% of their MAX HP when they kill an enemy target. Cooldown: 1 turn",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "cruelty"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "brimstone"
+    }
+  ],
+  "aura": "Increases  Ally RES in All Battles by 80",
+  "gear": {
+    "pve_stats": "Base Form: SPD, HP%, DEF%, RES Alternate Form: ATK%, RES, C.RATE, C.DMG, SPD",
+    "pve_sets": "Base Form: Relentless, Regeneration, Righteous, Speed, Protection Alternate Form: Merciless, Savage/Lethal, Cruel",
+    "pvp_stats": "Base Form: SPD, HP%, DEF%, RES Alternate Form: ATK%, RES, C.RATE, C.DMG, SPD",
+    "pvp_sets": "Base Form: Stoneskin, Bolster, Supersonic, Righteous, Speed Alternate Form: Merciless, Savage/Lethal, Cruel, Stoneskin"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    },
+    {
+      "character_id": "joan-the-luminant",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/joan-the-luminant/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

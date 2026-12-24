@@ -3,7 +3,7 @@
   "name": "Valeria",
   "source_url": "https://hellhades.com/raid/champions/valeria/",
   "scrape_ids": {},
-  "image_url": "/assets/images/valeria.jpg",
+  "image_url": "https://assets.hellhades.com/blobs/7e/7e7e2ce774acbb9d82ce9b20f0411c8e556ca0fbfe2f7d3644802106624753a8.jpg",
   "faction": "Barbarians",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -564,59 +564,6 @@
     }
   ],
   "aura": "Increases  Ally SPD in All Battles by 20%",
-  "skills": [
-    {
-      "name": "Nimble Swordswoman",
-      "description": "Attacks 1 enemy 2 times. Each hit fills this Champion’s Turn Meter by 10%. Places a 30% [Increase SPD] buff on all allies for 2 turns.",
-      "effects": [
-        "Increase Speed"
-      ],
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Damage +10%"
-      ],
-      "multipliers": [
-        "Multiplier: 2.7*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Beguiling Skill",
-      "description": "Has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns. Also has a 75% chance of decreasing the Turn Meters of all enemies by 15%. Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. Ignores 100% of each target’s RES with this skill if Conan the Barbarian is on the same team.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Decrease Speed"
-      ],
-      "books": [
-        "Level 1: Buff/Debuff Chance +10%",
-        "Level 2: Buff/Debuff Chance +15%",
-        "Level 3: Cooldown -1",
-        "Level 4: Cooldown -1"
-      ]
-    },
-    {
-      "name": "Selfless Love",
-      "description": "Removes all debuffs from a target ally, and places a 15% [Shatter] buff on that ally for 2 turns. This Champion cannot be the target of this skill. If the target is Conan the Barbarian, also places a [Berserk] debuff on him for 1 turn. Also fills the target's Turn Meter by 30%. If the target is Conan the Barbarian, fills his Turn Meter by 75% instead.",
-      "cooldown": "6 Turns",
-      "effects": [
-        "Shatter",
-        "Rage"
-      ],
-      "books": [
-        "Level 1: Cooldown -1",
-        "Level 2: Cooldown -1",
-        "Level 3: Cooldown -1"
-      ]
-    },
-    {
-      "name": "They Cannot Sever Us [P]",
-      "description": "Whenever an enemy uses a skill that removes buffs or decreases buff duration against this Champion, copies the effect against that enemy. When copying the effect, this Champion will remove all enemy buffs or decrease the duration of all enemy buffs by 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. If Conan the Barbarian is on the same team, both of these Champions become immune to effects that remove buffs, steal buffs or decrease buff duration. This effect works even if this Champion is dead."
-    }
-  ],
-  "skills_text": [
-    "Nimble Swordswoman: Attacks 1 enemy 2 times. Each hit fills this Champion’s Turn Meter by 10%. Places a 30% [Increase SPD] buff on all allies for 2 turns. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 2.7*ATK; Rating: Strong - View Breakdown",
-    "Beguiling Skill: Has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns. Also has a 75% chance of decreasing the Turn Meters of all enemies by 15%. Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. Ignores 100% of each target’s RES with this skill if Conan the Barbarian is on the same team. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
-    "Selfless Love: Removes all debuffs from a target ally, and places a 15% [Shatter] buff on that ally for 2 turns. This Champion cannot be the target of this skill. If the target is Conan the Barbarian, also places a [Berserk] debuff on him for 1 turn. Also fills the target's Turn Meter by 30%. If the target is Conan the Barbarian, fills his Turn Meter by 75% instead. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
-    "They Cannot Sever Us [P]: Whenever an enemy uses a skill that removes buffs or decreases buff duration against this Champion, copies the effect against that enemy. When copying the effect, this Champion will remove all enemy buffs or decrease the duration of all enemy buffs by 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. If Conan the Barbarian is on the same team, both of these Champions become immune to effects that remove buffs, steal buffs or decrease buff duration. This effect works even if this Champion is dead."
-  ]
+  "skills": null,
+  "skills_text": null
 }

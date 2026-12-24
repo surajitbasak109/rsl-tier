@@ -1,0 +1,532 @@
+{
+  "id": "marichka-the-unbreakable",
+  "name": "Marichka the Unbreakable",
+  "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2022/12/marichka-splash-artwork.png",
+  "faction": "Bannerlords",
+  "affinity": "Void",
+  "overall_rating": 5.0,
+  "summary": "Marichka is an elite Banner Lords support who excels at restoring MAX HP, cleansing and scaling Resistance, protecting allies with powerful heals and buffs, and even reviving the entire team upon her own death, making her exceptional for endgame PvE and Arena teams.\n\nMarichka joins the Banner Lord faction as a powerful support champion for your team.\n\nYou will turn to Marichka when you are facing opponents that Decrease your Max HP (such as the Head of Decay or Al-Naemeh ) as she carries one of a few abilities that can restore max HP. Her A2 also brings a powerful heal alongside a Shield and Protected Strengthen buff making this a powerful tool to keep your team alive. Her A3 is also unique in that she can increase your champions Resistance by the amount of debuffs she cleanses to a seemingly unlimited number whilst also boosting your team’s turn meters. Her A1 is a unique joint attack which pairs with Taras the Fierce (or a random ally) although the A1 doesn’t bring any other effects.\n\nHer passive is one of the strongest in the game, whenever she dies the rest of your team will spring back to life, this has no cooldowns at all! The active part of her passive will also apply a block damage to your team when certain debuffs are activated.\n\nMarichka will be very powerful in high end content and go second arena teams where you need to block substantial incoming damage, heal or cleanse many effects and she even brings a unique revive when she dies.",
+  "arena_roles": [
+    {
+      "name": "Healer",
+      "score": 5.0
+    },
+    {
+      "name": "Reviver",
+      "score": 5.0
+    },
+    {
+      "name": "Speed Manipulator",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24"
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Selfless Defender - Decreases the damage an ally receives from the first enemy hit in each round by 20%. This Champion will receive that damage instead",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Unshakeable - RESIST +50"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Unshakeable - RESIST +50"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "survival instinct"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "brimstone"
+    }
+  ],
+  "aura": "Increases  Ally SPD in All Battles by 24%",
+  "gear": {
+    "pve_stats": "SPD, DEF, HP",
+    "pve_sets": "Relentless, Guardian, Toxic, Defiant, Speed",
+    "pvp_stats": "HP, DEF, RES, SPD",
+    "pvp_sets": "Stoneskin, Protection, Bolster, Defiant, Guardian, Speed"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    },
+    {
+      "character_id": "marichka-the-unbreakable",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/marichka-the-unbreakable/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

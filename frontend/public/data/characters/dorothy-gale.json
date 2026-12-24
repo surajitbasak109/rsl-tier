@@ -564,65 +564,6 @@
       "score": 4.5
     }
   ],
-  "skills": [
-    {
-      "name": "Emerald Blast",
-      "description": "Attacks 1 enemy. Has a 75% chance of removing 1 random buff from the target. Also has a 75% chance of placing a 25% [Weaken] debuff for 2 turns.",
-      "effects": [
-        "Weaken"
-      ],
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Buff/Debuff Chance +10%",
-        "Level 3: Buff/Debuff Chance +15%"
-      ],
-      "multipliers": [
-        "Multiplier: 6*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Windstorm",
-      "description": "Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ACC] debuff on all enemies for 2 turns.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Decrease Defense",
-        "Decrease Accuracy"
-      ],
-      "books": [
-        "Level 1: Buff/Debuff Chance +10%",
-        "Level 2: Buff/Debuff Chance +15%",
-        "Level 3: Cooldown -1",
-        "Level 4: Cooldown -1"
-      ]
-    },
-    {
-      "name": "Furious Tornado",
-      "description": "Attacks all enemies. Steals all buffs from all enemies. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies. Has a 75% chance to place a [Stun] debuff on all enemies for 1 turn.",
-      "cooldown": "6 Turns",
-      "effects": [
-        "Stun"
-      ],
-      "books": [
-        "Level 1: Buff/Debuff Chance +10%",
-        "Level 2: Buff/Debuff Chance +15%",
-        "Level 3: Cooldown -1",
-        "Level 4: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 6.5*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "True Friend [P]",
-      "description": "Whenever this Champion is killed, all allies team up to attack the enemy that killed her. Whenever this Champion is revived, instantly activates her Furious Tornado skill. Increases this Champion’s HP by 3% for each ally turn taken, and increases this Champion’s SPD by 3% for each enemy turn taken (both stack up to 30%)."
-    }
-  ],
-  "skills_text": [
-    "Emerald Blast: Attacks 1 enemy. Has a 75% chance of removing 1 random buff from the target. Also has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 6*ATK; Rating: Strong - View Breakdown",
-    "Windstorm: Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ACC] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
-    "Furious Tornado: Attacks all enemies. Steals all buffs from all enemies. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies. Has a 75% chance to place a [Stun] debuff on all enemies for 1 turn. (6 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Strong - View Breakdown",
-    "True Friend [P]: Whenever this Champion is killed, all allies team up to attack the enemy that killed her. Whenever this Champion is revived, instantly activates her Furious Tornado skill. Increases this Champion’s HP by 3% for each ally turn taken, and increases this Champion’s SPD by 3% for each enemy turn taken (both stack up to 30%)."
-  ]
+  "skills": null,
+  "skills_text": null
 }

@@ -1,0 +1,507 @@
+{
+  "id": "yumeko",
+  "name": "Yumeko",
+  "source_url": "https://hellhades.com/raid/champions/yumeko/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2022/02/yumeko-splash.png",
+  "faction": "Shadowkin",
+  "affinity": "Void",
+  "overall_rating": 5.0,
+  "summary": "Yumeko is an elite Shadowkin support who combines massive cooldown manipulation with unique Hex-based debuff reflection, making her one of the most disruptive and powerful control champions across Arena, Doom Tower, and endgame PvE.\n\nBorn out of the chaos of Darkness, this mystic fox stands as one of the strongest members from Yakai. Yumeko is a Legendary Support champion from the Shadowkin Faction.\n\nQuite possibly having one of the strongest kits we have seen in Raid, she brings a combination of Warlord and Kymar’s Skill manipulation by reducing your teams skill by 3 turns, and also the enemies skills by 3 turns. On a 5 turn cooldown this is an absolute crazy ability in all areas of the game. This skill alone would instantly make her a top 10 champion, however her A2 is also incredibly strong. If Yumeko places a Hex debuff (yes that useless debuff we all hear about!), then any debuff placed on any of your team has a 75% chance of transferring instantly back on to the Hex target. This is reduced to 50% against bosses. Essentially, you can run Yumeko and deflect 50% of the bombs back on Bommal, or say you’re facing Tormin in Doom Tower, that freeze will deflect 75% of the time.\n\nNot only does she have these abilities but she is also incredibly difficult to control. She will start the fight with a Perfect Veil buff and when she is Veiled, Yumeko cannot be debuffed. Her base stats make her quite tanky so she will not be a burden to keep alive. Finally, she also pairs with the 2022 Valentine Fusion, Karato Foxhunter, although these are quite low value. Her A2 will steal the turn meter gains from any Turn Meter fill or any Veil buff on an enemy target under Hex. She’s in contention for the best champion in Raid?!",
+  "arena_roles": [
+    {
+      "name": "Skill Manipulator",
+      "score": 5.0
+    },
+    {
+      "name": "Speed Manipulator",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Shadow Heal - Heals this Champion by 6% of their MAX HP each time an enemy is healed. Occurs once per turn.",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Solidarity - Increases Ally RESIST by 5 for each buff placed on them by this Champion",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "intimidating presence"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "intimidating presence"
+    }
+  ],
+  "aura": "Increases  Ally ACC in All Battles by 60",
+  "gear": {
+    "pve_stats": "SPD, ACC, DEF%, HP%",
+    "pve_sets": "Speed, Perception, Accuracy",
+    "pvp_stats": "SPD, ACC, DEF%, HP%",
+    "pvp_sets": "Speed, Perception, Accuracy"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "yumeko",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 0.5,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    },
+    {
+      "character_id": "yumeko",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yumeko/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

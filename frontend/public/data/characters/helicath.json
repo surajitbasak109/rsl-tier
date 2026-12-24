@@ -1,0 +1,524 @@
+{
+  "id": "helicath",
+  "name": "Helicath",
+  "source_url": "https://hellhades.com/raid/champions/helicath/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2022/06/helicath-splash-art.png",
+  "faction": "Demonspawn",
+  "affinity": "Spirit",
+  "overall_rating": 4.5,
+  "summary": "Helicath is a DEF-based Demonspawn legendary built around massive shields and team-wide Block Damage, making him a cornerstone champion for Clan Boss, Hydra, and difficult PvE content where damage mitigation and counterattacks are key.\n\nImbued with magical purpose, Helicath claws into Teleria, joining the Demonspawn Faction, as part of the June 2022 Fusion Event.\n\nHelicath will have multiple uses and becomes only the second champion (after Valkyrie ) that applies a Shield based on the DEF value of your build. This could potentially creates very significant shields. In addition to his shield, Helicath also brings a Weaken on his A1, a powerful debuff to help increase your damage in Clan Boss or Hydra Clan Boss. His signature ability will be his A3, Devoted Servants, which applies a Block Damage buff to all allies for 2 turns (only Roschard the Towe r could apply for 2 turns prior to Helicath’s release). If this Block Damage buff is removed in any manner, the champion instantly is granted an Increase DEF buff for 2 turns. Helicath will increase his own DEF for each Block Damage buff on your team and also counter attack when any champion under block damage buff is attacked. Helicath is also a fantastic champion for Bommal & Spider!\n\nHelicath offers a number of different options. You could use Helicath as a big shielder in a Killable Clan Boss speed tune (block damage will work until turn 50), or as an Unkillable. You could use Helicath in Arena to force opponents to bring double buff removal or a block buffs (watch out for those sneaky Ramantu’s that can disable his A3 passive) or run him in Protection set to annoy your enemies with his counter attacks. He will also be excellent in any Hydra Team to help reduce the incoming damage your team receives (although watch out for that Mischief head!)\n\nBOOKS! Helicath really needs his A3 booked in full to reach his potential! The ideal scenario is that his A2 is booked but you do not book his Cooldown as it gives you more flexibility with builds and options BUT it is not the end of the world if his A2 is booked in full!",
+  "arena_roles": [
+    {
+      "name": "Damage Absorption",
+      "score": 4.5
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Unshakeable - RESIST +50"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "cruelty"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    }
+  ],
+  "aura": "Increases  Ally DEF in All Battles by 30%",
+  "gear": {
+    "pve_stats": "DEF, SPD, ACC",
+    "pve_sets": "Fortitude, Defence, Relentless, Reflex, Savage",
+    "pvp_stats": "SPD, DEF, HP, RES",
+    "pvp_sets": "Stoneskin, Protection, Fortitude, Savage"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "helicath",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    },
+    {
+      "character_id": "helicath",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/helicath/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

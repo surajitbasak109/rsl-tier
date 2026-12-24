@@ -1,0 +1,560 @@
+{
+  "id": "frolni-the-mechanist",
+  "name": "Frolni the Mechanist",
+  "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2023/09/frolni_form1_splashart.jpg",
+  "faction": "Dwarves",
+  "affinity": "Magic",
+  "overall_rating": 4.0,
+  "summary": "Frolni is a Mythical Dwarves champion who shifts between a scaling damage dealer that grows stronger with HP and kills, and a powerful defensive form that protects allies with Ally Protection, Shields, damage reflection, and sustain for long PvE fights.\n\nThis dwarven warrior was the last survivor of his clan located in the Redspike Mountains, where his people fled to during the battle between Siroth & Lumaya. Seeking his own protection, he built a gauntlet mechanism to destroy is foe…. until it took over his body, morphing him into a machine with infinite power! Frolni The Mechanist is a Mythical HP/Defence champion residing from the Dwarves Faction. The core mechanics of Frolni’s forms switch between a battle ready warrior, and a mechanical machine to support your allies\n\nStarting with the Base Form, the optimal value comes from the scalability of the Limitless Science passive. This will not only increase his Crit Damage by 1% for every 1000 HP he has, but also increases his Max HP by 20% [Stacks up to 100%], and his Speed by 20 [Stacks up to 100] whenever he kills an enemy [Resets each round]. Although there’s not much content on a single round basis to maximise this skills potential, you may see these stack during Live / Classic arena encounters, or simply for tedious waves to cycle through them quicker [As examples]. Leading in to his active skills, this champion has an A2 which can steal buffs from a target which will repeat upon critical hits, and an AOE attack to inflict 30% more damage if you have a higher MAX HP than your opponents. The synergy of these attacks can be devastating for your foe, and coincides perfectly with an A1 that Ignores 5% Defence for each active buff, as the buffs you may have stolen can lead to more default skill damage! You may also want to consider Frolni in some Hydra progression scenarios to steal back stolen buffs from Mischief, followed by all the protection in his mechanical form.\n\nAs he Metamorphs into his Alternate Form, Frolni starts the engine of war! Whilst in this form you will be protecting your team from harm, by ways of HP Balance & self heals, Ally Protection & Shields with self Unkillable Buffs, followed by reflecting 80% of his incoming damage back to attackers. The overall synergy here is great, and can be implemented almost everywhere to support your team through battle, with some examples being the Doom Tower & Clan Boss. You may also notice this form is based on Defence, and he can scale his DEF up to 100% by repeating his default skill, therefore finding the right balance of stats to optimise both forms is ideal for optimal value.",
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Wrath of the Slain - Increases damage inflicted by 5% for each dead ally. Stacks up to 10%",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn"
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Stubbornness - Increases RESIST by 10 for each debuff on this Champion. Stacks up to 30",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn",
+        "Unshakeable - RESIST +50"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    },
+    "pvp-3": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs."
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "heavencast"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    }
+  ],
+  "aura": "Increases  Ally HP in All Battles by 35%",
+  "gear": {
+    "pve_stats": "Base Form – SPD, HP% C RATE, C DMG Alternate Form – SPD, DEF%, HP%, RES",
+    "pve_sets": "Base Form – Savage, Lethal, Speed, Retaliation, Merciless Alternate Form – Guardian, Regeneration, Retaliation, Defiant",
+    "pvp_stats": "Base Form – SPD, HP% C RATE, C DMG Alternate Form – SPD, DEF%, HP%, RES",
+    "pvp_sets": "Base Form – Savage, Lethal, Speed, Merciless Alternate Form – Guardian, Regeneration, Defiant, Stoneskin"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    },
+    {
+      "character_id": "frolni-the-mechanist",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/frolni-the-mechanist/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

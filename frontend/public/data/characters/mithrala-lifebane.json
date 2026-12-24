@@ -1,7 +1,7 @@
 {
   "id": "mithrala-lifebane",
   "name": "Mithrala Lifebane",
-  "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane",
+  "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/",
   "scrape_ids": {},
   "image_url": "https://hellhades.com/wp-content/uploads/2021/12/mithrala-life-bane.png",
   "faction": "Dark Elves",
@@ -81,7 +81,7 @@
       "stage_name": "Demon Lord",
       "group": "Core Areas",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -89,7 +89,7 @@
       "stage_name": "Hydra",
       "group": "Core Areas",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -97,7 +97,7 @@
       "stage_name": "Chimera",
       "group": "Core Areas",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -105,7 +105,7 @@
       "stage_name": "Amius",
       "group": "Core Areas",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -113,7 +113,7 @@
       "stage_name": "Leshun",
       "group": "Grim Forest",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -121,7 +121,7 @@
       "stage_name": "Draugnell",
       "group": "Grim Forest",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -129,7 +129,7 @@
       "stage_name": "Isheth",
       "group": "Grim Forest",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -137,7 +137,7 @@
       "stage_name": "Maximoz",
       "group": "Grim Forest",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -145,7 +145,7 @@
       "stage_name": "Tauraze",
       "group": "Grim Forest",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -153,7 +153,7 @@
       "stage_name": "Mimic",
       "group": "Grim Forest",
       "score": 3.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -161,7 +161,7 @@
       "stage_name": "Phrygius",
       "group": "Grim Forest",
       "score": 3.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -169,7 +169,7 @@
       "stage_name": "Spider",
       "group": "Dungeons",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -177,7 +177,7 @@
       "stage_name": "Fire Knight",
       "group": "Dungeons",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -185,7 +185,7 @@
       "stage_name": "Dragon",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -193,7 +193,7 @@
       "stage_name": "Ice Golem",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -201,7 +201,7 @@
       "stage_name": "Iron Twins",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -209,7 +209,7 @@
       "stage_name": "Sand Devil",
       "group": "Dungeons",
       "score": 3.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -217,7 +217,7 @@
       "stage_name": "Shogun Grove",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -225,7 +225,7 @@
       "stage_name": "Magma Dragon",
       "group": "Doom Tower",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -233,7 +233,7 @@
       "stage_name": "Scarab King",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -241,7 +241,7 @@
       "stage_name": "Nether Spider",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -249,7 +249,7 @@
       "stage_name": "Frost Spider",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -257,7 +257,7 @@
       "stage_name": "Celestial Griffin",
       "group": "Doom Tower",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -265,7 +265,7 @@
       "stage_name": "Eternal Dragon",
       "group": "Doom Tower",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -273,7 +273,7 @@
       "stage_name": "Dreadhorn",
       "group": "Doom Tower",
       "score": 3.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -281,7 +281,7 @@
       "stage_name": "Dark Fae",
       "group": "Doom Tower",
       "score": 3.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -289,7 +289,7 @@
       "stage_name": "Spider",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -297,7 +297,7 @@
       "stage_name": "Fire Knight",
       "group": "Hard Mode",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -305,7 +305,7 @@
       "stage_name": "Dragon",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     },
     {
       "character_id": "mithrala-lifebane",
@@ -313,7 +313,7 @@
       "stage_name": "Ice Golem",
       "group": "Hard Mode",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane"
+      "source_url": "https://hellhades.com/raid/champions/mithrala-lifebane/"
     }
   ],
   "stages": [
@@ -512,70 +512,6 @@
       "name": "cruelty"
     }
   ],
-  "skills": [
-    {
-      "name": "Libation of Pain",
-      "description": "Attacks 2 times at random. Each hit has an 80% chance of placing a 5% [Poison] debuff for 2 turns.",
-      "effects": [
-        "Poison"
-      ],
-      "books": [
-        "Level 1: Damage +5%",
-        "Level 2: Damage +5%",
-        "Level 3: Buff/Debuff Chance +10%",
-        "Level 4: Buff/Debuff Chance +10%"
-      ],
-      "multipliers": [
-        "Multiplier: 2*DEF",
-        "Rating: Weak - View Breakdown"
-      ]
-    },
-    {
-      "name": "Sigil of Toxic Glory",
-      "description": "Attacks all enemies. Places a [Hex] debuff for 2 turns. Also places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on all allies for 2 turns.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Hex",
-        "Increase Defence",
-        "Increase Attack"
-      ],
-      "books": [
-        "Level 1: Cooldown -1",
-        "Level 2: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 4*DEF",
-        "Rating: Average - View Breakdown"
-      ]
-    },
-    {
-      "name": "Brimming Cylix",
-      "description": "Removes all debuffs from all allies, then places a 25% [Strengthen] buff and a [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Strengthen",
-        "Shield"
-      ],
-      "books": [
-        "Level 1: Cooldown -1",
-        "Level 2: Cooldown -1"
-      ],
-      "multipliers": [
-        "Shield Multiplier: 0.3*HP"
-      ]
-    },
-    {
-      "name": "Gaze of Stone [P]",
-      "description": "Whenever this Champion is attacked by an enemy under a [Hex] debuff, has a 50% chance of applying a [Petrification] debuff on the attacker for 1 turn. Whenever an ally is attacked by an enemy under a [Hex] debuff, has a 30% chance of applying a [Petrification] debuff on the attacker for 1 turn. Also increases this Champion’s RES. The amount by which it is increased is equal to the amount of ACC this Champion has.",
-      "effects": [
-        "Petrification"
-      ]
-    }
-  ],
-  "skills_text": [
-    "Libation of Pain: Attacks 2 times at random. Each hit has an 80% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2*DEF; Rating: Weak - View Breakdown",
-    "Sigil of Toxic Glory: Attacks all enemies. Places a [Hex] debuff for 2 turns. Also places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 4*DEF; Rating: Average - View Breakdown",
-    "Brimming Cylix: Removes all debuffs from all allies, then places a 25% [Strengthen] buff and a [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
-    "Gaze of Stone [P]: Whenever this Champion is attacked by an enemy under a [Hex] debuff, has a 50% chance of applying a [Petrification] debuff on the attacker for 1 turn. Whenever an ally is attacked by an enemy under a [Hex] debuff, has a 30% chance of applying a [Petrification] debuff on the attacker for 1 turn. Also increases this Champion’s RES. The amount by which it is increased is equal to the amount of ACC this Champion has."
-  ]
+  "skills": null,
+  "skills_text": null
 }

@@ -1,0 +1,584 @@
+{
+  "id": "alaz-the-sunbearer",
+  "name": "Alaz The Sunbearer",
+  "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2024/02/Alaz-the-Sunbearer-Splash-Artwork.jpg",
+  "faction": "Barbarians",
+  "affinity": "Force",
+  "overall_rating": 5.0,
+  "summary": "Alaz is a Mythical Barbarian who combines protection, counterattack, damage and crowd control in his base form with HP Burn pressure, Fear manipulation, protection and MAX HP restoration in his alternate form, making him a top tier champion for Hydra, Arena, and PvE content.\n\nIt’s been rumoured for century’s that a mythical legend had walked the land of the Barbarians. In recent times, locals had noticed the Sun appeared closer than usual, until one night, what seemed to be a shooting star caused a Boltquake in the red sands. A warrior dressed in Curaiss from the Sun stands before us, the myth has arrived in the world of Telaria, and he’s here to protect the land he walked all those years ago. Alaz The Sunbearer is a Mythical champion residing from the Barbarians Faction.\n\nMythical champions can shape shift to utilise different abilities to tackle various areas in the game. Thing’s are no different with Alaz, and his base form is revolved around dealing damage to enemies, battling bosses & crowd controlling his foe. Opening with the Searing Glade, he places a Provoke debuff on an enemy for 2 turns [Non-resistible against targets under 50% HP], followed by placing Counterattack & Block Damage buffs on all allies. This synergy holds universal value, whether that be the Clan Boss for protection & damage, or simply the Magma Dragon for control [as examples], being the fourth champion in the game to place an AOE counter attack will be desirable for many players.\n\nThe usage of counter attack also adds layers of damage and sustain for Alaz, as he will increase his DEF by 5% [stacks up to 100%] each time this occurs, therefore leading to more damage over time. Rolling Thunder on to enemies [A2], he places an extra hit on targets below 50% HP, and decreases their MAX HP by 30% instead when above that threshold. As he places an Increase Defence buff on allies before attacking, we can expect this ability to be powerful in Arena, or simply to tackle waves elsewhere. This extra hit theme remains with the A1 granted they’re under Shields, however this time he will also Ignore shields in the process!\n\nUsing a solar flare to fire up his heart from the heavens, Alaz forms in to a pyro tactician! A unique element of this form is manipulating Fear / True Fear Debuffs to your advantage, granting a 70% chance instead of 50% of targets losing their turn. This is great when facing waves of enemies so you can nullify incoming effects more consistently. Alaz is also attempting to bring burns in to the Arena Meta, but how impactful will it be? Well he not only places AOE HP Burns on all enemies, but enemies under Stoneskin cannot resist this placement, followed by an instant detonation on those targets. The Stoneskin set will grant a 50% shield on a champion, whilst the damage from burns will become 5x [60% HP detonation when facing 4 targets], therefore he can destroy targets through that form of protection.\n\nThis champion also has an A1 that’s AOE, which will place extra attacks on burned enemies, therefore opening the opportunity to utilise various sets such as Taunt & Cursed in the Hydra. Synergising with this skill is the Revitalizing Ray [A3], that can fully restore the MAX HP of allies, then heals them, followed by placing Strengthen & Increase Resistance buffs. Restoration champions are scarce in raid, where only options such as Marichka do this job effectively, so having someone fulfilling this plus so much more you can be sure he will dominate the Hydra.",
+  "arena_roles": [
+    {
+      "name": "Damage Absorption",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Wrath of the Slain - Increases damage inflicted by 5% for each dead ally. Stacks up to 10%",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn"
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pve-3": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Cycle of Violence - Has a 30% chance of decreasing the cooldown of a random Skill by 1 turn if the damage inflicted by a Skill exceeds 30% of the target's MAX HP. Occurs once per turn",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ]
+    },
+    "pvp-2": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Shieldbearer - Increases the value of [Shield], buffs this Champion casts by 5%",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "heavencast"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    },
+    {
+      "rank": "Fire Knight",
+      "name": "faultless defense"
+    }
+  ],
+  "aura": "Increases  Ally DEF in All Battles by 35%",
+  "gear": {
+    "pve_stats": "Base Form: C.RATE, C.DMG, DEF%, ACC Alternate Form: C.RATE, C.DMG, HP%, ACC",
+    "pve_sets": "Base Form: Savage/Lethal, Perception, Merciless, Speed Alternate Form: Speed, Perception, Relentless, Savage/Lethal",
+    "pvp_stats": "Base Form: C.RATE, C.DMG, DEF% Alternate Form: C.RATE, C.DMG, HP%, ACC",
+    "pvp_sets": "Base Form: Stoneskin, Savage/Lethal, Merciless, Feral Alternate Form: Speed, Stoneskin, Savage/Lethal, Bolster"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    },
+    {
+      "character_id": "alaz-the-sunbearer",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/alaz-the-sunbearer/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

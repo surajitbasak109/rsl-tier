@@ -3,7 +3,7 @@
   "name": "Michelangelo",
   "source_url": "https://hellhades.com/raid/champions/michelangelo/",
   "scrape_ids": {},
-  "image_url": "/assets/images/michelangelo.png",
+  "image_url": "https://hellhades.com/wp-content/uploads/2025/08/Michelangelo-Splash-Artwork.jpg",
   "faction": "Bannerlords",
   "affinity": "Spirit",
   "overall_rating": 4.5,
@@ -539,77 +539,6 @@
       "name": "nature wrath"
     }
   ],
-  "skills": [
-    {
-      "name": "Boo-Yah!",
-      "description": "Attacks 1 enemy 2 times. If either hit was critical, places a 50% [Increase ATK] buff on this Champion for 2 turns.",
-      "effects": [
-        "Increase Attack"
-      ],
-      "books": [
-        "Level 1: Damage +5%",
-        "Level 2: Damage +5%",
-        "Level 3: Damage +5%",
-        "Level 4: Damage +5%"
-      ],
-      "multipliers": [
-        "Multiplier: 2*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Express Delivery!",
-      "description": "Attacks 1 enemy. Before attacking, has a 75% chance of placing a 60% [Decrease DEF] debuff on the target for 2 turns. Has a 75% chance of placing a [Stun] debuff for 1 turn. Will ignore 25% of the target’s RES if the attack is critical. Then applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. Will ignore 25% of each target’s RES if the initial attack was critical.",
-      "cooldown": "4 Turns",
-      "effects": [
-        "Decrease Defense",
-        "Stun"
-      ],
-      "books": [
-        "Level 1: Buff/Debuff Chance +10%",
-        "Level 2: Buff/Debuff Chance +15%",
-        "Level 3: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 6*ATK",
-        "Rating: Legendary - View Breakdown"
-      ]
-    },
-    {
-      "name": "Shell Cyclone",
-      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a [Leech] debuff for 2 turns. Will ignore 25% of each target’s RES if the attack is critical. Then places a [Taunt] buff on this Champion for 2 turns.",
-      "cooldown": "5 Turns",
-      "effects": [
-        "Decrease Attack",
-        "Leech",
-        "Taunt"
-      ],
-      "books": [
-        "Level 1: Buff/Debuff Chance +10%",
-        "Level 2: Buff/Debuff Chance +15%",
-        "Level 3: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 5*ATK",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Party Dude [P]",
-      "description": "[Passive Effect] Has a 15% chance to Evade an enemy skill and all of its accompanying effects. If this Champion is under a [Taunt] buff, the chance to Evade increases to 30%. Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack. [Active Effect] Places a [Shield] buff equal to 300% of this Champion’s ATK on this Champion for 1 turn when they receive a hit.",
-      "cooldown": "1 Turns",
-      "effects": [
-        "Shield"
-      ],
-      "multipliers": [
-        "Shield Multiplier: 3*ATK"
-      ]
-    }
-  ],
-  "skills_text": [
-    "Boo-Yah!: Attacks 1 enemy 2 times. If either hit was critical, places a 50% [Increase ATK] buff on this Champion for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
-    "Express Delivery!: Attacks 1 enemy. Before attacking, has a 75% chance of placing a 60% [Decrease DEF] debuff on the target for 2 turns. Has a 75% chance of placing a [Stun] debuff for 1 turn. Will ignore 25% of the target’s RES if the attack is critical. Then applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. Will ignore 25% of each target’s RES if the initial attack was critical. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: 6*ATK; Rating: Legendary - View Breakdown",
-    "Shell Cyclone: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a [Leech] debuff for 2 turns. Will ignore 25% of each target’s RES if the attack is critical. Then places a [Taunt] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Strong - View Breakdown",
-    "Party Dude [P]: [Passive Effect] Has a 15% chance to Evade an enemy skill and all of its accompanying effects. If this Champion is under a [Taunt] buff, the chance to Evade increases to 30%. Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack. [Active Effect] Places a [Shield] buff equal to 300% of this Champion’s ATK on this Champion for 1 turn when they receive a hit. (1 Turns) | Shield Multiplier: 3*ATK"
-  ]
+  "skills": null,
+  "skills_text": null
 }

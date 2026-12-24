@@ -1,0 +1,553 @@
+{
+  "id": "night-queen-krixia",
+  "name": "Night Queen Krixia",
+  "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2023/10/Night-Queen-Krixia-Splash-Stats.jpg",
+  "faction": "Knight Revenant",
+  "affinity": "Spirit",
+  "overall_rating": 4.5,
+  "summary": "Night Queen Krixia is a Mythical Knights Revenant powerhouse who controls fights through buff and cooldown manipulation, locking enemies down in her base form and resetting, cleansing, and empowering allies in her alternate form, making her dominant in Arena, Hydra, and high-end PvE.\n\nReferred to as the Queen of darkness, this Mythic legend floats above the Knights Revenant empire, banishing enemies & traitors to damnation. Night Queen Krixia is a Mythical Champion from the Knights Revenant Faction.\n\nAs a mythical champion, Krixia can switch between two Metamorphs, with each form having a different set of abilities. In her base form, the Deathly Apparition [A3] Removes all buffs from enemies, followed by increasing the cooldowns of their skills by 3 turns. This is a powerful synergy for one ability, and can be the perfect set up to annihilate your enemies in Arena before they can cycle their active skills! Leading in the the Doom Lantern [A2], she places a Decrease Resistance & Block buffs on enemies.\n\nAlthough this is a strong for Arena, this is also a great combo for the Hydra to alleviate the accuracy thresholds required, whilst blocking those buffs in the process. Krixia is also immune to Stun Debuffs to counter champions such as Armanz, and can increase her ACC by 1 of every 2 RES with the passive. This is like a mirrored variation of Mithrala Lifebane, allowing you to build her with some RES & still gaining Accuracy stats.\n\nSwitching to the Queen of darkness, this set of skills grant the reverse effects of her base form. Opening with the Nightpurge [A3], she will now Remove Debuffs from allies, then decreases their cooldowns by 3 turns. In an ideal set up, you could lock out enemies with her base form, before switching to reset your allies in this form. She then leads in with the Rain Of Damnation to place a Block Debuffs & Increase RES on allies, followed by filling their Turn Meter by 20%.\n\nThis synergy will mitigate the chance of being controlled by the enemy team, and coincides with her passive to increase her speed for every 10 RES she has [stacks up to 50]. Last but not least, she is immune to Sleep Debuffs to counter champions such as Siphi & Kymar, and decreases the duration of ally debuffs with her Bladewing [A1].",
+  "arena_roles": [
+    {
+      "name": "Debuffer",
+      "score": 5.0
+    },
+    {
+      "name": "Skill Manipulator",
+      "score": 5.0
+    },
+    {
+      "name": "Speed Manipulator",
+      "score": 5.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pvp-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Wisdom of Battle - Has a 30% chance of placing a [Block Debuffs], buff on this Champion for 1 turn when [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs expire on this Champion.",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24",
+        "Timely Intervention - Increases this Champion's Turn Meter by 20% whenever an ally hero drops below 25% HP"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "cruelty"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "cruelty"
+    }
+  ],
+  "aura": "Increases  Ally RES in All Battles by 80",
+  "gear": {
+    "pve_stats": "Base: ACC, RES, SPD, HP, DEF Alternate: RES, HP, DEF, SPD",
+    "pve_sets": "Base: Speed, Righteous, Perception, Relentless Alternate: Speed, Relentless, Reflex, Retaliation, Guardian, Protection",
+    "pvp_stats": "Base: ACC, RES, SPD, HP% Alternate: RES, SPD, HP%",
+    "pvp_sets": "Base: Stoneskin, Perception, Speed, Righteous, Feral/Pinpoint Alternate: Stoneskin, Untouchable, Protection, Righteous, Speed"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    },
+    {
+      "character_id": "night-queen-krixia",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/night-queen-krixia/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

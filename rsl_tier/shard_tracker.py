@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import json
+import csv
+import html
+import io
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -215,6 +218,98 @@ def month_by_name(data: dict[str, Any]) -> None:
     )
 
 
+def export_rows(data: dict[str, Any]) -> list[list[Any]]:
+    rows: list[list[Any]] = [["Date", "Difficulty", *SHARDS]]
+    for day in sorted(key for key in data if isinstance(key, str)):
+        counts = get_counts(data, day)
+        for difficulty in DIFFICULTIES:
+            rows.append([day, difficulty, *(counts[difficulty][shard] for shard in SHARDS)])
+    return rows
+
+
+def render_export(data: dict[str, Any], format_name: str) -> str:
+    rows = export_rows(data)
+    if format_name == "CSV":
+        output = io.StringIO(newline="")
+        csv.writer(output).writerows(rows)
+        return output.getvalue()
+    if format_name == "JSON":
+        return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    if format_name == "HTML":
+        headers, *body = rows
+        thead = "".join(f"<th>{html.escape(str(cell))}</th>" for cell in headers)
+        tbody = "\n".join(
+            "<tr>" + "".join(f"<td>{html.escape(str(cell))}</td>" for cell in row) + "</tr>"
+            for row in body
+        )
+        return (
+            "<!doctype html>\n<html lang=\"en\">\n<head>\n"
+            "<meta charset=\"utf-8\">\n<title>Shard tracker</title>\n</head>\n<body>\n"
+            f"<table>\n<thead><tr>{thead}</tr></thead>\n<tbody>\n{tbody}\n</tbody>\n"
+            "</table>\n</body>\n</html>\n"
+        )
+    if format_name == "Markdown table":
+        headers, *body = rows
+        return "| " + " | ".join(map(str, headers)) + " |\n| " + " | ".join(["---"] * len(headers)) + " |\n" + "".join(
+            "| " + " | ".join(map(str, row)) + " |\n" for row in body
+        )
+    raise ValueError(f"Unsupported export format: {format_name}")
+
+
+def copy_to_clipboard(content: str) -> None:
+    try:
+        import tkinter
+    except ImportError as exc:
+        raise RuntimeError(f"Could not access the system clipboard: {exc}") from exc
+
+    try:
+        root = tkinter.Tk()
+        root.withdraw()
+        root.clipboard_clear()
+        root.clipboard_append(content)
+        root.update()
+        root.destroy()
+    except (ImportError, tkinter.TclError) as exc:
+        raise RuntimeError(f"Could not access the system clipboard: {exc}") from exc
+
+
+def save_export(data: dict[str, Any]) -> None:
+    formats = {
+        "1": ("CSV", ".csv"),
+        "2": ("HTML", ".html"),
+        "3": ("JSON", ".json"),
+        "4": ("Markdown table", ".md"),
+        "5": ("Copy to clipboard", None),
+    }
+    print("\nSave format (Enter for CSV):")
+    print("1. CSV (default)\n2. HTML\n3. JSON\n4. Markdown table\n5. Copy to clipboard (CSV)")
+    choice = input("Choose a format: ").strip() or "1"
+    if choice not in formats:
+        print("Choose a number from 1 to 5.")
+        return
+
+    format_name, extension = formats[choice]
+    content = render_export(data, "CSV" if format_name == "Copy to clipboard" else format_name)
+    if format_name == "Copy to clipboard":
+        try:
+            copy_to_clipboard(content)
+        except RuntimeError as exc:
+            print(exc)
+        else:
+            print("CSV data copied to the clipboard.")
+        return
+
+    default_path = Path.cwd() / f"shard-tracker{extension}"
+    raw_path = input(f"Save path [{default_path}]: ").strip()
+    output_path = Path(raw_path).expanduser() if raw_path else default_path
+    try:
+        output_path.write_text(content, encoding="utf-8", newline="")
+    except OSError as exc:
+        print(f"Could not save export: {exc}")
+    else:
+        print(f"Saved {format_name} export to {output_path}")
+
+
 def menu() -> None:
     data = load_data()
 
@@ -226,6 +321,7 @@ def menu() -> None:
         print("4. Show summary by current month")
         print("5. Show summary by current year")
         print("6. Show summary by month name")
+        print("7. Save/export data")
         print("0. Exit")
 
         choice = input("Choose an option: ").strip()
@@ -252,11 +348,13 @@ def menu() -> None:
             )
         elif choice == "6":
             month_by_name(data)
+        elif choice == "7":
+            save_export(data)
         elif choice == "0":
             print("Goodbye!")
             break
         else:
-            print("Choose a number from 0 to 6.")
+            print("Choose a number from 0 to 7.")
 
 
 if __name__ == "__main__":

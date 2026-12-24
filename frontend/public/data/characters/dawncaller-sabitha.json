@@ -1,0 +1,548 @@
+{
+  "id": "dawncaller-sabitha",
+  "name": "Dawncaller Sabitha",
+  "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2025/01/Dawnkeeper-Sabitha-Splash-Artwork.jpg",
+  "faction": "Knight Revenant",
+  "affinity": "Void",
+  "overall_rating": 4.0,
+  "summary": "Dawncaller Sabitha is a standout epic support who brings a powerful protected single-target revive, strong team buffs, and consistent healing, making her excellent for progression, Faction Wars, and difficult PvE encounters.\n\nEmerging from the Knights Revenant is a warrior who rises at dawn, ever watchful for intruders daring to invade her faction. With a single swing of her Dawnspear, she breathes life back into fallen allies, giving them the chance to fulfil their destined fate. Dawncaller Sabitha is a Support Epic Champion, released as the required champion to fuse the Mad Hatter!\n\nDawncaller is one of the strongest support Epics released in recent times, offering vital buffs and an impressive single target revive that shines across various content. Her A3 is where the revival magic happens, bringing back an ally with 25% HP and 100% Turn Meter, while placing Block Damage on them for 2 turns. This ensures the revived ally is protected and able to take a turn quickly, giving them a chance to re join the fight without being instantly killed again. Her passive complements this by reducing the cooldown of one of her skills each time she revives an ally, allowing Dawncaller to cycle her active skills faster. Her A2 provides both Increase Defence and Increase Attack buffs to allies, enhancing their survivability and boosting the damage output of champions who scale off these stats. Additionally, her A1 heals the most vulnerable ally by 10% of her max HP, making her a great choice for keeping an ally sustained.",
+  "arena_roles": [
+    {
+      "name": "Healer",
+      "score": 4.0
+    },
+    {
+      "name": "Reviver",
+      "score": 4.0
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24"
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill",
+        "Deterrence - Has a 20% chance to counterattack an enemy when they apply a [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuff on an ally. Cooldown: 1 turn"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Rapid Response - Has a 30% chance of increasing the Turn Meter by 10% when a buff cast by this Champion is removed or expires",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24",
+        "Timely Intervention - Increases this Champion's Turn Meter by 20% whenever an ally hero drops below 25% HP"
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Shadow Heal - Heals this Champion by 6% of their MAX HP each time an enemy is healed. Occurs once per turn.",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Steadfast - MAX HP +810",
+        "Lay On Hands - Increases the value of heals this Champion casts by 5%",
+        "Healing Savior - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 10% if the target ally has 40% HP or less",
+        "Merciful Aid - Increases the amount of healing and the value of [Shield], buffs placed by this Champion by 15% if the target ally has [Stun], [Sleep], [Fear], [True Fear], or [Freeze] debuffs",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Spirit Haste - Increases SPD by 8 for each dead ally. Stacks up to 24",
+        "Timely Intervention - Increases this Champion's Turn Meter by 20% whenever an ally hero drops below 25% HP"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "emergency heal"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "emergency heal"
+    },
+    {
+      "rank": "Fire Knight",
+      "name": "faultless defense"
+    }
+  ],
+  "aura": "Increases  Ally HP in All Battles by 25%",
+  "gear": {
+    "pve_stats": "SPD, HP%, DEF%, RES",
+    "pve_sets": "Speed, Reflex, Protection, Guardian",
+    "pvp_stats": "SPD, HP%, DEF%, RES",
+    "pvp_sets": "Speed, Stoneskin, Protection, Bolster"
+  },
+  "skills": null,
+  "skills_text": null,
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 0.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    },
+    {
+      "character_id": "dawncaller-sabitha",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/dawncaller-sabitha/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

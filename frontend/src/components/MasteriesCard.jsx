@@ -26,7 +26,7 @@ const masteryRows = {
     ["Healing Savior", "Rapid Response", "Swarm Smiter", "Arcane Celerity"],
     ["Merciful Aid", "Cycle of Magic", "Lore of Steel", "Evil Eye"],
     ["Lasting Gifts", "Spirit Haste", "Sniper", "Master Hexer"],
-    ["Elixir of Life", "Timely Intervention", "Oppressor", "Eagle Eye"],
+    ["Elixir of Life", "Timely Intervention", "Oppressor", "Eagle-Eye"],
   ],
 };
 
@@ -60,7 +60,7 @@ function MasteryTree({ tree, values }) {
         const row = selected.filter((mastery) => mastery.depth === depth).slice(0, rowLimit);
         return <div className="flex min-h-10 items-center justify-center gap-2 border border-[#2a2d2e] bg-[#121415] px-2 py-1" key={depth} role="listitem" aria-label={`Tier ${depth + 1}`}>
           {row.map(({ name }) => {
-            const filename = name.replaceAll(" ", "_");
+            const filename = name.replace(/[\s-]+/g, "_");
             return <span className="inline-flex" key={name} title={name}>
               <SvgIcon tree={tree} filename={filename} alt={name} size={36} />
             </span>;

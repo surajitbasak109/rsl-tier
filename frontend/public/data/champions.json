@@ -1,8 +1,83 @@
 [
   {
+    "id": "abbess",
+    "name": "Abbess",
+    "file": "characters/abbess.json"
+  },
+  {
+    "id": "acelin-the-stalwart",
+    "name": "Acelin The Stalwart",
+    "file": "characters/acelin-the-stalwart.json"
+  },
+  {
+    "id": "achak-the-wendarin",
+    "name": "Achak the Wendarin",
+    "file": "characters/achak-the-wendarin.json"
+  },
+  {
     "id": "acrizia",
     "name": "Acrizia",
     "file": "characters/acrizia.json"
+  },
+  {
+    "id": "admiral-blacktusk",
+    "name": "Admiral Blacktusk",
+    "file": "characters/admiral-blacktusk.json"
+  },
+  {
+    "id": "ailil",
+    "name": "Ailil",
+    "file": "characters/ailil.json"
+  },
+  {
+    "id": "akemtum",
+    "name": "Akemtum",
+    "file": "characters/akemtum.json"
+  },
+  {
+    "id": "akoth-the-seared",
+    "name": "Akoth the Seared",
+    "file": "characters/akoth-the-seared.json"
+  },
+  {
+    "id": "alatreon-blademaster",
+    "name": "Alatreon Blademaster",
+    "file": "characters/alatreon-blademaster.json"
+  },
+  {
+    "id": "alaz-the-sunbearer",
+    "name": "Alaz The Sunbearer",
+    "file": "characters/alaz-the-sunbearer.json"
+  },
+  {
+    "id": "aleksandr-the-sharpshooter",
+    "name": "Aleksandr the Sharpshooter",
+    "file": "characters/aleksandr-the-sharpshooter.json"
+  },
+  {
+    "id": "alice-the-wanderer",
+    "name": "Alice the Wanderer",
+    "file": "characters/alice-the-wanderer.json"
+  },
+  {
+    "id": "alsgor-crimsonhorn",
+    "name": "Alsgor Crimsonhorn",
+    "file": "characters/alsgor-crimsonhorn.json"
+  },
+  {
+    "id": "altan",
+    "name": "Altan",
+    "file": "characters/altan.json"
+  },
+  {
+    "id": "alure",
+    "name": "Alure",
+    "file": "characters/alure.json"
+  },
+  {
+    "id": "amoch-the-first-satrap",
+    "name": "Amoch the First Satrap",
+    "file": "characters/amoch-the-first-satrap.json"
   },
   {
     "id": "anax",
@@ -10,9 +85,464 @@
     "file": "characters/anax.json"
   },
   {
+    "id": "anaxia-the-reborn",
+    "name": "Anaxia The Reborn",
+    "file": "characters/anaxia-the-reborn.json"
+  },
+  {
+    "id": "androc-the-glorious",
+    "name": "Androc The Glorious",
+    "file": "characters/androc-the-glorious.json"
+  },
+  {
+    "id": "angar",
+    "name": "Angar",
+    "file": "characters/angar.json"
+  },
+  {
+    "id": "aox-the-rememberer",
+    "name": "Aox the Rememberer",
+    "file": "characters/aox-the-rememberer.json"
+  },
+  {
+    "id": "aphidus-the-hivelord",
+    "name": "Aphidus The Hivelord",
+    "file": "characters/aphidus-the-hivelord.json"
+  },
+  {
+    "id": "april-o-neil",
+    "name": "April O’Neil",
+    "file": "characters/april-o-neil.json"
+  },
+  {
+    "id": "arachoa-moonspinner",
+    "name": "Arachoa Moonspinner",
+    "file": "characters/arachoa-moonspinner.json"
+  },
+  {
+    "id": "aragaz-wyldking",
+    "name": "Aragaz Wyldking",
+    "file": "characters/aragaz-wyldking.json"
+  },
+  {
+    "id": "arashi-the-riptide",
+    "name": "Arashi the Riptide",
+    "file": "characters/arashi-the-riptide.json"
+  },
+  {
+    "id": "aratheia-corpseflower",
+    "name": "Aratheia Corpseflower",
+    "file": "characters/aratheia-corpseflower.json"
+  },
+  {
+    "id": "arbais-the-stonethorn",
+    "name": "Arbais the Stonethorn",
+    "file": "characters/arbais-the-stonethorn.json"
+  },
+  {
+    "id": "arbiter",
+    "name": "Arbiter",
+    "file": "characters/arbiter.json"
+  },
+  {
+    "id": "archbishop-pinthroy",
+    "name": "Archbishop Pinthroy",
+    "file": "characters/archbishop-pinthroy.json"
+  },
+  {
+    "id": "archmage-hellmut",
+    "name": "Archmage Hellmut",
+    "file": "characters/archmage-hellmut.json"
+  },
+  {
+    "id": "aria-the-golden-hope",
+    "name": "Aria the Golden Hope",
+    "file": "characters/aria-the-golden-hope.json"
+  },
+  {
+    "id": "arix",
+    "name": "Arix",
+    "file": "characters/arix.json"
+  },
+  {
+    "id": "armanz-the-magnificent",
+    "name": "Armanz the Magnificent",
+    "file": "characters/armanz-the-magnificent.json"
+  },
+  {
+    "id": "armiger",
+    "name": "Armiger",
+    "file": "characters/armiger.json"
+  },
+  {
+    "id": "armina",
+    "name": "Armina",
+    "file": "characters/armina.json"
+  },
+  {
+    "id": "arne-the-white",
+    "name": "Arne The White",
+    "file": "characters/arne-the-white.json"
+  },
+  {
+    "id": "arnorn-the-shining",
+    "name": "Arnorn The Shining",
+    "file": "characters/arnorn-the-shining.json"
+  },
+  {
+    "id": "artak",
+    "name": "Artak",
+    "file": "characters/artak.json"
+  },
+  {
+    "id": "ash-nar-dragonsoul",
+    "name": "Ash’nar Dragonsoul",
+    "file": "characters/ash-nar-dragonsoul.json"
+  },
+  {
+    "id": "astralon",
+    "name": "Astralon",
+    "file": "characters/astralon.json"
+  },
+  {
+    "id": "authoratrix-lamasu",
+    "name": "Authoratrix Lamasu",
+    "file": "characters/authoratrix-lamasu.json"
+  },
+  {
+    "id": "ba-satha",
+    "name": "Ba Satha",
+    "file": "characters/ba-satha.json"
+  },
+  {
+    "id": "bad-el-kazar",
+    "name": "Bad-el-Kazar",
+    "file": "characters/bad-el-kazar.json"
+  },
+  {
+    "id": "baerd-the-broad",
+    "name": "Baerd the Broad",
+    "file": "characters/baerd-the-broad.json"
+  },
+  {
+    "id": "balar-the-lost",
+    "name": "Balar the Lost",
+    "file": "characters/balar-the-lost.json"
+  },
+  {
+    "id": "bambus-fourleaf",
+    "name": "Bambus Fourleaf",
+    "file": "characters/bambus-fourleaf.json"
+  },
+  {
+    "id": "baron",
+    "name": "Baron",
+    "file": "characters/baron.json"
+  },
+  {
+    "id": "basileus-roanas",
+    "name": "Basileus Roanas",
+    "file": "characters/basileus-roanas.json"
+  },
+  {
+    "id": "basim-ibn-ishaq",
+    "name": "Basim Ibn Ishaq",
+    "file": "characters/basim-ibn-ishaq.json"
+  },
+  {
+    "id": "battlesage",
+    "name": "Battlesage",
+    "file": "characters/battlesage.json"
+  },
+  {
+    "id": "bayek",
+    "name": "Bayek",
+    "file": "characters/bayek.json"
+  },
+  {
+    "id": "belanor",
+    "name": "Belanor",
+    "file": "characters/belanor.json"
+  },
+  {
+    "id": "belletar-mage-slayer",
+    "name": "Belletar Mage-slayer",
+    "file": "characters/belletar-mage-slayer.json"
+  },
+  {
+    "id": "belz-the-reckoner",
+    "name": "Belz the Reckoner",
+    "file": "characters/belz-the-reckoner.json"
+  },
+  {
+    "id": "big-un",
+    "name": "Big ‘Un",
+    "file": "characters/big-un.json"
+  },
+  {
+    "id": "bivald-of-the-thorn",
+    "name": "Bivald of the Thorn",
+    "file": "characters/bivald-of-the-thorn.json"
+  },
+  {
+    "id": "black-knight",
+    "name": "Black Knight",
+    "file": "characters/black-knight.json"
+  },
+  {
+    "id": "bladechorister-caldor",
+    "name": "Bladechorister Caldor",
+    "file": "characters/bladechorister-caldor.json"
+  },
+  {
+    "id": "blind-seer",
+    "name": "Blind Seer",
+    "file": "characters/blind-seer.json"
+  },
+  {
+    "id": "blizaar-the-howler",
+    "name": "Blizaar The Howler",
+    "file": "characters/blizaar-the-howler.json"
+  },
+  {
+    "id": "blood-marchioness-mina",
+    "name": "Blood Marchioness Mina",
+    "file": "characters/blood-marchioness-mina.json"
+  },
+  {
+    "id": "bolint-freewalker",
+    "name": "Bolint Freewalker",
+    "file": "characters/bolint-freewalker.json"
+  },
+  {
+    "id": "boragar-the-elder",
+    "name": "Boragar the Elder",
+    "file": "characters/boragar-the-elder.json"
+  },
+  {
+    "id": "bowf-the-rancid",
+    "name": "Bowf The Rancid",
+    "file": "characters/bowf-the-rancid.json"
+  },
+  {
+    "id": "brakus-the-shifter",
+    "name": "Brakus the Shifter",
+    "file": "characters/brakus-the-shifter.json"
+  },
+  {
+    "id": "brewguard-jeroboam",
+    "name": "Brewguard Jeroboam",
+    "file": "characters/brewguard-jeroboam.json"
+  },
+  {
+    "id": "burangiri",
+    "name": "Burangiri",
+    "file": "characters/burangiri.json"
+  },
+  {
+    "id": "bystophus",
+    "name": "Bystophus",
+    "file": "characters/bystophus.json"
+  },
+  {
+    "id": "candraphon",
+    "name": "Candraphon",
+    "file": "characters/candraphon.json"
+  },
+  {
+    "id": "caoilte-the-asharrow",
+    "name": "Caoilte the Asharrow",
+    "file": "characters/caoilte-the-asharrow.json"
+  },
+  {
+    "id": "cardiel",
+    "name": "Cardiel",
+    "file": "characters/cardiel.json"
+  },
+  {
+    "id": "cardinal",
+    "name": "Cardinal",
+    "file": "characters/cardinal.json"
+  },
+  {
+    "id": "cecilia-the-red-hope",
+    "name": "Cecilia The Red Hope",
+    "file": "characters/cecilia-the-red-hope.json"
+  },
+  {
+    "id": "celendiel-the-opal-guardian",
+    "name": "Celendiel the Opal Guardian",
+    "file": "characters/celendiel-the-opal-guardian.json"
+  },
+  {
     "id": "celeste-the-winterstar",
     "name": "Celeste The Winterstar",
     "file": "characters/celeste-the-winterstar.json"
+  },
+  {
+    "id": "chaagur",
+    "name": "Chaagur",
+    "file": "characters/chaagur.json"
+  },
+  {
+    "id": "chalco-the-blind",
+    "name": "Chalco the Blind",
+    "file": "characters/chalco-the-blind.json"
+  },
+  {
+    "id": "cheshire-cat",
+    "name": "Cheshire Cat",
+    "file": "characters/cheshire-cat.json"
+  },
+  {
+    "id": "cillian-the-lucky",
+    "name": "Cillian the Lucky",
+    "file": "characters/cillian-the-lucky.json"
+  },
+  {
+    "id": "cinda-forgeheart",
+    "name": "Cinda Forgeheart",
+    "file": "characters/cinda-forgeheart.json"
+  },
+  {
+    "id": "claidna",
+    "name": "Claidna",
+    "file": "characters/claidna.json"
+  },
+  {
+    "id": "cleopterix",
+    "name": "Cleopterix",
+    "file": "characters/cleopterix.json"
+  },
+  {
+    "id": "coldheart",
+    "name": "Coldheart",
+    "file": "characters/coldheart.json"
+  },
+  {
+    "id": "conan-the-barbarian",
+    "name": "Conan The Barbarian",
+    "file": "characters/conan-the-barbarian.json"
+  },
+  {
+    "id": "conellia",
+    "name": "Conellia",
+    "file": "characters/conellia.json"
+  },
+  {
+    "id": "corvis-the-corruptor",
+    "name": "Corvis the Corruptor",
+    "file": "characters/corvis-the-corruptor.json"
+  },
+  {
+    "id": "countess-lix",
+    "name": "Countess Lix",
+    "file": "characters/countess-lix.json"
+  },
+  {
+    "id": "craklin-the-blackened",
+    "name": "Craklin the Blackened",
+    "file": "characters/craklin-the-blackened.json"
+  },
+  {
+    "id": "criodan-the-blue",
+    "name": "Criodan The Blue",
+    "file": "characters/criodan-the-blue.json"
+  },
+  {
+    "id": "crohnam",
+    "name": "Crohnam",
+    "file": "characters/crohnam.json"
+  },
+  {
+    "id": "cruetraxa",
+    "name": "Cruetraxa",
+    "file": "characters/cruetraxa.json"
+  },
+  {
+    "id": "crypt-king-graal",
+    "name": "Crypt-King Graal",
+    "file": "characters/crypt-king-graal.json"
+  },
+  {
+    "id": "cupidus",
+    "name": "Cupidus",
+    "file": "characters/cupidus.json"
+  },
+  {
+    "id": "danag-skullreap",
+    "name": "Danag Skullreap",
+    "file": "characters/danag-skullreap.json"
+  },
+  {
+    "id": "dark-elhain",
+    "name": "Dark Elhain",
+    "file": "characters/dark-elhain.json"
+  },
+  {
+    "id": "dark-kael",
+    "name": "Dark Kael",
+    "file": "characters/dark-kael.json"
+  },
+  {
+    "id": "dawncaller-sabitha",
+    "name": "Dawncaller Sabitha",
+    "file": "characters/dawncaller-sabitha.json"
+  },
+  {
+    "id": "deacon-armstrong",
+    "name": "Deacon Armstrong",
+    "file": "characters/deacon-armstrong.json"
+  },
+  {
+    "id": "deephook-nagis",
+    "name": "Deephook Nagis",
+    "file": "characters/deephook-nagis.json"
+  },
+  {
+    "id": "delaaja",
+    "name": "Delaaja",
+    "file": "characters/delaaja.json"
+  },
+  {
+    "id": "deliana",
+    "name": "Deliana",
+    "file": "characters/deliana.json"
+  },
+  {
+    "id": "demytha",
+    "name": "Demytha",
+    "file": "characters/demytha.json"
+  },
+  {
+    "id": "dhukk-the-pierced",
+    "name": "Dhukk the Pierced",
+    "file": "characters/dhukk-the-pierced.json"
+  },
+  {
+    "id": "diamant-coppercoin",
+    "name": "Diamant Coppercoin",
+    "file": "characters/diamant-coppercoin.json"
+  },
+  {
+    "id": "dirandil",
+    "name": "Dirandil",
+    "file": "characters/dirandil.json"
+  },
+  {
+    "id": "djamarsa",
+    "name": "Djamarsa",
+    "file": "characters/djamarsa.json"
+  },
+  {
+    "id": "donatello",
+    "name": "Donatello",
+    "file": "characters/donatello.json"
+  },
+  {
+    "id": "doompriest",
+    "name": "Doompriest",
+    "file": "characters/doompriest.json"
   },
   {
     "id": "dorothy-gale",
@@ -20,9 +550,89 @@
     "file": "characters/dorothy-gale.json"
   },
   {
+    "id": "dracomorph",
+    "name": "Dracomorph",
+    "file": "characters/dracomorph.json"
+  },
+  {
+    "id": "drexthar-bloodtwin",
+    "name": "Drexthar Bloodtwin",
+    "file": "characters/drexthar-bloodtwin.json"
+  },
+  {
+    "id": "drokgul-the-gaunt",
+    "name": "Drokgul the Gaunt",
+    "file": "characters/drokgul-the-gaunt.json"
+  },
+  {
+    "id": "duchess-lilitu",
+    "name": "Duchess Lilitu",
+    "file": "characters/duchess-lilitu.json"
+  },
+  {
+    "id": "dune-herald-zaharis",
+    "name": "Dune Herald Zaharis",
+    "file": "characters/dune-herald-zaharis.json"
+  },
+  {
+    "id": "dune-lord-greggor",
+    "name": "Dune Lord Greggor",
+    "file": "characters/dune-lord-greggor.json"
+  },
+  {
+    "id": "dyana-gloompiercer",
+    "name": "Dyana Gloompiercer",
+    "file": "characters/dyana-gloompiercer.json"
+  },
+  {
+    "id": "edward-kenway",
+    "name": "Edward Kenway",
+    "file": "characters/edward-kenway.json"
+  },
+  {
+    "id": "elder-skarg",
+    "name": "Elder Skarg",
+    "file": "characters/elder-skarg.json"
+  },
+  {
+    "id": "elenaril",
+    "name": "Elenaril",
+    "file": "characters/elenaril.json"
+  },
+  {
+    "id": "elva-autumnborn",
+    "name": "Elva Autumnborn",
+    "file": "characters/elva-autumnborn.json"
+  },
+  {
     "id": "embrys-the-anomaly",
     "name": "Embrys The Anomaly",
     "file": "characters/embrys-the-anomaly.json"
+  },
+  {
+    "id": "emic-trunkheart",
+    "name": "Emic Trunkheart",
+    "file": "characters/emic-trunkheart.json"
+  },
+  {
+    "id": "eostrid-dreamsong",
+    "name": "Eostrid Dreamsong",
+    "file": "characters/eostrid-dreamsong.json"
+  },
+  {
+    "id": "errol",
+    "name": "Errol",
+    "file": "characters/errol.json"
+  },
+  {
+    "id": "esme-the-dancer",
+    "name": "Esme the Dancer",
+    "file": "characters/esme-the-dancer.json"
+  },
+  {
+    "id": "ethlen-the-golden",
+    "name": "Ethlen the Golden",
+    "file": "characters/ethlen-the-golden.json"
   },
   {
     "id": "ezio-auditore",
@@ -30,9 +640,699 @@
     "file": "characters/ezio-auditore.json"
   },
   {
+    "id": "fahrakin-the-fat",
+    "name": "Fahrakin the Fat",
+    "file": "characters/fahrakin-the-fat.json"
+  },
+  {
+    "id": "falmond-mournsword",
+    "name": "Falmond Mournsword",
+    "file": "characters/falmond-mournsword.json"
+  },
+  {
+    "id": "fatalis-blademaster",
+    "name": "Fatalis Blademaster",
+    "file": "characters/fatalis-blademaster.json"
+  },
+  {
+    "id": "fayne",
+    "name": "Fayne",
+    "file": "characters/fayne.json"
+  },
+  {
+    "id": "fenax",
+    "name": "Fenax",
+    "file": "characters/fenax.json"
+  },
+  {
+    "id": "fenshi",
+    "name": "Fenshi",
+    "file": "characters/fenshi.json"
+  },
+  {
+    "id": "firrol-the-barkhorn",
+    "name": "Firrol The Barkhorn",
+    "file": "characters/firrol-the-barkhorn.json"
+  },
+  {
+    "id": "first-ax-tuskkor",
+    "name": "First Ax Tuskkor",
+    "file": "characters/first-ax-tuskkor.json"
+  },
+  {
+    "id": "fjorad-wolfheart",
+    "name": "Fjorad Wolfheart",
+    "file": "characters/fjorad-wolfheart.json"
+  },
+  {
+    "id": "fodbor-the-bard",
+    "name": "Fodbor The Bard",
+    "file": "characters/fodbor-the-bard.json"
+  },
+  {
+    "id": "folan-silverhart",
+    "name": "Folan Silverhart",
+    "file": "characters/folan-silverhart.json"
+  },
+  {
+    "id": "foli",
+    "name": "Foli",
+    "file": "characters/foli.json"
+  },
+  {
+    "id": "fortus",
+    "name": "Fortus",
+    "file": "characters/fortus.json"
+  },
+  {
+    "id": "freyja-fateweaver",
+    "name": "Freyja Fateweaver",
+    "file": "characters/freyja-fateweaver.json"
+  },
+  {
+    "id": "frolni-the-mechanist",
+    "name": "Frolni the Mechanist",
+    "file": "characters/frolni-the-mechanist.json"
+  },
+  {
+    "id": "fu-shan",
+    "name": "Fu-Shan",
+    "file": "characters/fu-shan.json"
+  },
+  {
+    "id": "fylja",
+    "name": "Fylja",
+    "file": "characters/fylja.json"
+  },
+  {
+    "id": "fyna-blade-of-aravia",
+    "name": "Fyna Blade Of Aravia",
+    "file": "characters/fyna-blade-of-aravia.json"
+  },
+  {
+    "id": "fyr-gun-isbeil",
+    "name": "Fyr-gun Isbeil",
+    "file": "characters/fyr-gun-isbeil.json"
+  },
+  {
+    "id": "gaellut-son-of-the-pact",
+    "name": "Gaellut, Son of the Pact",
+    "file": "characters/gaellut-son-of-the-pact.json"
+  },
+  {
+    "id": "gaius-the-gleeful",
+    "name": "Gaius The Gleeful",
+    "file": "characters/gaius-the-gleeful.json"
+  },
+  {
+    "id": "gala-longbraids",
+    "name": "Gala Longbraids",
+    "file": "characters/gala-longbraids.json"
+  },
+  {
+    "id": "galapo-the-recluse",
+    "name": "Galapo The Recluse",
+    "file": "characters/galapo-the-recluse.json"
+  },
+  {
+    "id": "galleus-bloodcrest",
+    "name": "Galleus Bloodcrest",
+    "file": "characters/galleus-bloodcrest.json"
+  },
+  {
+    "id": "gaspard-the-accused",
+    "name": "Gaspard the Accused",
+    "file": "characters/gaspard-the-accused.json"
+  },
+  {
+    "id": "genbo-the-dishonored",
+    "name": "Genbo the Dishonored",
+    "file": "characters/genbo-the-dishonored.json"
+  },
+  {
+    "id": "genzin",
+    "name": "Genzin",
+    "file": "characters/genzin.json"
+  },
+  {
+    "id": "geomancer",
+    "name": "Geomancer",
+    "file": "characters/geomancer.json"
+  },
+  {
+    "id": "georgid-the-breaker",
+    "name": "Georgid the Breaker",
+    "file": "characters/georgid-the-breaker.json"
+  },
+  {
+    "id": "gharol-bloodmaul",
+    "name": "Gharol Bloodmaul",
+    "file": "characters/gharol-bloodmaul.json"
+  },
+  {
+    "id": "ghomm-yellowhand",
+    "name": "Ghomm Yellowhand",
+    "file": "characters/ghomm-yellowhand.json"
+  },
+  {
+    "id": "ghostborn",
+    "name": "Ghostborn",
+    "file": "characters/ghostborn.json"
+  },
+  {
+    "id": "ghrush-the-mangler",
+    "name": "Ghrush the Mangler",
+    "file": "characters/ghrush-the-mangler.json"
+  },
+  {
+    "id": "giath-the-truthshield",
+    "name": "Giath The Truthshield",
+    "file": "characters/giath-the-truthshield.json"
+  },
+  {
+    "id": "gizmak-the-terrible",
+    "name": "Gizmak The Terrible",
+    "file": "characters/gizmak-the-terrible.json"
+  },
+  {
+    "id": "glaicad-of-the-meltwater",
+    "name": "Glaicad Of The Meltwater",
+    "file": "characters/glaicad-of-the-meltwater.json"
+  },
+  {
+    "id": "gliseah-soulguide",
+    "name": "Gliseah Soulguide",
+    "file": "characters/gliseah-soulguide.json"
+  },
+  {
+    "id": "glorious-pallas",
+    "name": "Glorious Pallas",
+    "file": "characters/glorious-pallas.json"
+  },
+  {
+    "id": "gnarox-blackhorn",
+    "name": "Gnarox Blackhorn",
+    "file": "characters/gnarox-blackhorn.json"
+  },
+  {
+    "id": "gnishak-verminlord",
+    "name": "Gnishak Verminlord",
+    "file": "characters/gnishak-verminlord.json"
+  },
+  {
     "id": "gnut",
     "name": "Gnut",
     "file": "characters/gnut.json"
+  },
+  {
+    "id": "godseeker-aniri",
+    "name": "Godseeker Aniri",
+    "file": "characters/godseeker-aniri.json"
+  },
+  {
+    "id": "goffred-brassclad",
+    "name": "Goffred Brassclad",
+    "file": "characters/goffred-brassclad.json"
+  },
+  {
+    "id": "golden-reaper",
+    "name": "Golden Reaper",
+    "file": "characters/golden-reaper.json"
+  },
+  {
+    "id": "gomlok-skyhide",
+    "name": "Gomlok Skyhide",
+    "file": "characters/gomlok-skyhide.json"
+  },
+  {
+    "id": "gorgorab",
+    "name": "Gorgorab",
+    "file": "characters/gorgorab.json"
+  },
+  {
+    "id": "gorlos-hellmaw",
+    "name": "Gorlos Hellmaw",
+    "file": "characters/gorlos-hellmaw.json"
+  },
+  {
+    "id": "graazur-irongut",
+    "name": "Graazur Irongut",
+    "file": "characters/graazur-irongut.json"
+  },
+  {
+    "id": "gracchos-turn-drake",
+    "name": "Gracchos Turn-Drake",
+    "file": "characters/gracchos-turn-drake.json"
+  },
+  {
+    "id": "grand-oak-padraig",
+    "name": "Grand Oak Padraig",
+    "file": "characters/grand-oak-padraig.json"
+  },
+  {
+    "id": "granyt-doorkeep",
+    "name": "Granyt Doorkeep",
+    "file": "characters/granyt-doorkeep.json"
+  },
+  {
+    "id": "greenwarden-ruarc",
+    "name": "Greenwarden Ruarc",
+    "file": "characters/greenwarden-ruarc.json"
+  },
+  {
+    "id": "gretel-hagbane",
+    "name": "Gretel Hagbane",
+    "file": "characters/gretel-hagbane.json"
+  },
+  {
+    "id": "grizzled-jarl",
+    "name": "Grizzled Jarl",
+    "file": "characters/grizzled-jarl.json"
+  },
+  {
+    "id": "grohak-the-bloodied",
+    "name": "Grohak the Bloodied",
+    "file": "characters/grohak-the-bloodied.json"
+  },
+  {
+    "id": "gronjarr",
+    "name": "Gronjarr",
+    "file": "characters/gronjarr.json"
+  },
+  {
+    "id": "grugtha-darkseer",
+    "name": "Grugtha Darkseer",
+    "file": "characters/grugtha-darkseer.json"
+  },
+  {
+    "id": "gurgoh-the-augur",
+    "name": "Gurgoh the Augur",
+    "file": "characters/gurgoh-the-augur.json"
+  },
+  {
+    "id": "gurptuk-moss-beard",
+    "name": "Gurptuk Moss-Beard",
+    "file": "characters/gurptuk-moss-beard.json"
+  },
+  {
+    "id": "guurda-bogbrew",
+    "name": "Guurda Bogbrew",
+    "file": "characters/guurda-bogbrew.json"
+  },
+  {
+    "id": "gwyndolin-the-silent",
+    "name": "Gwyndolin The Silent",
+    "file": "characters/gwyndolin-the-silent.json"
+  },
+  {
+    "id": "gwynneth",
+    "name": "Gwynneth",
+    "file": "characters/gwynneth.json"
+  },
+  {
+    "id": "haggibah-the-nestmaid",
+    "name": "Haggibah the Nestmaid",
+    "file": "characters/haggibah-the-nestmaid.json"
+  },
+  {
+    "id": "hakkorhn-smashlord",
+    "name": "Hakkorhn Smashlord",
+    "file": "characters/hakkorhn-smashlord.json"
+  },
+  {
+    "id": "hansel-witchhunter",
+    "name": "Hansel Witchhunter",
+    "file": "characters/hansel-witchhunter.json"
+  },
+  {
+    "id": "harima",
+    "name": "Harima",
+    "file": "characters/harima.json"
+  },
+  {
+    "id": "harvest-jack",
+    "name": "Harvest Jack",
+    "file": "characters/harvest-jack.json"
+  },
+  {
+    "id": "he-man",
+    "name": "He-Man",
+    "file": "characters/he-man.json"
+  },
+  {
+    "id": "hegemon",
+    "name": "Hegemon",
+    "file": "characters/hegemon.json"
+  },
+  {
+    "id": "heinrik-demondoom",
+    "name": "Heinrik Demondoom",
+    "file": "characters/heinrik-demondoom.json"
+  },
+  {
+    "id": "helicath",
+    "name": "Helicath",
+    "file": "characters/helicath.json"
+  },
+  {
+    "id": "helior",
+    "name": "Helior",
+    "file": "characters/helior.json"
+  },
+  {
+    "id": "hephraak",
+    "name": "Hephraak",
+    "file": "characters/hephraak.json"
+  },
+  {
+    "id": "hierophant-lazarius",
+    "name": "Hierophant Lazarius",
+    "file": "characters/hierophant-lazarius.json"
+  },
+  {
+    "id": "high-keeper-prysma",
+    "name": "High Keeper Prysma",
+    "file": "characters/high-keeper-prysma.json"
+  },
+  {
+    "id": "high-khatun",
+    "name": "High Khatun",
+    "file": "characters/high-khatun.json"
+  },
+  {
+    "id": "highmother-maud",
+    "name": "Highmother Maud",
+    "file": "characters/highmother-maud.json"
+  },
+  {
+    "id": "hilda-arnorndottr",
+    "name": "Hilda Arnorndottr",
+    "file": "characters/hilda-arnorndottr.json"
+  },
+  {
+    "id": "hilvi-the-rime-called",
+    "name": "Hilvi The Rime-called",
+    "file": "characters/hilvi-the-rime-called.json"
+  },
+  {
+    "id": "holguk-of-the-hallowsights",
+    "name": "Holguk of the Hallowsights",
+    "file": "characters/holguk-of-the-hallowsights.json"
+  },
+  {
+    "id": "holsring",
+    "name": "Holsring",
+    "file": "characters/holsring.json"
+  },
+  {
+    "id": "hoskarul",
+    "name": "Hoskarul",
+    "file": "characters/hoskarul.json"
+  },
+  {
+    "id": "hotatsu",
+    "name": "Hotatsu",
+    "file": "characters/hotatsu.json"
+  },
+  {
+    "id": "hurndig",
+    "name": "Hurndig",
+    "file": "characters/hurndig.json"
+  },
+  {
+    "id": "husk",
+    "name": "Husk",
+    "file": "characters/husk.json"
+  },
+  {
+    "id": "ignatius",
+    "name": "Ignatius",
+    "file": "characters/ignatius.json"
+  },
+  {
+    "id": "inquisitor-shamael",
+    "name": "Inquisitor Shamael",
+    "file": "characters/inquisitor-shamael.json"
+  },
+  {
+    "id": "iron-brago",
+    "name": "Iron Brago",
+    "file": "characters/iron-brago.json"
+  },
+  {
+    "id": "ishiyama-the-immovable",
+    "name": "Ishiyama The Immovable",
+    "file": "characters/ishiyama-the-immovable.json"
+  },
+  {
+    "id": "ithos",
+    "name": "Ithos",
+    "file": "characters/ithos.json"
+  },
+  {
+    "id": "iudex-artor",
+    "name": "Iudex Artor",
+    "file": "characters/iudex-artor.json"
+  },
+  {
+    "id": "jagg-bonesaw",
+    "name": "Jagg Bonesaw",
+    "file": "characters/jagg-bonesaw.json"
+  },
+  {
+    "id": "jareg",
+    "name": "Jareg",
+    "file": "characters/jareg.json"
+  },
+  {
+    "id": "jaxios-zale",
+    "name": "Jaxios Zale",
+    "file": "characters/jaxios-zale.json"
+  },
+  {
+    "id": "jetni-the-giant",
+    "name": "Jetni The Giant",
+    "file": "characters/jetni-the-giant.json"
+  },
+  {
+    "id": "jingwon",
+    "name": "Jingwon",
+    "file": "characters/jingwon.json"
+  },
+  {
+    "id": "jintoro",
+    "name": "Jintoro",
+    "file": "characters/jintoro.json"
+  },
+  {
+    "id": "joan-the-luminant",
+    "name": "Joan The Luminant",
+    "file": "characters/joan-the-luminant.json"
+  },
+  {
+    "id": "kaiden",
+    "name": "Kaiden",
+    "file": "characters/kaiden.json"
+  },
+  {
+    "id": "kaja-the-wry",
+    "name": "Kaja the Wry",
+    "file": "characters/kaja-the-wry.json"
+  },
+  {
+    "id": "kalvalax",
+    "name": "Kalvalax",
+    "file": "characters/kalvalax.json"
+  },
+  {
+    "id": "kantra-the-cyclone",
+    "name": "Kantra the Cyclone",
+    "file": "characters/kantra-the-cyclone.json"
+  },
+  {
+    "id": "karato-foxhunter",
+    "name": "Karato Foxhunter",
+    "file": "characters/karato-foxhunter.json"
+  },
+  {
+    "id": "karilon-the-ringer",
+    "name": "Karilon The Ringer",
+    "file": "characters/karilon-the-ringer.json"
+  },
+  {
+    "id": "karnage-the-anarch",
+    "name": "Karnage the Anarch",
+    "file": "characters/karnage-the-anarch.json"
+  },
+  {
+    "id": "kassandra",
+    "name": "Kassandra",
+    "file": "characters/kassandra.json"
+  },
+  {
+    "id": "kawn-branchbreaker",
+    "name": "Kawn Branchbreaker",
+    "file": "characters/kawn-branchbreaker.json"
+  },
+  {
+    "id": "keberon-the-underflame",
+    "name": "Keberon the Underflame",
+    "file": "characters/keberon-the-underflame.json"
+  },
+  {
+    "id": "keeyra-the-watcher",
+    "name": "Keeyra the Watcher",
+    "file": "characters/keeyra-the-watcher.json"
+  },
+  {
+    "id": "kellan-the-shrike",
+    "name": "Kellan the Shrike",
+    "file": "characters/kellan-the-shrike.json"
+  },
+  {
+    "id": "kerin-the-harvester",
+    "name": "Kerin the Harvester",
+    "file": "characters/kerin-the-harvester.json"
+  },
+  {
+    "id": "khafru-the-deathkeeper",
+    "name": "Khafru The Deathkeeper",
+    "file": "characters/khafru-the-deathkeeper.json"
+  },
+  {
+    "id": "khamir-scald-eye",
+    "name": "Khamir Scald-eye",
+    "file": "characters/khamir-scald-eye.json"
+  },
+  {
+    "id": "khoronar",
+    "name": "Khoronar",
+    "file": "characters/khoronar.json"
+  },
+  {
+    "id": "king-gallcobar",
+    "name": "King Gallcobar",
+    "file": "characters/king-gallcobar.json"
+  },
+  {
+    "id": "king-garog",
+    "name": "King Garog",
+    "file": "characters/king-garog.json"
+  },
+  {
+    "id": "klaazag-keyhulk",
+    "name": "Klaazag Keyhulk",
+    "file": "characters/klaazag-keyhulk.json"
+  },
+  {
+    "id": "klodd-beastfeeder",
+    "name": "Klodd Beastfeeder",
+    "file": "characters/klodd-beastfeeder.json"
+  },
+  {
+    "id": "knave-of-hearts",
+    "name": "Knave of Hearts",
+    "file": "characters/knave-of-hearts.json"
+  },
+  {
+    "id": "knosson-the-bronze-bull",
+    "name": "Knosson the Bronze Bull",
+    "file": "characters/knosson-the-bronze-bull.json"
+  },
+  {
+    "id": "komidus-darksmile",
+    "name": "Komidus Darksmile",
+    "file": "characters/komidus-darksmile.json"
+  },
+  {
+    "id": "konstantin-the-dayborn",
+    "name": "Konstantin the Dayborn",
+    "file": "characters/konstantin-the-dayborn.json"
+  },
+  {
+    "id": "korugar-death-bell",
+    "name": "Korugar Death-Bell",
+    "file": "characters/korugar-death-bell.json"
+  },
+  {
+    "id": "kosk-of-two-skins",
+    "name": "Kosk of Two Skins",
+    "file": "characters/kosk-of-two-skins.json"
+  },
+  {
+    "id": "krateion-the-inkseer",
+    "name": "Krateion The Inkseer",
+    "file": "characters/krateion-the-inkseer.json"
+  },
+  {
+    "id": "kreela-witch-arm",
+    "name": "Kreela Witch-Arm",
+    "file": "characters/kreela-witch-arm.json"
+  },
+  {
+    "id": "krisk-the-ageless",
+    "name": "Krisk the Ageless",
+    "file": "characters/krisk-the-ageless.json"
+  },
+  {
+    "id": "krok-mar-the-devourer",
+    "name": "Krok’mar the Devourer",
+    "file": "characters/krok-mar-the-devourer.json"
+  },
+  {
+    "id": "kroz-wallbreaker",
+    "name": "Kroz Wallbreaker",
+    "file": "characters/kroz-wallbreaker.json"
+  },
+  {
+    "id": "kro-khad-the-throatripper",
+    "name": "Kro’khad the Throatripper",
+    "file": "characters/kro-khad-the-throatripper.json"
+  },
+  {
+    "id": "kunoichi",
+    "name": "Kunoichi",
+    "file": "characters/kunoichi.json"
+  },
+  {
+    "id": "kurosa-the-covetous",
+    "name": "Kurosa The Covetous",
+    "file": "characters/kurosa-the-covetous.json"
+  },
+  {
+    "id": "kyoku",
+    "name": "Kyoku",
+    "file": "characters/kyoku.json"
+  },
+  {
+    "id": "lady-kimi",
+    "name": "Lady Kimi",
+    "file": "characters/lady-kimi.json"
+  },
+  {
+    "id": "lady-mikage",
+    "name": "Lady Mikage",
+    "file": "characters/lady-mikage.json"
+  },
+  {
+    "id": "lady-noelle",
+    "name": "Lady Noelle",
+    "file": "characters/lady-noelle.json"
+  },
+  {
+    "id": "lady-of-ireth",
+    "name": "Lady of Ireth",
+    "file": "characters/lady-of-ireth.json"
+  },
+  {
+    "id": "lanakis-the-chosen",
+    "name": "Lanakis the Chosen",
+    "file": "characters/lanakis-the-chosen.json"
+  },
+  {
+    "id": "legate-teox",
+    "name": "Legate Teox",
+    "file": "characters/legate-teox.json"
   },
   {
     "id": "leminisi-the-gold-wing",
@@ -40,9 +1340,69 @@
     "file": "characters/leminisi-the-gold-wing.json"
   },
   {
+    "id": "leonardo",
+    "name": "Leonardo",
+    "file": "characters/leonardo.json"
+  },
+  {
+    "id": "leorius-the-proud",
+    "name": "Leorius the Proud",
+    "file": "characters/leorius-the-proud.json"
+  },
+  {
+    "id": "lightward-siendra",
+    "name": "Lightward Siendra",
+    "file": "characters/lightward-siendra.json"
+  },
+  {
+    "id": "lionsguard-galatea",
+    "name": "Lionsguard Galatea",
+    "file": "characters/lionsguard-galatea.json"
+  },
+  {
+    "id": "little-miss-annie",
+    "name": "Little Miss Annie",
+    "file": "characters/little-miss-annie.json"
+  },
+  {
+    "id": "lodric-falconheart",
+    "name": "Lodric Falconheart",
+    "file": "characters/lodric-falconheart.json"
+  },
+  {
     "id": "loki-the-deceiver",
     "name": "Loki the Deceiver",
     "file": "characters/loki-the-deceiver.json"
+  },
+  {
+    "id": "lonatharil",
+    "name": "Lonatharil",
+    "file": "characters/lonatharil.json"
+  },
+  {
+    "id": "longbeard",
+    "name": "Longbeard",
+    "file": "characters/longbeard.json"
+  },
+  {
+    "id": "lord-champfort",
+    "name": "Lord Champfort",
+    "file": "characters/lord-champfort.json"
+  },
+  {
+    "id": "lord-entertainer-fabian",
+    "name": "Lord Entertainer Fabian",
+    "file": "characters/lord-entertainer-fabian.json"
+  },
+  {
+    "id": "losan-k-leth",
+    "name": "Losan K’Leth",
+    "file": "characters/losan-k-leth.json"
+  },
+  {
+    "id": "lugan-the-steadfast",
+    "name": "Lugan the Steadfast",
+    "file": "characters/lugan-the-steadfast.json"
   },
   {
     "id": "lydia-the-deathsiren",
@@ -50,9 +1410,124 @@
     "file": "characters/lydia-the-deathsiren.json"
   },
   {
+    "id": "lysanthir-beastbane",
+    "name": "Lysanthir Beastbane",
+    "file": "characters/lysanthir-beastbane.json"
+  },
+  {
+    "id": "lyssandra",
+    "name": "Lyssandra",
+    "file": "characters/lyssandra.json"
+  },
+  {
+    "id": "mad-hatter",
+    "name": "Mad Hatter",
+    "file": "characters/mad-hatter.json"
+  },
+  {
+    "id": "madame-serris",
+    "name": "Madame Serris",
+    "file": "characters/madame-serris.json"
+  },
+  {
+    "id": "magnarr",
+    "name": "Magnarr",
+    "file": "characters/magnarr.json"
+  },
+  {
+    "id": "maneater",
+    "name": "Maneater",
+    "file": "characters/maneater.json"
+  },
+  {
+    "id": "maranix",
+    "name": "Maranix",
+    "file": "characters/maranix.json"
+  },
+  {
+    "id": "marichka-the-unbreakable",
+    "name": "Marichka the Unbreakable",
+    "file": "characters/marichka-the-unbreakable.json"
+  },
+  {
+    "id": "marius-the-gallant",
+    "name": "Marius the Gallant",
+    "file": "characters/marius-the-gallant.json"
+  },
+  {
+    "id": "martyr",
+    "name": "Martyr",
+    "file": "characters/martyr.json"
+  },
+  {
+    "id": "masahiro-the-bell-monk",
+    "name": "Masahiro the Bell Monk",
+    "file": "characters/masahiro-the-bell-monk.json"
+  },
+  {
+    "id": "matriarch-zarguna",
+    "name": "Matriarch Zarguna",
+    "file": "characters/matriarch-zarguna.json"
+  },
+  {
+    "id": "maulie-tankard",
+    "name": "Maulie Tankard",
+    "file": "characters/maulie-tankard.json"
+  },
+  {
+    "id": "mausoleum-mage",
+    "name": "Mausoleum Mage",
+    "file": "characters/mausoleum-mage.json"
+  },
+  {
+    "id": "mavara-the-web-diviner",
+    "name": "Mavara The Web Diviner",
+    "file": "characters/mavara-the-web-diviner.json"
+  },
+  {
+    "id": "ma-shalled",
+    "name": "Ma’Shalled",
+    "file": "characters/ma-shalled.json"
+  },
+  {
+    "id": "melga-steelgirdle",
+    "name": "Melga Steelgirdle",
+    "file": "characters/melga-steelgirdle.json"
+  },
+  {
+    "id": "mezomel-luperfang",
+    "name": "Mezomel Luperfang",
+    "file": "characters/mezomel-luperfang.json"
+  },
+  {
     "id": "michelangelo",
     "name": "Michelangelo",
     "file": "characters/michelangelo.json"
+  },
+  {
+    "id": "michinaki",
+    "name": "Michinaki",
+    "file": "characters/michinaki.json"
+  },
+  {
+    "id": "mighty-ukko",
+    "name": "Mighty Ukko",
+    "file": "characters/mighty-ukko.json"
+  },
+  {
+    "id": "minaya",
+    "name": "Minaya",
+    "file": "characters/minaya.json"
+  },
+  {
+    "id": "miscreated-monster",
+    "name": "Miscreated Monster",
+    "file": "characters/miscreated-monster.json"
+  },
+  {
+    "id": "mistrider-daithi",
+    "name": "Mistrider Daithi",
+    "file": "characters/mistrider-daithi.json"
   },
   {
     "id": "mithrala-lifebane",
@@ -60,9 +1535,754 @@
     "file": "characters/mithrala-lifebane.json"
   },
   {
+    "id": "miyoko-flower-of-yakai",
+    "name": "Miyoko, Flower of Yakai",
+    "file": "characters/miyoko-flower-of-yakai.json"
+  },
+  {
+    "id": "modo-of-the-peal",
+    "name": "Modo of the Peal",
+    "file": "characters/modo-of-the-peal.json"
+  },
+  {
+    "id": "morag-bronzelock",
+    "name": "Morag Bronzelock",
+    "file": "characters/morag-bronzelock.json"
+  },
+  {
+    "id": "mordecai",
+    "name": "Mordecai",
+    "file": "characters/mordecai.json"
+  },
+  {
+    "id": "morrigaine",
+    "name": "Morrigaine",
+    "file": "characters/morrigaine.json"
+  },
+  {
+    "id": "mortu-macaab",
+    "name": "Mortu-Macaab",
+    "file": "characters/mortu-macaab.json"
+  },
+  {
+    "id": "mother-cybele",
+    "name": "Mother Cybele",
+    "file": "characters/mother-cybele.json"
+  },
+  {
+    "id": "mountain-king",
+    "name": "Mountain King",
+    "file": "characters/mountain-king.json"
+  },
+  {
+    "id": "myciliac-priest-orn",
+    "name": "Myciliac Priest Orn",
+    "file": "characters/myciliac-priest-orn.json"
+  },
+  {
+    "id": "nais-the-shadowthief",
+    "name": "Nais the Shadowthief",
+    "file": "characters/nais-the-shadowthief.json"
+  },
+  {
+    "id": "nari-the-lucky",
+    "name": "Nari The Lucky",
+    "file": "characters/nari-the-lucky.json"
+  },
+  {
+    "id": "narma-the-returned",
+    "name": "Narma the Returned",
+    "file": "characters/narma-the-returned.json"
+  },
+  {
+    "id": "nekhret-the-great",
+    "name": "Nekhret the Great",
+    "file": "characters/nekhret-the-great.json"
+  },
+  {
+    "id": "nekmo-thaar",
+    "name": "Nekmo Thaar",
+    "file": "characters/nekmo-thaar.json"
+  },
+  {
+    "id": "neldor-rimeblade",
+    "name": "Neldor Rimeblade",
+    "file": "characters/neldor-rimeblade.json"
+  },
+  {
+    "id": "nell-blackteeth",
+    "name": "Nell Blackteeth",
+    "file": "characters/nell-blackteeth.json"
+  },
+  {
+    "id": "nethril",
+    "name": "Nethril",
+    "file": "characters/nethril.json"
+  },
+  {
+    "id": "niamhe-spear-of-nyresa",
+    "name": "Niamhe, Spear of Nyresa",
+    "file": "characters/niamhe-spear-of-nyresa.json"
+  },
+  {
+    "id": "night-queen-krixia",
+    "name": "Night Queen Krixia",
+    "file": "characters/night-queen-krixia.json"
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "file": "characters/ninja.json"
+  },
+  {
+    "id": "nobel",
+    "name": "Nobel",
+    "file": "characters/nobel.json"
+  },
+  {
+    "id": "noct-the-paralyzer",
+    "name": "Noct the Paralyzer",
+    "file": "characters/noct-the-paralyzer.json"
+  },
+  {
+    "id": "noldua-the-gloaming",
+    "name": "Noldua The Gloaming",
+    "file": "characters/noldua-the-gloaming.json"
+  },
+  {
+    "id": "norog",
+    "name": "Norog",
+    "file": "characters/norog.json"
+  },
+  {
+    "id": "odin-faefather",
+    "name": "Odin Faefather",
+    "file": "characters/odin-faefather.json"
+  },
+  {
+    "id": "oella",
+    "name": "Oella",
+    "file": "characters/oella.json"
+  },
+  {
+    "id": "old-hermit-jorrg",
+    "name": "Old Hermit Jorrg",
+    "file": "characters/old-hermit-jorrg.json"
+  },
+  {
+    "id": "onryo-ieyasu",
+    "name": "Onryo Ieyasu",
+    "file": "characters/onryo-ieyasu.json"
+  },
+  {
+    "id": "opardin-clanfather",
+    "name": "Opardin Clanfather",
+    "file": "characters/opardin-clanfather.json"
+  },
+  {
+    "id": "orynyx-mindcrawler",
+    "name": "Orynyx Mindcrawler",
+    "file": "characters/orynyx-mindcrawler.json"
+  },
+  {
+    "id": "osgrun-the-defiler",
+    "name": "Osgrun The Defiler",
+    "file": "characters/osgrun-the-defiler.json"
+  },
+  {
+    "id": "ostrox-boneglaive",
+    "name": "Ostrox Boneglaive",
+    "file": "characters/ostrox-boneglaive.json"
+  },
+  {
+    "id": "owein-winterflame",
+    "name": "Owein Winterflame",
+    "file": "characters/owein-winterflame.json"
+  },
+  {
+    "id": "ozilda-the-wicked",
+    "name": "Ozilda the Wicked",
+    "file": "characters/ozilda-the-wicked.json"
+  },
+  {
+    "id": "packmaster-shy-ek",
+    "name": "Packmaster Shy’ek",
+    "file": "characters/packmaster-shy-ek.json"
+  },
+  {
+    "id": "pain-keeper",
+    "name": "Pain Keeper",
+    "file": "characters/pain-keeper.json"
+  },
+  {
+    "id": "pelagus-the-wavewalker",
+    "name": "Pelagus The Wavewalker",
+    "file": "characters/pelagus-the-wavewalker.json"
+  },
+  {
+    "id": "pelops-the-victor",
+    "name": "Pelops The Victor",
+    "file": "characters/pelops-the-victor.json"
+  },
+  {
+    "id": "pestilus",
+    "name": "Pestilus",
+    "file": "characters/pestilus.json"
+  },
+  {
+    "id": "pheidi-tealcrest",
+    "name": "Pheidi Tealcrest",
+    "file": "characters/pheidi-tealcrest.json"
+  },
+  {
+    "id": "phemo-the-shepherd",
+    "name": "Phemo the Shepherd",
+    "file": "characters/phemo-the-shepherd.json"
+  },
+  {
+    "id": "polara-fireheart",
+    "name": "Polara Fireheart",
+    "file": "characters/polara-fireheart.json"
+  },
+  {
+    "id": "pontiff-augustin",
+    "name": "Pontiff Augustin",
+    "file": "characters/pontiff-augustin.json"
+  },
+  {
+    "id": "praeva-the-slitherer",
+    "name": "Praeva The Slitherer",
+    "file": "characters/praeva-the-slitherer.json"
+  },
+  {
+    "id": "predator",
+    "name": "Predator",
+    "file": "characters/predator.json"
+  },
+  {
+    "id": "primus-atalact",
+    "name": "Primus Atalact",
+    "file": "characters/primus-atalact.json"
+  },
+  {
+    "id": "prince-kymar",
+    "name": "Prince Kymar",
+    "file": "characters/prince-kymar.json"
+  },
+  {
+    "id": "psylar",
+    "name": "Psylar",
+    "file": "characters/psylar.json"
+  },
+  {
+    "id": "pythion",
+    "name": "Pythion",
+    "file": "characters/pythion.json"
+  },
+  {
+    "id": "pyxniel",
+    "name": "Pyxniel",
+    "file": "characters/pyxniel.json"
+  },
+  {
+    "id": "queen-eva",
+    "name": "Queen Eva",
+    "file": "characters/queen-eva.json"
+  },
+  {
+    "id": "queen-of-hearts",
+    "name": "Queen of Hearts",
+    "file": "characters/queen-of-hearts.json"
+  },
+  {
+    "id": "quintus-the-triumphant",
+    "name": "Quintus the Triumphant",
+    "file": "characters/quintus-the-triumphant.json"
+  },
+  {
+    "id": "r-nergigante-archer",
+    "name": "R. Nergigante Archer",
+    "file": "characters/r-nergigante-archer.json"
+  },
+  {
+    "id": "rae",
+    "name": "Rae",
+    "file": "characters/rae.json"
+  },
+  {
+    "id": "raf-matab",
+    "name": "Raf-Matab",
+    "file": "characters/raf-matab.json"
+  },
+  {
+    "id": "ragash",
+    "name": "Ragash",
+    "file": "characters/ragash.json"
+  },
+  {
+    "id": "raglin",
+    "name": "Raglin",
+    "file": "characters/raglin.json"
+  },
+  {
+    "id": "rakka-viletide",
+    "name": "Rakka Viletide",
+    "file": "characters/rakka-viletide.json"
+  },
+  {
+    "id": "ramantu-drakesblood",
+    "name": "Ramantu Drakesblood",
+    "file": "characters/ramantu-drakesblood.json"
+  },
+  {
+    "id": "raphael",
+    "name": "Raphael",
+    "file": "characters/raphael.json"
+  },
+  {
+    "id": "rathalos-blademaster",
+    "name": "Rathalos Blademaster",
+    "file": "characters/rathalos-blademaster.json"
+  },
+  {
+    "id": "razelvarg",
+    "name": "Razelvarg",
+    "file": "characters/razelvarg.json"
+  },
+  {
+    "id": "rector-drath",
+    "name": "Rector Drath",
+    "file": "characters/rector-drath.json"
+  },
+  {
+    "id": "renegade",
+    "name": "Renegade",
+    "file": "characters/renegade.json"
+  },
+  {
+    "id": "rhaia-the-mourned",
+    "name": "Rhaia The Mourned",
+    "file": "characters/rhaia-the-mourned.json"
+  },
+  {
+    "id": "rhazin-scarhide",
+    "name": "Rhazin Scarhide",
+    "file": "characters/rhazin-scarhide.json"
+  },
+  {
+    "id": "rian-the-conjurer",
+    "name": "Rian the Conjurer",
+    "file": "characters/rian-the-conjurer.json"
+  },
+  {
+    "id": "richtoff-the-bold",
+    "name": "Richtoff the Bold",
+    "file": "characters/richtoff-the-bold.json"
+  },
+  {
+    "id": "riho-bonespear",
+    "name": "Riho Bonespear",
+    "file": "characters/riho-bonespear.json"
+  },
+  {
+    "id": "robar",
+    "name": "Robar",
+    "file": "characters/robar.json"
+  },
+  {
+    "id": "ronda",
+    "name": "Ronda",
+    "file": "characters/ronda.json"
+  },
+  {
+    "id": "roshcard-the-tower",
+    "name": "Roshcard the Tower",
+    "file": "characters/roshcard-the-tower.json"
+  },
+  {
+    "id": "rotos-the-lost-groom",
+    "name": "Rotos the Lost Groom",
+    "file": "characters/rotos-the-lost-groom.json"
+  },
+  {
+    "id": "roxam",
+    "name": "Roxam",
+    "file": "characters/roxam.json"
+  },
+  {
+    "id": "royal-guard",
+    "name": "Royal Guard",
+    "file": "characters/royal-guard.json"
+  },
+  {
+    "id": "royal-huntsman",
+    "name": "Royal Huntsman",
+    "file": "characters/royal-huntsman.json"
+  },
+  {
+    "id": "ruel-the-huntmaster",
+    "name": "Ruel the Huntmaster",
+    "file": "characters/ruel-the-huntmaster.json"
+  },
+  {
+    "id": "ruella",
+    "name": "Ruella",
+    "file": "characters/ruella.json"
+  },
+  {
+    "id": "runekeeper-dazdurk",
+    "name": "Runekeeper Dazdurk",
+    "file": "characters/runekeeper-dazdurk.json"
+  },
+  {
+    "id": "sabrael-the-distant",
+    "name": "Sabrael the Distant",
+    "file": "characters/sabrael-the-distant.json"
+  },
+  {
+    "id": "sachi",
+    "name": "Sachi",
+    "file": "characters/sachi.json"
+  },
+  {
+    "id": "samson-the-masher",
+    "name": "Samson the Masher",
+    "file": "characters/samson-the-masher.json"
+  },
+  {
+    "id": "sanguine-maria",
+    "name": "Sanguine Maria",
+    "file": "characters/sanguine-maria.json"
+  },
+  {
+    "id": "scyl-of-the-drakes",
+    "name": "Scyl of the Drakes",
+    "file": "characters/scyl-of-the-drakes.json"
+  },
+  {
+    "id": "searsha-the-charred",
+    "name": "Searsha The Charred",
+    "file": "characters/searsha-the-charred.json"
+  },
+  {
+    "id": "seeker",
+    "name": "Seeker",
+    "file": "characters/seeker.json"
+  },
+  {
+    "id": "seer",
+    "name": "Seer",
+    "file": "characters/seer.json"
+  },
+  {
+    "id": "senna-amberheart",
+    "name": "Senna Amberheart",
+    "file": "characters/senna-amberheart.json"
+  },
+  {
+    "id": "septimus",
+    "name": "Septimus",
+    "file": "characters/septimus.json"
+  },
+  {
+    "id": "sepulcher-sentinel",
+    "name": "Sepulcher Sentinel",
+    "file": "characters/sepulcher-sentinel.json"
+  },
+  {
+    "id": "sethallia",
+    "name": "Sethallia",
+    "file": "characters/sethallia.json"
+  },
+  {
+    "id": "shamrock",
+    "name": "Shamrock",
+    "file": "characters/shamrock.json"
+  },
+  {
+    "id": "shemnath",
+    "name": "Shemnath",
+    "file": "characters/shemnath.json"
+  },
+  {
+    "id": "shirimani",
+    "name": "Shirimani",
+    "file": "characters/shirimani.json"
+  },
+  {
+    "id": "shredder",
+    "name": "Shredder",
+    "file": "characters/shredder.json"
+  },
+  {
+    "id": "shu-zhen-the-valorous",
+    "name": "Shu-Zhen the Valorous",
+    "file": "characters/shu-zhen-the-valorous.json"
+  },
+  {
+    "id": "sicia-flametongue",
+    "name": "Sicia Flametongue",
+    "file": "characters/sicia-flametongue.json"
+  },
+  {
+    "id": "siegehulk",
+    "name": "Siegehulk",
+    "file": "characters/siegehulk.json"
+  },
+  {
+    "id": "siegfrund-the-nephilim",
+    "name": "Siegfrund the Nephilim",
+    "file": "characters/siegfrund-the-nephilim.json"
+  },
+  {
+    "id": "sigmund-the-highshield",
+    "name": "Sigmund the Highshield",
+    "file": "characters/sigmund-the-highshield.json"
+  },
+  {
+    "id": "siphi-the-lost-bride",
+    "name": "Siphi the Lost Bride",
+    "file": "characters/siphi-the-lost-bride.json"
+  },
+  {
+    "id": "sir-nicholas",
+    "name": "Sir Nicholas",
+    "file": "characters/sir-nicholas.json"
+  },
+  {
+    "id": "skartorsis",
+    "name": "Skartorsis",
+    "file": "characters/skartorsis.json"
+  },
+  {
+    "id": "skathix",
+    "name": "Skathix",
+    "file": "characters/skathix.json"
+  },
+  {
     "id": "skeletor",
     "name": "Skeletor",
     "file": "characters/skeletor.json"
+  },
+  {
+    "id": "skeuramis",
+    "name": "Skeuramis",
+    "file": "characters/skeuramis.json"
+  },
+  {
+    "id": "skimfos-the-consumed",
+    "name": "Skimfos the Consumed",
+    "file": "characters/skimfos-the-consumed.json"
+  },
+  {
+    "id": "skorid-the-halfspawn",
+    "name": "Skorid The Halfspawn",
+    "file": "characters/skorid-the-halfspawn.json"
+  },
+  {
+    "id": "skorza-norrstalker",
+    "name": "Skorza Norrstalker",
+    "file": "characters/skorza-norrstalker.json"
+  },
+  {
+    "id": "skraank",
+    "name": "Skraank",
+    "file": "characters/skraank.json"
+  },
+  {
+    "id": "skull-lord-var-gall",
+    "name": "Skull Lord Var-Gall",
+    "file": "characters/skull-lord-var-gall.json"
+  },
+  {
+    "id": "skullcrown",
+    "name": "SkullCrown",
+    "file": "characters/skullcrown.json"
+  },
+  {
+    "id": "skullcrusher",
+    "name": "Skullcrusher",
+    "file": "characters/skullcrusher.json"
+  },
+  {
+    "id": "skytouched-shaman",
+    "name": "Skytouched Shaman",
+    "file": "characters/skytouched-shaman.json"
+  },
+  {
+    "id": "sniktraak",
+    "name": "Sniktraak",
+    "file": "characters/sniktraak.json"
+  },
+  {
+    "id": "solanar-the-gleaming",
+    "name": "Solanar The Gleaming",
+    "file": "characters/solanar-the-gleaming.json"
+  },
+  {
+    "id": "soulless",
+    "name": "Soulless",
+    "file": "characters/soulless.json"
+  },
+  {
+    "id": "stag-knight",
+    "name": "Stag Knight",
+    "file": "characters/stag-knight.json"
+  },
+  {
+    "id": "staltus-dragonbane",
+    "name": "Staltus Dragonbane",
+    "file": "characters/staltus-dragonbane.json"
+  },
+  {
+    "id": "starsage-galathir",
+    "name": "Starsage Galathir",
+    "file": "characters/starsage-galathir.json"
+  },
+  {
+    "id": "stokk-the-broken",
+    "name": "Stokk The Broken",
+    "file": "characters/stokk-the-broken.json"
+  },
+  {
+    "id": "stonebound-thisbe",
+    "name": "Stonebound Thisbe",
+    "file": "characters/stonebound-thisbe.json"
+  },
+  {
+    "id": "storm-herald-hekaton",
+    "name": "Storm Herald Hekaton",
+    "file": "characters/storm-herald-hekaton.json"
+  },
+  {
+    "id": "strategos-islin",
+    "name": "Strategos Islin",
+    "file": "characters/strategos-islin.json"
+  },
+  {
+    "id": "sulfuryion",
+    "name": "Sulfuryion",
+    "file": "characters/sulfuryion.json"
+  },
+  {
+    "id": "sun-wukong",
+    "name": "Sun Wukong",
+    "file": "characters/sun-wukong.json"
+  },
+  {
+    "id": "supreme-athel",
+    "name": "Supreme Athel",
+    "file": "characters/supreme-athel.json"
+  },
+  {
+    "id": "supreme-elhain",
+    "name": "Supreme Elhain",
+    "file": "characters/supreme-elhain.json"
+  },
+  {
+    "id": "supreme-galek",
+    "name": "Supreme Galek",
+    "file": "characters/supreme-galek.json"
+  },
+  {
+    "id": "supreme-kael",
+    "name": "Supreme Kael",
+    "file": "characters/supreme-kael.json"
+  },
+  {
+    "id": "swarmspeaker-zyclic",
+    "name": "Swarmspeaker Zyclic",
+    "file": "characters/swarmspeaker-zyclic.json"
+  },
+  {
+    "id": "sydax-king-killer",
+    "name": "Sydax King Killer",
+    "file": "characters/sydax-king-killer.json"
+  },
+  {
+    "id": "tagoar",
+    "name": "Tagoar",
+    "file": "characters/tagoar.json"
+  },
+  {
+    "id": "talenna-soulseer",
+    "name": "Talenna Soulseer",
+    "file": "characters/talenna-soulseer.json"
+  },
+  {
+    "id": "taras-the-fierce",
+    "name": "Taras the Fierce",
+    "file": "characters/taras-the-fierce.json"
+  },
+  {
+    "id": "tartarus-the-oarsman",
+    "name": "Tartarus the Oarsman",
+    "file": "characters/tartarus-the-oarsman.json"
+  },
+  {
+    "id": "tatura-rimehide",
+    "name": "Tatura Rimehide",
+    "file": "characters/tatura-rimehide.json"
+  },
+  {
+    "id": "taya",
+    "name": "Taya",
+    "file": "characters/taya.json"
+  },
+  {
+    "id": "tayrel",
+    "name": "Tayrel",
+    "file": "characters/tayrel.json"
+  },
+  {
+    "id": "teela-goremane",
+    "name": "Teela Goremane",
+    "file": "characters/teela-goremane.json"
+  },
+  {
+    "id": "tekteon-fissureflesh",
+    "name": "Tekteon Fissureflesh",
+    "file": "characters/tekteon-fissureflesh.json"
+  },
+  {
+    "id": "teodor-the-savant",
+    "name": "Teodor the Savant",
+    "file": "characters/teodor-the-savant.json"
+  },
+  {
+    "id": "tetsuya-the-deliverer",
+    "name": "Tetsuya the Deliverer",
+    "file": "characters/tetsuya-the-deliverer.json"
+  },
+  {
+    "id": "teumesia",
+    "name": "Teumesia",
+    "file": "characters/teumesia.json"
+  },
+  {
+    "id": "thayla-hammerhorn",
+    "name": "Thayla Hammerhorn",
+    "file": "characters/thayla-hammerhorn.json"
+  },
+  {
+    "id": "the-calamitus",
+    "name": "The Calamitus",
+    "file": "characters/the-calamitus.json"
+  },
+  {
+    "id": "the-cowardly-lion",
+    "name": "The Cowardly Lion",
+    "file": "characters/the-cowardly-lion.json"
+  },
+  {
+    "id": "the-incarnate",
+    "name": "The Incarnate",
+    "file": "characters/the-incarnate.json"
+  },
+  {
+    "id": "the-primogenitor",
+    "name": "The Primogenitor",
+    "file": "characters/the-primogenitor.json"
   },
   {
     "id": "the-scarecrow",
@@ -70,13 +2290,418 @@
     "file": "characters/the-scarecrow.json"
   },
   {
+    "id": "the-tin-woodman",
+    "name": "The Tin Woodman",
+    "file": "characters/the-tin-woodman.json"
+  },
+  {
+    "id": "thea-the-tomb-angel",
+    "name": "Thea the Tomb Angel",
+    "file": "characters/thea-the-tomb-angel.json"
+  },
+  {
+    "id": "theimios-the-everdrinker",
+    "name": "Theimios The Everdrinker",
+    "file": "characters/theimios-the-everdrinker.json"
+  },
+  {
+    "id": "theodosia-the-disgraced",
+    "name": "Theodosia the Disgraced",
+    "file": "characters/theodosia-the-disgraced.json"
+  },
+  {
+    "id": "tholin-foulbeard",
+    "name": "Tholin Foulbeard",
+    "file": "characters/tholin-foulbeard.json"
+  },
+  {
+    "id": "thor-faehammer",
+    "name": "Thor Faehammer",
+    "file": "characters/thor-faehammer.json"
+  },
+  {
+    "id": "thralia-she-who-stands",
+    "name": "Thralia, She Who Stands",
+    "file": "characters/thralia-she-who-stands.json"
+  },
+  {
+    "id": "thylessia",
+    "name": "Thylessia",
+    "file": "characters/thylessia.json"
+  },
+  {
+    "id": "tidemaster-dexikos",
+    "name": "Tidemaster Dexikos",
+    "file": "characters/tidemaster-dexikos.json"
+  },
+  {
+    "id": "timit-the-fool",
+    "name": "Timit the Fool",
+    "file": "characters/timit-the-fool.json"
+  },
+  {
+    "id": "titus-blackplume",
+    "name": "Titus Blackplume",
+    "file": "characters/titus-blackplume.json"
+  },
+  {
+    "id": "togron-the-conjoined",
+    "name": "Togron the Conjoined",
+    "file": "characters/togron-the-conjoined.json"
+  },
+  {
+    "id": "tomb-lord",
+    "name": "Tomb Lord",
+    "file": "characters/tomb-lord.json"
+  },
+  {
+    "id": "toragi-the-frog",
+    "name": "Toragi The Frog",
+    "file": "characters/toragi-the-frog.json"
+  },
+  {
+    "id": "tormin-the-cold",
+    "name": "Tormin the Cold",
+    "file": "characters/tormin-the-cold.json"
+  },
+  {
+    "id": "toshiro-the-bloody",
+    "name": "Toshiro The Bloody",
+    "file": "characters/toshiro-the-bloody.json"
+  },
+  {
+    "id": "tramaria",
+    "name": "Tramaria",
+    "file": "characters/tramaria.json"
+  },
+  {
+    "id": "tribune-herakletes",
+    "name": "Tribune Herakletes",
+    "file": "characters/tribune-herakletes.json"
+  },
+  {
+    "id": "truath",
+    "name": "Truath",
+    "file": "characters/truath.json"
+  },
+  {
+    "id": "trunda-giltmallet",
+    "name": "Trunda Giltmallet",
+    "file": "characters/trunda-giltmallet.json"
+  },
+  {
+    "id": "tuhanarak",
+    "name": "Tuhanarak",
+    "file": "characters/tuhanarak.json"
+  },
+  {
+    "id": "turvold",
+    "name": "Turvold",
+    "file": "characters/turvold.json"
+  },
+  {
+    "id": "tyrant-ixlimor",
+    "name": "Tyrant Ixlimor",
+    "file": "characters/tyrant-ixlimor.json"
+  },
+  {
+    "id": "ugir-the-wyrmeater",
+    "name": "Ugir the Wyrmeater",
+    "file": "characters/ugir-the-wyrmeater.json"
+  },
+  {
+    "id": "ultan-of-the-shell",
+    "name": "Ultan Of The Shell",
+    "file": "characters/ultan-of-the-shell.json"
+  },
+  {
+    "id": "ultimate-deathknight",
+    "name": "Ultimate Deathknight",
+    "file": "characters/ultimate-deathknight.json"
+  },
+  {
+    "id": "umbral-enchantress",
+    "name": "Umbral Enchantress",
+    "file": "characters/umbral-enchantress.json"
+  },
+  {
+    "id": "underpriest-brogni",
+    "name": "Underpriest Brogni",
+    "file": "characters/underpriest-brogni.json"
+  },
+  {
+    "id": "urogrim",
+    "name": "Urogrim",
+    "file": "characters/urogrim.json"
+  },
+  {
+    "id": "urost-the-soulcage",
+    "name": "Urost the Soulcage",
+    "file": "characters/urost-the-soulcage.json"
+  },
+  {
+    "id": "ursala-the-mourner",
+    "name": "Ursala the Mourner",
+    "file": "characters/ursala-the-mourner.json"
+  },
+  {
+    "id": "ursuga-warcaller",
+    "name": "Ursuga Warcaller",
+    "file": "characters/ursuga-warcaller.json"
+  },
+  {
+    "id": "uugo",
+    "name": "Uugo",
+    "file": "characters/uugo.json"
+  },
+  {
+    "id": "uzol-of-the-jade",
+    "name": "Uzol of the Jade",
+    "file": "characters/uzol-of-the-jade.json"
+  },
+  {
     "id": "valeria",
     "name": "Valeria",
     "file": "characters/valeria.json"
   },
   {
+    "id": "valkanen",
+    "name": "Valkanen",
+    "file": "characters/valkanen.json"
+  },
+  {
+    "id": "valkyrie",
+    "name": "Valkyrie",
+    "file": "characters/valkyrie.json"
+  },
+  {
+    "id": "vallaryn-the-equalizer",
+    "name": "Vallaryn the Equalizer",
+    "file": "characters/vallaryn-the-equalizer.json"
+  },
+  {
+    "id": "varkos-headsplitter",
+    "name": "Varkos Headsplitter",
+    "file": "characters/varkos-headsplitter.json"
+  },
+  {
+    "id": "varl-the-destroyer",
+    "name": "Varl the Destroyer",
+    "file": "characters/varl-the-destroyer.json"
+  },
+  {
+    "id": "vasal-of-the-seal",
+    "name": "Vasal of the Seal",
+    "file": "characters/vasal-of-the-seal.json"
+  },
+  {
+    "id": "vault-keeper-wixwell",
+    "name": "Vault Keeper Wixwell",
+    "file": "characters/vault-keeper-wixwell.json"
+  },
+  {
+    "id": "venalicia-thrallmother",
+    "name": "Venalicia Thrallmother",
+    "file": "characters/venalicia-thrallmother.json"
+  },
+  {
+    "id": "venomage",
+    "name": "Venomage",
+    "file": "characters/venomage.json"
+  },
+  {
+    "id": "venus",
+    "name": "Venus",
+    "file": "characters/venus.json"
+  },
+  {
+    "id": "verak-the-torn",
+    "name": "Verak The Torn",
+    "file": "characters/verak-the-torn.json"
+  },
+  {
+    "id": "vergis",
+    "name": "Vergis",
+    "file": "characters/vergis.json"
+  },
+  {
+    "id": "vergumkaar",
+    "name": "Vergumkaar",
+    "file": "characters/vergumkaar.json"
+  },
+  {
+    "id": "versulf-the-grim",
+    "name": "Versulf the Grim",
+    "file": "characters/versulf-the-grim.json"
+  },
+  {
+    "id": "vestele-riverthorn",
+    "name": "Vestele Riverthorn",
+    "file": "characters/vestele-riverthorn.json"
+  },
+  {
+    "id": "visix-the-unbowed",
+    "name": "Visix the Unbowed",
+    "file": "characters/visix-the-unbowed.json"
+  },
+  {
+    "id": "vitrius-the-anointed",
+    "name": "Vitrius the Anointed",
+    "file": "characters/vitrius-the-anointed.json"
+  },
+  {
+    "id": "vizier-ovelis",
+    "name": "Vizier Ovelis",
+    "file": "characters/vizier-ovelis.json"
+  },
+  {
+    "id": "vizug-the-noxious",
+    "name": "Vizug the Noxious",
+    "file": "characters/vizug-the-noxious.json"
+  },
+  {
+    "id": "vlad-the-nightborn",
+    "name": "Vlad the Nightborn",
+    "file": "characters/vlad-the-nightborn.json"
+  },
+  {
+    "id": "vogoth",
+    "name": "Vogoth",
+    "file": "characters/vogoth.json"
+  },
+  {
+    "id": "vott-head-lopper",
+    "name": "Vott Head-Lopper",
+    "file": "characters/vott-head-lopper.json"
+  },
+  {
+    "id": "vulkanos-fumor",
+    "name": "Vulkanos Fumor",
+    "file": "characters/vulkanos-fumor.json"
+  },
+  {
+    "id": "walking-tomb-dreng",
+    "name": "Walking Tomb Dreng",
+    "file": "characters/walking-tomb-dreng.json"
+  },
+  {
+    "id": "wallmaster-othorion",
+    "name": "Wallmaster Othorion",
+    "file": "characters/wallmaster-othorion.json"
+  },
+  {
+    "id": "warchief",
+    "name": "Warchief",
+    "file": "characters/warchief.json"
+  },
+  {
+    "id": "warlord",
+    "name": "Warlord",
+    "file": "characters/warlord.json"
+  },
+  {
+    "id": "whisper",
+    "name": "Whisper",
+    "file": "characters/whisper.json"
+  },
+  {
+    "id": "white-dryad-nia",
+    "name": "White Dryad Nia",
+    "file": "characters/white-dryad-nia.json"
+  },
+  {
+    "id": "wight-king-narses",
+    "name": "Wight King Narses",
+    "file": "characters/wight-king-narses.json"
+  },
+  {
+    "id": "wight-queen-ankora",
+    "name": "Wight Queen Ankora",
+    "file": "characters/wight-queen-ankora.json"
+  },
+  {
+    "id": "wurlim-frostking",
+    "name": "Wurlim Frostking",
+    "file": "characters/wurlim-frostking.json"
+  },
+  {
+    "id": "wuzgar",
+    "name": "Wuzgar",
+    "file": "characters/wuzgar.json"
+  },
+  {
+    "id": "wythir-the-crowned",
+    "name": "Wythir the Crowned",
+    "file": "characters/wythir-the-crowned.json"
+  },
+  {
+    "id": "xalgaze-fangwall",
+    "name": "Xalgaze Fangwall",
+    "file": "characters/xalgaze-fangwall.json"
+  },
+  {
+    "id": "xena-warrior-princess",
+    "name": "Xena: Warrior Princess",
+    "file": "characters/xena-warrior-princess.json"
+  },
+  {
     "id": "xenomorph",
     "name": "Xenomorph",
     "file": "characters/xenomorph.json"
+  },
+  {
+    "id": "xiloco-the-encrusted",
+    "name": "Xiloco The Encrusted",
+    "file": "characters/xiloco-the-encrusted.json"
+  },
+  {
+    "id": "yakarl-the-scourge",
+    "name": "Yakarl the Scourge",
+    "file": "characters/yakarl-the-scourge.json"
+  },
+  {
+    "id": "yannica",
+    "name": "Yannica",
+    "file": "characters/yannica.json"
+  },
+  {
+    "id": "yncensa-grail-bearer",
+    "name": "Yncensa Grail-bearer",
+    "file": "characters/yncensa-grail-bearer.json"
+  },
+  {
+    "id": "yoshi-the-drunkard",
+    "name": "Yoshi the Drunkard",
+    "file": "characters/yoshi-the-drunkard.json"
+  },
+  {
+    "id": "yukimasa-demon-of-ice",
+    "name": "Yukimasa, Demon Of Ice",
+    "file": "characters/yukimasa-demon-of-ice.json"
+  },
+  {
+    "id": "yumeko",
+    "name": "Yumeko",
+    "file": "characters/yumeko.json"
+  },
+  {
+    "id": "yuzan-the-marooned",
+    "name": "Yuzan the Marooned",
+    "file": "characters/yuzan-the-marooned.json"
+  },
+  {
+    "id": "zargala",
+    "name": "Zargala",
+    "file": "characters/zargala.json"
+  },
+  {
+    "id": "zavia",
+    "name": "Zavia",
+    "file": "characters/zavia.json"
+  },
+  {
+    "id": "zinogre-blademaster",
+    "name": "Zinogre Blademaster",
+    "file": "characters/zinogre-blademaster.json"
   }
 ]

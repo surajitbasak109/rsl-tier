@@ -1,0 +1,528 @@
+{
+  "id": "achak-the-wendarin",
+  "name": "Achak the Wendarin",
+  "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2020/12/Achak-the-Wendarin.gif",
+  "faction": "Demonspawn",
+  "affinity": "Force",
+  "overall_rating": 3.5,
+  "summary": "Achak is a versatile Demonspawn epic who controls fights through smart Freeze and HP Burn application, while also protecting allies with Block Debuffs and Strengthen, making him excellent for Spider, Doom Tower, and wave-based PvE content.\n\nAchak the Wendarin is a Force affinity epic from the Demonspawn faction, and was added to Raid during the festive update of December 2020.\n\nAchak has an interesting A3 which sets up the rest of his abilities. When an enemy has a higher attack than their defence they receive Freeze Debuffs, and if they have a higher defence than their attack they receive HP burn. You can affect this by casting the necessary Debuffs such as AOE Decrease Attack or Decrease Defence before this skill applies, therefore placing the Debuffs you desire. Achak also has a strong A2 which places Block Debuffs & Strengthen on all allies, which will alleviate any incoming Damage & Debuffs!\n\nThis champion will also be strong in some areas of Doom Tower, especially Sorath, and will be strong for wave control in Faction Wars. Achak is also a great champion for crowd controlling spider lings, and when paired with a Burner you will gain heals & Turn Meter fills from the passive!",
+  "arena_roles": [
+    {
+      "name": "Damage Absorption",
+      "score": 2.5
+    },
+    {
+      "name": "Debuffer",
+      "score": 2.5
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "defense": [
+        "Tough Skin - DEF +75",
+        "Blastproof - Decreases damage received from AoE attacks by 5%",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Cycle of Revenge - Has a 50% chance of increasing the Turn Meter by 15% when an ally is attacked with a critical hit. Will only increase the Turn Meter once if an ally receives multiple critical hits from a single Skill",
+        "Fearsome Presence - Increases the chances of placing a [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Sheep], debuff from Skills or Artifacts by 5%"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Lasting Gifts - Has a 30% chance to extend the duration of any buff cast by this Champion by 1 turn.\n\nIt will not extend [Block Damage], [Unkillable], or [Revive on Death], buffs.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Life Drinker - Heals by 5% of damage inflicted when attacking with 50% HP or less",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Warmaster - Has a 60% chance of inflicting bonus damage when attacking. Bonus damage is equal to 10% of the target Champion's MAX HP or 4% of the target's MAX HP when attacking Bosses. Bonus damage can only occur once per Skill and does not count as an extra hit."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    },
+    "pvp-1": {
+      "defense": [
+        "Defiant - RES +10",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Bloodthirst - Heals this Champion by 10% of their MAX HP when they kill an enemy target. Cooldown: 1 turn",
+        "Harvest Despair - Has a 60% chance of placing a [Leech], debuff for 1 turn when placing [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs.",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Exalt in Death - Heals this Champion by 10% of their MAX HP the first time an enemy is killed in each round",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Evil Eye - Decreases the target's Turn Meter when this Champion hits them with the default Skill for the first time. Decreases the Turn Meter by 20% with single-target Skills and by 5% with AoE Skills. Occurs once per target.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "cruelty"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "cruelty"
+    }
+  ],
+  "aura": "Increases  Ally DEF in All Battles by 25%",
+  "gear": {
+    "pve_stats": "ACC, SPD, HP%, DEF%, C.RATE",
+    "pve_sets": "Speed, Perception, Lifesteal, Accuracy, Reflex, Relentless",
+    "pvp_stats": "ACC, SPD, HP%, DEF%, C.RATE",
+    "pvp_sets": "Speed, Perception, Accuracy"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 1.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 1.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 1.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 2.5,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    },
+    {
+      "character_id": "achak-the-wendarin",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/achak-the-wendarin/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

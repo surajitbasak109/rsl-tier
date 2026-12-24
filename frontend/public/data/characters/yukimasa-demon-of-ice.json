@@ -1,0 +1,542 @@
+{
+  "id": "yukimasa-demon-of-ice",
+  "name": "Yukimasa, Demon Of Ice",
+  "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/",
+  "scrape_ids": {},
+  "image_url": "https://hellhades.com/wp-content/uploads/2026/01/Yukimasa-Demon-of-Ice-Splash-Artwork.jpg",
+  "faction": "Shadowkin",
+  "affinity": "Force",
+  "overall_rating": 4.5,
+  "summary": "Yukimasa is a versatile Shadowkin damage-controller who combines AoE Freeze, Block Active Skills, Turn Meter manipulation, and rare faction revival, excelling in waves, Fire Knight, and Dark Fae when paired with crowd control support.\n\nThis Shadowkin warrior is a master of damage, control, and icy manipulation. Just when his enemies believe they hold the upper hand, he twists their confidence into fuel for his own awakening… unleashing a chilling surge of power that freezes them in place, leaving his chosen target exposed and helpless. Yukimasa, Demon of Ice arrives as the Christmas Fusion of 2025!\n\nYukimasa brings a versatile kit, filling the roles of damage dealer, controller, and clutch reviver. He performs best when paired with an ally who can provide reliable crowd control, allowing his effects to become irresistible if you choose to focus fully on offensive stats rather than Accuracy – though building Accuracy is still an option if he’s your only source of control. His A1 opens with an AoE attack that has a 40% chance to place Block Active Skills, making it great for stopping Mythicals from metamorphing and preventing enemies from using key skills. If he loses his turn due to control, this attack will instantly trigger.\n\nFor his own control, Yukimasa’s A2 has an AoE attack that places Freeze, and ignores Block Damage from champions like Helicath or Odin. It also brings valuable utility to the Shadowkin faction by reviving a single ally if no enemy is killed, or reviving the entire team if he secures at least one kill. Revivers are rare within Shadowkin, so having an active, reliable source of revival is a huge asset – especially when paired with his ability to control enemies and deal damage at the same time. The Freeze becomes irresistible against enemies already under control effects, giving him even more consistency in locking opponents down.\n\nYukimasa’s main damage source comes from his A3 – a single-target hit that steals Turn Meter before attacking, equalizes the target’s Defence with his own, and deals increased damage based on how much Turn Meter he steals. Since he’ll generally have lower Defence than tankier enemies, this equalization makes breaking them down far easier, and the Turn Meter steal can push him faster into another turn. This also makes the ability particularly strong against bosses like the Dark Fae and the Fire Knight.\n\nHis passive pushes the kit even further, granting him 50% Turn Meter whenever he loses a turn due to crowd control, while also allowing him to ignore 50% of the target’s Defence on his next active skill. This is excellent for wave-based content, letting him cycle turns quickly and hit much harder. The tradeoff, however, is that he has no built-in survival tools, making him vulnerable – especially in PvP, where he can be taken out before he gets another chance to act.",
+  "arena_roles": [
+    {
+      "name": "Crowd Control",
+      "score": 4.5
+    }
+  ],
+  "masteries": {
+    "pve-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Heart of Glory - Increases damage inflicted by 5% when attacking with full HP",
+        "Keen Strike - C. DMG +10%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Whirlwind of Death - Increases SPD by 6 for each enemy killed by this Champion. Stacks across each round in a battle, up to 18 SPD",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs."
+      ]
+    },
+    "pve-2": {
+      "defense": [
+        "Defiant - RES +10",
+        "Rejuvenation - Increases the amount of healing and the value of [Shield], buffs this Champion receives by 5%",
+        "Improved Parry - Decreases the damage received by this Champion by 8% when this Champion is hit with a critical hit",
+        "Resurgent - Has a 50% chance to remove 1 random debuff from this Champion when they lose 25% of their MAX HP or more from a single enemy Skill",
+        "Delay Death - Reduces the damage this Champion receives from a specific enemy by 0.75% with each hit taken from that enemy. Damage reduction stacks up to 6% for each enemy",
+        "Retribution - Has a 50% chance to counterattack when this Champion loses 25% of their MAX HP or more from a single enemy Skill"
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Arcane Celerity - Has a 30% chance of increasing the Turn Meter by 10% when a debuff cast by this Champion is removed or expires",
+        "Cycle of Magic - Has a 5% chance of decreasing the cooldown of a random Skill by 1 turn at the start of every turn",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Sniper - Increases the chances of placing any debuff from Skills or Artifacts by 5%.\n\nIt will not increase the chances of placing [Stun], [Sleep], [Freeze], [Fear], [True Fear], [Provoke], or [Petrification], debuffs.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs.",
+        "Eagle-Eye - ACC +50"
+      ]
+    },
+    "pvp-1": {
+      "offense": [
+        "Deadly Precision - C. RATE +5%",
+        "Keen Strike - C. DMG +10%",
+        "Shield Breaker - Increases damage inflicted to targets under [Shield], buffs by 25%",
+        "Single Out - Increases damage inflicted to targets with less than 40% HP by 8%",
+        "Ruthless Ambush - Increases damage inflicted by 8% for the first hit on each enemy",
+        "Bring It Down - Increases damage inflicted by 6% when attacking targets with higher MAX HP",
+        "Opportunist - Increases damage inflicted to targets with [Stun], [Sleep], [Fear], [True Fear], [Freeze], [Petrification], debuffs by 12%.",
+        "Methodical - Increases the damage inflicted by this Champion's default Skill by 2% each time it is used during battle. Stacks across each round in a battle, up to 10%",
+        "Kill Streak - Increases damage inflicted by 6% in the Arena and 3% in all other locations for each enemy killed by this Champion in battle. Stacks across each round in a battle, up to 12%",
+        "Helmsmasher - Has a 50% chance of ignoring 25% of the target's DEF. For Skills that ignore DEF, this 25% is in addition to the amount ignored by the Skill."
+      ],
+      "support": [
+        "Pinpoint Accuracy - ACC +10",
+        "Charged Focus - Increases ACC by 20 when this Champion has no Skills on cooldown",
+        "Swarm Smiter - Increases ACC by 4 for each enemy alive. Stacks up to 16",
+        "Lore of Steel - Increases the Base Stat Set Bonuses of all Artifact Sets that increase Base Stats by 15%. This increase is multiplicative, not additive.",
+        "Master Hexer - Has a 30% chance to extend the duration of any debuff cast by this Champion by 1 turn. It will not extend [Stun], [Sleep], [Freeze], [Provoke], [Fear], [True Fear], [Bomb], or [Petrification], debuffs."
+      ]
+    }
+  },
+  "blessings": [
+    {
+      "rank": "1-5* Awakened",
+      "name": "heavencast"
+    },
+    {
+      "rank": "6* Awakened",
+      "name": "crushing rend"
+    },
+    {
+      "rank": "Waves",
+      "name": "nature wrath"
+    }
+  ],
+  "aura": "Increases  Ally ATK in Arena by 33%",
+  "gear": {
+    "pve_stats": "C.RATE, C.DMG, ATK%, ACC, SPD",
+    "pve_sets": "Merciless, Savage/Lethal, Perception",
+    "pvp_stats": "C.RATE, C.DMG, ATK%, ACC, SPD",
+    "pvp_sets": "Merciless, Savage/Lethal, Stoneskin, Feral/Pinpoint"
+  },
+  "tip": null,
+  "ratings": [
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "core-areas-demon-lord",
+      "stage_name": "Demon Lord",
+      "group": "Core Areas",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "core-areas-hydra",
+      "stage_name": "Hydra",
+      "group": "Core Areas",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "core-areas-waves",
+      "stage_name": "Waves",
+      "group": "Core Areas",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "core-areas-chimera",
+      "stage_name": "Chimera",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "core-areas-amius",
+      "stage_name": "Amius",
+      "group": "Core Areas",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-leshun",
+      "stage_name": "Leshun",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-draugnell",
+      "stage_name": "Draugnell",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-isheth",
+      "stage_name": "Isheth",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-maximoz",
+      "stage_name": "Maximoz",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-tauraze",
+      "stage_name": "Tauraze",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-mimic",
+      "stage_name": "Mimic",
+      "group": "Grim Forest",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "grim-forest-phrygius",
+      "stage_name": "Phrygius",
+      "group": "Grim Forest",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-spider",
+      "stage_name": "Spider",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Dungeons",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-dragon",
+      "stage_name": "Dragon",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Dungeons",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-iron-twins",
+      "stage_name": "Iron Twins",
+      "group": "Dungeons",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-sand-devil",
+      "stage_name": "Sand Devil",
+      "group": "Dungeons",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "dungeons-shogun-grove",
+      "stage_name": "Shogun Grove",
+      "group": "Dungeons",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-magma-dragon",
+      "stage_name": "Magma Dragon",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-scarab-king",
+      "stage_name": "Scarab King",
+      "group": "Doom Tower",
+      "score": 3.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-nether-spider",
+      "stage_name": "Nether Spider",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-frost-spider",
+      "stage_name": "Frost Spider",
+      "group": "Doom Tower",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-celestial-griffin",
+      "stage_name": "Celestial Griffin",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-eternal-dragon",
+      "stage_name": "Eternal Dragon",
+      "group": "Doom Tower",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-dreadhorn",
+      "stage_name": "Dreadhorn",
+      "group": "Doom Tower",
+      "score": 3.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "doom-tower-dark-fae",
+      "stage_name": "Dark Fae",
+      "group": "Doom Tower",
+      "score": 5.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "hard-mode-spider",
+      "stage_name": "Spider",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "hard-mode-fire-knight",
+      "stage_name": "Fire Knight",
+      "group": "Hard Mode",
+      "score": 2.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "hard-mode-dragon",
+      "stage_name": "Dragon",
+      "group": "Hard Mode",
+      "score": 4.5,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    },
+    {
+      "character_id": "yukimasa-demon-of-ice",
+      "stage_id": "hard-mode-ice-golem",
+      "stage_name": "Ice Golem",
+      "group": "Hard Mode",
+      "score": 4.0,
+      "source_url": "https://hellhades.com/raid/champions/yukimasa-demon-of-ice/"
+    }
+  ],
+  "stages": [
+    {
+      "id": "core-areas-demon-lord",
+      "name": "Demon Lord",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Demon Lord"
+    },
+    {
+      "id": "core-areas-hydra",
+      "name": "Hydra",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Hydra"
+    },
+    {
+      "id": "core-areas-waves",
+      "name": "Waves",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Waves"
+    },
+    {
+      "id": "core-areas-chimera",
+      "name": "Chimera",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Chimera"
+    },
+    {
+      "id": "core-areas-amius",
+      "name": "Amius",
+      "category": "Core Areas",
+      "display_name": "Core Areas: Amius"
+    },
+    {
+      "id": "grim-forest-leshun",
+      "name": "Leshun",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Leshun"
+    },
+    {
+      "id": "grim-forest-draugnell",
+      "name": "Draugnell",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Draugnell"
+    },
+    {
+      "id": "grim-forest-isheth",
+      "name": "Isheth",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Isheth"
+    },
+    {
+      "id": "grim-forest-maximoz",
+      "name": "Maximoz",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Maximoz"
+    },
+    {
+      "id": "grim-forest-tauraze",
+      "name": "Tauraze",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Tauraze"
+    },
+    {
+      "id": "grim-forest-mimic",
+      "name": "Mimic",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Mimic"
+    },
+    {
+      "id": "grim-forest-phrygius",
+      "name": "Phrygius",
+      "category": "Grim Forest",
+      "display_name": "Grim Forest: Phrygius"
+    },
+    {
+      "id": "dungeons-spider",
+      "name": "Spider",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Spider"
+    },
+    {
+      "id": "dungeons-fire-knight",
+      "name": "Fire Knight",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Fire Knight"
+    },
+    {
+      "id": "dungeons-dragon",
+      "name": "Dragon",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Dragon"
+    },
+    {
+      "id": "dungeons-ice-golem",
+      "name": "Ice Golem",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Ice Golem"
+    },
+    {
+      "id": "dungeons-iron-twins",
+      "name": "Iron Twins",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Iron Twins"
+    },
+    {
+      "id": "dungeons-sand-devil",
+      "name": "Sand Devil",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Sand Devil"
+    },
+    {
+      "id": "dungeons-shogun-grove",
+      "name": "Shogun Grove",
+      "category": "Dungeons",
+      "display_name": "Dungeons: Shogun Grove"
+    },
+    {
+      "id": "doom-tower-magma-dragon",
+      "name": "Magma Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Magma Dragon"
+    },
+    {
+      "id": "doom-tower-scarab-king",
+      "name": "Scarab King",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Scarab King"
+    },
+    {
+      "id": "doom-tower-nether-spider",
+      "name": "Nether Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Nether Spider"
+    },
+    {
+      "id": "doom-tower-frost-spider",
+      "name": "Frost Spider",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Frost Spider"
+    },
+    {
+      "id": "doom-tower-celestial-griffin",
+      "name": "Celestial Griffin",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Celestial Griffin"
+    },
+    {
+      "id": "doom-tower-eternal-dragon",
+      "name": "Eternal Dragon",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Eternal Dragon"
+    },
+    {
+      "id": "doom-tower-dreadhorn",
+      "name": "Dreadhorn",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dreadhorn"
+    },
+    {
+      "id": "doom-tower-dark-fae",
+      "name": "Dark Fae",
+      "category": "Doom Tower",
+      "display_name": "Doom Tower: Dark Fae"
+    },
+    {
+      "id": "hard-mode-spider",
+      "name": "Spider",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Spider"
+    },
+    {
+      "id": "hard-mode-fire-knight",
+      "name": "Fire Knight",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Fire Knight"
+    },
+    {
+      "id": "hard-mode-dragon",
+      "name": "Dragon",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Dragon"
+    },
+    {
+      "id": "hard-mode-ice-golem",
+      "name": "Ice Golem",
+      "category": "Hard Mode",
+      "display_name": "Hard Mode: Ice Golem"
+    }
+  ]
+}

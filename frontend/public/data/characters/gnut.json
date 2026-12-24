@@ -1,9 +1,9 @@
 {
   "id": "gnut",
   "name": "Gnut",
-  "source_url": "https://hellhades.com/raid/champions/gnut",
+  "source_url": "https://hellhades.com/raid/champions/gnut/",
   "scrape_ids": {},
-  "image_url": "/assets/images/gnut.png",
+  "image_url": "https://hellhades.com/wp-content/uploads/2023/06/gnut-splash-artwork.png",
   "faction": "Dwarves",
   "affinity": "Spirit",
   "overall_rating": 5.0,
@@ -123,7 +123,7 @@
       "stage_name": "Demon Lord",
       "group": "Core Areas",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -131,7 +131,7 @@
       "stage_name": "Hydra",
       "group": "Core Areas",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -139,7 +139,7 @@
       "stage_name": "Waves",
       "group": "Core Areas",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -147,7 +147,7 @@
       "stage_name": "Chimera",
       "group": "Core Areas",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -155,7 +155,7 @@
       "stage_name": "Amius",
       "group": "Core Areas",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -163,7 +163,7 @@
       "stage_name": "Leshun",
       "group": "Grim Forest",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -171,7 +171,7 @@
       "stage_name": "Draugnell",
       "group": "Grim Forest",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -179,7 +179,7 @@
       "stage_name": "Isheth",
       "group": "Grim Forest",
       "score": 2.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -187,7 +187,7 @@
       "stage_name": "Maximoz",
       "group": "Grim Forest",
       "score": 4.5,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -195,7 +195,7 @@
       "stage_name": "Tauraze",
       "group": "Grim Forest",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -203,7 +203,7 @@
       "stage_name": "Mimic",
       "group": "Grim Forest",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -211,7 +211,7 @@
       "stage_name": "Phrygius",
       "group": "Grim Forest",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -219,7 +219,7 @@
       "stage_name": "Spider",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -227,7 +227,7 @@
       "stage_name": "Fire Knight",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -235,7 +235,7 @@
       "stage_name": "Dragon",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -243,7 +243,7 @@
       "stage_name": "Ice Golem",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -251,7 +251,7 @@
       "stage_name": "Iron Twins",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -259,7 +259,7 @@
       "stage_name": "Sand Devil",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -267,7 +267,7 @@
       "stage_name": "Shogun Grove",
       "group": "Dungeons",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -275,7 +275,7 @@
       "stage_name": "Magma Dragon",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -283,7 +283,7 @@
       "stage_name": "Scarab King",
       "group": "Doom Tower",
       "score": 4.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -291,7 +291,7 @@
       "stage_name": "Nether Spider",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -299,7 +299,7 @@
       "stage_name": "Frost Spider",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -307,7 +307,7 @@
       "stage_name": "Celestial Griffin",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -315,7 +315,7 @@
       "stage_name": "Eternal Dragon",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -323,7 +323,7 @@
       "stage_name": "Dreadhorn",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -331,7 +331,7 @@
       "stage_name": "Dark Fae",
       "group": "Doom Tower",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -339,7 +339,7 @@
       "stage_name": "Spider",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -347,7 +347,7 @@
       "stage_name": "Fire Knight",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -355,7 +355,7 @@
       "stage_name": "Dragon",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     },
     {
       "character_id": "gnut",
@@ -363,7 +363,7 @@
       "stage_name": "Ice Golem",
       "group": "Hard Mode",
       "score": 5.0,
-      "source_url": "https://hellhades.com/raid/champions/gnut"
+      "source_url": "https://hellhades.com/raid/champions/gnut/"
     }
   ],
   "stages": [
@@ -560,69 +560,6 @@
       "score": 3.0
     }
   ],
-  "skills": [
-    {
-      "name": "Dwarven Might",
-      "description": "Attacks 1 enemy 3 times. Each hit has an 80% chance of decreasing the target’s Turn Meter by 15%. If the target’s Turn Meter is not decreased, each hit has an 80% chance of placing a [Freeze] debuff on the target for 1 turn instead.",
-      "effects": [
-        "Freeze"
-      ],
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Damage +10%",
-        "Level 3: Buff/Debuff Chance +10%",
-        "Level 4: Buff/Debuff Chance +10%"
-      ],
-      "multipliers": [
-        "Multiplier: 1.1*DEF",
-        "Rating: Average - View Breakdown"
-      ]
-    },
-    {
-      "name": "Fury of the King",
-      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
-      "cooldown": "4 Turns",
-      "effects": [
-        "Decrease Attack",
-        "Weaken",
-        "Counterattack"
-      ],
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Damage +10%",
-        "Level 3: Buff/Debuff Chance +10%",
-        "Level 4: Buff/Debuff Chance +15%",
-        "Level 5: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 3.5*DEF",
-        "Rating: Strong - View Breakdown"
-      ]
-    },
-    {
-      "name": "Blessed Bash",
-      "description": "Attacks 1 enemy 3 times. Each hit decreases the target’s DEF by 3% (Stacks up to 30%). Each hit also heals this Champion by 30% of the damage dealt.",
-      "cooldown": "5 Turns",
-      "books": [
-        "Level 1: Damage +10%",
-        "Level 2: Damage +10%",
-        "Level 3: Cooldown -1"
-      ],
-      "multipliers": [
-        "Multiplier: 1.5*DEF+0.1*Target Max HP",
-        "Rating: Godlike - View Breakdown",
-        "Heal Multiplier: 0.3*Damage Dealt"
-      ]
-    },
-    {
-      "name": "No Holding Back [P]",
-      "description": "When counterattacking, deals 100% of damage instead of 75%."
-    }
-  ],
-  "skills_text": [
-    "Dwarven Might: Attacks 1 enemy 3 times. Each hit has an 80% chance of decreasing the target’s Turn Meter by 15%. If the target’s Turn Meter is not decreased, each hit has an 80% chance of placing a [Freeze] debuff on the target for 1 turn instead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.1*DEF; Rating: Average - View Breakdown",
-    "Fury of the King: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
-    "Blessed Bash: Attacks 1 enemy 3 times. Each hit decreases the target’s DEF by 3% (Stacks up to 30%). Each hit also heals this Champion by 30% of the damage dealt. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.5*DEF+0.1*Target Max HP; Rating: Godlike - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
-    "No Holding Back [P]: When counterattacking, deals 100% of damage instead of 75%."
-  ]
+  "skills": null,
+  "skills_text": null
 }
