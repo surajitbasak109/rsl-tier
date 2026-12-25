@@ -332,7 +332,10 @@ class ChampionFileStore:
 
     @classmethod
     def _character_summary(cls, character):
-        return {field: character.get(field) for field in cls.CHARACTER_SUMMARY_FIELDS}
+        summary = {field: character.get(field) for field in cls.CHARACTER_SUMMARY_FIELDS}
+        summary["file"] = f"characters/{cls.filename_for(character)}"
+        summary["ratings_count"] = len(character.get("ratings") or [])
+        return summary
 
     @classmethod
     def _rating_summary(cls, character_id, rating):

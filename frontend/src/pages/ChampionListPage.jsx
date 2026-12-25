@@ -28,7 +28,7 @@ export function ChampionListPage({ champions }) {
       && (!faction || champion.faction === faction) && (!affinity || champion.affinity === affinity));
     list.sort((a, b) => {
       if (sort === "name") return (a.name || "").localeCompare(b.name || "");
-      if (sort === "ratings") return (b.ratings || []).length - (a.ratings || []).length;
+      if (sort === "ratings") return (b.ratings_count ?? b.ratings?.length ?? 0) - (a.ratings_count ?? a.ratings?.length ?? 0);
       return (championRating(b) ?? -1) - (championRating(a) ?? -1) || (a.name || "").localeCompare(b.name || "");
     });
     return list;
