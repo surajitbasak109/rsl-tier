@@ -3,7 +3,7 @@
   "name": "Tramaria",
   "source_url": "https://hellhades.com/raid/champions/tramaria/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/12/tramaria-splash-artwork.png",
+  "image_url": "/assets/images/tramaria-splash-artwork.png",
   "faction": "Dark Elves",
   "affinity": "Void",
   "overall_rating": 3.5,

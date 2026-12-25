@@ -3,7 +3,7 @@
   "name": "Ronda",
   "source_url": "https://hellhades.com/raid/champions/ronda/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/11/ronda-splash-art.png",
+  "image_url": "/assets/images/ronda-splash-art.png",
   "faction": "Bannerlords",
   "affinity": "Magic",
   "overall_rating": 4.0,

@@ -3,7 +3,7 @@
   "name": "Valkyrie",
   "source_url": "https://hellhades.com/raid/champions/valkyrie/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Valkyrie.jpg",
+  "image_url": "/assets/images/Valkyrie.jpg",
   "faction": "Barbarians",
   "affinity": "Spirit",
   "overall_rating": 4.5,

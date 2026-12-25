@@ -3,7 +3,7 @@
   "name": "Ultimate Deathknight",
   "source_url": "https://hellhades.com/raid/champions/ultimate-deathknight/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/08/udk-splash.png",
+  "image_url": "/assets/images/udk-splash.png",
   "faction": "Undead Hordes",
   "affinity": "Force",
   "overall_rating": 4.0,

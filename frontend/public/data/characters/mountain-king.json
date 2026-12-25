@@ -3,7 +3,7 @@
   "name": "Mountain King",
   "source_url": "https://hellhades.com/raid/champions/mountain-king/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Mountain-King.jpg",
+  "image_url": "/assets/images/Mountain-King.jpg",
   "faction": "Dwarves",
   "affinity": "Force",
   "overall_rating": 3.5,

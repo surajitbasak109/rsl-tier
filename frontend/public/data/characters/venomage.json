@@ -3,7 +3,7 @@
   "name": "Venomage",
   "source_url": "https://hellhades.com/raid/champions/venomage/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/06/venomage.png",
+  "image_url": "/assets/images/venomage.png",
   "faction": "Lizardmen",
   "affinity": "Magic",
   "overall_rating": 4.0,

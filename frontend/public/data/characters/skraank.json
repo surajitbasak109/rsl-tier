@@ -3,7 +3,7 @@
   "name": "Skraank",
   "source_url": "https://hellhades.com/raid/champions/skraank/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/09/skraank-splash.png",
+  "image_url": "/assets/images/skraank-splash.png",
   "faction": "Ogryn Tribes",
   "affinity": "Void",
   "overall_rating": 4.0,

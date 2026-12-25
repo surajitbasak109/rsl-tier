@@ -3,7 +3,7 @@
   "name": "Yumeko",
   "source_url": "https://hellhades.com/raid/champions/yumeko/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/02/yumeko-splash.png",
+  "image_url": "/assets/images/yumeko-splash.png",
   "faction": "Shadowkin",
   "affinity": "Void",
   "overall_rating": 5.0,

@@ -3,7 +3,7 @@
   "name": "Skathix",
   "source_url": "https://hellhades.com/raid/champions/skathix/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/06/skathix.png",
+  "image_url": "/assets/images/skathix.png",
   "faction": "Lizardmen",
   "affinity": "Void",
   "overall_rating": 3.5,

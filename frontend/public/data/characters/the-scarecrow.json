@@ -3,7 +3,7 @@
   "name": "The Scarecrow",
   "source_url": "https://hellhades.com/raid/champions/the-scarecrow/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2026/08/Scarecrow.png",
+  "image_url": "/assets/images/Scarecrow.png",
   "faction": "Undead Hordes",
   "affinity": "Spirit",
   "overall_rating": 4.0,

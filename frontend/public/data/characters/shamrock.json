@@ -3,7 +3,7 @@
   "name": "Shamrock",
   "source_url": "https://hellhades.com/raid/champions/shamrock/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Shamrock.jpg",
+  "image_url": "/assets/images/Shamrock.jpg",
   "faction": "Ogryn Tribes",
   "affinity": "Spirit",
   "overall_rating": 3.5,

@@ -3,7 +3,7 @@
   "name": "Venus",
   "source_url": "https://hellhades.com/raid/champions/venus/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Venus.jpg",
+  "image_url": "/assets/images/Venus.jpg",
   "faction": "Sacred Order",
   "affinity": "Void",
   "overall_rating": 4.5,

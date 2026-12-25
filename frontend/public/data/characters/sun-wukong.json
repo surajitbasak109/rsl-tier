@@ -3,7 +3,7 @@
   "name": "Sun Wukong",
   "source_url": "https://hellhades.com/raid/champions/sun-wukong/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/08/sun_wukong_splash_artwork.jpg",
+  "image_url": "/assets/images/sun_wukong_splash_artwork.jpg",
   "faction": "Skinwalkers",
   "affinity": "Spirit",
   "overall_rating": 4.5,

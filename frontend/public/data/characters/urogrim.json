@@ -3,7 +3,7 @@
   "name": "Urogrim",
   "source_url": "https://hellhades.com/raid/champions/urogrim/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/07/urogrim.png",
+  "image_url": "/assets/images/urogrim.png",
   "faction": "Ogryn Tribes",
   "affinity": "Void",
   "overall_rating": 4.0,

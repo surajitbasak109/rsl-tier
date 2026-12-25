@@ -3,7 +3,7 @@
   "name": "Valkanen",
   "source_url": "https://hellhades.com/raid/champions/valkanen/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/07/valkanen-splash-artwork.jpg",
+  "image_url": "/assets/images/valkanen-splash-artwork.jpg",
   "faction": "Undead Hordes",
   "affinity": "Void",
   "overall_rating": 4.0,

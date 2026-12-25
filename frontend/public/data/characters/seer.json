@@ -3,7 +3,7 @@
   "name": "Seer",
   "source_url": "https://hellhades.com/raid/champions/seer/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Seer.jpg",
+  "image_url": "/assets/images/Seer.jpg",
   "faction": "Orcs",
   "affinity": "Void",
   "overall_rating": 4.5,

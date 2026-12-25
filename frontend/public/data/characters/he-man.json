@@ -3,7 +3,7 @@
   "name": "He-Man",
   "source_url": "https://hellhades.com/raid/champions/he-man/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2024/11/He-Man-Splash-Artwork.jpg",
+  "image_url": "/assets/images/He-Man-Splash-Artwork.jpg",
   "faction": "Sacred Order",
   "affinity": "Magic",
   "overall_rating": 4.0,

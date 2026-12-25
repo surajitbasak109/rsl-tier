@@ -3,7 +3,7 @@
   "name": "Taya",
   "source_url": "https://hellhades.com/raid/champions/taya/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/08/taya.png",
+  "image_url": "/assets/images/taya.png",
   "faction": "Shadowkin",
   "affinity": "Void",
   "overall_rating": 3.5,

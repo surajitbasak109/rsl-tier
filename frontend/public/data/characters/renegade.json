@@ -3,7 +3,7 @@
   "name": "Renegade",
   "source_url": "https://hellhades.com/raid/champions/renegade/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Renegade.jpg",
+  "image_url": "/assets/images/Renegade.jpg",
   "faction": "Knight Revenant",
   "affinity": "Void",
   "overall_rating": 3.5,

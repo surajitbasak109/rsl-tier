@@ -3,7 +3,7 @@
   "name": "Seeker",
   "source_url": "https://hellhades.com/raid/champions/seeker/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Seeker.jpg",
+  "image_url": "/assets/images/Seeker.jpg",
   "faction": "Undead Hordes",
   "affinity": "Magic",
   "overall_rating": 4.0,

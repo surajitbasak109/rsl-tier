@@ -3,7 +3,7 @@
   "name": "Warlord",
   "source_url": "https://hellhades.com/raid/champions/warlord/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Warlord.jpg",
+  "image_url": "/assets/images/Warlord.jpg",
   "faction": "Orcs",
   "affinity": "Void",
   "overall_rating": 5.0,

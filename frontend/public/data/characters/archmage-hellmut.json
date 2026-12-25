@@ -3,7 +3,7 @@
   "name": "Archmage Hellmut",
   "source_url": "https://hellhades.com/raid/champions/archmage-hellmut/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/12/archmage.gif",
+  "image_url": "/assets/images/archmage.gif",
   "faction": "Bannerlords",
   "affinity": "Magic",
   "overall_rating": 4.0,

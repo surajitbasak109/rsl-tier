@@ -3,7 +3,7 @@
   "name": "Royal Guard",
   "source_url": "https://hellhades.com/raid/champions/royal-guard/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Royal-Guard.jpg",
+  "image_url": "/assets/images/Royal-Guard.jpg",
   "faction": "High Elves",
   "affinity": "Magic",
   "overall_rating": 4.0,

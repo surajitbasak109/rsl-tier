@@ -3,7 +3,7 @@
   "name": "Xena: Warrior Princess",
   "source_url": "https://hellhades.com/raid/champions/xena-warrior-princess/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/11/Xena_SplashArtwork_primary.jpg",
+  "image_url": "/assets/images/Xena_SplashArtwork_primary.jpg",
   "faction": "Barbarians",
   "affinity": "Force",
   "overall_rating": 4.0,
