@@ -563,5 +563,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hypnotic Bladework",
+      "description": "[Active Effect] Attacks 1 enemy. Places a [Sleep] debuff on the target for 1 turn. [Passive Effect] Instantly activates this skill against the enemy with the highest Turn Meter whenever an enemy's Turn Meter is increased by a skill. Occurs once per turn.",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Perfection In Motion",
+      "description": "Attacks all enemies 2 times. Each hit steals all buffs from all enemies. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sneer of Disdain",
+      "description": "Attacks all enemies 2 times. Each hit increases the cooldown of 1 of each enemy’s skills to the maximum. Also decreases the Turn Meters of all enemies by 30%. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Is That... It? [P]",
+      "description": "This Champion receives no damage when attacked by enemies, including Bosses and their minions, out of their active turn. All allies except this Champion deal 3% more damage for each enemy skill that has had its cooldown increased by this Champion (stacks up to 25%). If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Hypnotic Bladework: [Active Effect] Attacks 1 enemy. Places a [Sleep] debuff on the target for 1 turn. [Passive Effect] Instantly activates this skill against the enemy with the highest Turn Meter whenever an enemy's Turn Meter is increased by a skill. Occurs once per turn. | Books: Level 1: Ignore RES +20% | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Perfection In Motion: Attacks all enemies 2 times. Each hit steals all buffs from all enemies. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 2.2*ATK; Rating: Average - View Breakdown",
+    "Sneer of Disdain: Attacks all enemies 2 times. Each hit increases the cooldown of 1 of each enemy’s skills to the maximum. Also decreases the Turn Meters of all enemies by 30%. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 2.2*ATK; Rating: Average - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Is That... It? [P]: This Champion receives no damage when attacked by enemies, including Bosses and their minions, out of their active turn. All allies except this Champion deal 3% more damage for each enemy skill that has had its cooldown increased by this Champion (stacks up to 25%). If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

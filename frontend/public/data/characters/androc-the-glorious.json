@@ -559,5 +559,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pride's Bite",
+      "description": "Attacks 1 enemy. Places a 60% [Increase DEF] buff on all allies for 1 turn.",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Radiant Claw",
+      "description": "Attacks all enemies. Increases the duration of all ally buffs by 1 turn. Also heals all allies by 4% of their MAX HP for every buff on them that had its duration increased.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.04*Target Max HP*Buffs Extended"
+      ]
+    },
+    {
+      "name": "Rock of Werinbur",
+      "description": "Places a 50% [Increase RES] buff, a 25% [Strengthen] buff, and a 15% [Continuous Heal] buff on all allies for 2 turns. Places an additional 15% [Continuous Heal] buff on all allies with less than 50% HP for 2 turns. Also fills the Turn Meter of all allies by 15%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Resistance",
+        "Strengthen",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Knights of the Wild [P]",
+      "description": "Increases each ally's RES by 10 for each buff on all allies. Critical hits inflicted by allies fill the Turn Meters of all allies by 5%. Occurs once per skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Pride's Bite: Attacks 1 enemy. Places a 60% [Increase DEF] buff on all allies for 1 turn. | Books: Level 1: Damage +20% | Multiplier: 3.3*DEF; Rating: Strong - View Breakdown",
+    "Radiant Claw: Attacks all enemies. Increases the duration of all ally buffs by 1 turn. Also heals all allies by 4% of their MAX HP for every buff on them that had its duration increased. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown; Heal Multiplier: 0.04*Target Max HP*Buffs Extended",
+    "Rock of Werinbur: Places a 50% [Increase RES] buff, a 25% [Strengthen] buff, and a 15% [Continuous Heal] buff on all allies for 2 turns. Places an additional 15% [Continuous Heal] buff on all allies with less than 50% HP for 2 turns. Also fills the Turn Meter of all allies by 15%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Knights of the Wild [P]: Increases each ally's RES by 10 for each buff on all allies. Critical hits inflicted by allies fill the Turn Meters of all allies by 5%. Occurs once per skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

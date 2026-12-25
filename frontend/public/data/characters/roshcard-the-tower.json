@@ -555,5 +555,55 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rebuke",
+      "description": "Attacks 1 enemy. Has a 50% chance of removing 1 random buff from the target.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sanction",
+      "description": "Attacks 1 enemy. Places a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns. These debuffs cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Zone of Protection",
+      "description": "Places a [Block Damage] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Rebuke: Attacks 1 enemy. Has a 50% chance of removing 1 random buff from the target. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 5*ATK; Rating: Strong - View Breakdown",
+    "Sanction: Attacks 1 enemy. Places a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns. These debuffs cannot be resisted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Average - View Breakdown",
+    "Zone of Protection: Places a [Block Damage] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Hurndig",
   "source_url": "https://hellhades.com/raid/champions/hurndig/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/06/hurndig.png",
+  "image_url": "/assets/images/hurndig.png",
   "faction": "Dwarves",
   "affinity": "Magic",
   "overall_rating": 4.5,
@@ -524,5 +524,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Lethal Lust",
+      "description": "Attacks 1 enemy. Grants an Extra Turn and decreases the cooldown of the Stasis Strike skill by 2 turns if this attack kills an enemy.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Arcane Tempest",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ACC] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stasis Strike",
+      "description": "Attacks 1 enemy. Fully depletes the target’s Turn Meter. Will also attack all enemies if the first attack is critical. This AoE attack has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Will also place a [HP Burn] debuff for 2 turns after the attack on the enemies whose Turn Meters are below 30%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Weaken",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.2*ATK",
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Staid [P]",
+      "description": "Fills this Champion's Turn Meter by 10% every time they are hit. Occurs once per hit. Also fills this Champion's Turn Meter by 20% whenever an ally dies."
+    }
+  ],
+  "skills_text": [
+    "Lethal Lust: Attacks 1 enemy. Grants an Extra Turn and decreases the cooldown of the Stasis Strike skill by 2 turns if this attack kills an enemy. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Arcane Tempest: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ACC] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.4*ATK; Rating: Strong - View Breakdown",
+    "Stasis Strike: Attacks 1 enemy. Fully depletes the target’s Turn Meter. Will also attack all enemies if the first attack is critical. This AoE attack has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Will also place a [HP Burn] debuff for 2 turns after the attack on the enemies whose Turn Meters are below 30%. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 6.2*ATK; Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Staid [P]: Fills this Champion's Turn Meter by 10% every time they are hit. Occurs once per hit. Also fills this Champion's Turn Meter by 20% whenever an ally dies."
   ]
 }

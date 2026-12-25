@@ -562,5 +562,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Icecrack Staff",
+      "description": "Attacks 1 enemy. Has an 80% chance of placing a [Block Buffs] debuff for 2 turns. Also decreases the target's Turn Meter by 20% if they are under a [Freeze] debuff. These effects cannot be resisted if Sir Nicholas is on the same team.",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Invigorating Chill",
+      "description": "Target an ally. If the target ally is under a [Sheep] debuff, remove it. If the target ally is not under a [Sheep] debuff, removes all debuffs from them instead. If the target ally is not under a [Sheep] debuff, heals them by 50% of this Champion's MAX HP. Also heals all allies equal to 50% of any surplus heal. If the target ally is Sir Nicholas, instantly activates his Goodwill skill. Then places a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Hearthkeeper",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. Then has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. Will place the [Freeze] debuff even if there are no dead allies. This debuff cannot be resisted or blocked if Sir Nicholas is on the same team.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Cryomantic Queen [P]",
+      "description": "Decreases the SPD of enemies under [Freeze] debuffs by 10%. When a [Sheep] debuff expires on an ally, fills their Turn Meter by 50%. If there are multiple Champions on the team with this skill, these effects will only activate once."
+    }
+  ],
+  "skills_text": [
+    "Icecrack Staff: Attacks 1 enemy. Has an 80% chance of placing a [Block Buffs] debuff for 2 turns. Also decreases the target's Turn Meter by 20% if they are under a [Freeze] debuff. These effects cannot be resisted if Sir Nicholas is on the same team. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 5*ATK; Rating: Average - View Breakdown",
+    "Invigorating Chill: Target an ally. If the target ally is under a [Sheep] debuff, remove it. If the target ally is not under a [Sheep] debuff, removes all debuffs from them instead. If the target ally is not under a [Sheep] debuff, heals them by 50% of this Champion's MAX HP. Also heals all allies equal to 50% of any surplus heal. If the target ally is Sir Nicholas, instantly activates his Goodwill skill. Then places a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.5*HP",
+    "Hearthkeeper: Revives all dead allies with 50% HP and 50% Turn Meter. Then has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. Will place the [Freeze] debuff even if there are no dead allies. This debuff cannot be resisted or blocked if Sir Nicholas is on the same team. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Cryomantic Queen [P]: Decreases the SPD of enemies under [Freeze] debuffs by 10%. When a [Sheep] debuff expires on an ally, fills their Turn Meter by 50%. If there are multiple Champions on the team with this skill, these effects will only activate once."
   ]
 }

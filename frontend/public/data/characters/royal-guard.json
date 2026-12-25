@@ -549,5 +549,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Razor Blade",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Takedown",
+      "description": "Attacks all enemies. Damage increases according to enemy MAX HP.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK+0.1*Target Max HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hamstring",
+      "description": "Attacks 4 times at random. Each hit has a 60% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 60% chance of decreasing the target's Turn Meter by 25%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Razor Blade: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.3*ATK; Rating: Average - View Breakdown",
+    "Takedown: Attacks all enemies. Damage increases according to enemy MAX HP. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2*ATK+0.1*Target Max HP; Rating: Weak - View Breakdown",
+    "Hamstring: Attacks 4 times at random. Each hit has a 60% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 60% chance of decreasing the target's Turn Meter by 25%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 1.5*ATK; Rating: Weak - View Breakdown"
   ]
 }

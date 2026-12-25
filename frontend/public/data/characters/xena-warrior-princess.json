@@ -534,5 +534,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sword of Redemption",
+      "description": "Attacks 1 enemy 2 times. Will ignore 3% of the target’s DEF for each buff on the target. Will also ignore [Shield] buffs if the target is under 2 or more buffs or debuffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Chakram Cyclone",
+      "description": "Attacks all enemies. Will ignore 5% of the target’s DEF for each buff on the target. Steals 20% of the Turn Meter from each enemy. This effect cannot be resisted if the target is under 2 or more buffs or debuffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Whip of Destiny",
+      "description": "Attacks all enemies. Will ignore 10% of the target’s DEF for each buff on the target. Resets the cooldown of this skill if it kills 2 or more enemies.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "For the Greater Good! [P]",
+      "description": "[Passive Effect] Increases this Champion’s ATK by 10% every time they use an active skill (stacks up to 100%). Resets each Round. Also has a 50% chance of randomly changing this Champion’s weak hits to normal, strong, or critical hits. The chance increases to 100% when attacking enemies under 2 or more buffs or debuffs. [Active Effect] Fills this Champion’s Turn Meter by 100% and places a 50% [Increase ATK] buff on this Champion for 1 turn whenever 8 or more buffs are placed on the enemy team in a single turn.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Increase Attack"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sword of Redemption: Attacks 1 enemy 2 times. Will ignore 3% of the target’s DEF for each buff on the target. Will also ignore [Shield] buffs if the target is under 2 or more buffs or debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*ATK; Rating: Legendary - View Breakdown",
+    "Chakram Cyclone: Attacks all enemies. Will ignore 5% of the target’s DEF for each buff on the target. Steals 20% of the Turn Meter from each enemy. This effect cannot be resisted if the target is under 2 or more buffs or debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Whip of Destiny: Attacks all enemies. Will ignore 10% of the target’s DEF for each buff on the target. Resets the cooldown of this skill if it kills 2 or more enemies. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Godlike - View Breakdown",
+    "For the Greater Good! [P]: [Passive Effect] Increases this Champion’s ATK by 10% every time they use an active skill (stacks up to 100%). Resets each Round. Also has a 50% chance of randomly changing this Champion’s weak hits to normal, strong, or critical hits. The chance increases to 100% when attacking enemies under 2 or more buffs or debuffs. [Active Effect] Fills this Champion’s Turn Meter by 100% and places a 50% [Increase ATK] buff on this Champion for 1 turn whenever 8 or more buffs are placed on the enemy team in a single turn. (3 Turns)"
   ]
 }

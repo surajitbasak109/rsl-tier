@@ -555,5 +555,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pining",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blind With Infatuation",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] and a 25% [Weaken] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Burning Passion",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pure Partner",
+      "description": "Removes all buffs from all enemies. Has a 50% chance of granting an Extra Turn. [Only available when Cupidus is on the same team.]",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Pining: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 2.2*ATK; Rating: Strong - View Breakdown",
+    "Blind With Infatuation: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] and a 25% [Weaken] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.7*ATK; Rating: Weak - View Breakdown",
+    "Burning Passion: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Pure Partner: Removes all buffs from all enemies. Has a 50% chance of granting an Extra Turn. [Only available when Cupidus is on the same team.] (4 Turns)"
   ]
 }

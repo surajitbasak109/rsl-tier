@@ -104,8 +104,57 @@
     "pvp_stats": "SPD, HP%, DEF%, RES",
     "pvp_sets": "Speed, Stoneskin, Protection, Bolster, Supersonic"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Bolt of Affliction",
+      "description": "Attacks 1 enemy. Transfers all debuffs from this Champion to the target. This effect cannot be resisted if this Champion is under 3 or more debuffs.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Malignant Energy",
+      "description": "Heals all allies by 25% of this Champion’s MAX HP. Then places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Seed of Corruption",
+      "description": "Revives a single ally with 100% HP and 50% Turn Meter. Fully resets the cooldowns of all of their skills.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Sacrificial Servant [P]",
+      "description": "At the start of this Champion's turn, transfers 1 debuff from each ally to this Champion. Will not transfer [Stun] , [Sleep] , [Freeze] , [Provoke] , [Fear] , [True Fear] , [Petrification] , or [Sheep] debuffs. This effect cannot be resisted or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the end of this Champion’s turn, fills the Turn Meters of all allies by 10% and an additional 2% for each debuff on this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Bolt of Affliction: Attacks 1 enemy. Transfers all debuffs from this Champion to the target. This effect cannot be resisted if this Champion is under 3 or more debuffs. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 5.1*ATK; Rating: Strong - View Breakdown",
+    "Malignant Energy: Heals all allies by 25% of this Champion’s MAX HP. Then places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Heal Multiplier: 0.25*HP",
+    "Seed of Corruption: Revives a single ally with 100% HP and 50% Turn Meter. Fully resets the cooldowns of all of their skills. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Sacrificial Servant [P]: At the start of this Champion's turn, transfers 1 debuff from each ally to this Champion. Will not transfer [Stun] , [Sleep] , [Freeze] , [Provoke] , [Fear] , [True Fear] , [Petrification] , or [Sheep] debuffs. This effect cannot be resisted or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the end of this Champion’s turn, fills the Turn Meters of all allies by 10% and an additional 2% for each debuff on this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+  ],
   "tip": null,
   "ratings": [
     {

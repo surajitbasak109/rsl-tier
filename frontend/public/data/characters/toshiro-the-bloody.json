@@ -570,5 +570,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Quick Draw",
+      "description": "Attacks 1 enemy. Has a 50% chance of attacking another enemy if they are under a [Leech] debuff. Also places a [Perfect Veil] buff on this Champion for 1 turn.",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK+0.1*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sanguine Darts",
+      "description": "Attacks 4 times at random. Each hit increases this Champion’s ATK and HP by 5% while in their Base Form (stacks up to 100%). If a target is under a [Leech] debuff, this Champion’s ATK and HP are increased by 10% instead. Damage inflicted by this skill increases by 15% for each [Leech] debuff on the enemy team.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK+0.1*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloody Typhoon",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff and a [Leech] debuff for 2 turns. Places an extra hit on enemies under 2 or more debuffs.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK+0.1*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Vornspore's Hunger [P]",
+      "description": "Fills this Champion’s Turn Meter by 5% every time they attack a target under a [Leech] debuff. Inflicts 25% more damage to enemies under a [Leech] debuff."
+    }
+  ],
+  "skills_text": [
+    "Quick Draw: Attacks 1 enemy. Has a 50% chance of attacking another enemy if they are under a [Leech] debuff. Also places a [Perfect Veil] buff on this Champion for 1 turn. | Books: Level 1: Damage +20% | Multiplier: 2.8*ATK+0.1*HP; Rating: Godlike - View Breakdown",
+    "Sanguine Darts: Attacks 4 times at random. Each hit increases this Champion’s ATK and HP by 5% while in their Base Form (stacks up to 100%). If a target is under a [Leech] debuff, this Champion’s ATK and HP are increased by 10% instead. Damage inflicted by this skill increases by 15% for each [Leech] debuff on the enemy team. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.5*ATK+0.1*HP; Rating: Legendary - View Breakdown",
+    "Bloody Typhoon: Attacks all enemies. Places a 60% [Decrease DEF] debuff and a [Leech] debuff for 2 turns. Places an extra hit on enemies under 2 or more debuffs. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 3.5*ATK+0.1*HP; Rating: Godlike - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Vornspore's Hunger [P]: Fills this Champion’s Turn Meter by 5% every time they attack a target under a [Leech] debuff. Inflicts 25% more damage to enemies under a [Leech] debuff."
   ]
 }

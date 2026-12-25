@@ -520,5 +520,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sufferslash",
+      "description": "Attacks 1 enemy 2 times. Has a 50% chance of removing 1 random buff from the target. [Passive Effect] Whenever an enemy hits this Champion or an ally, has a 50% chance to counterattack with this skill. This chance increases by 10% for each debuff on the enemy.",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Ignore RES +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*(ATK+ACC)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Devilish Accord",
+      "description": "Attacks 1 enemy 2 times. Before attacking, swaps HP with an enemy, then steals all buffs from them. Also transfers all debuffs from this Champion to the target, and places a [Seal] debuff on the target for 2 turns. This debuff cannot be removed. This debuff cannot be resisted or blocked if the target has 50% HP or less.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Seal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*(ATK+ACC)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Trinity of Pain",
+      "description": "Attacks 1 enemy 3 times. The first hit places a [Block Passive Skills] debuff for 2 turns. This debuff cannot be removed. The second hit places a [Block Active Skills] debuff for 2 turns. This debuff cannot be removed. The third hit steals 100% of the target’s Turn Meter.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Passive Skills",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Ignore RES +15%",
+        "Level 2: Ignore RES +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*(ATK+ACC)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Avatar of Anarchy [P]",
+      "description": "Each hit this Champion deals from skills has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies. Whenever this Champion kills an enemy, has a 100% chance of applying a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. This effect cannot be resisted."
+    }
+  ],
+  "skills_text": [
+    "Sufferslash: Attacks 1 enemy 2 times. Has a 50% chance of removing 1 random buff from the target. [Passive Effect] Whenever an enemy hits this Champion or an ally, has a 50% chance to counterattack with this skill. This chance increases by 10% for each debuff on the enemy. | Books: Level 1: Damage +15%; Level 2: Ignore RES +15% | Multiplier: 2.3*(ATK+ACC); Rating: Legendary - View Breakdown",
+    "Devilish Accord: Attacks 1 enemy 2 times. Before attacking, swaps HP with an enemy, then steals all buffs from them. Also transfers all debuffs from this Champion to the target, and places a [Seal] debuff on the target for 2 turns. This debuff cannot be removed. This debuff cannot be resisted or blocked if the target has 50% HP or less. (4 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 3.5*(ATK+ACC); Rating: Legendary - View Breakdown",
+    "Trinity of Pain: Attacks 1 enemy 3 times. The first hit places a [Block Passive Skills] debuff for 2 turns. This debuff cannot be removed. The second hit places a [Block Active Skills] debuff for 2 turns. This debuff cannot be removed. The third hit steals 100% of the target’s Turn Meter. (3 Turns) | Books: Level 1: Ignore RES +15%; Level 2: Ignore RES +15% | Multiplier: 2.7*(ATK+ACC); Rating: Godlike - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Avatar of Anarchy [P]: Each hit this Champion deals from skills has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies. Whenever this Champion kills an enemy, has a 100% chance of applying a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. This effect cannot be resisted."
   ]
 }

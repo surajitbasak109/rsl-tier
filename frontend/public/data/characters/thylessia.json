@@ -554,5 +554,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Weft of Madness",
+      "description": "Attacks 1 enemy. Has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under [Hex] debuffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shrieking Voices",
+      "description": "Attacks all enemies. Increases the duration of all debuffs on all enemies by 1 turn.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Melancholia",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Feast of Woe [P]",
+      "description": "When attacking enemies under [Decrease DEF] debuffs, has a 50% chance of placing a [Hex] debuff on them for 2 turns.",
+      "effects": [
+        "Hex"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Weft of Madness: Attacks 1 enemy. Has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under [Hex] debuffs. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Average - View Breakdown",
+    "Shrieking Voices: Attacks all enemies. Increases the duration of all debuffs on all enemies by 1 turn. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Melancholia: Attacks all enemies. Places a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Feast of Woe [P]: When attacking enemies under [Decrease DEF] debuffs, has a 50% chance of placing a [Hex] debuff on them for 2 turns."
   ]
 }

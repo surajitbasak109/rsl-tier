@@ -524,5 +524,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wyldking Polearm",
+      "description": "Attacks 1 enemy. Heals all allies with less than 50% HP back to 50% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.5*Target Max HP-Target Current HP"
+      ]
+    },
+    {
+      "name": "Sacrificial Ploy",
+      "description": "Attacks 1 ally. The damage dealt is equal to 50% of the target’s current HP. Then places a [Shield] buff on that ally for 2 turns. The value of the [Shield] is equal to the amount of HP that ally is missing. Also fills that ally’s Turn Meter by an amount equal to the HP% they are missing. Finally, fills this Champion’s Turn Meter by the same amount.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.5*Target Current HP",
+        "Shield Multiplier: Target Max HP-Target Current HP"
+      ]
+    },
+    {
+      "name": "Cackle of Blades",
+      "description": "Attacks all enemies. Has a 100% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Underdogs [P]",
+      "description": "Allies with 50% or less HP deal 30% more damage.",
+      "cooldown": "1 Turns"
+    }
+  ],
+  "skills_text": [
+    "Wyldking Polearm: Attacks 1 enemy. Heals all allies with less than 50% HP back to 50% of their MAX HP. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 0.26*HP; Rating: Average - View Breakdown; Heal Multiplier: 0.5*Target Max HP-Target Current HP",
+    "Sacrificial Ploy: Attacks 1 ally. The damage dealt is equal to 50% of the target’s current HP. Then places a [Shield] buff on that ally for 2 turns. The value of the [Shield] is equal to the amount of HP that ally is missing. Also fills that ally’s Turn Meter by an amount equal to the HP% they are missing. Finally, fills this Champion’s Turn Meter by the same amount. (4 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 0.5*Target Current HP; Shield Multiplier: Target Max HP-Target Current HP",
+    "Cackle of Blades: Attacks all enemies. Has a 100% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also places a 25% [Strengthen] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Strong - View Breakdown",
+    "Underdogs [P]: Allies with 50% or less HP deal 30% more damage. (1 Turns)"
   ]
 }

@@ -507,5 +507,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Daze Powder",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 50% [Decrease ACC] debuff for 2 turns.",
+      "effects": [
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.65*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Venom Kunai",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 75% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.95*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Boil",
+      "description": "Attacks 1 enemy. Has a 75% chance of instantly activating one tick of all [Poison] debuffs and [HP Burn] debuffs on the target. Also has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Daze Powder: Attacks 1 enemy. Has a 50% chance of placing a 50% [Decrease ACC] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.65*ATK; Rating: Average - View Breakdown",
+    "Venom Kunai: Attacks 1 enemy 3 times. Each hit has a 75% chance of placing a 5% [Poison] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.95*ATK; Rating: Legendary - View Breakdown",
+    "Blood Boil: Attacks 1 enemy. Has a 75% chance of instantly activating one tick of all [Poison] debuffs and [HP Burn] debuffs on the target. Also has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown"
   ]
 }

@@ -104,8 +104,81 @@
     "pvp_stats": "DEF%, C.RATE, C.DMG, ACC, SPD",
     "pvp_sets": "Savage/Lethal, Stoneskin, Pinpoint/Feral"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Links Of Death",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff for 1 turn.",
+      "effects": [
+        "Decrease Attack",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wretched Guillotine",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Provoke",
+        "Increase Defence",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*DEF",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 3*DEF"
+      ]
+    },
+    {
+      "name": "You Stand Accused",
+      "description": "Attacks 1 enemy. Will ignore [Life Barrier] , [Poison Cloud] , [Shield] , and [Block Damage] buffs, as well as 25% of the target's DEF. If the target was killed by this skill, revives a random dead ally with 50% HP and 50% Turn Meter. This revive will ignore [Block Revive] debuffs. Places a [Block Revive] debuff on targets killed by this skill.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fallen Legend [P]",
+      "description": "Whenever this Champion kills an enemy or decapitates a Hydra Head, fills the Turn Meters of all allies by 25% and heals them by 25% of their MAX HP.",
+      "multipliers": [
+        "Heal Multiplier: 0.25*Target Max HP"
+      ]
+    },
+    {
+      "name": "Master Wills It [P]",
+      "description": "Whenever an enemy is revived, instantly activates the You Stand Accused skill against that enemy. If multiple enemies are revived, the initial target of the revive will be targeted by the You Stand Accused skill. Will not put the You Stand Accused skill on cooldown. Has a 50% chance of activating the You Stand Accused skill on an enemy whenever an ally is killed. Occurs once per turn. Instantly activates the You Stand Accused skill against a Hydra Head whenever an ally is devoured by that Head. Will not put the You Stand Accused skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Links Of Death: Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.3*DEF; Rating: Weak - View Breakdown",
+    "Wretched Guillotine: Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4.1*DEF; Rating: Strong - View Breakdown; Shield Multiplier: 3*DEF",
+    "You Stand Accused: Attacks 1 enemy. Will ignore [Life Barrier] , [Poison Cloud] , [Shield] , and [Block Damage] buffs, as well as 25% of the target's DEF. If the target was killed by this skill, revives a random dead ally with 50% HP and 50% Turn Meter. This revive will ignore [Block Revive] debuffs. Places a [Block Revive] debuff on targets killed by this skill. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 5.2*DEF; Rating: Legendary - View Breakdown",
+    "Fallen Legend [P]: Whenever this Champion kills an enemy or decapitates a Hydra Head, fills the Turn Meters of all allies by 25% and heals them by 25% of their MAX HP. | Heal Multiplier: 0.25*Target Max HP",
+    "Master Wills It [P]: Whenever an enemy is revived, instantly activates the You Stand Accused skill against that enemy. If multiple enemies are revived, the initial target of the revive will be targeted by the You Stand Accused skill. Will not put the You Stand Accused skill on cooldown. Has a 50% chance of activating the You Stand Accused skill on an enemy whenever an ally is killed. Occurs once per turn. Instantly activates the You Stand Accused skill against a Hydra Head whenever an ally is devoured by that Head. Will not put the You Stand Accused skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+  ],
   "tip": null,
   "ratings": [
     {

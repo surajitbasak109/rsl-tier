@@ -534,5 +534,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Evil Undone",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If Hansel Witchhunter is on the same team, attacks all enemies instead. Has a 25% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. Also places an extra hit against enemies under any buffs.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Multiplier: 2.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shadowseeker Bolts",
+      "description": "Attacks 1 enemy 4 times. The first hit will ignore 10% of the target’s DEF, the second hit will ignore 15% DEF, the third hit will ignore 20% DEF, and the fourth hit will ignore 25% DEF. If this attack kills an enemy, resets cooldown of this skill and fills this Champion’s Turn Meter by 50%.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sacred Ritual",
+      "description": "Attacks all enemies. Decreases the Turn Meters of all enemies by 25%. If Hansel Witchhunter is on the same team, decreases the Turn Meters of all enemies by 50% instead. This effect cannot be resisted. Then fills this Champion’s Turn Meter by 20% for each enemy alive after the attack.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sisterly Bond [P]",
+      "description": "[Passive Effect] Fills this Champion’s Turn Meter by 50% whenever an enemy is granted an Extra Turn. If Hansel Witchhunter is on the same team, also fills their Turn Meter by 50% whenever an enemy is granted an Extra Turn. [Active Effect] If Hansel Witchhunter is on the same team and is killed by the enemy, instantly activates the [Sacred Ritual] skill.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Evil Undone: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If Hansel Witchhunter is on the same team, attacks all enemies instead. Has a 25% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. Also places an extra hit against enemies under any buffs. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.8*ATK; Multiplier: 2.4*ATK; Rating: Strong - View Breakdown",
+    "Shadowseeker Bolts: Attacks 1 enemy 4 times. The first hit will ignore 10% of the target’s DEF, the second hit will ignore 15% DEF, the third hit will ignore 20% DEF, and the fourth hit will ignore 25% DEF. If this attack kills an enemy, resets cooldown of this skill and fills this Champion’s Turn Meter by 50%. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.4*ATK; Rating: Godlike - View Breakdown",
+    "Sacred Ritual: Attacks all enemies. Decreases the Turn Meters of all enemies by 25%. If Hansel Witchhunter is on the same team, decreases the Turn Meters of all enemies by 50% instead. This effect cannot be resisted. Then fills this Champion’s Turn Meter by 20% for each enemy alive after the attack. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Strong - View Breakdown",
+    "Sisterly Bond [P]: [Passive Effect] Fills this Champion’s Turn Meter by 50% whenever an enemy is granted an Extra Turn. If Hansel Witchhunter is on the same team, also fills their Turn Meter by 50% whenever an enemy is granted an Extra Turn. [Active Effect] If Hansel Witchhunter is on the same team and is killed by the enemy, instantly activates the [Sacred Ritual] skill. (3 Turns)"
   ]
 }

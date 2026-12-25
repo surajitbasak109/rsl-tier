@@ -539,6 +539,81 @@
       "name": "nature wrath"
     }
   ],
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Eagle Dive",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Da Vinci's Design",
+      "description": "Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff on all enemies for 2 turns. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Instantly activates all [Poison] debuffs on enemies under 4 or more debuffs. If any enemies are under a [Stone Skin] buff, has a 75% chance of placing 2 [Bomb] debuffs that detonate after 2 turns on them instead. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If all enemies are under a [Stone Skin] buff, decreases each [Bomb] debuff’s detonation countdown by 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "Poison Sensitivity",
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown",
+        "Bomb Multiplier: 6*ATK"
+      ]
+    },
+    {
+      "name": "Hidden Gun",
+      "description": "Attacks 1 enemy. Before attacking, steals all buffs from the target. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Will ignore 35% of the target’s DEF, as well as [Shield] and [Strengthen] buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Everything Is Permitted [P]",
+      "description": "Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical.",
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Full Synchronization [P]",
+      "description": "Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. Whenever this Champion is about to receive damage that would exceed 50% of their MAX HP, has a 35% chance of decreasing the damage received to 0 instead. Whenever this Champion is attacked, also has a 35% chance of counterattacking.",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Eagle Dive: Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Da Vinci's Design: Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff on all enemies for 2 turns. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Instantly activates all [Poison] debuffs on enemies under 4 or more debuffs. If any enemies are under a [Stone Skin] buff, has a 75% chance of placing 2 [Bomb] debuffs that detonate after 2 turns on them instead. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If all enemies are under a [Stone Skin] buff, decreases each [Bomb] debuff’s detonation countdown by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown; Bomb Multiplier: 6*ATK",
+    "Hidden Gun: Attacks 1 enemy. Before attacking, steals all buffs from the target. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Will ignore 35% of the target’s DEF, as well as [Shield] and [Strengthen] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown",
+    "Everything Is Permitted [P]: Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical. | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Full Synchronization [P]: Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. Whenever this Champion is about to receive damage that would exceed 50% of their MAX HP, has a 35% chance of decreasing the damage received to 0 instead. Whenever this Champion is attacked, also has a 35% chance of counterattacking."
+  ]
 }

@@ -541,5 +541,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Tomb Glaive",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 20% chance of placing a 50% [Decrease ATK] debuff for 1 turn. This effect cannot be resisted.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Legion of the Damned",
+      "description": "Teams up with allies to attack 1 enemy. All allies under [Ally Protection] buffs placed by this Champion will join the attack. Allies joining the attack will use their default skills. Grants an Extra Turn if no enemies are killed during this attack.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Disturbing Infusion",
+      "description": "Places a [Block Debuffs] buff, a 50% [Ally Protection] buff, and a 25% [Strengthen] buff on an ally for 3 turns. The [Ally Protection] buff cannot be removed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Ally Protect",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Unsleeping Aegis [P]",
+      "description": "Whenever an ally is attacked while under an [Ally Protection] buff placed by this Champion, places a [Shield] buff on the ally equal to 30% of this Champion's MAX HP for 2 turns. Occurs only if the ally does not already have a [Shield] buff placed by this Champion. Also decreases the cooldown of this Champion's Legion of the Damned skill by 2 turns if the [Shield] buff is placed.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Arise My Minions [P]",
+      "description": "Places a [Block Debuffs] buff and a 25% [Strengthen] buff for 3 turns on the ally with the lowest MAX HP at the start of each Round. Also places a 50% [Ally Protection] buff on them for 6 turns. The [Ally Protection] buff cannot be removed.",
+      "effects": [
+        "Block Debuffs",
+        "Ally Protect",
+        "Strengthen"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Tomb Glaive: Attacks 1 enemy 3 times. Each hit has a 20% chance of placing a 50% [Decrease ATK] debuff for 1 turn. This effect cannot be resisted. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.3*DEF; Rating: Strong - View Breakdown",
+    "Legion of the Damned: Teams up with allies to attack 1 enemy. All allies under [Ally Protection] buffs placed by this Champion will join the attack. Allies joining the attack will use their default skills. Grants an Extra Turn if no enemies are killed during this attack. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Disturbing Infusion: Places a [Block Debuffs] buff, a 50% [Ally Protection] buff, and a 25% [Strengthen] buff on an ally for 3 turns. The [Ally Protection] buff cannot be removed. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Unsleeping Aegis [P]: Whenever an ally is attacked while under an [Ally Protection] buff placed by this Champion, places a [Shield] buff on the ally equal to 30% of this Champion's MAX HP for 2 turns. Occurs only if the ally does not already have a [Shield] buff placed by this Champion. Also decreases the cooldown of this Champion's Legion of the Damned skill by 2 turns if the [Shield] buff is placed. | Shield Multiplier: 0.3*HP",
+    "Arise My Minions [P]: Places a [Block Debuffs] buff and a 25% [Strengthen] buff for 3 turns on the ally with the lowest MAX HP at the start of each Round. Also places a 50% [Ally Protection] buff on them for 6 turns. The [Ally Protection] buff cannot be removed."
   ]
 }

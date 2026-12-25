@@ -520,5 +520,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Frost Piercer",
+      "description": "Attacks 3 times at random. Each hit has a 30% chance of placing a [Freeze] debuff for 1 turn.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dancing Razor",
+      "description": "Attacks 1 enemy 4 times. The first and the second hit have a 50% chance to place a 50% [Decrease ATK] debuff for 2 turns. The third and the fourth hit have a 50% chance to place a 50% [Decrease ACC] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.35*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Chromatic Cross",
+      "description": "Attacks all enemies 2 times. Each hit has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Heals this Champion by 30% of the damage dealt.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Coldblooded Drive [P]",
+      "description": "Whenever an ally attempts to place a [Freeze] debuff, this Champion has a 30% chance to activate their default skill."
+    }
+  ],
+  "skills_text": [
+    "Frost Piercer: Attacks 3 times at random. Each hit has a 30% chance of placing a [Freeze] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.1*ATK; Rating: Weak - View Breakdown",
+    "Dancing Razor: Attacks 1 enemy 4 times. The first and the second hit have a 50% chance to place a 50% [Decrease ATK] debuff for 2 turns. The third and the fourth hit have a 50% chance to place a 50% [Decrease ACC] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.35*ATK; Rating: Legendary - View Breakdown",
+    "Chromatic Cross: Attacks all enemies 2 times. Each hit has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Heals this Champion by 30% of the damage dealt. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.8*ATK; Rating: Average - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Coldblooded Drive [P]: Whenever an ally attempts to place a [Freeze] debuff, this Champion has a 30% chance to activate their default skill."
   ]
 }

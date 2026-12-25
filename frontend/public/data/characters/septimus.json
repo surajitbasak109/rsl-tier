@@ -528,5 +528,45 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Behead",
+      "description": "Attacks 1 enemy. Will ignore 30% of the target's DEF. Grants an Extra Turn and resets the cooldown on this Champion's Holy Sword skill if the target is killed. The cooldown will be reset even if this attack is a counterattack.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Holy Sword",
+      "description": "Attacks all enemies. Will ignore [Shield] and [Block Damage] buffs. Damage increases according to enemies' MAX HP.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK+0.1*Target Max HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Giant Killer [P]",
+      "description": "Has a 30% chance of increasing the duration of all debuffs on the target by 1 turn whenever this Champion attacks. This effect cannot be resisted. The damage inflicted by this Champion's skills increases by 30% if the enemy's MAX HP is higher than this Champion's MAX HP."
+    }
+  ],
+  "skills_text": [
+    "Behead: Attacks 1 enemy. Will ignore 30% of the target's DEF. Grants an Extra Turn and resets the cooldown on this Champion's Holy Sword skill if the target is killed. The cooldown will be reset even if this attack is a counterattack. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 3.6*ATK; Rating: Godlike - View Breakdown",
+    "Holy Sword: Attacks all enemies. Will ignore [Shield] and [Block Damage] buffs. Damage increases according to enemies' MAX HP. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 3.5*ATK+0.1*Target Max HP; Rating: Legendary - View Breakdown",
+    "Giant Killer [P]: Has a 30% chance of increasing the duration of all debuffs on the target by 1 turn whenever this Champion attacks. This effect cannot be resisted. The damage inflicted by this Champion's skills increases by 30% if the enemy's MAX HP is higher than this Champion's MAX HP."
   ]
 }

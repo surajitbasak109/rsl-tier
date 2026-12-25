@@ -520,5 +520,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flanged Mace",
+      "description": "Attacks 1 enemy 2 times. Each hit has an 80% chance of decreasing the target's Turn Meter by 15%. Fills this Champion's Turn Meter equal to the amount the target loses.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sinister Allies",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Single Combat",
+      "description": "Attacks all enemies. Places a [Provoke] debuff for 1 turn. Places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*DEF",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flanged Mace: Attacks 1 enemy 2 times. Each hit has an 80% chance of decreasing the target's Turn Meter by 15%. Fills this Champion's Turn Meter equal to the amount the target loses. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.6*DEF; Rating: Average - View Breakdown",
+    "Sinister Allies: Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Single Combat: Attacks all enemies. Places a [Provoke] debuff for 1 turn. Places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 4.1*DEF; Rating: Strong - View Breakdown; Shield Multiplier: 0.2*HP"
   ]
 }

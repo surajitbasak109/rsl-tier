@@ -584,5 +584,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Phantom Cobra",
+      "description": "Attacks 1 enemy. Places a [Shield] buff on the ally with the lowest HP for 2 turns. The value of the [Shield] is proportional to this Champion's ATK.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 4*ATK"
+      ]
+    },
+    {
+      "name": "Nest of Vipers",
+      "description": "Attacks all enemies. Before attacking, places a [Block Debuffs] buff on all allies for 2 turns. Also decreases the duration of all buffs on all enemies by 2 turns. After attacking, places a [Block Buffs] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "The Rift's Gaze",
+      "description": "Fills the Turn Meters of all allies by 20%. Also decreases the Turn Meters of all enemies by 20%. Then, places a 50% [Increase ATK] buff and a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Reality Shift [P]",
+      "description": "[Passive Effect] At the start of this Champion's turn, places a [Perfect Veil] buff and a 50% [Increase ACC] buff on them for 2 turns. Also, this Champion receives 3% less damage for every 750 ATK they have (stacks up to 30%). [Active Effect] At the end of this Champion's turn, revive a random ally with 50% HP and 50% Turn Meter. Also places a [Perfect Veil] buff on the revived ally for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Veil",
+        "Increase Accuracy"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Phantom Cobra: Attacks 1 enemy. Places a [Shield] buff on the ally with the lowest HP for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. | Books: Level 1: Damage +10% | Multiplier: 4*ATK; Rating: Average - View Breakdown; Shield Multiplier: 4*ATK",
+    "Nest of Vipers: Attacks all enemies. Before attacking, places a [Block Debuffs] buff on all allies for 2 turns. Also decreases the duration of all buffs on all enemies by 2 turns. After attacking, places a [Block Buffs] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Weak - View Breakdown",
+    "The Rift's Gaze: Fills the Turn Meters of all allies by 20%. Also decreases the Turn Meters of all enemies by 20%. Then, places a 50% [Increase ATK] buff and a 25% [Strengthen] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Reality Shift [P]: [Passive Effect] At the start of this Champion's turn, places a [Perfect Veil] buff and a 50% [Increase ACC] buff on them for 2 turns. Also, this Champion receives 3% less damage for every 750 ATK they have (stacks up to 30%). [Active Effect] At the end of this Champion's turn, revive a random ally with 50% HP and 50% Turn Meter. Also places a [Perfect Veil] buff on the revived ally for 2 turns. (3 Turns)"
   ]
 }

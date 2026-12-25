@@ -538,5 +538,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Volcanic Rend",
+      "description": "Attacks 1 enemy. Fills this Champion’s Turn Meter by 15%. Also fills the Turn Meters of all allies, except this Champion, by 10%, when attacking a target under a [HP Burn] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blazing Barrier",
+      "description": "Places a [HP Burn] debuff on all enemies for 3 turns, and instantly activates one tick of all [HP Burn] debuffs on all enemies. Then places a [Shield] buff on all allies for 2 turns equal to the damage inflicted by the [HP Burn] activation. The value of the [Shield] buff cannot exceed 25,000 HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Shield +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: Total Burn Damage"
+      ]
+    },
+    {
+      "name": "Rise From Ash",
+      "description": "Revives all dead allies with 50% HP and 40% Turn Meter. Grants an Extra Turn.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Pyroclastic Boon [P]",
+      "description": "Fills the Turn Meters of all allies by 5% for each [HP Burn] debuff placed. Whenever a [HP Burn] debuff is activated, heals all allies by 5% of their MAX HP. Whenever a [HP Burn] debuff is activated on Skavag , Tainted Skavag , Spiderlings, or Tainted Spiderlings, heals all allies by 1% of their MAX HP. Whenever a [HP Burn] debuff is removed from an enemy, places a 50% [Decrease RES] debuff on that enemy for 1 turn. Whenever an ally is killed by an enemy under a [HP Burn] debuff, fills this Champion’s Turn Meter by 20%. Increases this Champion’s SPD by 7 for each active [HP Burn] debuff.",
+      "effects": [
+        "Decrease Resistance"
+      ],
+      "multipliers": [
+        "Heal Multiplier: Spider: 1% * Target Max HP or Other: 5% * Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Volcanic Rend: Attacks 1 enemy. Fills this Champion’s Turn Meter by 15%. Also fills the Turn Meters of all allies, except this Champion, by 10%, when attacking a target under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Blazing Barrier: Places a [HP Burn] debuff on all enemies for 3 turns, and instantly activates one tick of all [HP Burn] debuffs on all enemies. Then places a [Shield] buff on all allies for 2 turns equal to the damage inflicted by the [HP Burn] activation. The value of the [Shield] buff cannot exceed 25,000 HP. (5 Turns) | Books: Level 1: Shield +10%; Level 2: Cooldown -1; Level 3: Shield +10%; Level 4: Cooldown -1 | Shield Multiplier: Total Burn Damage",
+    "Rise From Ash: Revives all dead allies with 50% HP and 40% Turn Meter. Grants an Extra Turn. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Pyroclastic Boon [P]: Fills the Turn Meters of all allies by 5% for each [HP Burn] debuff placed. Whenever a [HP Burn] debuff is activated, heals all allies by 5% of their MAX HP. Whenever a [HP Burn] debuff is activated on Skavag , Tainted Skavag , Spiderlings, or Tainted Spiderlings, heals all allies by 1% of their MAX HP. Whenever a [HP Burn] debuff is removed from an enemy, places a 50% [Decrease RES] debuff on that enemy for 1 turn. Whenever an ally is killed by an enemy under a [HP Burn] debuff, fills this Champion’s Turn Meter by 20%. Increases this Champion’s SPD by 7 for each active [HP Burn] debuff. | Heal Multiplier: Spider: 1% * Target Max HP or Other: 5% * Target Max HP"
   ]
 }

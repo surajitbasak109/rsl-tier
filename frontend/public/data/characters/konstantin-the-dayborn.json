@@ -514,5 +514,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sword of Suns",
+      "description": "Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted when Vlad the Nightborn is on the same team. Places an extra hit if the target is under any debuff.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rune Shatter",
+      "description": "Attacks all enemies 2 times. Each hit will ignore 15% of each target's DEF. Each hit will ignore an additional 10% of each target's DEF for every [Leech] , [Decrease DEF] , and [Block Active Skills] debuff they are under. If a target is under [Leech] , [Decrease DEF] , and [Block Active Skills] debuffs simultaneously, each hit will ignore 75% of their DEF instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Quietude",
+      "description": "Attacks 1 enemy. Before attacking, steals all buffs from the target and transfers all debuffs from this Champion to the target. This effect cannot be resisted when Vlad the Nightborn is on the same team. Resets the cooldown of this skill if the target is killed.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Exalted [P]",
+      "description": "Enemies from the Undead Horde, Demonspawn, and Knights Revenant Factions killed by this Champion cannot be revived. [All enemies killed by this Champion cannot be revived when Vlad the Nightborn is on the same team.]",
+      "effects": [
+        "Block Revive"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sword of Suns: Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted when Vlad the Nightborn is on the same team. Places an extra hit if the target is under any debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.6*ATK; Rating: Legendary - View Breakdown",
+    "Rune Shatter: Attacks all enemies 2 times. Each hit will ignore 15% of each target's DEF. Each hit will ignore an additional 10% of each target's DEF for every [Leech] , [Decrease DEF] , and [Block Active Skills] debuff they are under. If a target is under [Leech] , [Decrease DEF] , and [Block Active Skills] debuffs simultaneously, each hit will ignore 75% of their DEF instead. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 2.5*ATK; Rating: Godlike - View Breakdown",
+    "Quietude: Attacks 1 enemy. Before attacking, steals all buffs from the target and transfers all debuffs from this Champion to the target. This effect cannot be resisted when Vlad the Nightborn is on the same team. Resets the cooldown of this skill if the target is killed. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Legendary - View Breakdown",
+    "Exalted [P]: Enemies from the Undead Horde, Demonspawn, and Knights Revenant Factions killed by this Champion cannot be revived. [All enemies killed by this Champion cannot be revived when Vlad the Nightborn is on the same team.]"
   ]
 }

@@ -533,5 +533,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Puncture Wounds",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 30% chance of increasing the duration of a random debuff on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bind & Break",
+      "description": "Attacks all enemies 2 times. Deals 10% more damage to each enemy for each debuff on them. Will ignore [Unkillable] and [Block Damage] buffs.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "A Son's Wrath",
+      "description": "Attacks 1 enemy 2 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a [Block Passive Skills] debuff for 2 turns. Then, applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. Finally, attacks all enemies 1 time. This attack will ignore 20% of each target's DEF.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Block Passive Skills"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.9*ATK",
+        "Multiplier: 3.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Malignant Might [P]",
+      "description": "For each Sylvan Watcher ally on the team (including this Champion), this Champion receives 10% less damage from AoE attacks and Ignore DEF effects against this Champion are 10% less effective. Whenever this Champion attacks, has a 30% chance to turn weak hits into normal hits. This chance increases by 10% for each debuff on the target."
+    }
+  ],
+  "skills_text": [
+    "Puncture Wounds: Attacks 1 enemy 3 times. Each hit has a 30% chance of increasing the duration of a random debuff on the target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 1.3*ATK; Rating: Strong - View Breakdown",
+    "Bind & Break: Attacks all enemies 2 times. Deals 10% more damage to each enemy for each debuff on them. Will ignore [Unkillable] and [Block Damage] buffs. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "A Son's Wrath: Attacks 1 enemy 2 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a [Block Passive Skills] debuff for 2 turns. Then, applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. Finally, attacks all enemies 1 time. This attack will ignore 20% of each target's DEF. (6 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 2.9*ATK; Multiplier: 3.5*ATK; Rating: Godlike - View Breakdown",
+    "Malignant Might [P]: For each Sylvan Watcher ally on the team (including this Champion), this Champion receives 10% less damage from AoE attacks and Ignore DEF effects against this Champion are 10% less effective. Whenever this Champion attacks, has a 30% chance to turn weak hits into normal hits. This chance increases by 10% for each debuff on the target."
   ]
 }

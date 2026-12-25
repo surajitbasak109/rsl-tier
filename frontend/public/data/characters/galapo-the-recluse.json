@@ -537,5 +537,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Roll With The Times",
+      "description": "Attacks all enemies. Heals this Champion by 5% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Reclusive Sage",
+      "description": "Heals all allies by 15% of this Champion’s MAX HP, and fills the Turn Meters of all allies by 15%. Also places a 25% [Increase RES] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Resistance"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "You've Much To Learn",
+      "description": "Revives an ally with 75% HP and 50% Turn Meter. Places an [Unkillable] buff and 30% [Reflect Damage] buff on that ally for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Outliver Of Empires [P]",
+      "description": "Heals this Champion by 25% of their MAX HP whenever an ally dies. Heals all allies by 50% of this Champion’s MAX HP whenever this Champion dies.",
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Roll With The Times: Attacks all enemies. Heals this Champion by 5% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.2*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Reclusive Sage: Heals all allies by 15% of this Champion’s MAX HP, and fills the Turn Meters of all allies by 15%. Also places a 25% [Increase RES] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.15*HP",
+    "You've Much To Learn: Revives an ally with 75% HP and 50% Turn Meter. Places an [Unkillable] buff and 30% [Reflect Damage] buff on that ally for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Outliver Of Empires [P]: Heals this Champion by 25% of their MAX HP whenever an ally dies. Heals all allies by 50% of this Champion’s MAX HP whenever this Champion dies. | Heal Multiplier: 0.25*HP"
   ]
 }

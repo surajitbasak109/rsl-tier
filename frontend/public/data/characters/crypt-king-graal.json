@@ -545,5 +545,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Brittleness Bane",
+      "description": "Attacks 1 enemy. Has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Has a 100% chance instead if the target is under a [HP Burn] debuff or a [Freeze] debuff.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death Fires",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Elemental Unity",
+      "description": "Attacks all enemies. Places a [Freeze] debuff for 1 turn and a [HP Burn] debuff for 3 turns on targets already under [HP Burn] debuffs. The [HP Burn] debuff cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Freeze",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Brittleness Bane: Attacks 1 enemy. Has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Has a 100% chance instead if the target is under a [HP Burn] debuff or a [Freeze] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.7*ATK; Rating: Average - View Breakdown",
+    "Death Fires: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.9*ATK; Rating: Average - View Breakdown",
+    "Elemental Unity: Attacks all enemies. Places a [Freeze] debuff for 1 turn and a [HP Burn] debuff for 3 turns on targets already under [HP Burn] debuffs. The [HP Burn] debuff cannot be resisted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 3.6*ATK; Rating: Weak - View Breakdown"
   ]
 }

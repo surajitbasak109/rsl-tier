@@ -3,7 +3,7 @@
   "name": "Hegemon",
   "source_url": "https://hellhades.com/raid/champions/hegemon/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Hegemon.jpg",
+  "image_url": "/assets/images/hegemon.png",
   "faction": "Knight Revenant",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -576,5 +576,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Grave's Grasp",
+      "description": "Attacks 2 times at random. Each hit has a 35% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crippling Cold",
+      "description": "Attacks all enemies. Places a 50% [Decrease ATK] debuff for 2 turns. Also has a 50% chance of placing a [Block Active Skills] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fateful Arrival [P]",
+      "description": "Always goes first each Round. If multiple Hegemons are in battle, the Hegemon with the highest SPD will move first, followed by the next highest, and so on."
+    }
+  ],
+  "skills_text": [
+    "Grave's Grasp: Attacks 2 times at random. Each hit has a 35% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 1.7*ATK; Rating: Weak - View Breakdown",
+    "Crippling Cold: Attacks all enemies. Places a 50% [Decrease ATK] debuff for 2 turns. Also has a 50% chance of placing a [Block Active Skills] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Fateful Arrival [P]: Always goes first each Round. If multiple Hegemons are in battle, the Hegemon with the highest SPD will move first, followed by the next highest, and so on."
   ]
 }

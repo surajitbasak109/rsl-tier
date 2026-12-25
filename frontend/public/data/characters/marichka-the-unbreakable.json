@@ -528,5 +528,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "United We Triumph",
+      "description": "Attacks 1 enemy. One random ally will team up and join the attack. The ally joining the attack will always use their default skill. If Taras the Fierce is on the same team, they will always be the one to join this Champion’s attack.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Font of Tenacity",
+      "description": "Fully restores any allies’ decreased MAX HP, then heals all allies by 40% of this Champion’s MAX HP. Places a [Shield] buff and a protected [Strengthen] buff on all allies for 2 turns. The value of the [Shield] buff is equal to 20% of this Champion’s MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Shield +10%",
+        "Level 3: Heal +10%",
+        "Level 4: Shield +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.4*HP",
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Nurtured Friendship",
+      "description": "Removes all debuffs from all allies, then fills the Turn Meters of all allies by 15%. Fills the Turn Meters of each ally by an extra 5% for each debuff removed from them. Increases the RES of all allies by 5 for each debuff removed. Grants an Extra Turn if 5 or more debuffs were removed.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Giving All [P]",
+      "description": "Revives all dead allies with 50% HP and 75% Turn Meter whenever this Champion is killed. [Active Effect] Places a [Block Damage] buff on all allies for 1 turn whenever an ally receives a [Bomb] , [Poison] or [HP Burn] debuff. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "United We Triumph: Attacks 1 enemy. One random ally will team up and join the attack. The ally joining the attack will always use their default skill. If Taras the Fierce is on the same team, they will always be the one to join this Champion’s attack. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Font of Tenacity: Fully restores any allies’ decreased MAX HP, then heals all allies by 40% of this Champion’s MAX HP. Places a [Shield] buff and a protected [Strengthen] buff on all allies for 2 turns. The value of the [Shield] buff is equal to 20% of this Champion’s MAX HP. (4 Turns) | Books: Level 1: Heal +10%; Level 2: Shield +10%; Level 3: Heal +10%; Level 4: Shield +10%; Level 5: Cooldown -1 | Heal Multiplier: 0.4*HP; Shield Multiplier: 0.2*HP",
+    "Nurtured Friendship: Removes all debuffs from all allies, then fills the Turn Meters of all allies by 15%. Fills the Turn Meters of each ally by an extra 5% for each debuff removed from them. Increases the RES of all allies by 5 for each debuff removed. Grants an Extra Turn if 5 or more debuffs were removed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Giving All [P]: Revives all dead allies with 50% HP and 75% Turn Meter whenever this Champion is killed. [Active Effect] Places a [Block Damage] buff on all allies for 1 turn whenever an ally receives a [Bomb] , [Poison] or [HP Burn] debuff. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (3 Turns)"
   ]
 }

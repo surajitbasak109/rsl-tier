@@ -3,7 +3,7 @@
   "name": "Cardiel",
   "source_url": "https://hellhades.com/raid/champions/cardiel/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/02/Cardiel.jpg",
+  "image_url": "/assets/images/cardiel.png",
   "faction": "Sacred Order",
   "affinity": "Void",
   "overall_rating": 5.0,
@@ -563,5 +563,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Cow the Wicked",
+      "description": "Attacks 1 enemy. Heals all allies by 7.5% of their MAX HP. Also places a [True Fear] debuff for 1 turn if the target is a Champion from the Demonspawn, Undead Hordes, or Knights Revenant Factions.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Heal +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.075*Target Max HP"
+      ]
+    },
+    {
+      "name": "Angelsong",
+      "description": "Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive On Death] buff on all allies for 2 turns. The [Revive On Death] buffs cannot be removed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Heavenly Host",
+      "description": "Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns, then teams up with all allies to attack a target enemy. Decreases the cooldown of this skill by 1 turn if an enemy is killed from this attack.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Fiend Warden [P]",
+      "description": "Allies receive 20% less damage from Champions from the Demonspawn, Undead Hordes, or Knights Revenant Factions. Whenever an ally attacks, this Champion has a 15% chance to activate their default skill against the same target. Always activates their default skill whenever Sicia Flametongue attacks if they are on the same team. Can only activate their default skill on an ally's attack once per turn. Cardiel will not activate their default skill on ally attacks when they counterattack or team up to attack with another Champion.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Cow the Wicked: Attacks 1 enemy. Heals all allies by 7.5% of their MAX HP. Also places a [True Fear] debuff for 1 turn if the target is a Champion from the Demonspawn, Undead Hordes, or Knights Revenant Factions. | Books: Level 1: Damage +5%; Level 2: Heal +5%; Level 3: Damage +5%; Level 4: Heal +5%; Level 5: Damage +10%; Level 6: Heal +10% | Multiplier: 4*ATK; Rating: Average - View Breakdown; Heal Multiplier: 0.075*Target Max HP",
+    "Angelsong: Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive On Death] buff on all allies for 2 turns. The [Revive On Death] buffs cannot be removed. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Heavenly Host: Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns, then teams up with all allies to attack a target enemy. Decreases the cooldown of this skill by 1 turn if an enemy is killed from this attack. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Fiend Warden [P]: Allies receive 20% less damage from Champions from the Demonspawn, Undead Hordes, or Knights Revenant Factions. Whenever an ally attacks, this Champion has a 15% chance to activate their default skill against the same target. Always activates their default skill whenever Sicia Flametongue attacks if they are on the same team. Can only activate their default skill on an ally's attack once per turn. Cardiel will not activate their default skill on ally attacks when they counterattack or team up to attack with another Champion. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%"
   ]
 }

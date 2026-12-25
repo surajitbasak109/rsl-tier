@@ -516,5 +516,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Spear of Serenity",
+      "description": "Attacks 1 enemy with 1 random ally from the Argonites Faction. The ally joining the attack will use their default skill. Heals all allies by 10% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*6",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Gift of Thalass",
+      "description": "Removes all debuffs from all allies and places a [Block Debuffs] buff and a [Fervor] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Fervor"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Glorious Revival",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. Places a 25% [Strengthen] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Strengthen",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Shield of the Argolades [P]",
+      "description": "Whenever an ally receives a debuff, places a [Shield] buff on that ally equal to 20% of their MAX HP for 1 turn. Fills the Turn Meters of all allies by 15% at the end of this Champion’s turn.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Spear of Serenity: Attacks 1 enemy with 1 random ally from the Argonites Faction. The ally joining the attack will use their default skill. Heals all allies by 10% of this Champion’s MAX HP. | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10% | Multiplier: ATK*6; Rating: Strong - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Gift of Thalass: Removes all debuffs from all allies and places a [Block Debuffs] buff and a [Fervor] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Glorious Revival: Revives all dead allies with 50% HP and 50% Turn Meter. Places a 25% [Strengthen] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Shield of the Argolades [P]: Whenever an ally receives a debuff, places a [Shield] buff on that ally equal to 20% of their MAX HP for 1 turn. Fills the Turn Meters of all allies by 15% at the end of this Champion’s turn. | Shield Multiplier: 0.2*Target Max HP"
   ]
 }

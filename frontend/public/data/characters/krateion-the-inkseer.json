@@ -604,5 +604,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Strike, My Scion",
+      "description": "Attacks 1 enemy. The ally with the highest C. DMG will team up and join the attack.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Grasping Depths",
+      "description": "Attacks all enemies. Places a [Block Buffs] debuff and a [Nullify] debuff on each enemy for 2 turns. Also increases the cooldowns of all enemy skills by 3 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs",
+        "Nullify"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Caustic Ink",
+      "description": "Removes all buffs from all enemies, then places an [Obscure] debuff on all enemies for 2 turns. Steals 25% Turn Meter from each enemy under an [Obscure] debuff.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Obscure"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Tidescryer [P]",
+      "description": "Enemies under [Obscure] debuffs receive 25% more damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Fills this Champion's Turn Meter by 20% each time an enemy under an [Obscure] debuff fails to land an attack or effect. Occurs once per skill. Whenever an [Obscure] debuff is removed from an enemy by a skill, places a [Block Active Skills] debuff on that enemy for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Block Active Skills"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Strike, My Scion: Attacks 1 enemy. The ally with the highest C. DMG will team up and join the attack. | Books: Level 1: Damage +20% | Multiplier: 4*DEF; Rating: Strong - View Breakdown",
+    "Grasping Depths: Attacks all enemies. Places a [Block Buffs] debuff and a [Nullify] debuff on each enemy for 2 turns. Also increases the cooldowns of all enemy skills by 3 turns. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 3.7*DEF; Rating: Strong - View Breakdown",
+    "Caustic Ink: Removes all buffs from all enemies, then places an [Obscure] debuff on all enemies for 2 turns. Steals 25% Turn Meter from each enemy under an [Obscure] debuff. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Tidescryer [P]: Enemies under [Obscure] debuffs receive 25% more damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Fills this Champion's Turn Meter by 20% each time an enemy under an [Obscure] debuff fails to land an attack or effect. Occurs once per skill. Whenever an [Obscure] debuff is removed from an enemy by a skill, places a [Block Active Skills] debuff on that enemy for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

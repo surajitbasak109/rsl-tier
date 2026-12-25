@@ -3,7 +3,7 @@
   "name": "Conellia",
   "source_url": "https://hellhades.com/raid/champions/conellia/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/07/conellia.png",
+  "image_url": "/assets/images/conellia.png",
   "faction": "Dwarves",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -528,5 +528,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Surprising Swiftness",
+      "description": "Attacks 1 enemy. Has a 40% chance of increasing the cooldown of one of the target’s Skills by 2 turns at random.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Peace of the Deep",
+      "description": "Has an 80% chance of placing a [Sleep] debuff on all enemies for 1 turn. [Passive Effect] Whenever an enemy loses a [Sleep] debuff placed by this Skill, has a 50% chance of replacing it with a [Fear] debuff for 1 turn instead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Revitalizing Rest",
+      "description": "Places a [Sleep] debuff on an ally for 1 turn. Heals that ally by 50% of their MAX HP and fills their Turn Meter by 50% whenever the [Sleep] debuff expires or gets removed. Heals that ally by 100% and completely fills their Turn Meter if the [Sleep] debuff is lost due to taking damage from an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Surprising Swiftness: Attacks 1 enemy. Has a 40% chance of increasing the cooldown of one of the target’s Skills by 2 turns at random. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 6*ATK; Rating: Strong - View Breakdown",
+    "Peace of the Deep: Has an 80% chance of placing a [Sleep] debuff on all enemies for 1 turn. [Passive Effect] Whenever an enemy loses a [Sleep] debuff placed by this Skill, has a 50% chance of replacing it with a [Fear] debuff for 1 turn instead. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1; Level 5: Cooldown -1",
+    "Revitalizing Rest: Places a [Sleep] debuff on an ally for 1 turn. Heals that ally by 50% of their MAX HP and fills their Turn Meter by 50% whenever the [Sleep] debuff expires or gets removed. Heals that ally by 100% and completely fills their Turn Meter if the [Sleep] debuff is lost due to taking damage from an enemy. (4 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

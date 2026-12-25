@@ -513,5 +513,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exemplar of Stoicism",
+      "description": "Attacks 1 enemy. If there are any enemies under a [Freeze] debuff, also attacks them. Decreases the enemy’s ATK by 3% whenever this Champion hits an enemy with this skill (stacks up to 30%). Also increases this Champion’s ATK by 3% whenever they hit an enemy with this skill (stacks up to 30%).",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cold Company",
+      "description": "Attacks all enemies. Before attacking, has a 100% chance of placing a [Freeze] debuff for 1 turn. Will ignore [Strengthen] , [Ally Protection] and [Unkillable] buffs, as well as 20% of the target's DEF on enemies under a [Freeze] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ever Faithful",
+      "description": "Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, a [Shield] buff, and a 50% [Increase ACC] buff on this Champion for 3 turns, then grants an Extra Turn. The value of the [Shield] is proportional to this Champion's ATK.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate",
+        "Shield",
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 4*ATK"
+      ]
+    },
+    {
+      "name": "Frosty Glare [P]",
+      "description": "Has a 15% chance of placing a [Freeze] debuff on attackers for 1 turn when hit while under a [Shield] buff. Has a 35% chance of placing a [Freeze] debuff on all enemies for 1 turn whenever a [Shield] buff on this Champion is removed by damage.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Exemplar of Stoicism: Attacks 1 enemy. If there are any enemies under a [Freeze] debuff, also attacks them. Decreases the enemy’s ATK by 3% whenever this Champion hits an enemy with this skill (stacks up to 30%). Also increases this Champion’s ATK by 3% whenever they hit an enemy with this skill (stacks up to 30%). | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.5*ATK; Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Cold Company: Attacks all enemies. Before attacking, has a 100% chance of placing a [Freeze] debuff for 1 turn. Will ignore [Strengthen] , [Ally Protection] and [Unkillable] buffs, as well as 20% of the target's DEF on enemies under a [Freeze] debuff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Godlike - View Breakdown",
+    "Ever Faithful: Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, a [Shield] buff, and a 50% [Increase ACC] buff on this Champion for 3 turns, then grants an Extra Turn. The value of the [Shield] is proportional to this Champion's ATK. (5 Turns) | Books: Level 1: Cooldown -1 | Shield Multiplier: 4*ATK",
+    "Frosty Glare [P]: Has a 15% chance of placing a [Freeze] debuff on attackers for 1 turn when hit while under a [Shield] buff. Has a 35% chance of placing a [Freeze] debuff on all enemies for 1 turn whenever a [Shield] buff on this Champion is removed by damage. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%"
   ]
 }

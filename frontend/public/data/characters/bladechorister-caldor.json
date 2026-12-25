@@ -538,5 +538,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Daggersong",
+      "description": "Attacks all enemies. Has a 15% chance of placing a [Stun] debuff for 1 turn. Will ignore 20% of each target’s RES for each [Continuous Heal] buff on this Champion.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Orchestra of War",
+      "description": "Select a target. If the target is an enemy, decreases the duration of all buffs on all enemies by 1 turn. Places a 5% [Poison] debuff on all enemies for 2 turns, and an additional 5% [Poison] for 2 turns for each [Continuous Heal] buff on this Champion. These debuffs cannot be resisted. Then instantly activates one tick of all [Poison] debuffs on all enemies. If the target is an ally, increases the duration of all buffs on all allies by 1 turn, and instantly activates one tick of all [Continuous Heal] buffs on all allies. Places a [Perfect Veil] buff on this Champion for 2 turns. Also places a 15% [Continuous Heal] buff on this Champion for 2 turns, and another 15% [Continuous Heal] buff for each alive ally for 2 turns. Finally, fills this Champion's Turn Meter by 15% for each buff or debuff placed by this skill.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison",
+        "Veil",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Rhythm's Crescendo",
+      "description": "Attacks 1 enemy. Before attacking, has a 100% chance of removing all buffs from the target, and placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on the target for 2 turns. Will ignore 20% of the target’s RES for each [Continuous Heal] buff on this Champion.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Multiplier: Champion: 0.2*Enemy Max HP + 0.1 per Poison or Boss: 0.1*Enemy Max HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sylvan Symphony [P]",
+      "description": "Will ignore 15% of a target’s DEF when attacking while under a [Veil] or [Perfect Veil] buff. This Champion receives 30% less damage from enemies when not under a [Veil] or [Perfect Veil] buff."
+    }
+  ],
+  "skills_text": [
+    "Daggersong: Attacks all enemies. Has a 15% chance of placing a [Stun] debuff for 1 turn. Will ignore 20% of each target’s RES for each [Continuous Heal] buff on this Champion. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +15% | Multiplier: 2.4*ATK; Rating: Legendary - View Breakdown",
+    "Orchestra of War: Select a target. If the target is an enemy, decreases the duration of all buffs on all enemies by 1 turn. Places a 5% [Poison] debuff on all enemies for 2 turns, and an additional 5% [Poison] for 2 turns for each [Continuous Heal] buff on this Champion. These debuffs cannot be resisted. Then instantly activates one tick of all [Poison] debuffs on all enemies. If the target is an ally, increases the duration of all buffs on all allies by 1 turn, and instantly activates one tick of all [Continuous Heal] buffs on all allies. Places a [Perfect Veil] buff on this Champion for 2 turns. Also places a 15% [Continuous Heal] buff on this Champion for 2 turns, and another 15% [Continuous Heal] buff for each alive ally for 2 turns. Finally, fills this Champion's Turn Meter by 15% for each buff or debuff placed by this skill. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Rhythm's Crescendo: Attacks 1 enemy. Before attacking, has a 100% chance of removing all buffs from the target, and placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on the target for 2 turns. Will ignore 20% of the target’s RES for each [Continuous Heal] buff on this Champion. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: 5*ATK; Multiplier: Champion: 0.2*Enemy Max HP + 0.1 per Poison or Boss: 0.1*Enemy Max HP; Rating: Godlike - View Breakdown",
+    "Sylvan Symphony [P]: Will ignore 15% of a target’s DEF when attacking while under a [Veil] or [Perfect Veil] buff. This Champion receives 30% less damage from enemies when not under a [Veil] or [Perfect Veil] buff."
   ]
 }

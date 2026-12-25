@@ -520,5 +520,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Under the Skin",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Each hit will also ignore 50% of the target's RES if Oella is on the same team. If the target is under an [Increase DEF] buff, each hit has a 80% chance of removing it. This effect cannot be resisted.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Resurging Reversal",
+      "description": "Removes all debuffs from this Champion and heals them by 20% of their MAX HP. Heals this Champion by an additional 20% of their MAX HP for each debuff removed. Then, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. The value of the [Shield] also increases by 5% for each debuff removed. Finally, attacks 1 enemy. Will ignore [Shield] buffs. Damage increases by 20% for each debuff removed by this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: (0.2*HP)+(0.2*HP*Removed Debuffs)",
+        "Shield Multiplier: 4*ATK"
+      ]
+    },
+    {
+      "name": "Somnolence Spores",
+      "description": "Attacks all enemies. Has a 100% chance of placing a [Sleep] debuff for 1 turn and a 30% [Decrease SPD] debuff for 2 turns. If Oella is on the same team, will place a [Stun] debuff instead of [Sleep] , and ignore 50% of each target's RES. Fills this Champion's Turn Meter by 15% whenever a [Sleep] or [Stun] debuff placed by this skill expires. If Oella is on the same team, grants this Champion an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Sleep",
+        "Stun",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metabolism [P]",
+      "description": "Has a 15% chance of decreasing the cooldown of one of this Champion’s skills by 1 turn every time they are healed by a [Continuous Heal] buff. The chance increases to 30% if Oella is on the same team."
+    }
+  ],
+  "skills_text": [
+    "Under the Skin: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Each hit will also ignore 50% of the target's RES if Oella is on the same team. If the target is under an [Increase DEF] buff, each hit has a 80% chance of removing it. This effect cannot be resisted. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 1.6*ATK; Rating: Average - View Breakdown",
+    "Resurging Reversal: Removes all debuffs from this Champion and heals them by 20% of their MAX HP. Heals this Champion by an additional 20% of their MAX HP for each debuff removed. Then, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. The value of the [Shield] also increases by 5% for each debuff removed. Finally, attacks 1 enemy. Will ignore [Shield] buffs. Damage increases by 20% for each debuff removed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown; Heal Multiplier: (0.2*HP)+(0.2*HP*Removed Debuffs); Shield Multiplier: 4*ATK",
+    "Somnolence Spores: Attacks all enemies. Has a 100% chance of placing a [Sleep] debuff for 1 turn and a 30% [Decrease SPD] debuff for 2 turns. If Oella is on the same team, will place a [Stun] debuff instead of [Sleep] , and ignore 50% of each target's RES. Fills this Champion's Turn Meter by 15% whenever a [Sleep] or [Stun] debuff placed by this skill expires. If Oella is on the same team, grants this Champion an Extra Turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Strong - View Breakdown",
+    "Metabolism [P]: Has a 15% chance of decreasing the cooldown of one of this Champion’s skills by 1 turn every time they are healed by a [Continuous Heal] buff. The chance increases to 30% if Oella is on the same team."
   ]
 }

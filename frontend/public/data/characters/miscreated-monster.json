@@ -507,5 +507,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Meaty Fists",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 15% chance of placing a [Stun] debuff for 1 turn. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 1 turn if the [Stun] debuff is placed.",
+      "effects": [
+        "Stun",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lightning Storm",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Stun] debuff for 1 turn. Places a [Shield] buff on all allies for 3 turns equal to 25% of the damage inflicted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.21*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.25*Damage Dealt"
+      ]
+    },
+    {
+      "name": "It's Alive",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 3 turns. Heals this Champion by 50% of their MAX HP. Places a 15% [Continuous Heal] buff on this Champion for 3 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Ally Protect",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Spooky Groan [P]",
+      "description": "Places a [Fear] debuff on the attacker for 1 turn whenever an ally is attacked while under an [Ally Protection] buff.",
+      "effects": [
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Meaty Fists: Attacks 1 enemy 2 times. Each hit has a 15% chance of placing a [Stun] debuff for 1 turn. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 1 turn if the [Stun] debuff is placed. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown",
+    "Lightning Storm: Attacks all enemies. Has a 50% chance of placing a [Stun] debuff for 1 turn. Places a [Shield] buff on all allies for 3 turns equal to 25% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.21*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.25*Damage Dealt",
+    "It's Alive: Places a 50% [Ally Protection] buff on all allies except this Champion for 3 turns. Heals this Champion by 50% of their MAX HP. Places a 15% [Continuous Heal] buff on this Champion for 3 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.5*HP",
+    "Spooky Groan [P]: Places a [Fear] debuff on the attacker for 1 turn whenever an ally is attacked while under an [Ally Protection] buff."
   ]
 }

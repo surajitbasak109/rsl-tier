@@ -3,7 +3,7 @@
   "name": "Altan",
   "source_url": "https://hellhades.com/raid/champions/altan/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Altan.jpg",
+  "image_url": "/assets/images/altan.png",
   "faction": "Barbarians",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -538,5 +538,54 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Searing Blow",
+      "description": "Attacks 1 enemy. Has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wall of Flame",
+      "description": "Attacks 1 enemy. Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a [Shield] buff on all allies for 2 turns equal to 20% of their MAX HP if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Shield Multiplier: 0.2*Target Max HP"
+      ]
+    },
+    {
+      "name": "Fiery Rebirth [P]",
+      "description": "Revives a random ally with 30% HP every time this Champion kills an enemy. Resets the cooldowns on this Champion's Skills if this Champion kills an enemy and all allies are alive."
+    }
+  ],
+  "skills_text": [
+    "Searing Blow: Attacks 1 enemy. Has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Damage +10% | Multiplier: 3.3*DEF; Rating: Average - View Breakdown",
+    "Wall of Flame: Attacks 1 enemy. Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a [Shield] buff on all allies for 2 turns equal to 20% of their MAX HP if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.6*DEF; Rating: Legendary - View Breakdown; Shield Multiplier: 0.2*Target Max HP",
+    "Fiery Rebirth [P]: Revives a random ally with 30% HP every time this Champion kills an enemy. Resets the cooldowns on this Champion's Skills if this Champion kills an enemy and all allies are alive."
   ]
 }

@@ -534,5 +534,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hexbloom",
+      "description": "Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Fills this Champion's Turn Meter by an additional 10% if the enemy is under a [Hex] debuff. Will counterattack using this skill when hit by enemies under a [Hex] debuff. This skill also deals 50% more damage when counterattacking.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Capricious Spite",
+      "description": "Attacks all enemies 2 times. Damage increases by 15% for each enemy under a [Hex] debuff. Will ignore [Shield] , [Block Damage] , and [Strengthen] buffs. Fills this Champion's Turn Meter by 30%. Fills this Champion's Turn Meter by an additional 20% for each enemy killed by this skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*ATK*(1+0.15*Enemy Hex Count)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mindsnare Cloud",
+      "description": "Places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a [Deathbrand] debuff on a target enemy for 2 turns. Also has a 75% chance of placing a [Hex] debuff on all enemies for 2 turns. Will ignore [Block Debuffs] buffs. Also places a protected [Block Damage] buff on this Champion for 2 turns. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Deathbrand",
+        "Hex",
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Fanglilac Frenzy [P]",
+      "description": "Whenever this Champion kills an enemy in a battle, will ignore 10% of any target's DEF. (stacks up to 30%). Whenever this Champion kills 2 or more enemies in a battle, this Champion will receive a [Shield] buff for 2 turns at the end of their own turn. The value of the [Shield] is equal to 400% of this Champion's ATK. Whenever this Champion kills 3 or more enemies in a battle, places a [Block Revive] debuff on any subsequent enemies killed by this Champion.",
+      "effects": [
+        "Shield",
+        "Block Revive"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 4*ATK"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hexbloom: Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Fills this Champion's Turn Meter by an additional 10% if the enemy is under a [Hex] debuff. Will counterattack using this skill when hit by enemies under a [Hex] debuff. This skill also deals 50% more damage when counterattacking. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Capricious Spite: Attacks all enemies 2 times. Damage increases by 15% for each enemy under a [Hex] debuff. Will ignore [Shield] , [Block Damage] , and [Strengthen] buffs. Fills this Champion's Turn Meter by 30%. Fills this Champion's Turn Meter by an additional 20% for each enemy killed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.3*ATK*(1+0.15*Enemy Hex Count); Rating: Godlike - View Breakdown",
+    "Mindsnare Cloud: Places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a [Deathbrand] debuff on a target enemy for 2 turns. Also has a 75% chance of placing a [Hex] debuff on all enemies for 2 turns. Will ignore [Block Debuffs] buffs. Also places a protected [Block Damage] buff on this Champion for 2 turns. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Fanglilac Frenzy [P]: Whenever this Champion kills an enemy in a battle, will ignore 10% of any target's DEF. (stacks up to 30%). Whenever this Champion kills 2 or more enemies in a battle, this Champion will receive a [Shield] buff for 2 turns at the end of their own turn. The value of the [Shield] is equal to 400% of this Champion's ATK. Whenever this Champion kills 3 or more enemies in a battle, places a [Block Revive] debuff on any subsequent enemies killed by this Champion. | Shield Multiplier: 4*ATK"
   ]
 }

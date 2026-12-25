@@ -537,5 +537,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sear The Meat",
+      "description": "Attacks 1 enemy 2 times. Each hit has an 80% chance of placing a 100% [Heal Reduction] debuff for 2 turns. Teams up with 1 random ally from the Ogryn Tribes Faction. The ally joining the attack will use their default skill.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blisterblast",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 25% [Weaken] debuff for 2 turns. Increases the duration of all [Continuous Heal] buffs on all allies by 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Warbeat Rhythm",
+      "description": "Restores 50% of each ally's destroyed MAX HP. Places a 30% [Reflect Damage] buff and a 15% [Continuous Heal] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Reflect Damage",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "House Special [P]",
+      "description": "Whenever a [Continuous Heal] buff is activated on an ally, has a 25% chance to decrease the duration of all debuffs on that ally by 1 turn.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sear The Meat: Attacks 1 enemy 2 times. Each hit has an 80% chance of placing a 100% [Heal Reduction] debuff for 2 turns. Teams up with 1 random ally from the Ogryn Tribes Faction. The ally joining the attack will use their default skill. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.8*ATK; Rating: Strong - View Breakdown",
+    "Blisterblast: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 25% [Weaken] debuff for 2 turns. Increases the duration of all [Continuous Heal] buffs on all allies by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.2*ATK; Rating: Strong - View Breakdown",
+    "Warbeat Rhythm: Restores 50% of each ally's destroyed MAX HP. Places a 30% [Reflect Damage] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "House Special [P]: Whenever a [Continuous Heal] buff is activated on an ally, has a 25% chance to decrease the duration of all debuffs on that ally by 1 turn. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

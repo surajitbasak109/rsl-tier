@@ -534,5 +534,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Conflagrate",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of increasing the duration of any [HP Burn] debuffs on the target by 1 turn. Each hit also has a 50% chance of decreasing the duration of a random buff on the target by 1 turn. If the target is under a [HP Burn] debuff, the chance increases to 100%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Forest Fire",
+      "description": "Removes all buffs from all enemies. Has an 80% chance of placing a [HP Burn] debuff on all enemies for 2 turns. If a target is already under a [HP Burn] debuff, instantly detonates all stacks of any [HP Burn] debuff on that target. Then has an 80% chance to place a [HP Burn] debuff for 2 turns on all enemies without one. Places a [Block Buffs] debuff on all enemies for 2 turns. Any [HP Burn] debuffs placed on Bosses are protected.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "HP Burn",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ]
+    },
+    {
+      "name": "Blazing Panic",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff, a 60% [Decrease DEF] debuff, and a [Hex] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Decrease Defense",
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +25%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stoked [P]",
+      "description": "Allies deal 10% more damage against enemies under [HP Burn] debuffs. Whenever this Champion is attacked by an enemy under a [HP Burn] debuff, heals this Champion by 35% of the damage received and heals all allies by 20% of the damage received. Also has a 50% chance to instantly activate any [HP Burn] debuffs on the attacker.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.35*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Conflagrate: Attacks 1 enemy 3 times. Each hit has a 50% chance of increasing the duration of any [HP Burn] debuffs on the target by 1 turn. Each hit also has a 50% chance of decreasing the duration of a random buff on the target by 1 turn. If the target is under a [HP Burn] debuff, the chance increases to 100%. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.4*ATK; Rating: Average - View Breakdown",
+    "Forest Fire: Removes all buffs from all enemies. Has an 80% chance of placing a [HP Burn] debuff on all enemies for 2 turns. If a target is already under a [HP Burn] debuff, instantly detonates all stacks of any [HP Burn] debuff on that target. Then has an 80% chance to place a [HP Burn] debuff for 2 turns on all enemies without one. Places a [Block Buffs] debuff on all enemies for 2 turns. Any [HP Burn] debuffs placed on Bosses are protected. (3 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%",
+    "Blazing Panic: Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff, a 60% [Decrease DEF] debuff, and a [Hex] debuff for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +25%; Level 2: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Weak - View Breakdown",
+    "Stoked [P]: Allies deal 10% more damage against enemies under [HP Burn] debuffs. Whenever this Champion is attacked by an enemy under a [HP Burn] debuff, heals this Champion by 35% of the damage received and heals all allies by 20% of the damage received. Also has a 50% chance to instantly activate any [HP Burn] debuffs on the attacker. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5% | Heal Multiplier: 0.35*Damage Dealt"
   ]
 }

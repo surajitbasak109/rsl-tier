@@ -556,5 +556,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Seismic Quake",
+      "description": "Attacks 1 enemy. Will ignore 5% of the target’s DEF for each buff on this Champion.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloody Larceny",
+      "description": "Attacks 1 enemy. Steals 2 buffs from a target enemy. This effect cannot be resisted. If this attack is critical, repeats the attack once.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.34*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Exterminate the Weak",
+      "description": "Attacks all enemies. Damage of this skill increases by 30% if this Champion's MAX HP is higher than each target's MAX HP.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.31*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Limitless Science [P]",
+      "description": "This Champion’s C. DMG is increased by 1% for every 1,000 HP they have. Increases this Champion’s MAX HP by 20% (stacks up to 100%) and SPD by 20 (stacks up to 100) whenever this Champion kills an enemy. Resets each Round."
+    }
+  ],
+  "skills_text": [
+    "Seismic Quake: Attacks 1 enemy. Will ignore 5% of the target’s DEF for each buff on this Champion. | Books: Level 1: Damage +20% | Multiplier: 0.23*HP; Rating: Legendary - View Breakdown",
+    "Bloody Larceny: Attacks 1 enemy. Steals 2 buffs from a target enemy. This effect cannot be resisted. If this attack is critical, repeats the attack once. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 0.34*HP; Rating: Godlike - View Breakdown",
+    "Exterminate the Weak: Attacks all enemies. Damage of this skill increases by 30% if this Champion's MAX HP is higher than each target's MAX HP. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 0.31*HP; Rating: Legendary - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Limitless Science [P]: This Champion’s C. DMG is increased by 1% for every 1,000 HP they have. Increases this Champion’s MAX HP by 20% (stacks up to 100%) and SPD by 20 (stacks up to 100) whenever this Champion kills an enemy. Resets each Round."
   ]
 }

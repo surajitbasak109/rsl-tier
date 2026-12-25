@@ -517,5 +517,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blade Juggler",
+      "description": "Attacks 1 enemy. Places a 50% [Increase ATK] buff on all allies for 1 turn.",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Earthdancer",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff and a [Block Buffs] debuff for 2 turns. Also decreases the Turn Meters of all enemies by 20%. If Modo of the Peal is on the same team, steals 20% of each enemy’s Turn Meter instead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blessing of the Sands",
+      "description": "Places a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of removing all buffs from all enemies. If Modo of the Peal is on the same team, has a 75% chance of stealing all buffs from all enemies instead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Beguiling Moves [P]",
+      "description": "[Passive Effect] When hit, has a 15% chance of randomly changing the attacker’s critical hits to weak, normal, or strong hits. If Modo of the Peal is on the same team, the chance increases to 30%. [Active Effect] Whenever this Champion is hit, increases the Turn Meter of the ally with the highest ATK by 50%.",
+      "cooldown": "1 Turns"
+    }
+  ],
+  "skills_text": [
+    "Blade Juggler: Attacks 1 enemy. Places a 50% [Increase ATK] buff on all allies for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 4.5*ATK; Rating: Strong - View Breakdown",
+    "Earthdancer: Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff and a [Block Buffs] debuff for 2 turns. Also decreases the Turn Meters of all enemies by 20%. If Modo of the Peal is on the same team, steals 20% of each enemy’s Turn Meter instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Blessing of the Sands: Places a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of removing all buffs from all enemies. If Modo of the Peal is on the same team, has a 75% chance of stealing all buffs from all enemies instead. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Beguiling Moves [P]: [Passive Effect] When hit, has a 15% chance of randomly changing the attacker’s critical hits to weak, normal, or strong hits. If Modo of the Peal is on the same team, the chance increases to 30%. [Active Effect] Whenever this Champion is hit, increases the Turn Meter of the ally with the highest ATK by 50%. (1 Turns)"
   ]
 }

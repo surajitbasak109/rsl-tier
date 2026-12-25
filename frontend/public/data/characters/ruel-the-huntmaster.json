@@ -535,5 +535,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Vile Arrows",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Transfers a random debuff from this Champion to the target if the target is under a [Hex] debuff.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unleash the Hunt",
+      "description": "Attacks all enemies. Places an extra hit on enemies under [Hex] debuffs. Will ignore 25% of each target's DEF if there are 4 or more enemies under [Hex] debuffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stalk Prey",
+      "description": "Places a 50% [Increase ACC] buff on all allies for 2 turns, then places a [Hex] debuff on all enemies for 2 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns and fills this Champion's Turn Meter by 50%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Hex",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Marked Quarry",
+      "description": "Decreases the SPD of enemies under [Hex] debuffs by 5% and decreases the RES of those enemies by 10%. Also increases the damage enemies under [Hex] debuffs receive by 10% and decreases the value of heals they receive by 30%. These effects do not stack if there are multiple Ruels on the same team."
+    }
+  ],
+  "skills_text": [
+    "Vile Arrows: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Transfers a random debuff from this Champion to the target if the target is under a [Hex] debuff. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown",
+    "Unleash the Hunt: Attacks all enemies. Places an extra hit on enemies under [Hex] debuffs. Will ignore 25% of each target's DEF if there are 4 or more enemies under [Hex] debuffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Stalk Prey: Places a 50% [Increase ACC] buff on all allies for 2 turns, then places a [Hex] debuff on all enemies for 2 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns and fills this Champion's Turn Meter by 50%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Marked Quarry: Decreases the SPD of enemies under [Hex] debuffs by 5% and decreases the RES of those enemies by 10%. Also increases the damage enemies under [Hex] debuffs receive by 10% and decreases the value of heals they receive by 30%. These effects do not stack if there are multiple Ruels on the same team."
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Armiger",
   "source_url": "https://hellhades.com/raid/champions/armiger/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Armiger.jpg",
+  "image_url": "/assets/images/armiger.png",
   "faction": "Sacred Order",
   "affinity": "Spirit",
   "overall_rating": 3.5,
@@ -481,5 +481,44 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Riposte",
+      "description": "Attacks 1 enemy. Decreases the Turn Meter by 30% if this attack is critical.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lay to Rest",
+      "description": "Attacks 1 enemy. Enemies killed by this skill cannot be revived.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.9*DEF+0.05*Target Max HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Riposte: Attacks 1 enemy. Decreases the Turn Meter by 30% if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4*DEF; Rating: Weak - View Breakdown",
+    "Lay to Rest: Attacks 1 enemy. Enemies killed by this skill cannot be revived. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 2.9*DEF+0.05*Target Max HP; Rating: Weak - View Breakdown"
   ]
 }

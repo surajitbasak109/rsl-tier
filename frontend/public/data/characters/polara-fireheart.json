@@ -570,5 +570,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Burning Zeal",
+      "description": "Attacks 1 enemy. Places an extra hit if the target is under any buffs or debuffs. Has a 25% chance of granting an Extra Turn.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK+1.2*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Faithful Conflagration",
+      "description": "Attacks 1 enemy 3 times. Each hit will ignore 25% of the target's DEF. Will ignore 50% of the target's DEF instead, if the target is under a [HP Burn] debuff or a [Freeze] debuff. Will ignore 100% of the target's DEF instead, if the target is under both debuffs. Each hit also destroys the target's DEF and RES by 3% (stacks up to 30%). Places a [HP Burn] debuff on all enemies for 2 turns. This debuff cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK+1.2*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pyro Maxima",
+      "description": "Attacks all enemies. Before attacking, instantly detonates all stacks of any [HP Burn] debuff on the initial target, then places another [HP Burn] debuff on all enemies for 1 turn. This debuff cannot be resisted. This attack deals single-target damage to each target individually, rather than AoE damage. Will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Places a [Block Revive] debuff on targets that are killed while under a [HP Burn] debuff or a [Freeze] debuff. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK+1.2*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Elemental Mistress [P]",
+      "description": "This Champion deals 50% more damage against enemies under a [HP Burn] debuff or a [Freeze] debuff, and receives 50% less damage from enemies under [HP Burn] debuffs. This Champion deals 100% more damage against enemies under both [HP Burn] and [Freeze] debuffs. This Champion ignores the damage reduction granted by [Freeze] debuffs. This Champion is immune to both [Freeze] and [HP Burn] debuffs."
+    }
+  ],
+  "skills_text": [
+    "Burning Zeal: Attacks 1 enemy. Places an extra hit if the target is under any buffs or debuffs. Has a 25% chance of granting an Extra Turn. | Books: Level 1: Damage +20% | Multiplier: 4*ATK+1.2*DEF; Rating: Godlike - View Breakdown",
+    "Faithful Conflagration: Attacks 1 enemy 3 times. Each hit will ignore 25% of the target's DEF. Will ignore 50% of the target's DEF instead, if the target is under a [HP Burn] debuff or a [Freeze] debuff. Will ignore 100% of the target's DEF instead, if the target is under both debuffs. Each hit also destroys the target's DEF and RES by 3% (stacks up to 30%). Places a [HP Burn] debuff on all enemies for 2 turns. This debuff cannot be resisted. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 1.8*ATK+1.2*DEF; Rating: Godlike - View Breakdown",
+    "Pyro Maxima: Attacks all enemies. Before attacking, instantly detonates all stacks of any [HP Burn] debuff on the initial target, then places another [HP Burn] debuff on all enemies for 1 turn. This debuff cannot be resisted. This attack deals single-target damage to each target individually, rather than AoE damage. Will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Places a [Block Revive] debuff on targets that are killed while under a [HP Burn] debuff or a [Freeze] debuff. Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 4*ATK+1.2*DEF; Rating: Godlike - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Elemental Mistress [P]: This Champion deals 50% more damage against enemies under a [HP Burn] debuff or a [Freeze] debuff, and receives 50% less damage from enemies under [HP Burn] debuffs. This Champion deals 100% more damage against enemies under both [HP Burn] and [Freeze] debuffs. This Champion ignores the damage reduction granted by [Freeze] debuffs. This Champion is immune to both [Freeze] and [HP Burn] debuffs."
   ]
 }

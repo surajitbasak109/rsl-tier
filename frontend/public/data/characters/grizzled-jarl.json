@@ -506,5 +506,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Massive Halberd",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ancestral Shield",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a [Block Debuffs] buff on all allies for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Earthstomp",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff on all enemies for 2 turns. Destroys each target’s MAX HP by 30% of the damage inflicted.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Buff/Debuff Chance +15%",
+        "Level 7: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Massive Halberd: Attacks 1 enemy. Has a 35% chance of placing a 100% [Heal Reduction] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Weak - View Breakdown",
+    "Ancestral Shield: Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a [Block Debuffs] buff on all allies for 1 turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Earthstomp: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff on all enemies for 2 turns. Destroys each target’s MAX HP by 30% of the damage inflicted. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Buff/Debuff Chance +10%; Level 6: Buff/Debuff Chance +15%; Level 7: Cooldown -1 | Multiplier: 3.3*DEF; Rating: Average - View Breakdown"
   ]
 }

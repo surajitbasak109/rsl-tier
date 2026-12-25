@@ -555,5 +555,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Snow Hurricane",
+      "description": "Attacks 1 enemy. Heals all allies by 10% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    },
+    {
+      "name": "Verglas Wave",
+      "description": "Attacks all enemies 2 times. The damage dealt by this skill increases by 5% for each ally above 50% HP. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF+0.05*Target Max HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Yuletide Abeyance",
+      "description": "Attacks all enemies. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns. Places a 25% [Strengthen] buff and a [Counterattack] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Strengthen",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spirit Of Giving [P]",
+      "description": "[Active Effect] Places a [Revive on Death] buff for 1 turn on an ally when that ally's HP falls below 50%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Passive Effect] At the start of this Champion's turn, removes one random debuff from a random ally and fills their Turn Meter by 10%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Snow Hurricane: Attacks 1 enemy. Heals all allies by 10% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 3.6*DEF; Rating: Strong - View Breakdown; Heal Multiplier: 0.1*Target Max HP",
+    "Verglas Wave: Attacks all enemies 2 times. The damage dealt by this skill increases by 5% for each ally above 50% HP. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 2*DEF+0.05*Target Max HP; Rating: Legendary - View Breakdown",
+    "Yuletide Abeyance: Attacks all enemies. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns. Places a 25% [Strengthen] buff and a [Counterattack] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 4.4*DEF; Rating: Strong - View Breakdown",
+    "Spirit Of Giving [P]: [Active Effect] Places a [Revive on Death] buff for 1 turn on an ally when that ally's HP falls below 50%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Passive Effect] At the start of this Champion's turn, removes one random debuff from a random ally and fills their Turn Meter by 10%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

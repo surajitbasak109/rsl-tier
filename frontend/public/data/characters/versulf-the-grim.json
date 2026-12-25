@@ -549,5 +549,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Stern Admonishing",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Provoke] debuff for 1 turn. Also places a [Shield] buff on this Champion for 2 turns equal to 10% of their MAX HP.",
+      "effects": [
+        "Provoke",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Reign of Sorrow",
+      "description": "Attacks all enemies. Places an extra hit on enemies under [Stun] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] debuffs. Each hit has a 75% chance of placing a [Leech] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Quality Minions",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Infectious Fury [P]",
+      "description": "When hit, has a 20% chance of placing a [Provoke] debuff on the attacker for 1 turn. Occurs once per hit.",
+      "effects": [
+        "Provoke"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Stern Admonishing: Attacks 1 enemy. Has a 50% chance of placing a [Provoke] debuff for 1 turn. Also places a [Shield] buff on this Champion for 2 turns equal to 10% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Reign of Sorrow: Attacks all enemies. Places an extra hit on enemies under [Stun] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] debuffs. Each hit has a 75% chance of placing a [Leech] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.25*HP; Rating: Strong - View Breakdown",
+    "Quality Minions: Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Infectious Fury [P]: When hit, has a 20% chance of placing a [Provoke] debuff on the attacker for 1 turn. Occurs once per hit."
   ]
 }

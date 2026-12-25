@@ -512,5 +512,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Panic Spread",
+      "description": "Attacks 1 enemy. Has a 20% chance of placing a [Fear] debuff for 1 turn. This chance increases to 30% if the target is under 1 debuff. This chance increases to 45% if the target is under 2 or more debuffs.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Tricks and Treats",
+      "description": "Attacks all enemies. Has a 40% chance of stealing 1 random buff from each target. Places a [Block debuffs] buff on all allies for 2 turns if any buff is stolen. Places a [True Fear] debuff for 1 turn on enemies who have buffs stolen.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Midnight Ritual",
+      "description": "Removes all buffs from enemies. Places a 50% [Decrease ATK] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Witch's Grace [P]",
+      "description": "Places a [Shield] buff on this Champion equal to 10% of their MAX HP at the start of each turn. When attacked while under a [Shield] buff, has a 35% chance of placing a [Fear] debuff on the attacker for 1 turn.",
+      "effects": [
+        "Shield",
+        "Fear"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.1*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Panic Spread: Attacks 1 enemy. Has a 20% chance of placing a [Fear] debuff for 1 turn. This chance increases to 30% if the target is under 1 debuff. This chance increases to 45% if the target is under 2 or more debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4.2*ATK; Rating: Weak - View Breakdown",
+    "Tricks and Treats: Attacks all enemies. Has a 40% chance of stealing 1 random buff from each target. Places a [Block debuffs] buff on all allies for 2 turns if any buff is stolen. Places a [True Fear] debuff for 1 turn on enemies who have buffs stolen. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Weak - View Breakdown",
+    "Midnight Ritual: Removes all buffs from enemies. Places a 50% [Decrease ATK] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Witch's Grace [P]: Places a [Shield] buff on this Champion equal to 10% of their MAX HP at the start of each turn. When attacked while under a [Shield] buff, has a 35% chance of placing a [Fear] debuff on the attacker for 1 turn. | Shield Multiplier: 0.1*HP"
   ]
 }

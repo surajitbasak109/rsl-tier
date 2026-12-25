@@ -507,5 +507,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Foe Mangler",
+      "description": "Attacks 1 enemy 2 times. Has a 25% chance of granting an Extra Turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hatchet Barrage",
+      "description": "Attacks all enemies. The damage inflicted by this skill increases by 10% for each buff on this Champion. Decreases the cooldown of this skill by 1 turn if this attack kills an enemy. If this attack kills 2 or more enemies, grants this Champion an Extra Turn instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK*(1+0.1*Active Buff Count)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "First Ax's Fury",
+      "description": "Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Will ignore [Shield] buffs. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brutal Vehemence [P]",
+      "description": "Each Extra Turn this Champion gets increases their C. DMG by 10% (stacks up to 50%). Each Extra Turn this Champion gets also decreases the damage they receive by 5% (stacks up to 50%)."
+    }
+  ],
+  "skills_text": [
+    "Foe Mangler: Attacks 1 enemy 2 times. Has a 25% chance of granting an Extra Turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
+    "Hatchet Barrage: Attacks all enemies. The damage inflicted by this skill increases by 10% for each buff on this Champion. Decreases the cooldown of this skill by 1 turn if this attack kills an enemy. If this attack kills 2 or more enemies, grants this Champion an Extra Turn instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK*(1+0.1*Active Buff Count); Rating: Legendary - View Breakdown",
+    "First Ax's Fury: Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Will ignore [Shield] buffs. Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3*ATK; Rating: Legendary - View Breakdown",
+    "Brutal Vehemence [P]: Each Extra Turn this Champion gets increases their C. DMG by 10% (stacks up to 50%). Each Extra Turn this Champion gets also decreases the damage they receive by 5% (stacks up to 50%)."
   ]
 }

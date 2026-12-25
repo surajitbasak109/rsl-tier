@@ -3,7 +3,7 @@
   "name": "Bystophus",
   "source_url": "https://hellhades.com/raid/champions/bystophus/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/bystophus-splash-5-2.png",
+  "image_url": "/assets/images/bystophus.png",
   "faction": "Knight Revenant",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -538,5 +538,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Horror",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Block Active Skills] debuff for 1 turn. Has a 35% chance of placing a [True Fear] debuff for 1 turn on targets under [Block Active Skills] debuffs.",
+      "effects": [
+        "Fear",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shadow Strike",
+      "description": "Attacks all enemies. Inflicts a critical hit against targets under [Block Active Skills] debuffs. Heals by 20% of the damage inflicted.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: Damage Dealt*0.2"
+      ]
+    },
+    {
+      "name": "Crumble",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Horror: Attacks 1 enemy. Has a 50% chance of placing a [Block Active Skills] debuff for 1 turn. Has a 35% chance of placing a [True Fear] debuff for 1 turn on targets under [Block Active Skills] debuffs. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Damage +10% | Multiplier: 3.3*ATK; Rating: Strong - View Breakdown",
+    "Shadow Strike: Attacks all enemies. Inflicts a critical hit against targets under [Block Active Skills] debuffs. Heals by 20% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Damage +20% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown; Heal Multiplier: Damage Dealt*0.2",
+    "Crumble: Attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown"
   ]
 }

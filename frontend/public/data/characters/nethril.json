@@ -3,7 +3,7 @@
   "name": "Nethril",
   "source_url": "https://hellhades.com/raid/champions/nethril/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Nethril.jpg",
+  "image_url": "/assets/images/nethril.png",
   "faction": "Undead Hordes",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -565,5 +565,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blood Harvest",
+      "description": "Attacks 1 enemy 3 times. Has a 30% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ghastly Horrors",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Stun] debuff on all enemies for 1 turn. Places a 30% [Decrease SPD] debuff for 2 turns if the target is not under a [Stun] debuff.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bat Swarm",
+      "description": "Attacks all enemies. Decreases the Turn Meter by 75%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Blood Harvest: Attacks 1 enemy 3 times. Has a 30% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: ATK; Rating: Weak - View Breakdown",
+    "Ghastly Horrors: Attacks all enemies. Has a 50% chance of placing a [Stun] debuff on all enemies for 1 turn. Places a 30% [Decrease SPD] debuff for 2 turns if the target is not under a [Stun] debuff. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 4.8*ATK; Rating: Strong - View Breakdown",
+    "Bat Swarm: Attacks all enemies. Decreases the Turn Meter by 75%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown"
   ]
 }

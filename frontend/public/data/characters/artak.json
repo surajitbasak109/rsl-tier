@@ -3,7 +3,7 @@
   "name": "Artak",
   "source_url": "https://hellhades.com/raid/champions/artak/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/05/Artak-Splash-Artwork.png",
+  "image_url": "/assets/images/artak.png",
   "faction": "Orcs",
   "affinity": "Magic",
   "overall_rating": 4.5,
@@ -544,5 +544,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Chaosrazor",
+      "description": "Attacks all enemies. Has a 35% chance to extend the duration of any [HP Burn] debuffs on each target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dogs of War",
+      "description": "Attacks all enemies. Before attacking, instantly activates one tick of all [HP Burn] debuffs on all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Purifyre",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. Restores this Champion’s destroyed MAX HP by 10% for each [HP Burn] debuff placed by this skill. Heals this Champion by 5% of their MAX HP for each [HP Burn] debuff attempt blocked or resisted by the enemy team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.14*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Burning Blood [P]",
+      "description": "Whenever a [HP Burn] debuff is activated, destroys this Champion’s MAX HP by 5%. Stacks up to 50%. Increases this Champion’s DMG, C. DMG, and DEF by 1% for each 1% of their destroyed MAX HP. Also increases this Champion’s SPD and RES by 2 for each 1% of their destroyed MAX HP."
+    }
+  ],
+  "skills_text": [
+    "Chaosrazor: Attacks all enemies. Has a 35% chance to extend the duration of any [HP Burn] debuffs on each target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown",
+    "Dogs of War: Attacks all enemies. Before attacking, instantly activates one tick of all [HP Burn] debuffs on all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "Purifyre: Attacks all enemies 2 times. The first hit has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. Restores this Champion’s destroyed MAX HP by 10% for each [HP Burn] debuff placed by this skill. Heals this Champion by 5% of their MAX HP for each [HP Burn] debuff attempt blocked or resisted by the enemy team. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.14*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Burning Blood [P]: Whenever a [HP Burn] debuff is activated, destroys this Champion’s MAX HP by 5%. Stacks up to 50%. Increases this Champion’s DMG, C. DMG, and DEF by 1% for each 1% of their destroyed MAX HP. Also increases this Champion’s SPD and RES by 2 for each 1% of their destroyed MAX HP."
   ]
 }

@@ -499,5 +499,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Obsidian Blade",
+      "description": "Attacks 1 enemy. Has a 50% chance of increasing the cooldown of a random active skill on the target by 2 turns. Also fills the Turn Meters of all allies by 10%.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Magicks of Ireth",
+      "description": "Has a 75% chance of removing all buffs from all enemies. Decreases the Turn Meters of all enemies whose Turn Meter is equal to or lower than 50% by 20%. If an enemy’s Turn Meter is more than 50% full, decreases it to 50% instead. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies whose Turn Meter was reduced to 50%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "To Death, Unsurrendered",
+      "description": "Teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. Before attacking, places a 50% [Increase ATK] buff and a 7.5% [Shatter] buff on all allies for 2 turns. Decreases the cooldowns of all allies’ active skills, except this Champion’s, by 1 turn if the target is killed.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Dark Whisperings [P]",
+      "description": "[Passive Effect] Allies inflict 20% more damage against enemies under [Stun] debuffs. [Active Effect] Whenever an ally is killed, instantly activates the Magicks of Ireth skill. Will not put the skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Obsidian Blade: Attacks 1 enemy. Has a 50% chance of increasing the cooldown of a random active skill on the target by 2 turns. Also fills the Turn Meters of all allies by 10%. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 4.5*ATK; Rating: Strong - View Breakdown",
+    "Magicks of Ireth: Has a 75% chance of removing all buffs from all enemies. Decreases the Turn Meters of all enemies whose Turn Meter is equal to or lower than 50% by 20%. If an enemy’s Turn Meter is more than 50% full, decreases it to 50% instead. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies whose Turn Meter was reduced to 50%. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "To Death, Unsurrendered: Teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. Before attacking, places a 50% [Increase ATK] buff and a 7.5% [Shatter] buff on all allies for 2 turns. Decreases the cooldowns of all allies’ active skills, except this Champion’s, by 1 turn if the target is killed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Dark Whisperings [P]: [Passive Effect] Allies inflict 20% more damage against enemies under [Stun] debuffs. [Active Effect] Whenever an ally is killed, instantly activates the Magicks of Ireth skill. Will not put the skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (4 Turns)"
   ]
 }

@@ -576,5 +576,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Icebreaker",
+      "description": "Attacks 1 enemy 2 times. Places an extra hit if the target has a [Freeze] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bonechiller",
+      "description": "Removes all buffs from all enemies. Has an 80% chance of placing a [Freeze] debuff on all enemies for 1 turn. Grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Avalanche",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff on all enemies for 2 turns. Places an extra hit if the target is under a [Freeze] debuff.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Frost Embrace [P]",
+      "description": "When hit by an enemy, has a 30% chance of placing a [Freeze] debuff on the attacker for 1 turn. Increases the damage inflicted by allies against enemies under a [Freeze] debuff by 25%.",
+      "effects": [
+        "Freeze"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Icebreaker: Attacks 1 enemy 2 times. Places an extra hit if the target has a [Freeze] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Bonechiller: Removes all buffs from all enemies. Has an 80% chance of placing a [Freeze] debuff on all enemies for 1 turn. Grants an Extra Turn. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1",
+    "Avalanche: Attacks all enemies. Places a 60% [Decrease DEF] debuff on all enemies for 2 turns. Places an extra hit if the target is under a [Freeze] debuff. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Frost Embrace [P]: When hit by an enemy, has a 30% chance of placing a [Freeze] debuff on the attacker for 1 turn. Increases the damage inflicted by allies against enemies under a [Freeze] debuff by 25%."
   ]
 }

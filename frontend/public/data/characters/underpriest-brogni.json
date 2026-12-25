@@ -545,5 +545,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Deepcrystal Scourge",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a [HP Burn] debuff for 2 turns.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cavern's Grasp",
+      "description": "Attacks all enemies. Has a 75% chance of removing 1 random buff from all enemies. Has a 75% chance of removing 1 random debuff from all allies. Increases the value of [Shield] buffs on all allies by 30% of the damage inflicted.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Resilient Glow",
+      "description": "Places a [Block Debuffs] buff and a 50% [Increase ATK] on all allies for 2 turns. Also places a [Shield] buff on all allies for 2 turns equal to 30% of this Champion's MAX HP. The [Shield] buff cannot be removed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Increase Attack",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Redoubt [P]",
+      "description": "Whenever an ally under a [Shield] buff is attacked, deals 25% of the damage inflicted on the [Shield] back to the attacker. Also heals that ally by 25% of the damage inflicted on the [Shield] . If there are multiple Champions on the team with this skill, only one will activate.",
+      "multipliers": [
+        "Multiplier: 0.25*Damage to Shield",
+        "Heal Multiplier: 0.25*Damage to Shield"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Deepcrystal Scourge: Attacks 1 enemy. Has a 45% chance of placing a [HP Burn] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5% | Multiplier: 6.5*ATK; Rating: Strong - View Breakdown",
+    "Cavern's Grasp: Attacks all enemies. Has a 75% chance of removing 1 random buff from all enemies. Has a 75% chance of removing 1 random debuff from all allies. Increases the value of [Shield] buffs on all allies by 30% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 6.6*ATK; Rating: Strong - View Breakdown",
+    "Resilient Glow: Places a [Block Debuffs] buff and a 50% [Increase ATK] on all allies for 2 turns. Also places a [Shield] buff on all allies for 2 turns equal to 30% of this Champion's MAX HP. The [Shield] buff cannot be removed. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Redoubt [P]: Whenever an ally under a [Shield] buff is attacked, deals 25% of the damage inflicted on the [Shield] back to the attacker. Also heals that ally by 25% of the damage inflicted on the [Shield] . If there are multiple Champions on the team with this skill, only one will activate. | Multiplier: 0.25*Damage to Shield; Heal Multiplier: 0.25*Damage to Shield"
   ]
 }

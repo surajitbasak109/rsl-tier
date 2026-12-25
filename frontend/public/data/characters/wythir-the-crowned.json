@@ -524,5 +524,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Soul's Impalement",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Leech] debuff for 1 turn. Also places a 15% [Continuous Heal] buff on a random ally for 2 turns.",
+      "effects": [
+        "Leech",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Feel No Pain",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Also increases the duration of all [Continuous Heal] buffs on all allies by 1 turn, then instantly activates any [Continuous Heal] buffs on all allies.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Azure Redeemer",
+      "description": "Removes all debuffs from all allies, then heals all allies by 30% of this Champion’s MAX HP.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Eternal Flame [P]",
+      "description": "Places a 15% [Continuous Heal] buff on the ally with the lowest HP for 1 turn at the start of each turn.",
+      "effects": [
+        "Continuous Heal"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Soul's Impalement: Attacks all enemies. Has a 50% chance of placing a [Leech] debuff for 1 turn. Also places a 15% [Continuous Heal] buff on a random ally for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2.8*DEF; Rating: Weak - View Breakdown",
+    "Feel No Pain: Places a 60% [Increase DEF] buff on all allies for 2 turns. Also increases the duration of all [Continuous Heal] buffs on all allies by 1 turn, then instantly activates any [Continuous Heal] buffs on all allies. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Azure Redeemer: Removes all debuffs from all allies, then heals all allies by 30% of this Champion’s MAX HP. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.3*HP",
+    "Eternal Flame [P]: Places a 15% [Continuous Heal] buff on the ally with the lowest HP for 1 turn at the start of each turn."
   ]
 }

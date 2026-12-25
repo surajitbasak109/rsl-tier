@@ -523,5 +523,59 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Spot Quarry",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Huntmaster",
+      "description": "Attacks all enemies. Has a 70% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lead the Pack",
+      "description": "Places a 50% [Increase ACC] buff on an ally for 1 turn each time the ally has a debuff resisted by an enemy.",
+      "effects": [
+        "Increase Accuracy"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Spot Quarry: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Huntmaster: Attacks all enemies. Has a 70% chance of placing a 60% [Decrease DEF] debuff and a 50% [Decrease ATK] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Lead the Pack: Places a 50% [Increase ACC] buff on an ally for 1 turn each time the ally has a debuff resisted by an enemy."
   ]
 }

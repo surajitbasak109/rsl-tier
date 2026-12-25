@@ -542,5 +542,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Heittspear",
+      "description": "Attacks all enemies. Has a 25% chance of placing a [Provoke] debuff for 1 turn. Activates this skill when a [Shield] buff placed by this Champion is removed by damage. Occurs once per turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Prismatic Aegis",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF and each target Champion’s MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +10%",
+        "Level 2: Shield +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 2.5*DEF+0.1*Target Max HP"
+      ]
+    },
+    {
+      "name": "Goldweave",
+      "description": "Removes all debuffs from all allies and places a [Block Debuffs] buff on them for 2 turns. Also fills the Turn Meters of all allies by 20%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Divine Foresight [P]",
+      "description": "[Passive Effect] Increases this Champion’s DEF by 5% each time an ally inflicts a critical hit (stacks up to 50%). [Active Effect] Prevents the death of the ally with the highest C. DMG, except this Champion, and keeps them alive with 1 HP when hit with a fatal hit. If there are multiple Champions on the team with this skill, this effect will only activate once. Then heals that ally by 20% of their MAX HP, and activates an [Instant Turn] effect on them.",
+      "cooldown": "5 Turns",
+      "multipliers": [
+        "Heal Multiplier: 0.2*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Heittspear: Attacks all enemies. Has a 25% chance of placing a [Provoke] debuff for 1 turn. Activates this skill when a [Shield] buff placed by this Champion is removed by damage. Occurs once per turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.7*DEF; Rating: Average - View Breakdown",
+    "Prismatic Aegis: Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF and each target Champion’s MAX HP. (4 Turns) | Books: Level 1: Shield +10%; Level 2: Shield +10%; Level 3: Cooldown -1 | Shield Multiplier: 2.5*DEF+0.1*Target Max HP",
+    "Goldweave: Removes all debuffs from all allies and places a [Block Debuffs] buff on them for 2 turns. Also fills the Turn Meters of all allies by 20%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Divine Foresight [P]: [Passive Effect] Increases this Champion’s DEF by 5% each time an ally inflicts a critical hit (stacks up to 50%). [Active Effect] Prevents the death of the ally with the highest C. DMG, except this Champion, and keeps them alive with 1 HP when hit with a fatal hit. If there are multiple Champions on the team with this skill, this effect will only activate once. Then heals that ally by 20% of their MAX HP, and activates an [Instant Turn] effect on them. (5 Turns) | Heal Multiplier: 0.2*Target Max HP"
   ]
 }

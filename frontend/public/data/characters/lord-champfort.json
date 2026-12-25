@@ -520,5 +520,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Annihilation",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Earthshaker",
+      "description": "Attacks all enemies. Places a 50% [Decrease ACC] debuff and a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thornsphere [P]",
+      "description": "At the start of each turn, places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns. Will place a 15% [Decrease SPD] debuff for 1 turn on whichever enemy attacks this Champion.",
+      "cooldown": "2 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Annihilation: Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Earthshaker: Attacks all enemies. Places a 50% [Decrease ACC] debuff and a 50% [Decrease ATK] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Cooldown -1 | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Thornsphere [P]: At the start of each turn, places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns. Will place a 15% [Decrease SPD] debuff for 1 turn on whichever enemy attacks this Champion. (2 Turns) | Books: Level 1: Cooldown -1 | Shield Multiplier: 0.2*HP"
   ]
 }

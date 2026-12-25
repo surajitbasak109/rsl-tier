@@ -492,5 +492,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bring to Ruin",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Caryatid's Curse",
+      "description": "Transfers all debuffs from this Champion to a target enemy, then attacks that enemy 3 times. The first hit increases the duration of all debuffs on the target by 1 turn. The second hit decreases the duration of all buffs on the target by 1 turn. Also increases the duration of all buffs on this Champion by 1 turn after attacking.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Humbled and Broken",
+      "description": "Attacks all enemies 2 times. The first hit removes all buffs. The second hit will ignore 20% of the target’s DEF against targets that have no active buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mana Seeker [P]",
+      "description": "Increases this Champion's ACC by 10 for each buff on each enemy. Increases this Champion's C. DMG by 5% for each debuff on each enemy. Stacks up to 100%."
+    }
+  ],
+  "skills_text": [
+    "Bring to Ruin: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.5*ATK; Rating: Strong - View Breakdown",
+    "Caryatid's Curse: Transfers all debuffs from this Champion to a target enemy, then attacks that enemy 3 times. The first hit increases the duration of all debuffs on the target by 1 turn. The second hit decreases the duration of all buffs on the target by 1 turn. Also increases the duration of all buffs on this Champion by 1 turn after attacking. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 1.8*ATK; Rating: Legendary - View Breakdown",
+    "Humbled and Broken: Attacks all enemies 2 times. The first hit removes all buffs. The second hit will ignore 20% of the target’s DEF against targets that have no active buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.5*ATK; Rating: Legendary - View Breakdown",
+    "Mana Seeker [P]: Increases this Champion's ACC by 10 for each buff on each enemy. Increases this Champion's C. DMG by 5% for each debuff on each enemy. Stacks up to 100%."
   ]
 }

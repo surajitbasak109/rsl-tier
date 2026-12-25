@@ -527,5 +527,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Purge All Evil",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. If Gretel Hagbane is on the same team, attacks all enemies instead. Has a 25% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. Also places an extra hit on enemies under any debuffs.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Multiplier: 2.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sanctified Knives",
+      "description": "Attacks 1 enemy 2 times. Will ignore [Shield] and [Unkillable] buffs. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Baneful Burst",
+      "description": "Attacks all enemies. Will ignore 15% of each target’s DEF. Also increases the cooldown of 1 random skill on each enemy by 2 turns. If Gretel Hagbane is on the same team, will ignore 30% of each target’s DEF instead. Will also increase the cooldown of all enemy skills by 2 turns instead. This cooldown-increasing effect cannot be resisted.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brotherly Bond [P]",
+      "description": "[Passive Effect] Reflects all [Fear] and [True Fear] debuffs from this Champion to the attacker. If Gretel Hagbane is on the same team, also reflects all [Fear] and [True Fear] debuffs placed on Gretel Hagbane back to the attacker. [Active Effect] If Gretel Hagbane is on the same team and is killed by the enemy, instantly activates the [Baneful Burst] skill.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Purge All Evil: Attacks 1 enemy. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. If Gretel Hagbane is on the same team, attacks all enemies instead. Has a 25% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. Also places an extra hit on enemies under any debuffs. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.5*ATK; Multiplier: 2.3*ATK; Rating: Strong - View Breakdown",
+    "Sanctified Knives: Attacks 1 enemy 2 times. Will ignore [Shield] and [Unkillable] buffs. Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.8*ATK; Rating: Legendary - View Breakdown",
+    "Baneful Burst: Attacks all enemies. Will ignore 15% of each target’s DEF. Also increases the cooldown of 1 random skill on each enemy by 2 turns. If Gretel Hagbane is on the same team, will ignore 30% of each target’s DEF instead. Will also increase the cooldown of all enemy skills by 2 turns instead. This cooldown-increasing effect cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Legendary - View Breakdown",
+    "Brotherly Bond [P]: [Passive Effect] Reflects all [Fear] and [True Fear] debuffs from this Champion to the attacker. If Gretel Hagbane is on the same team, also reflects all [Fear] and [True Fear] debuffs placed on Gretel Hagbane back to the attacker. [Active Effect] If Gretel Hagbane is on the same team and is killed by the enemy, instantly activates the [Baneful Burst] skill. (3 Turns)"
   ]
 }

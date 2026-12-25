@@ -528,5 +528,55 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Put to Flame",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lordly Embrace",
+      "description": "Removes all debuffs from a target ally, then places a [Block Debuffs] buff for 2 turns and heals that ally by 75% of their MAX HP. Heals all other allies by 20% of their MAX HP and fills their Turn Meters by 15% if the target is fully healed by this Skill.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.75*Target Max HP"
+      ]
+    },
+    {
+      "name": "Aggress",
+      "description": "Has a 75% chance of removing all buffs from all enemies, then decreases the Turn Meters of all enemies by 10% and fills the Turn Meters of all allies by 10%. Decreases the Turn Meters of all enemies by 20% and fills the Turn Meters of all allies by 20% if 5 or more buffs were removed.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Put to Flame: Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10% | Multiplier: 5.2*ATK; Rating: Strong - View Breakdown",
+    "Lordly Embrace: Removes all debuffs from a target ally, then places a [Block Debuffs] buff for 2 turns and heals that ally by 75% of their MAX HP. Heals all other allies by 20% of their MAX HP and fills their Turn Meters by 15% if the target is fully healed by this Skill. (3 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Cooldown -1 | Heal Multiplier: 0.75*Target Max HP",
+    "Aggress: Has a 75% chance of removing all buffs from all enemies, then decreases the Turn Meters of all enemies by 10% and fills the Turn Meters of all allies by 10%. Decreases the Turn Meters of all enemies by 20% and fills the Turn Meters of all allies by 20% if 5 or more buffs were removed. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1"
   ]
 }

@@ -499,5 +499,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Lingering Pain",
+      "description": "Attacks 1 enemy. Has a 25% chance of placing a 100% [Heal Reduction] debuff for 1 turn.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.2*ATK+SPD",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lash Out",
+      "description": "Attacks at random 3 times. Has a 50% chance of placing a 15% [Decrease SPD] debuff for 2 turns. Places a 25% [Decrease ACC] debuff for 2 turns if the target has any active buffs.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sacrificial Ritual",
+      "description": "Decreases the cooldown of all ally skills by 2 turns. This skill does not affect this Champion, or other Champions with this skill. This Champion will receive damage equal to 30% of their MAX HP. This will happen even if it kills this Champion. This skill's cooldown cannot be reduced or reset.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Lingering Pain: Attacks 1 enemy. Has a 25% chance of placing a 100% [Heal Reduction] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 1.2*ATK+SPD; Rating: Weak - View Breakdown",
+    "Lash Out: Attacks at random 3 times. Has a 50% chance of placing a 15% [Decrease SPD] debuff for 2 turns. Places a 25% [Decrease ACC] debuff for 2 turns if the target has any active buffs. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Sacrificial Ritual: Decreases the cooldown of all ally skills by 2 turns. This skill does not affect this Champion, or other Champions with this skill. This Champion will receive damage equal to 30% of their MAX HP. This will happen even if it kills this Champion. This skill's cooldown cannot be reduced or reset. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 0.3*HP; Rating: Weak - View Breakdown"
   ]
 }

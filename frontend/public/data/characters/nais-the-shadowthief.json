@@ -556,5 +556,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Allpiercer",
+      "description": "Attacks 1 enemy. Will ignore [Shield] , [Unkillable] , and [Block Damage] buffs.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP+1.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blackfeather Barrage",
+      "description": "Attacks all enemies. This attack will not trigger counterattacks and ignores [Shield] buffs. Also steals 20% of the Turn Meter from each enemy. This effect cannot be resisted by enemies with more than 50% Turn Meter.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP+1.85*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thief's Omen",
+      "description": "Attacks 1 enemy. Deals double damage to Bosses. Destroys the target's MAX HP and decreases the target's ATK, DEF, SPD, RES, and ACC by 10% when this skill is used against them for the first time. This effect does not work against Bosses. Also increases this Champion's MAX HP, ATK, DEF, SPD, RES, and ACC by 10% each time this Champion decreases enemy stats with this skill. Finally, places a [Block Revive] debuff if the target is killed by this skill.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: Not Boss: 0.47*HP+2.5*ATK or Boss: 0.94*HP+5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Glinting Saviour [P]",
+      "description": "Deals 5% more damage for each 10% HP the target has lost. Also prevents this Champion's death and keeps them alive on 1 HP when receiving fatal damage, then transforms them into their Alternate Form.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Allpiercer: Attacks 1 enemy. Will ignore [Shield] , [Unkillable] , and [Block Damage] buffs. | Books: Level 1: Damage +20% | Multiplier: 0.26*HP+1.2*ATK; Rating: Legendary - View Breakdown",
+    "Blackfeather Barrage: Attacks all enemies. This attack will not trigger counterattacks and ignores [Shield] buffs. Also steals 20% of the Turn Meter from each enemy. This effect cannot be resisted by enemies with more than 50% Turn Meter. (4 Turns) | Books: Level 1: Damage +15%; Level 2: Cooldown -1 | Multiplier: 0.3*HP+1.85*ATK; Rating: Legendary - View Breakdown",
+    "Thief's Omen: Attacks 1 enemy. Deals double damage to Bosses. Destroys the target's MAX HP and decreases the target's ATK, DEF, SPD, RES, and ACC by 10% when this skill is used against them for the first time. This effect does not work against Bosses. Also increases this Champion's MAX HP, ATK, DEF, SPD, RES, and ACC by 10% each time this Champion decreases enemy stats with this skill. Finally, places a [Block Revive] debuff if the target is killed by this skill. (3 Turns) | Books: Level 1: Damage +20% | Multiplier: Not Boss: 0.47*HP+2.5*ATK or Boss: 0.94*HP+5*ATK; Rating: Godlike - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Glinting Saviour [P]: Deals 5% more damage for each 10% HP the target has lost. Also prevents this Champion's death and keeps them alive on 1 HP when receiving fatal damage, then transforms them into their Alternate Form. (4 Turns)"
   ]
 }

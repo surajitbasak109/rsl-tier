@@ -493,5 +493,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Brutal Bludgeon",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 30% of the target's DEF. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 20% of the damage inflicted.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Shield Multiplier: 0.2*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Fearless Aggression",
+      "description": "Attacks 1 enemy. Will ignore 50% of target's DEF when attacking under a [Shield] buff. Heals this Champion by 50% of the damage inflicted. Places a [Shield] buff on this Champion equal to any surplus heal for 3 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: 0.5*Damage Dealt",
+        "Shield Multiplier: Remaining Heal Amount"
+      ]
+    },
+    {
+      "name": "Sheer Swagger",
+      "description": "Attacks 1 enemy 3 times. Each hit will ignore 25% of the target's DEF. Grants an Extra Turn if this Champion has full HP after using this Skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Brutal Bludgeon: Attacks 1 enemy 2 times. Each hit will ignore 30% of the target's DEF. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 20% of the damage inflicted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 1.7*ATK; Rating: Legendary - View Breakdown; Shield Multiplier: 0.2*Damage Dealt",
+    "Fearless Aggression: Attacks 1 enemy. Will ignore 50% of target's DEF when attacking under a [Shield] buff. Heals this Champion by 50% of the damage inflicted. Places a [Shield] buff on this Champion equal to any surplus heal for 3 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 4.7*ATK; Rating: Godlike - View Breakdown; Heal Multiplier: 0.5*Damage Dealt; Shield Multiplier: Remaining Heal Amount",
+    "Sheer Swagger: Attacks 1 enemy 3 times. Each hit will ignore 25% of the target's DEF. Grants an Extra Turn if this Champion has full HP after using this Skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 1.6*ATK; Rating: Godlike - View Breakdown"
   ]
 }

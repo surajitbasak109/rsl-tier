@@ -534,5 +534,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Humble",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Damage inflicted is proportional to DEF.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Singing Steel",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If the target is under a [Decrease ATK] debuff, it will place a [Sleep] debuff for 1 turn. Damage inflicted is proportional to DEF.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Preemptive Strike",
+      "description": "Attacks 1 enemy. Decreases the target's Turn Meter by 50%. If the attack fully depletes the Turn Meter, it will place a [Stun] debuff for 2 turns. Damage inflicted is proportional to DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.3*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Humble: Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Damage inflicted is proportional to DEF. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Damage +15% | Multiplier: 1.7*DEF; Rating: Average - View Breakdown",
+    "Singing Steel: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If the target is under a [Decrease ATK] debuff, it will place a [Sleep] debuff for 1 turn. Damage inflicted is proportional to DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Preemptive Strike: Attacks 1 enemy. Decreases the target's Turn Meter by 50%. If the attack fully depletes the Turn Meter, it will place a [Stun] debuff for 2 turns. Damage inflicted is proportional to DEF. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.3*DEF; Rating: Legendary - View Breakdown"
   ]
 }

@@ -570,5 +570,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Excoriating Edge",
+      "description": "Attacks 1 enemy 2 times. The first hit transfers all debuffs from this Champion to the target. The second hit then increases the duration of all debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Seraphic Wave",
+      "description": "Attacks all enemies. Each critical hit fills this Champion’s Turn Meter by 25%. Resets the cooldown of the Rage of the Nephilim skill if this attack kills an enemy. Resets the cooldown of all of this Champion’s skills if this attack kills 2 or more enemies.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rage of the Nephilim",
+      "description": "Attacks 1 enemy. Ignores 50% of the target's DEF. Will attack all remaining enemies with any surplus damage if the initial target is killed. Fully heals this Champion if the initial hit kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: 1*HP"
+      ]
+    },
+    {
+      "name": "Metamorph [P]",
+      "description": "Transforms this Champion into their Alternate Form when all allies are dead and this Сhampion is alive. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Stay the Blade [P]",
+      "description": "If this Champion is about to get killed by a fatal hit, blocks incoming damage and places a [Block Damage] buff on this Champion for 2 turns. Then, heals this Champion by 50% of their MAX HP and fills their Turn Meter by 100%.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Excoriating Edge: Attacks 1 enemy 2 times. The first hit transfers all debuffs from this Champion to the target. The second hit then increases the duration of all debuffs on the target by 1 turn. | Books: Level 1: Damage +10% | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
+    "Seraphic Wave: Attacks all enemies. Each critical hit fills this Champion’s Turn Meter by 25%. Resets the cooldown of the Rage of the Nephilim skill if this attack kills an enemy. Resets the cooldown of all of this Champion’s skills if this attack kills 2 or more enemies. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 4.6*ATK; Rating: Legendary - View Breakdown",
+    "Rage of the Nephilim: Attacks 1 enemy. Ignores 50% of the target's DEF. Will attack all remaining enemies with any surplus damage if the initial target is killed. Fully heals this Champion if the initial hit kills an enemy. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 6*ATK; Multiplier: Remaining Damage Amount; Rating: Godlike - View Breakdown; Heal Multiplier: 1*HP",
+    "Metamorph [P]: Transforms this Champion into their Alternate Form when all allies are dead and this Сhampion is alive. Then grants an Extra Turn. (4 Turns)",
+    "Stay the Blade [P]: If this Champion is about to get killed by a fatal hit, blocks incoming damage and places a [Block Damage] buff on this Champion for 2 turns. Then, heals this Champion by 50% of their MAX HP and fills their Turn Meter by 100%. (3 Turns) | Heal Multiplier: 0.5*HP"
   ]
 }

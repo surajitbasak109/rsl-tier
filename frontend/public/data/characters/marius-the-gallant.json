@@ -555,5 +555,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Auric Lance",
+      "description": "Attacks all enemies. Has a 35% chance of placing an [Enfeeble] debuff for 1 turn.",
+      "effects": [
+        "Enfeeble"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death or Glory",
+      "description": "Attacks all enemies 3 times. Each hit decreases the duration of all enemy buffs by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.2*DEF+0.03*Target Max HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Galloping Thunder",
+      "description": "Places a 50% [Increase ACC] buff and a 60% [Increase DEF] buff on all allies for 3 turns. Then places a [Stun] debuff on the enemy with the highest Turn Meter for 1 turn. Finally, grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Defence",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Steadfast Knight [P]",
+      "description": "This Champion is immune to Turn Meter reduction effects from enemies and [Decrease SPD] debuffs. Whenever an enemy changes Form or attempts to decrease this Champion's Turn Meter, counterattacks using this Champion's default skill."
+    }
+  ],
+  "skills_text": [
+    "Auric Lance: Attacks all enemies. Has a 35% chance of placing an [Enfeeble] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.5*DEF; Rating: Weak - View Breakdown",
+    "Death or Glory: Attacks all enemies 3 times. Each hit decreases the duration of all enemy buffs by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.2*DEF+0.03*Target Max HP; Rating: Legendary - View Breakdown",
+    "Galloping Thunder: Places a 50% [Increase ACC] buff and a 60% [Increase DEF] buff on all allies for 3 turns. Then places a [Stun] debuff on the enemy with the highest Turn Meter for 1 turn. Finally, grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Steadfast Knight [P]: This Champion is immune to Turn Meter reduction effects from enemies and [Decrease SPD] debuffs. Whenever an enemy changes Form or attempts to decrease this Champion's Turn Meter, counterattacks using this Champion's default skill."
   ]
 }

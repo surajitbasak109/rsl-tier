@@ -563,5 +563,59 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sword Through Time",
+      "description": "Attacks 1 enemy. Has a 50% chance of increasing the cooldown of a random skill on the target by 2 turns. When counterattacking with this skill, team up with a random ally. The ally joining the attack will use their default skill.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "You Will Not Falter!",
+      "description": "Places a [Block Debuffs] buff, a [Block Damage] buff and a [Counterattack] buff on a target ally for 2 turns. If the target of this skill is not this Champion, resets the cooldown of all of the target's skills. This skill's cooldown cannot be decreased or reset.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Block Damage",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Exalted Lineage",
+      "description": "Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, and a 30% [Increase C. DMG] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Lead From The Front [P]",
+      "description": "Whenever a buff is placed on an ally, fills their Turn Meter by 3%."
+    }
+  ],
+  "skills_text": [
+    "Sword Through Time: Attacks 1 enemy. Has a 50% chance of increasing the cooldown of a random skill on the target by 2 turns. When counterattacking with this skill, team up with a random ally. The ally joining the attack will use their default skill. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "You Will Not Falter!: Places a [Block Debuffs] buff, a [Block Damage] buff and a [Counterattack] buff on a target ally for 2 turns. If the target of this skill is not this Champion, resets the cooldown of all of the target's skills. This skill's cooldown cannot be decreased or reset. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Exalted Lineage: Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, and a 30% [Increase C. DMG] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Lead From The Front [P]: Whenever a buff is placed on an ally, fills their Turn Meter by 3%."
   ]
 }

@@ -518,5 +518,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Swamp Club",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Potent Stench",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. The chance increases by 5% for each debuff on the enemy team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bog Blessing",
+      "description": "Places a [Shield] buff equal to 15% of this Champion’s MAX HP and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also heals this Champion by 25% of their MAX HP and places a 30% [Reflect Damage] buff on them for 3 turns. The heal increases by 2.5% for each [Poison] debuff on the enemy team.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Shield",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +10%",
+        "Level 3: Shield +10%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.15*HP",
+        "Heal Multiplier: (0.25+0.025*Enemy Poison Count)*HP"
+      ]
+    },
+    {
+      "name": "Toxic Blood [P]",
+      "description": "When attacked, has a 50% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Occurs once per hit.",
+      "effects": [
+        "Poison"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Swamp Club: Attacks 1 enemy. Has a 30% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Potent Stench: Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. The chance increases by 5% for each debuff on the enemy team. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Bog Blessing: Places a [Shield] buff equal to 15% of this Champion’s MAX HP and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also heals this Champion by 25% of their MAX HP and places a 30% [Reflect Damage] buff on them for 3 turns. The heal increases by 2.5% for each [Poison] debuff on the enemy team. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +10%; Level 3: Shield +10%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Shield Multiplier: 0.15*HP; Heal Multiplier: (0.25+0.025*Enemy Poison Count)*HP",
+    "Toxic Blood [P]: When attacked, has a 50% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Occurs once per hit."
   ]
 }

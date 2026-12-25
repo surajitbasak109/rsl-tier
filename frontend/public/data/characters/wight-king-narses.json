@@ -507,5 +507,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Corruption Scepter",
+      "description": "Attacks 1 enemy. Has a 30% chance of randomly increasing the cooldown of one of the target’s skills by 2 turns. This effect cannot be resisted if Wight Queen Ankora is on the same team.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Desecration Blast",
+      "description": "Attacks all enemies. Will ignore 25% of the target’s DEF. Places an extra hit on targets under [Shield] or [Strengthen] buffs. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spirits, Claim You",
+      "description": "Attacks 1 enemy 2 times. Increases the damage inflicted with this skill by 10% for each buff on the target (stacks up to 50%) and by an additional 10% for each buff on this Champion (stacks up to 50%). If this attack kills a target under 3 or more buffs, places a [Block Revive] debuff. Also grants an Extra Turn if this attack kills an enemy when Wight Queen Ankora is on the same team.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP+(0.2*HP*0.1*Active Target Buffs)+(0.2*HP*0.1*Active Buff Count)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mantle of Undeath [P]",
+      "description": "This Champion will receive 50% less damage when attacked by enemies, including Bosses and their minions, out of their active turn. If Wight Queen Ankora is on the same team, this Champion will receive no damage when attacked by enemies out of their active turn [This effect does not apply against Bosses and their minions]. This Champion’s skills will also ignore [Shield] and [Strengthen] buffs."
+    }
+  ],
+  "skills_text": [
+    "Corruption Scepter: Attacks 1 enemy. Has a 30% chance of randomly increasing the cooldown of one of the target’s skills by 2 turns. This effect cannot be resisted if Wight Queen Ankora is on the same team. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Desecration Blast: Attacks all enemies. Will ignore 25% of the target’s DEF. Places an extra hit on targets under [Shield] or [Strengthen] buffs. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.28*HP; Rating: Godlike - View Breakdown",
+    "Spirits, Claim You: Attacks 1 enemy 2 times. Increases the damage inflicted with this skill by 10% for each buff on the target (stacks up to 50%) and by an additional 10% for each buff on this Champion (stacks up to 50%). If this attack kills a target under 3 or more buffs, places a [Block Revive] debuff. Also grants an Extra Turn if this attack kills an enemy when Wight Queen Ankora is on the same team. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.2*HP+(0.2*HP*0.1*Active Target Buffs)+(0.2*HP*0.1*Active Buff Count); Rating: Legendary - View Breakdown",
+    "Mantle of Undeath [P]: This Champion will receive 50% less damage when attacked by enemies, including Bosses and their minions, out of their active turn. If Wight Queen Ankora is on the same team, this Champion will receive no damage when attacked by enemies out of their active turn [This effect does not apply against Bosses and their minions]. This Champion’s skills will also ignore [Shield] and [Strengthen] buffs."
   ]
 }

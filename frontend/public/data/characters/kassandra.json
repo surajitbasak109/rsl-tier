@@ -3,7 +3,7 @@
   "name": "Kassandra",
   "source_url": "https://hellhades.com/raid/champions/kassandra/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2026/01/Kassandra-Splash-Artwork.jpg",
+  "image_url": "/assets/images/kassandra.png",
   "faction": "Argonites",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -559,5 +559,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "West Wind Rush",
+      "description": "Attacks 1 enemy 3 times. Attacks 1 enemy 6 times instead if this Champion has 50% HP or less. Each hit decreases the enemy's Turn Meter by 7.5% and increases this Champion's Turn Meter by 7.5%. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.35*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spear of Leonidas",
+      "description": "Attacks 1 enemy. Before attacking, places a 60% [Decrease DEF] debuff and a [HP Burn] debuff on the target for 3 turns. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Places a [Stun] debuff on all enemies for 1 turn if the damage dealt by this skill is more than 50% of target’s MAX HP. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "HP Burn",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Isu's Blessing",
+      "description": "Removes all debuffs from this Champion, heals them by 50% of their MAX HP, and fills their Turn Meter by 50%. Places a 50% [Increase ATK] buff, a 15% [Shatter] buff, and a 30% [Increase SPD] buff on this Champion for 2 turns. [Passive Effect] Prevents this Champion's death and keeps them alive on 1 HP if they are under an [Increase ATK] buff, [Shatter] buff, and [Increase SPD] buff.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Shatter",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Everything Is Permitted [P]",
+      "description": "Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical.",
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Of Sparta [P]",
+      "description": "Whenever this Champion attacks an enemy, increases this Champion’s ATK by an amount equal to 50% of the target’s DEF. Whenever an enemy attacks this Champion, increases this Champion’s DEF by an amount equal to 50% of the attacker’s ATK."
+    }
+  ],
+  "skills_text": [
+    "West Wind Rush: Attacks 1 enemy 3 times. Attacks 1 enemy 6 times instead if this Champion has 50% HP or less. Each hit decreases the enemy's Turn Meter by 7.5% and increases this Champion's Turn Meter by 7.5%. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 1.35*ATK; Rating: Godlike - View Breakdown",
+    "Spear of Leonidas: Attacks 1 enemy. Before attacking, places a 60% [Decrease DEF] debuff and a [HP Burn] debuff on the target for 3 turns. These debuffs cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. Places a [Stun] debuff on all enemies for 1 turn if the damage dealt by this skill is more than 50% of target’s MAX HP. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Godlike - View Breakdown",
+    "Isu's Blessing: Removes all debuffs from this Champion, heals them by 50% of their MAX HP, and fills their Turn Meter by 50%. Places a 50% [Increase ATK] buff, a 15% [Shatter] buff, and a 30% [Increase SPD] buff on this Champion for 2 turns. [Passive Effect] Prevents this Champion's death and keeps them alive on 1 HP if they are under an [Increase ATK] buff, [Shatter] buff, and [Increase SPD] buff. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.5*HP",
+    "Everything Is Permitted [P]: Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical. | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Blood Of Sparta [P]: Whenever this Champion attacks an enemy, increases this Champion’s ATK by an amount equal to 50% of the target’s DEF. Whenever an enemy attacks this Champion, increases this Champion’s DEF by an amount equal to 50% of the attacker’s ATK."
   ]
 }

@@ -513,5 +513,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Luck Swap",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 60% chance of removing 1 random buff from the target. If a buff is removed, has a 35% chance of stealing that buff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lucky Charms",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a 30% [Increase SPD] buff on all allies with more than 50% HP for 2 turns. Also has a 50% chance of placing a 30% [Increase C. RATE] buff on those allies for 2 turns. Places a [Revive On Death] buff on all allies with less than 50% HP for 2 turns. Also has a 50% chance of placing a 15% [Continuous Heal] buff on those allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Increase Speed",
+        "Increase Critical Rate",
+        "Revive on Death",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Uncatchable",
+      "description": "Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. Decreases the Turn Meter of all enemies by 15%. Fills the Turn Meters of all allies by 15% if any enemy's Turn Meter is below 50%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Luck Swap: Attacks 1 enemy 2 times. Each hit has a 60% chance of removing 1 random buff from the target. If a buff is removed, has a 35% chance of stealing that buff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Lucky Charms: Places a 60% [Increase DEF] buff on all allies for 2 turns. Places a 30% [Increase SPD] buff on all allies with more than 50% HP for 2 turns. Also has a 50% chance of placing a 30% [Increase C. RATE] buff on those allies for 2 turns. Places a [Revive On Death] buff on all allies with less than 50% HP for 2 turns. Also has a 50% chance of placing a 15% [Continuous Heal] buff on those allies for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Cooldown -1",
+    "Uncatchable: Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. Decreases the Turn Meter of all enemies by 15%. Fills the Turn Meters of all allies by 15% if any enemy's Turn Meter is below 50%. (5 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

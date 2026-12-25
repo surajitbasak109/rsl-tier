@@ -521,5 +521,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Biting Infestation",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Steals 5% of each enemy’s Turn Meter. Steals 10% of each enemy’s Turn Meter instead, if they’re under a [Decrease SPD] debuff.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Threshmaster",
+      "description": "Attacks 1 enemy. Puts all of the target’s skills on cooldown. Has a 75% chance of decreasing the Turn Meters of all enemies under a [Sleep] debuff by 15%. Has a 75% chance of decreasing the Turn Meters of all enemies without a [Sleep] debuff by 30% instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 7.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sleepstingers",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Sleep] debuff on all enemies for 1 turn. Will ignore any [Block Debuffs] buffs. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Weed Out [P]",
+      "description": "[Passive Effect] Whenever an enemy attempts to increase their Turn Meter, decreases the value of that Turn Meter fill effect by 25%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever a [Sleep] debuff is removed or expires on a target, instantly activates the [Threshmaster] skill on that target. Does not work if a [Sleep] debuff is removed by damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "1 Turns"
+    }
+  ],
+  "skills_text": [
+    "Biting Infestation: Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Steals 5% of each enemy’s Turn Meter. Steals 10% of each enemy’s Turn Meter instead, if they’re under a [Decrease SPD] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4.1*ATK; Rating: Weak - View Breakdown",
+    "Threshmaster: Attacks 1 enemy. Puts all of the target’s skills on cooldown. Has a 75% chance of decreasing the Turn Meters of all enemies under a [Sleep] debuff by 15%. Has a 75% chance of decreasing the Turn Meters of all enemies without a [Sleep] debuff by 30% instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 7.5*ATK; Rating: Legendary - View Breakdown",
+    "Sleepstingers: Attacks all enemies. Has a 75% chance of placing a [Sleep] debuff on all enemies for 1 turn. Will ignore any [Block Debuffs] buffs. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.4*ATK; Rating: Average - View Breakdown",
+    "Weed Out [P]: [Passive Effect] Whenever an enemy attempts to increase their Turn Meter, decreases the value of that Turn Meter fill effect by 25%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever a [Sleep] debuff is removed or expires on a target, instantly activates the [Threshmaster] skill on that target. Does not work if a [Sleep] debuff is removed by damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (1 Turns)"
   ]
 }

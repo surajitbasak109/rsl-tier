@@ -528,5 +528,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Carnival Hammer",
+      "description": "Attacks 1 enemy 2 times. Each hit heals this Champion by 10% of their MAX HP. If the target has no active buffs, each hit also fills this Champion’s Turn Meter by 10%.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Test Your Strength",
+      "description": "Attacks all enemies. Decreases the duration of all enemy buffs by 3 turns. If there are no enemies with active buffs, grants an Extra Turn. Always grants an Extra Turn if Kaja the Wry is on the same team, even if there are enemies with active buffs.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Kegs of Dread",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Places a [True Fear] debuff on all enemies for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hideous Assistant [P]",
+      "description": "Whenever an enemy skill successfully activates while they are under a [Fear] or a [True Fear] debuff, fills Timit’s Turn Meter by 10%. Whenever an enemy skill does not activate because they are under a [Fear] or a [True Fear] debuff, places a [Provoke] debuff on that enemy for 1 turn. This particular effect only applies when Kaja the Wry is on the same team.",
+      "effects": [
+        "Provoke"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Carnival Hammer: Attacks 1 enemy 2 times. Each hit heals this Champion by 10% of their MAX HP. If the target has no active buffs, each hit also fills this Champion’s Turn Meter by 10%. | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Test Your Strength: Attacks all enemies. Decreases the duration of all enemy buffs by 3 turns. If there are no enemies with active buffs, grants an Extra Turn. Always grants an Extra Turn if Kaja the Wry is on the same team, even if there are enemies with active buffs. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "Kegs of Dread: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Places a [True Fear] debuff on all enemies for 1 turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Hideous Assistant [P]: Whenever an enemy skill successfully activates while they are under a [Fear] or a [True Fear] debuff, fills Timit’s Turn Meter by 10%. Whenever an enemy skill does not activate because they are under a [Fear] or a [True Fear] debuff, places a [Provoke] debuff on that enemy for 1 turn. This particular effect only applies when Kaja the Wry is on the same team."
   ]
 }

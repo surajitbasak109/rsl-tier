@@ -497,5 +497,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Harassment Volley",
+      "description": "Attacks 1 enemy 3 times. Each critical hit has an 80% chance of stealing 5% of the target’s Turn Meter.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "No Respite",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff, a 25% [Weaken] debuff and a 30% [Decrease SPD] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Timed Offensive",
+      "description": "Fills the Turn Meters of all allies by 20% and places a 30% [Increase C. RATE] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Harassment Volley: Attacks 1 enemy 3 times. Each critical hit has an 80% chance of stealing 5% of the target’s Turn Meter. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 1.5*ATK; Rating: Strong - View Breakdown",
+    "No Respite: Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff, a 25% [Weaken] debuff and a 30% [Decrease SPD] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 2.3*ATK; Rating: Legendary - View Breakdown",
+    "Timed Offensive: Fills the Turn Meters of all allies by 20% and places a 30% [Increase C. RATE] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1"
   ]
 }

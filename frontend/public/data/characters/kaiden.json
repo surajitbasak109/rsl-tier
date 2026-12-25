@@ -3,7 +3,7 @@
   "name": "Kaiden",
   "source_url": "https://hellhades.com/raid/champions/kaiden/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Kaiden.jpg",
+  "image_url": "/assets/images/kaiden.png",
   "faction": "Dark Elves",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -512,5 +512,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Halberd's Fall",
+      "description": "Attacks 1 enemy. Has a 15% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shatter Sweep",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Favor of the Chamber",
+      "description": "Revives 2 random allies with 50% HP and places a 60% [Increase DEF] buff on them for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Halberd's Fall: Attacks 1 enemy. Has a 15% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.7*DEF; Rating: Average - View Breakdown",
+    "Shatter Sweep: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.4*DEF; Rating: Average - View Breakdown",
+    "Favor of the Chamber: Revives 2 random allies with 50% HP and places a 60% [Increase DEF] buff on them for 1 turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

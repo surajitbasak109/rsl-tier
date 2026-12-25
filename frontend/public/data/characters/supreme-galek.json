@@ -534,5 +534,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exemplar of Rage",
+      "description": "Attacks 1 enemy 2 times. Each hit has an extra 10% chance of inflicting a critical hit. Each hit also has a 40% chance of increasing the duration of any [HP Burn] debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloodshed Tempest",
+      "description": "Attacks 4 times at random. Places a 50% [Increase ATK] buff on this Champion for 3 turns before attacking. Each hit has an extra 10% chance of inflicting a critical hit. Each hit also has a 75% chance of instantly activating any [HP Burn] debuffs on each target and decreasing the duration of those [HP Burn] debuffs by 1 turn. Fills this Champion’s Turn Meter by 30% if 3 or more [HP Burn] debuffs are activated during the attack.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.65*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unreasoning Outburst",
+      "description": "Attacks all enemies. Has an extra 10% chance of inflicting a critical hit. Has a 75% chance of placing [HP Burn] and [Block Buffs] debuffs for 2 turns. Also places a 30% [Decrease SPD] debuff on targets whose Turn Meter is higher than 50%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn",
+        "Block Buffs",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Laugh At Danger [P]",
+      "description": "Whenever this Champion receives a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff, instantly removes it. Then, fully heals this Champion, and grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "multipliers": [
+        "Heal Multiplier: HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Exemplar of Rage: Attacks 1 enemy 2 times. Each hit has an extra 10% chance of inflicting a critical hit. Each hit also has a 40% chance of increasing the duration of any [HP Burn] debuffs on the target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.1*ATK; Rating: Strong - View Breakdown",
+    "Bloodshed Tempest: Attacks 4 times at random. Places a 50% [Increase ATK] buff on this Champion for 3 turns before attacking. Each hit has an extra 10% chance of inflicting a critical hit. Each hit also has a 75% chance of instantly activating any [HP Burn] debuffs on each target and decreasing the duration of those [HP Burn] debuffs by 1 turn. Fills this Champion’s Turn Meter by 30% if 3 or more [HP Burn] debuffs are activated during the attack. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 1.65*ATK; Rating: Weak - View Breakdown",
+    "Unreasoning Outburst: Attacks all enemies. Has an extra 10% chance of inflicting a critical hit. Has a 75% chance of placing [HP Burn] and [Block Buffs] debuffs for 2 turns. Also places a 30% [Decrease SPD] debuff on targets whose Turn Meter is higher than 50%. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.6*ATK; Rating: Strong - View Breakdown",
+    "Laugh At Danger [P]: Whenever this Champion receives a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff, instantly removes it. Then, fully heals this Champion, and grants an Extra Turn. (4 Turns) | Heal Multiplier: HP"
   ]
 }

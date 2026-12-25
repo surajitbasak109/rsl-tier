@@ -499,5 +499,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hungry Shafts",
+      "description": "Attacks 1 enemy 2 times. Each hit fills this Champion’s Turn Meter by 10% if the target is under a [Decrease DEF] , [HP Burn] , or [Decrease ACC] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.95*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Raging Hunger",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Gnashing Fangs",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff and a 50% [Decrease ACC] debuff for 3 turns. Fills this Champion's Turn Meter by 20% if this attack is critical.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +15%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hungry Shafts: Attacks 1 enemy 2 times. Each hit fills this Champion’s Turn Meter by 10% if the target is under a [Decrease DEF] , [HP Burn] , or [Decrease ACC] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.95*ATK; Rating: Average - View Breakdown",
+    "Raging Hunger: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Gnashing Fangs: Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff and a 50% [Decrease ACC] debuff for 3 turns. Fills this Champion's Turn Meter by 20% if this attack is critical. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +15%; Level 6: Cooldown -1 | Multiplier: 6*ATK; Rating: Legendary - View Breakdown"
   ]
 }

@@ -545,5 +545,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Zephyr of Conquest",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dread Dominion",
+      "description": "Has a 75% chance to place a [Block Buffs] debuff and a [True Fear] debuff on all enemies for 2 turns. If the target is a Boss, has a 75% chance to place a [Block Buffs] debuff and a 30% [Decrease SPD] debuff on them instead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs",
+        "Fear",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Icon of Domination",
+      "description": "Removes all debuffs from a single ally (except this Champion) and places 2 [Intercept] stacks on them. Also fills the target ally’s Turn Meter by 50% and resets the cooldowns of all their skills.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Intercept"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Authority Manifest [P]",
+      "description": "This Champion is immune to [Sheep] debuffs. Each debuff placed by this Champion decreases a target's Turn Meter by 5% and permanently decreases their RES and ACC by 10 (stacks up to 100)."
+    }
+  ],
+  "skills_text": [
+    "Zephyr of Conquest: Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.7*DEF; Rating: Weak - View Breakdown",
+    "Dread Dominion: Has a 75% chance to place a [Block Buffs] debuff and a [True Fear] debuff on all enemies for 2 turns. If the target is a Boss, has a 75% chance to place a [Block Buffs] debuff and a 30% [Decrease SPD] debuff on them instead. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Icon of Domination: Removes all debuffs from a single ally (except this Champion) and places 2 [Intercept] stacks on them. Also fills the target ally’s Turn Meter by 50% and resets the cooldowns of all their skills. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Authority Manifest [P]: This Champion is immune to [Sheep] debuffs. Each debuff placed by this Champion decreases a target's Turn Meter by 5% and permanently decreases their RES and ACC by 10 (stacks up to 100)."
   ]
 }

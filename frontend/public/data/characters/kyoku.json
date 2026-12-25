@@ -3,7 +3,7 @@
   "name": "Kyoku",
   "source_url": "https://hellhades.com/raid/champions/kyoku/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/11/kyoku.png",
+  "image_url": "/assets/images/kyoku.png",
   "faction": "Shadowkin",
   "affinity": "Spirit",
   "overall_rating": 4.5,
@@ -520,5 +520,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "One-Eyed Beast",
+      "description": "Attacks 1 enemy. Will place 3 hits if the target is under 3 or more debuffs. Each hit has a 40% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Curdle",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. After attacking, has an 80% chance of placing a [HP Burn] debuff for 2 turns on all enemies that this skill did not place a [Decrease ATK] debuff on.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Kyoku's Horde",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Block Damage] buff on this Champion for 3 turns, then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Wellspring [P]",
+      "description": "Every time this Champion is hit with a critical hit, heals all allies by 15% of their MAX HP, then places a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.15*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "One-Eyed Beast: Attacks 1 enemy. Will place 3 hits if the target is under 3 or more debuffs. Each hit has a 40% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.6*DEF; Rating: Legendary - View Breakdown",
+    "Blood Curdle: Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. After attacking, has an 80% chance of placing a [HP Burn] debuff for 2 turns on all enemies that this skill did not place a [Decrease ATK] debuff on. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.3*DEF; Rating: Average - View Breakdown",
+    "Kyoku's Horde: Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Block Damage] buff on this Champion for 3 turns, then grants an Extra Turn. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Wellspring [P]: Every time this Champion is hit with a critical hit, heals all allies by 15% of their MAX HP, then places a 60% [Increase DEF] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.15*Target Max HP"
   ]
 }

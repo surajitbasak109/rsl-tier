@@ -563,5 +563,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Strike On My Mark",
+      "description": "Attacks 1 enemy. Places a [Fervor] buff for 2 turns on a random ally except this Champion. If the randomly selected ally is already under a [Fervor] buff, places it on another randomly selected ally. [Passive Effect] Allies under a [Fervor] buff have a 50% chance of joining the attacks of other allies under a [Fervor] buff. This Champion will not join in any attacks. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Fervor"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Nexus Of Silk",
+      "description": "Places a 25% [Strengthen] buff and a 50% [Increase RES] buff on all allies for 2 turns. Also equalizes the HP levels of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Resistance",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "The Webs Whisper",
+      "description": "Revives an ally with 50% HP and 50% Turn Meter. Then places a [Perfect Veil] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff on this Champion for 2 turns. These buffs will be placed even if no allies were revived.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil",
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Theridine Visions [P]",
+      "description": "For every 8 buffs the enemy team receives, increases the Turn Meters of all allies by 20%. For every 16 buffs this Champion and their allies receive, heals all allies for 20% of their MAX HP.",
+      "multipliers": [
+        "Heal Multiplier: 0.2*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Strike On My Mark: Attacks 1 enemy. Places a [Fervor] buff for 2 turns on a random ally except this Champion. If the randomly selected ally is already under a [Fervor] buff, places it on another randomly selected ally. [Passive Effect] Allies under a [Fervor] buff have a 50% chance of joining the attacks of other allies under a [Fervor] buff. This Champion will not join in any attacks. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 5*ATK; Rating: Strong - View Breakdown",
+    "Nexus Of Silk: Places a 25% [Strengthen] buff and a 50% [Increase RES] buff on all allies for 2 turns. Also equalizes the HP levels of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "The Webs Whisper: Revives an ally with 50% HP and 50% Turn Meter. Then places a [Perfect Veil] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff on this Champion for 2 turns. These buffs will be placed even if no allies were revived. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Theridine Visions [P]: For every 8 buffs the enemy team receives, increases the Turn Meters of all allies by 20%. For every 16 buffs this Champion and their allies receive, heals all allies for 20% of their MAX HP. | Heal Multiplier: 0.2*Target Max HP"
   ]
 }

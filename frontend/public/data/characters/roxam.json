@@ -576,5 +576,83 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Chroma Shift",
+      "description": "Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Also places a [Perfect Veil] buff on this Champion for 1 turn if this attack is critical. If this Champion is under a [Veil] or [Perfect Veil] buff, fills this Champion's Turn Meter by 20% instead.",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Jungle Ambush",
+      "description": "Attacks 1 enemy. Fills this Champion's Turn Meter by 50%. Has a 75% chance of placing a [Stun] debuff on the target for 1 turn when attacking while under a [Veil] or [Perfect Veil] buff. Has a 75% chance of placing a [Sleep] debuff on the target for 1 turn when attacking without a [Veil] or [Perfect Veil] buff. Places a [Perfect Veil] buff on this Champion for 2 turns after attacking without a [Veil] or [Perfect Veil] buff. Will ignore [Shield] , [Strengthen] , and [Unkillable] buffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun",
+        "Sleep",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flicker Step",
+      "description": "(While under a [Veil] or [Perfect Veil] buff) Attacks all enemies. Before attacking, has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff. Decreases the cooldown of the Jungle Ambush skill by 2 turns. Will ignore [Block Debuffs] , [Shield] , and [Strengthen] buffs. (While not under a [Veil] or [Perfect Veil] buff) Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on the target for 2 turns before attacking. Places a [Perfect Veil] buff on this Champion for 2 turns after attacking.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Multiplier: 6.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Chameleon [P]",
+      "description": "Places a [Block Debuffs] and a 50% [Increase ATK] buff on this Champion for 1 turn, and a 15% [Continuous Heal] buff for 2 turns whenever they receive a [Veil] or [Perfect Veil] buff. Places a protected [Perfect Veil] buff on this Champion for 1 turn whenever an enemy receives a buff from skills. If the target's MAX HP is higher than this Champion's, will ignore 15% of the target’s DEF. If the target's MAX HP is more than double this Champion's, will ignore 30% of the target’s DEF instead.",
+      "effects": [
+        "Block Debuffs",
+        "Continuous Heal",
+        "Increase Attack",
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Chroma Shift: Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Also places a [Perfect Veil] buff on this Champion for 1 turn if this attack is critical. If this Champion is under a [Veil] or [Perfect Veil] buff, fills this Champion's Turn Meter by 20% instead. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Jungle Ambush: Attacks 1 enemy. Fills this Champion's Turn Meter by 50%. Has a 75% chance of placing a [Stun] debuff on the target for 1 turn when attacking while under a [Veil] or [Perfect Veil] buff. Has a 75% chance of placing a [Sleep] debuff on the target for 1 turn when attacking without a [Veil] or [Perfect Veil] buff. Places a [Perfect Veil] buff on this Champion for 2 turns after attacking without a [Veil] or [Perfect Veil] buff. Will ignore [Shield] , [Strengthen] , and [Unkillable] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 6.4*ATK; Rating: Legendary - View Breakdown",
+    "Flicker Step: (While under a [Veil] or [Perfect Veil] buff) Attacks all enemies. Before attacking, has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff. Decreases the cooldown of the Jungle Ambush skill by 2 turns. Will ignore [Block Debuffs] , [Shield] , and [Strengthen] buffs. (While not under a [Veil] or [Perfect Veil] buff) Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on the target for 2 turns before attacking. Places a [Perfect Veil] buff on this Champion for 2 turns after attacking. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 4.5*ATK; Multiplier: 6.4*ATK; Rating: Strong - View Breakdown",
+    "Chameleon [P]: Places a [Block Debuffs] and a 50% [Increase ATK] buff on this Champion for 1 turn, and a 15% [Continuous Heal] buff for 2 turns whenever they receive a [Veil] or [Perfect Veil] buff. Places a protected [Perfect Veil] buff on this Champion for 1 turn whenever an enemy receives a buff from skills. If the target's MAX HP is higher than this Champion's, will ignore 15% of the target’s DEF. If the target's MAX HP is more than double this Champion's, will ignore 30% of the target’s DEF instead."
   ]
 }

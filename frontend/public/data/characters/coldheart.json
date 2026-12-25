@@ -3,7 +3,7 @@
   "name": "Coldheart",
   "source_url": "https://hellhades.com/raid/champions/coldheart/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Coldheart.jpg",
+  "image_url": "/assets/images/coldheart.png",
   "faction": "Dark Elves",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -527,5 +527,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flurry of Arrows",
+      "description": "Attacks 4 times at random. Each hit has a 25% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.7*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Art of Pain",
+      "description": "Attacks all enemies. Has a 30% chance of placing a 50% [Decrease ACC] debuff for 1 turn. Places a 5% [Poison] debuff for 2 turns if the target is under a [Heal Reduction] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Heartseeker",
+      "description": "Attacks 1 enemy. Decreases the target's Turn Meter by 100%. Has an extra 30% chance of inflicting a critical hit. Damage increases according to enemy MAX HP.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: Target Max HP*0.1+ATK*1.7",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flurry of Arrows: Attacks 4 times at random. Each hit has a 25% chance of placing a 100% [Heal Reduction] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Damage +10% | Multiplier: 0.7*ATK; Rating: Weak - View Breakdown",
+    "Art of Pain: Attacks all enemies. Has a 30% chance of placing a 50% [Decrease ACC] debuff for 1 turn. Places a 5% [Poison] debuff for 2 turns if the target is under a [Heal Reduction] debuff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Cooldown -1 | Multiplier: 3.3*ATK; Rating: Weak - View Breakdown",
+    "Heartseeker: Attacks 1 enemy. Decreases the target's Turn Meter by 100%. Has an extra 30% chance of inflicting a critical hit. Damage increases according to enemy MAX HP. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: Target Max HP*0.1+ATK*1.7; Rating: Weak - View Breakdown"
   ]
 }

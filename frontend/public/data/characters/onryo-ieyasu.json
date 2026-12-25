@@ -514,5 +514,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exorcism Cutter",
+      "description": "Attacks 1 enemy 2 times. Places an extra hit if the target is under a buff. Places 2 extra hits if the target is under a buff and is from the Undead Hordes Faction. Grants an Extra Turn if this attack kills an enemy. Occurs once per skill.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Violent Purification",
+      "description": "Attacks 1 enemy 2 times. Before each hit, destroys the target’s MAX HP by 10% (stacks up to 50%). This effect does not work against Bosses. The damage inflicted by this skill increases by 10% for each buff and debuff on the target (stacks up to 100%). If the target is killed by this skill, places a [Block Revive] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Final Vengeance",
+      "description": "Attacks 1 enemy 2 times. Will ignore 50% of the target’s DEF, as well as [Stone Skin] , [Shield] , and [Strengthen] buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Onryo's Duty [P]",
+      "description": "Whenever this Champion attacks, all enemies, except the initial target, receive damage equal to 25% of the damage dealt to the initial target. This extra damage will ignore 100% of each enemy's DEF. The extra damage cannot be critical and will not trigger counterattacks.",
+      "multipliers": [
+        "Multiplier: 0.25*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Exorcism Cutter: Attacks 1 enemy 2 times. Places an extra hit if the target is under a buff. Places 2 extra hits if the target is under a buff and is from the Undead Hordes Faction. Grants an Extra Turn if this attack kills an enemy. Occurs once per skill. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 1.8*ATK; Rating: Godlike - View Breakdown",
+    "Violent Purification: Attacks 1 enemy 2 times. Before each hit, destroys the target’s MAX HP by 10% (stacks up to 50%). This effect does not work against Bosses. The damage inflicted by this skill increases by 10% for each buff and debuff on the target (stacks up to 100%). If the target is killed by this skill, places a [Block Revive] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Final Vengeance: Attacks 1 enemy 2 times. Will ignore 50% of the target’s DEF, as well as [Stone Skin] , [Shield] , and [Strengthen] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.4*ATK; Rating: Godlike - View Breakdown",
+    "Onryo's Duty [P]: Whenever this Champion attacks, all enemies, except the initial target, receive damage equal to 25% of the damage dealt to the initial target. This extra damage will ignore 100% of each enemy's DEF. The extra damage cannot be critical and will not trigger counterattacks. | Multiplier: 0.25*Damage Dealt"
   ]
 }

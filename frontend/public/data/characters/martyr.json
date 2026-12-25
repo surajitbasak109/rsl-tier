@@ -3,7 +3,7 @@
   "name": "Martyr",
   "source_url": "https://hellhades.com/raid/champions/martyr/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Martyr.jpg",
+  "image_url": "/assets/images/martyr.png",
   "faction": "Sacred Order",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -580,5 +580,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rush",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bastion of Faith",
+      "description": "Places a 60% [Increase DEF] buff and a [Counterattack] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Suppression",
+      "description": "Attacks all enemies. Places a 50% [Decrease ATK] debuff for 2 turns. Places a [Provoke] debuff for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Rush: Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +15% | Multiplier: 3.4*DEF; Rating: Strong - View Breakdown",
+    "Bastion of Faith: Places a 60% [Increase DEF] buff and a [Counterattack] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Suppression: Attacks all enemies. Places a 50% [Decrease ATK] debuff for 2 turns. Places a [Provoke] debuff for 1 turn. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4*DEF; Rating: Strong - View Breakdown"
   ]
 }

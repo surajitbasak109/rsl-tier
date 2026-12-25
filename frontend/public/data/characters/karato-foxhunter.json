@@ -541,5 +541,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Three Visitations",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 20% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bedevil",
+      "description": "Attacks 1 enemy. Places a [Stun] debuff for 2 turns. Grants an Extra turn and resets the cooldown of this skill if Yumeko is on the same team and this skill kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Suppression Ward",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [Block Active Skills] debuff for 2 turns. This debuff cannot be resisted if Yumeko is on the same team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.65*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stoicism [P]",
+      "description": "Damage inflicted by this Champion cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this Champion cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. Whenever Yumeko dies, instantly grants a turn to this Champion and resets the cooldowns of each of this Champion’s skills."
+    }
+  ],
+  "skills_text": [
+    "Three Visitations: Attacks 1 enemy 3 times. Each hit has a 20% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.5*ATK; Rating: Legendary - View Breakdown",
+    "Bedevil: Attacks 1 enemy. Places a [Stun] debuff for 2 turns. Grants an Extra turn and resets the cooldown of this skill if Yumeko is on the same team and this skill kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Legendary - View Breakdown",
+    "Suppression Ward: Attacks all enemies. Has an 80% chance of placing a [Block Active Skills] debuff for 2 turns. This debuff cannot be resisted if Yumeko is on the same team. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Damage +10% | Multiplier: 4.65*ATK; Rating: Average - View Breakdown",
+    "Stoicism [P]: Damage inflicted by this Champion cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this Champion cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. Whenever Yumeko dies, instantly grants a turn to this Champion and resets the cooldowns of each of this Champion’s skills."
   ]
 }

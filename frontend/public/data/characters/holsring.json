@@ -3,7 +3,7 @@
   "name": "Holsring",
   "source_url": "https://hellhades.com/raid/champions/holsring/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/01/holsring-splash.png",
+  "image_url": "/assets/images/holsring.png",
   "faction": "Sacred Order",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -537,5 +537,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rampant Blows",
+      "description": "Attacks 1 enemy 2 times. If this Champion is under a [Veil] or [Perfect Veil] buff, each hit has a 50% chance to decrease the target's Turn Meter by 15%. Places a 50% [Increase ATK] buff on this Champion for 2 turns if this attack is critical.",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Overthrow",
+      "description": "Attacks 1 enemy 3 times. If the target is under a [Hex] debuff, each hit will ignore 25% of the target's DEF. Will ignore a further 25% of the target's DEF if they are also under a [Decrease SPD] debuff. Will also ignore an additional 25% of the target's DEF if they are from the Banner Lords or Knights Revenant Factions.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.95*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Witchfinder",
+      "description": "Attacks 4 times at random. Each hit has a 75% chance of placing a [Hex] debuff for 3 turns and a 30% [Decrease SPD] debuff for 2 turns. Champions from the Banner Lords and Knights Revenant Factions cannot resist these debuffs. Each hit also has a 75% chance to steal 25% of the target’s Turn Meter. If the target is from the Banner Lords or Knights Revenant Factions, steals 50% of the Turn Meter instead. Also places a [Perfect Veil] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex",
+        "Decrease Speed",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.75*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hunter's Guile [P]",
+      "description": "If this Champion attacks a target under a [Hex] debuff and a [Decrease SPD] debuff, places a [Perfect Veil] buff on this Champion for 1 turn. This effect will not activate when counterattacking. Also increases this Champion's C. DMG by 30% while attacking under a [Perfect Veil] buff.",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Rampant Blows: Attacks 1 enemy 2 times. If this Champion is under a [Veil] or [Perfect Veil] buff, each hit has a 50% chance to decrease the target's Turn Meter by 15%. Places a 50% [Increase ATK] buff on this Champion for 2 turns if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 1.7*ATK; Rating: Legendary - View Breakdown",
+    "Overthrow: Attacks 1 enemy 3 times. If the target is under a [Hex] debuff, each hit will ignore 25% of the target's DEF. Will ignore a further 25% of the target's DEF if they are also under a [Decrease SPD] debuff. Will also ignore an additional 25% of the target's DEF if they are from the Banner Lords or Knights Revenant Factions. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 1.95*ATK; Rating: Godlike - View Breakdown",
+    "Witchfinder: Attacks 4 times at random. Each hit has a 75% chance of placing a [Hex] debuff for 3 turns and a 30% [Decrease SPD] debuff for 2 turns. Champions from the Banner Lords and Knights Revenant Factions cannot resist these debuffs. Each hit also has a 75% chance to steal 25% of the target’s Turn Meter. If the target is from the Banner Lords or Knights Revenant Factions, steals 50% of the Turn Meter instead. Also places a [Perfect Veil] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: 1.75*ATK; Rating: Weak - View Breakdown",
+    "Hunter's Guile [P]: If this Champion attacks a target under a [Hex] debuff and a [Decrease SPD] debuff, places a [Perfect Veil] buff on this Champion for 1 turn. This effect will not activate when counterattacking. Also increases this Champion's C. DMG by 30% while attacking under a [Perfect Veil] buff."
   ]
 }

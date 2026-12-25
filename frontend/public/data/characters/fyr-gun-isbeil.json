@@ -520,5 +520,78 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fyrshot",
+      "description": "Attacks 1 enemy. Has a 50% chance of decreasing the duration of a [Bomb] debuff by 1 turn. Also has a 25% chance of placing a [Bomb] debuff on a random enemy for 1 turn. Instantly detonates the [Bomb] debuff placed on that random enemy. All [Bomb] debuffs placed by this skill on enemies whose MAX HP is higher than 200,000 will deal 20% more damage.",
+      "effects": [
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Average - View Breakdown",
+        "Bomb Multiplier: Target Max HP > 200000: 4.2*ATK or Target Max HP ≤ 200000: 3.5*ATK"
+      ]
+    },
+    {
+      "name": "Tracer Slugs",
+      "description": "Attacks 1 enemy 2 times. The first hit has a 75% chance of placing 2 [Bomb] debuffs that detonate after 2 turns. The second hit has a 55% chance of applying a [Debuff Spread] effect, taking 1 [Bomb] debuff and placing it on all other enemies. All [Bomb] debuffs placed by this skill on enemies whose MAX HP is higher than 200,000 will deal 50% more damage.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Bomb Multiplier: Target Max HP > 200000: 7.5*ATK or Target Max HP ≤ 200000: 5*ATK"
+      ]
+    },
+    {
+      "name": "Eruptive Volley",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Grants an Extra Turn if [Weaken] was placed on all enemies by this skill.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Explosive Phoenix [P]",
+      "description": "Places a [Revive On Death] buff on this Champion for 2 turns when an enemy dies from a [Bomb] debuff.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Revive on Death"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fyrshot: Attacks 1 enemy. Has a 50% chance of decreasing the duration of a [Bomb] debuff by 1 turn. Also has a 25% chance of placing a [Bomb] debuff on a random enemy for 1 turn. Instantly detonates the [Bomb] debuff placed on that random enemy. All [Bomb] debuffs placed by this skill on enemies whose MAX HP is higher than 200,000 will deal 20% more damage. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3*ATK; Rating: Average - View Breakdown; Bomb Multiplier: Target Max HP > 200000: 4.2*ATK or Target Max HP ≤ 200000: 3.5*ATK",
+    "Tracer Slugs: Attacks 1 enemy 2 times. The first hit has a 75% chance of placing 2 [Bomb] debuffs that detonate after 2 turns. The second hit has a 55% chance of applying a [Debuff Spread] effect, taking 1 [Bomb] debuff and placing it on all other enemies. All [Bomb] debuffs placed by this skill on enemies whose MAX HP is higher than 200,000 will deal 50% more damage. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2.7*ATK; Rating: Legendary - View Breakdown; Bomb Multiplier: Target Max HP > 200000: 7.5*ATK or Target Max HP ≤ 200000: 5*ATK",
+    "Eruptive Volley: Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Grants an Extra Turn if [Weaken] was placed on all enemies by this skill. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Explosive Phoenix [P]: Places a [Revive On Death] buff on this Champion for 2 turns when an enemy dies from a [Bomb] debuff. (6 Turns)"
   ]
 }

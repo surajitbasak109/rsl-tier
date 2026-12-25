@@ -538,5 +538,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rapid Laceration",
+      "description": "Attacks 1 enemy. Fills the Turn Meters of all allies by 10% if this attack is critical.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Preternatural Tactician",
+      "description": "Attacks 1 enemy 2 times. Will place 2 extra hits if the target’s Turn Meter is less than 50%. Will ignore a percentage of the target’s DEF that is equal to the target’s current Turn Meter. Resets the cooldown of this skill if the target is killed.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Decisive Prescience",
+      "description": "Attacks 1 enemy. Steals 100% of target's current Turn Meter and places a [True Fear] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scourge of Mikage [P]",
+      "description": "Fills this Champion’s Turn Meter by 15% whenever an enemy Champion takes a turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Rapid Laceration: Attacks 1 enemy. Fills the Turn Meters of all allies by 10% if this attack is critical. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown",
+    "Preternatural Tactician: Attacks 1 enemy 2 times. Will place 2 extra hits if the target’s Turn Meter is less than 50%. Will ignore a percentage of the target’s DEF that is equal to the target’s current Turn Meter. Resets the cooldown of this skill if the target is killed. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 2*ATK; Rating: Godlike - View Breakdown",
+    "Decisive Prescience: Attacks 1 enemy. Steals 100% of target's current Turn Meter and places a [True Fear] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown",
+    "Scourge of Mikage [P]: Fills this Champion’s Turn Meter by 15% whenever an enemy Champion takes a turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Leonardo",
   "source_url": "https://hellhades.com/raid/champions/leonardo/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2025/08/Leonardo-Splash-Artwork.jpg",
+  "image_url": "/assets/images/leonardo.png",
   "faction": "Shadowkin",
   "affinity": "Void",
   "overall_rating": 5.0,
@@ -538,5 +538,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "New York Slice",
+      "description": "Attacks 1 enemy 2 times. When counterattacking, will repeat this attack against a random enemy. Will ignore 3% of the target’s DEF for each buff on this Champion (stacks up to 15%).",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shell Yeah!",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns, and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff and a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Ally Protect",
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Turtles Together",
+      "description": "Attacks all enemies. The damage inflicted by this skill increases by 5% for each buff on all allies and enemies. Removes all buffs from all enemies if this attack kills an enemy. This effect cannot be resisted.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hero in a Half Shell [P]",
+      "description": "Places a [Stone Skin] buff on this Champion for 1 turn each time enemy hits drop their HP below 50%. Occurs once per skill. Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack.",
+      "effects": [
+        "Stone Skin"
+      ]
+    }
+  ],
+  "skills_text": [
+    "New York Slice: Attacks 1 enemy 2 times. When counterattacking, will repeat this attack against a random enemy. Will ignore 3% of the target’s DEF for each buff on this Champion (stacks up to 15%). | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 1.7*DEF; Rating: Legendary - View Breakdown",
+    "Shell Yeah!: Places a 60% [Increase DEF] buff on all allies for 2 turns, and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff and a [Counterattack] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Turtles Together: Attacks all enemies. The damage inflicted by this skill increases by 5% for each buff on all allies and enemies. Removes all buffs from all enemies if this attack kills an enemy. This effect cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.4*DEF; Rating: Godlike - View Breakdown",
+    "Hero in a Half Shell [P]: Places a [Stone Skin] buff on this Champion for 1 turn each time enemy hits drop their HP below 50%. Occurs once per skill. Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack."
   ]
 }

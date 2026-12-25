@@ -3,7 +3,7 @@
   "name": "Fenshi",
   "source_url": "https://hellhades.com/raid/champions/fenshi/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/04/Fenshi.jpg",
+  "image_url": "/assets/images/fenshi.png",
   "faction": "Shadowkin",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -544,5 +544,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hate Blades",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Nowhere to Run",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of decreasing the target’s Turn Meter by 15%.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Killer's Bile",
+      "description": "Attacks 1 enemy 2 times. Each hit places a 5% [Poison] debuff on the target for 3 turns. Will ignore 10% of the target’s DEF for each [Poison] debuff on the target.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hate Blades: Attacks 1 enemy 3 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.1*ATK; Rating: Weak - View Breakdown",
+    "Nowhere to Run: Attacks 1 enemy 3 times. Each hit has a 50% chance of decreasing the target’s Turn Meter by 15%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Killer's Bile: Attacks 1 enemy 2 times. Each hit places a 5% [Poison] debuff on the target for 3 turns. Will ignore 10% of the target’s DEF for each [Poison] debuff on the target. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 2.7*ATK; Rating: Godlike - View Breakdown"
   ]
 }

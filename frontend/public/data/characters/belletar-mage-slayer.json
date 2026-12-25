@@ -538,5 +538,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fume Ax",
+      "description": "Attacks 1 enemy. Has a 75% chance of decreasing the cooldown of a random skill of the ally with the highest Turn Meter, except this Champion, by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Slayer's Roar",
+      "description": "Attacks all enemies. Places a 50% [Increase ATK] buff and a 60% [Increase DEF] buff on all allies for 2 turns. Also heals all allies by 20% of this Champion's MAX HP and fills all allies' Turn Meters by 20%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Mercy of the Oasis",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter, then places a [Shield] buff on all revived allies for 2 turns, equal to 20% of this Champion's MAX HP. Also places a [Block Debuffs] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Shield",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Critical Juncture [P]",
+      "description": "Has a 75% chance of decreasing all of an ally's skill cooldowns by 1 turn whenever they are revived. Once per turn, if an ally is killed, reduces the cooldowns of all this Champion's skills by 1 turn.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fume Ax: Attacks 1 enemy. Has a 75% chance of decreasing the cooldown of a random skill of the ally with the highest Turn Meter, except this Champion, by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 0.22*HP; Rating: Weak - View Breakdown",
+    "Slayer's Roar: Attacks all enemies. Places a 50% [Increase ATK] buff and a 60% [Increase DEF] buff on all allies for 2 turns. Also heals all allies by 20% of this Champion's MAX HP and fills all allies' Turn Meters by 20%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.22*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.2*HP",
+    "Mercy of the Oasis: Revives all dead allies with 50% HP and 50% Turn Meter, then places a [Shield] buff on all revived allies for 2 turns, equal to 20% of this Champion's MAX HP. Also places a [Block Debuffs] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Critical Juncture [P]: Has a 75% chance of decreasing all of an ally's skill cooldowns by 1 turn whenever they are revived. Once per turn, if an ally is killed, reduces the cooldowns of all this Champion's skills by 1 turn. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

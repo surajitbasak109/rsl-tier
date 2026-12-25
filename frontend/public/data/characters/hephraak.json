@@ -3,7 +3,7 @@
   "name": "Hephraak",
   "source_url": "https://hellhades.com/raid/champions/hephraak/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/07/hephraak.png",
+  "image_url": "/assets/images/hephraak.png",
   "faction": "Demonspawn",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -513,5 +513,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hephraak's Grin",
+      "description": "Attacks 1 enemy. Places an extra hit if this attack is critical.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hephraak's Scorn",
+      "description": "Attacks all enemies. Places an extra hit on targets with less than 50% HP after the first hit. Each hit will ignore 15% of the target’s DEF.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Megalomania",
+      "description": "Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on this Champion for 3 turns, then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Prince of Pride [P]",
+      "description": "Whenever an ally is killed by an enemy, instantly activates the Hephraak's Scorn skill. Will not put the skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hephraak's Grin: Attacks 1 enemy. Places an extra hit if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2.2*ATK; Rating: Legendary - View Breakdown",
+    "Hephraak's Scorn: Attacks all enemies. Places an extra hit on targets with less than 50% HP after the first hit. Each hit will ignore 15% of the target’s DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.6*ATK; Rating: Legendary - View Breakdown",
+    "Megalomania: Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on this Champion for 3 turns, then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Prince of Pride [P]: Whenever an ally is killed by an enemy, instantly activates the Hephraak's Scorn skill. Will not put the skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (5 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

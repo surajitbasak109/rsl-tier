@@ -534,5 +534,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Chitin Cutter",
+      "description": "Attacks 1 enemy. Has a 75% chance of stealing 1 random buff from the target. This effect cannot be resisted or blocked.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ravening Multitude",
+      "description": "Attacks 1 enemy. Grants an Extra Turn if this attack kills an enemy. If the initial target survives, places an extra hit on all enemies.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Insectoid Feast",
+      "description": "Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% each time an enemy receives a debuff. The damage increase resets each time this skill is used.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: (3+0.1*Debuffs Received by Enemies)*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Swarm Conductor [P]",
+      "description": "Will ignore 12% of each target’s DEF if they have no buffs.",
+      "effects": [
+        "Block Buffs"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Chitin Cutter: Attacks 1 enemy. Has a 75% chance of stealing 1 random buff from the target. This effect cannot be resisted or blocked. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +15%; Level 3: Buff/Debuff Chance +15% | Multiplier: 3.8*ATK; Rating: Godlike - View Breakdown",
+    "Ravening Multitude: Attacks 1 enemy. Grants an Extra Turn if this attack kills an enemy. If the initial target survives, places an extra hit on all enemies. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 6*ATK; Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Insectoid Feast: Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% each time an enemy receives a debuff. The damage increase resets each time this skill is used. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: (3+0.1*Debuffs Received by Enemies)*ATK; Rating: Godlike - View Breakdown",
+    "Swarm Conductor [P]: Will ignore 12% of each target’s DEF if they have no buffs."
   ]
 }

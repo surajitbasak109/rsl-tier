@@ -524,5 +524,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Boreal Bolt",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Freeze] debuff for 1 turn. If the target has 50% HP or less, this debuff cannot be resisted.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Meltwater Cloak",
+      "description": "Places a 50% [Increase ATK] buff on all allies for 2 turns. Also has an 80% chance to place a [Perfect Veil] buff on all allies except this Champion for 2 turns. Then fills the Turn Meters of all allies by 15%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Lifestream",
+      "description": "Revives all dead allies with 40% HP and 25% Turn Meter. Also places a 50% [Increase ACC] buff and 60% [Increase DEF] buff on all allies for 3 turns. These buffs will be placed even if no allies were revived. If no allies were revived by this skill, grants this Champion an Extra Turn.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Thaw-might [P]",
+      "description": "Allies under a [Perfect Veil] buff placed by this Champion deal 10% more damage. Allies under a [Perfect Veil] buff placed by this Champion deal an additional 10% damage to enemies under [Veil] or [Perfect Veil] buffs."
+    }
+  ],
+  "skills_text": [
+    "Boreal Bolt: Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Freeze] debuff for 1 turn. If the target has 50% HP or less, this debuff cannot be resisted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown",
+    "Meltwater Cloak: Places a 50% [Increase ATK] buff on all allies for 2 turns. Also has an 80% chance to place a [Perfect Veil] buff on all allies except this Champion for 2 turns. Then fills the Turn Meters of all allies by 15%. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1",
+    "Lifestream: Revives all dead allies with 40% HP and 25% Turn Meter. Also places a 50% [Increase ACC] buff and 60% [Increase DEF] buff on all allies for 3 turns. These buffs will be placed even if no allies were revived. If no allies were revived by this skill, grants this Champion an Extra Turn. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Thaw-might [P]: Allies under a [Perfect Veil] buff placed by this Champion deal 10% more damage. Allies under a [Perfect Veil] buff placed by this Champion deal an additional 10% damage to enemies under [Veil] or [Perfect Veil] buffs."
   ]
 }

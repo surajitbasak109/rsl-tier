@@ -538,5 +538,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pain Reversal",
+      "description": "Attacks 1 enemy. Has a 70% chance of transferring 1 random debuff from this Champion to the target. Also heals the ally with the lowest HP by 10% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    },
+    {
+      "name": "Spinal Surge",
+      "description": "Attacks all enemies. If 3 or fewer enemies are alive, has a 75% chance of placing a [Block Buffs] debuff on each enemy for 2 turns. If 4 or more enemies are alive, has a 75% chance of placing a [Block Buffs] debuff on each enemy for 3 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death Perception",
+      "description": "Removes 1 random debuff from all allies and places a 50% [Increase ACC] buff on them for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Skeletal Mirror [P]",
+      "description": "Whenever an enemy attempts to place a debuff on this Champion, has a 20% chance to reflect it back onto the attacker."
+    }
+  ],
+  "skills_text": [
+    "Pain Reversal: Attacks 1 enemy. Has a 70% chance of transferring 1 random debuff from this Champion to the target. Also heals the ally with the lowest HP by 10% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10% | Multiplier: 3.9*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*Target Max HP",
+    "Spinal Surge: Attacks all enemies. If 3 or fewer enemies are alive, has a 75% chance of placing a [Block Buffs] debuff on each enemy for 2 turns. If 4 or more enemies are alive, has a 75% chance of placing a [Block Buffs] debuff on each enemy for 3 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3*ATK; Rating: Weak - View Breakdown",
+    "Death Perception: Removes 1 random debuff from all allies and places a 50% [Increase ACC] buff on them for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Skeletal Mirror [P]: Whenever an enemy attempts to place a debuff on this Champion, has a 20% chance to reflect it back onto the attacker."
   ]
 }

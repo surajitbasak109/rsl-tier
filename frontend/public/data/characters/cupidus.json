@@ -3,7 +3,7 @@
   "name": "Cupidus",
   "source_url": "https://hellhades.com/raid/champions/cupidus/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Cupidus.jpg",
+  "image_url": "/assets/images/cupidus.png",
   "faction": "Sacred Order",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -528,5 +528,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Heartbreaker",
+      "description": "Attacks all enemies. Damage increases by 15% if the target has any debuffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flames of Passion",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flameout",
+      "description": "Places a 50% [Increase ATK] buff on this Champion for 2 turns, then attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff on all enemies for 2 turns if this attack kills an enemy. This debuff cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Punishing Partner [P]",
+      "description": "Attacks inflict 25% more damage. Always counterattacks when attacked. [Only available when Venus is on the same team.]"
+    }
+  ],
+  "skills_text": [
+    "Heartbreaker: Attacks all enemies. Damage increases by 15% if the target has any debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 2.5*ATK; Rating: Strong - View Breakdown",
+    "Flames of Passion: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10% | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Flameout: Places a 50% [Increase ATK] buff on this Champion for 2 turns, then attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff on all enemies for 2 turns if this attack kills an enemy. This debuff cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1 | Multiplier: 6.6*ATK; Rating: Godlike - View Breakdown",
+    "Punishing Partner [P]: Attacks inflict 25% more damage. Always counterattacks when attacked. [Only available when Venus is on the same team.]"
   ]
 }

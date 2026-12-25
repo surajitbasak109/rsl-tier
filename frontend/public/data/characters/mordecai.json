@@ -3,7 +3,7 @@
   "name": "Mordecai",
   "source_url": "https://hellhades.com/raid/champions/mordecai/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/04/Mordecai.jpg",
+  "image_url": "/assets/images/mordecai.png",
   "faction": "Sacred Order",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -528,5 +528,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Purgatory",
+      "description": "Attacks 1 enemy. Has a 30% chance of decreasing the target’s Turn Meter by 10%. Has a 60% instead if the target is under a [HP Burn] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Time's Undoing",
+      "description": "Has a 75% chance of decreasing the Turn Meters of all enemies by 15%. Fills the Turn Meters of all allies by 15%.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Heavenly Flames",
+      "description": "Has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. Places a 50% [Increase ATK] buff on all allies for 3 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Purgatory: Attacks 1 enemy. Has a 30% chance of decreasing the target’s Turn Meter by 10%. Has a 60% instead if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5% | Multiplier: 3.8*ATK; Rating: Average - View Breakdown",
+    "Time's Undoing: Has a 75% chance of decreasing the Turn Meters of all enemies by 15%. Fills the Turn Meters of all allies by 15%. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1",
+    "Heavenly Flames: Has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. Places a 50% [Increase ATK] buff on all allies for 3 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1"
   ]
 }

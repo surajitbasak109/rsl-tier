@@ -549,5 +549,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Eruptive Blow",
+      "description": "Attacks 1 enemy 2 times. Each hit ignores 15% of the target's DEF. Ignores 30% of the target’s DEF instead if this Champion is under a [Magma Shield] buff. Will attack all remaining enemies with any surplus damage if the initial target is killed.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Breaker Of Metals",
+      "description": "Attacks 1 enemy 2 times. Each hit ignores 25% of the target’s DEF. Ignores 50% of the target’s DEF instead if this Champion is under a [Magma Shield] buff. Will also deal double damage if the target is under a [Shield] buff. Fills this Champion’s Turn Meter by 50% and places a [Magma Shield] buff equal to 200% of this Champion's ATK on this Champion for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Magma Shield"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "In Magma Clad",
+      "description": "Attacks 1 enemy 2 times. Each hit ignores 35% of the target's DEF. Will also deal double damage and ignore [Unkillable] and [Block Damage] buffs if this Champion is under a [Magma Shield] buff. Places a [Magma Shield] buff equal to 300% of this Champion's ATK on all allies for 2 turns and grants this Champion an Extra Turn if this attack kills the target.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Magma Shield"
+      ],
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.45*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Furnace-Shell [P]",
+      "description": "At the start of each Round and whenever this Champion is revived, places a [Magma Shield] buff equal to 300% of this Champion's ATK on this Champion for 1 turn. This Champion receives 30% less damage from enemies when under a [Magma Shield] buff. Heals this Champion by 50% of their MAX HP whenever a [Magma Shield] buff on them expires or is removed by damage.",
+      "effects": [
+        "Magma Shield"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Eruptive Blow: Attacks 1 enemy 2 times. Each hit ignores 15% of the target's DEF. Ignores 30% of the target’s DEF instead if this Champion is under a [Magma Shield] buff. Will attack all remaining enemies with any surplus damage if the initial target is killed. | Books: Level 1: Damage +20% | Multiplier: 1.9*ATK; Multiplier: Remaining Damage Amount; Rating: Strong - View Breakdown",
+    "Breaker Of Metals: Attacks 1 enemy 2 times. Each hit ignores 25% of the target’s DEF. Ignores 50% of the target’s DEF instead if this Champion is under a [Magma Shield] buff. Will also deal double damage if the target is under a [Shield] buff. Fills this Champion’s Turn Meter by 50% and places a [Magma Shield] buff equal to 200% of this Champion's ATK on this Champion for 1 turn. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 2.6*ATK; Rating: Godlike - View Breakdown",
+    "In Magma Clad: Attacks 1 enemy 2 times. Each hit ignores 35% of the target's DEF. Will also deal double damage and ignore [Unkillable] and [Block Damage] buffs if this Champion is under a [Magma Shield] buff. Places a [Magma Shield] buff equal to 300% of this Champion's ATK on all allies for 2 turns and grants this Champion an Extra Turn if this attack kills the target. (4 Turns) | Books: Level 1: Damage +20% | Multiplier: 2.45*ATK; Rating: Godlike - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Furnace-Shell [P]: At the start of each Round and whenever this Champion is revived, places a [Magma Shield] buff equal to 300% of this Champion's ATK on this Champion for 1 turn. This Champion receives 30% less damage from enemies when under a [Magma Shield] buff. Heals this Champion by 50% of their MAX HP whenever a [Magma Shield] buff on them expires or is removed by damage. | Heal Multiplier: 0.5*HP"
   ]
 }

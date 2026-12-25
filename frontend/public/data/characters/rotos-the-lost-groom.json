@@ -95,8 +95,69 @@
     "pvp_stats": "SPD, C.RATE, C.DMG, ATK%",
     "pvp_sets": "Savage/Lethal, Merciless, Cruel, Stoneskin"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Terror Scourge",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 25% chance of granting an Extra Turn.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK+0.19*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Vitality Plunder",
+      "description": "Attacks 1 enemy. Destroys the target's MAX HP by 20%, then adds that HP to this Champion's own MAX HP. [Cannot destroy a single Champion's MAX HP by more than 60% in one Battle. Cannot increase this Champion's MAX HP by more than 60,000. Destroys the MAX HP of Bosses by 30% of the damage inflicted instead. This Champion's MAX HP will be increased by 15,000 when this Skill is used against Bosses.]",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK+0.3*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fated Destruction",
+      "description": "Attacks 1 enemy. Will ignore 60% of the target's DEF. Will also ignore [Unkillable] and [Block Damage] buffs. Enemies killed by this skill cannot be revived if this Champion has gained maximum amount of HP from the Vitality Plunder skill. Grants an Extra Turn if this skill kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK+0.19*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spurn Oblivion [P]",
+      "description": "Will decrease damage from enemy hits so that incoming damage from any single hit will not exceed 50% of this Сhampion's MAX HP. Grants an Extra Turn if this damage reduction occurs. [Does not work against Bosses.] Decreases the damage taken from Bosses by 15%. Decreases the damage taken from Bosses by 30% if Siphi the Lost Bride is on the same team."
+    }
+  ],
+  "skills_text": [
+    "Terror Scourge: Attacks 1 enemy. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 25% chance of granting an Extra Turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.9*ATK+0.19*HP; Rating: Average - View Breakdown",
+    "Vitality Plunder: Attacks 1 enemy. Destroys the target's MAX HP by 20%, then adds that HP to this Champion's own MAX HP. [Cannot destroy a single Champion's MAX HP by more than 60% in one Battle. Cannot increase this Champion's MAX HP by more than 60,000. Destroys the MAX HP of Bosses by 30% of the damage inflicted instead. This Champion's MAX HP will be increased by 15,000 when this Skill is used against Bosses.] (3 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.5*ATK+0.3*HP; Rating: Legendary - View Breakdown",
+    "Fated Destruction: Attacks 1 enemy. Will ignore 60% of the target's DEF. Will also ignore [Unkillable] and [Block Damage] buffs. Enemies killed by this skill cannot be revived if this Champion has gained maximum amount of HP from the Vitality Plunder skill. Grants an Extra Turn if this skill kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 2.1*ATK+0.19*HP; Rating: Godlike - View Breakdown",
+    "Spurn Oblivion [P]: Will decrease damage from enemy hits so that incoming damage from any single hit will not exceed 50% of this Сhampion's MAX HP. Grants an Extra Turn if this damage reduction occurs. [Does not work against Bosses.] Decreases the damage taken from Bosses by 15%. Decreases the damage taken from Bosses by 30% if Siphi the Lost Bride is on the same team."
+  ],
   "tip": null,
   "ratings": [
     {

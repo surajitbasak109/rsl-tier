@@ -528,5 +528,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bladegale",
+      "description": "Attacks all enemies. Has a 40% chance of placing a [Block Active Skills] debuff for 1 turn.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.75*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Verdant Rebirth",
+      "description": "Removes all buffs from all enemies. Increases the duration of all ally buffs by 1 turn. Then places a [Revive On Death] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Harmonious Whisper",
+      "description": "Fills the Turn Meters of all allies by 30% and places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Stonethorn's Embrace [P]",
+      "description": "Has a 30% chance of placing a [Petrification] debuff on an attacker for 1 turn, whenever an ally is attacked while under a [Revive On Death] buff placed by this Champion.",
+      "effects": [
+        "Petrification"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Bladegale: Attacks all enemies. Has a 40% chance of placing a [Block Active Skills] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 3.75*ATK; Rating: Weak - View Breakdown",
+    "Verdant Rebirth: Removes all buffs from all enemies. Increases the duration of all ally buffs by 1 turn. Then places a [Revive On Death] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Harmonious Whisper: Fills the Turn Meters of all allies by 30% and places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Stonethorn's Embrace [P]: Has a 30% chance of placing a [Petrification] debuff on an attacker for 1 turn, whenever an ally is attacked while under a [Revive On Death] buff placed by this Champion."
   ]
 }

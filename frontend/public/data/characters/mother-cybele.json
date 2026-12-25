@@ -541,5 +541,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Mask of Dread",
+      "description": "Attacks all enemies. Has a 25% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also fills this Champion’s Turn Meter by 15%.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Soul Shepherd",
+      "description": "Places a [Revive On Death] buff and a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Revive on Death",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Uncanny Transfer",
+      "description": "Swaps HP with an ally. If this Champion's HP is equal to or higher than the target's after the swap, fills this Champion's Turn Meter by 40%, places a 30% [Increase SPD] buff on this Champion for 2 turns, and places a [Block Damage] buff on the target ally for 1 turn. If this Champion's HP is lower than the target's after the swap, fills the target's Turn Meter by 40%, places a 30% [Increase SPD] buff on them for 2 turns, and a places a [Block Damage] buff on this Champion for 1 turn. Also places two 15% [Continuous Heal] buffs on this Champion for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Speed",
+        "Block Damage",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Gravewalker [P]",
+      "description": "Fully heals the ally with the lowest HP whenever this Champion is killed. Heals all allies by 20% of their MAX HP and fills their Turn Meters by 15% whenever this Champion is revived.",
+      "multipliers": [
+        "Heal Multiplier: 1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Mask of Dread: Attacks all enemies. Has a 25% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also fills this Champion’s Turn Meter by 15%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Soul Shepherd: Places a [Revive On Death] buff and a 60% [Increase DEF] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Uncanny Transfer: Swaps HP with an ally. If this Champion's HP is equal to or higher than the target's after the swap, fills this Champion's Turn Meter by 40%, places a 30% [Increase SPD] buff on this Champion for 2 turns, and places a [Block Damage] buff on the target ally for 1 turn. If this Champion's HP is lower than the target's after the swap, fills the target's Turn Meter by 40%, places a 30% [Increase SPD] buff on them for 2 turns, and a places a [Block Damage] buff on this Champion for 1 turn. Also places two 15% [Continuous Heal] buffs on this Champion for 1 turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Gravewalker [P]: Fully heals the ally with the lowest HP whenever this Champion is killed. Heals all allies by 20% of their MAX HP and fills their Turn Meters by 15% whenever this Champion is revived. | Heal Multiplier: 1*Target Max HP"
   ]
 }

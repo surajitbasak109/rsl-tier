@@ -3,7 +3,7 @@
   "name": "Raphael",
   "source_url": "https://hellhades.com/raid/champions/raphael/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2025/08/Raphael-Splash-Artwork.jpg",
+  "image_url": "/assets/images/raphael.png",
   "faction": "Barbarians",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -528,5 +528,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sewer Skewer",
+      "description": "Attacks 1 enemy 2 times. Places a [Block Revive] debuff if the target is killed. Each critical hit fills this Champion’s Turn Meter by 10%.",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Saismic Slam",
+      "description": "Attacks all enemies. Will ignore [Shield] and [Block Damage] buffs if attacking under a [Berserk] debuff placed by this Champion. If this Champion is not under a [Berserk] debuff placed by themselves, the damage inflicted against enemies under [Shield] buffs is increased by 50%. Each critical hit fills this Champion's Turn Meter by 10%.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Not Today, Knucklehead!",
+      "description": "Attacks 1 enemy 3 times. Each hit will ignore 20% of the target’s DEF. Places a [Perfect Veil] buff and an [Unkillable] buff on this Champion for 2 turns if the target is killed. If the target survives, places a [Berserk] debuff on this Champion for 2 turns instead. This debuff cannot be resisted or blocked.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Veil",
+        "Unkillable",
+        "Rage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "NYC Beatdown [P]",
+      "description": "Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack. Places a [Berserk] debuff on this Champion for 1 turn when any Champion dies. Has a 20% chance of granting an Extra Turn when attacking under a [Berserk] debuff placed by this Champion.",
+      "effects": [
+        "Rage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sewer Skewer: Attacks 1 enemy 2 times. Places a [Block Revive] debuff if the target is killed. Each critical hit fills this Champion’s Turn Meter by 10%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2.2*ATK; Rating: Legendary - View Breakdown",
+    "Saismic Slam: Attacks all enemies. Will ignore [Shield] and [Block Damage] buffs if attacking under a [Berserk] debuff placed by this Champion. If this Champion is not under a [Berserk] debuff placed by themselves, the damage inflicted against enemies under [Shield] buffs is increased by 50%. Each critical hit fills this Champion's Turn Meter by 10%. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Legendary - View Breakdown",
+    "Not Today, Knucklehead!: Attacks 1 enemy 3 times. Each hit will ignore 20% of the target’s DEF. Places a [Perfect Veil] buff and an [Unkillable] buff on this Champion for 2 turns if the target is killed. If the target survives, places a [Berserk] debuff on this Champion for 2 turns instead. This debuff cannot be resisted or blocked. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2*ATK; Rating: Godlike - View Breakdown",
+    "NYC Beatdown [P]: Whenever this Champion attacks, any ally Leonardos, Donatellos, Michelangelos, and Raphaels will join in that attack. Places a [Berserk] debuff on this Champion for 1 turn when any Champion dies. Has a 20% chance of granting an Extra Turn when attacking under a [Berserk] debuff placed by this Champion."
   ]
 }

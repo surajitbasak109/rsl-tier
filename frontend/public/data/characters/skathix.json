@@ -517,5 +517,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Leg Wrack",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Transfer Rush",
+      "description": "Attacks all enemies. Has a 75% chance of stealing one random buff from each enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scales of the Ages",
+      "description": "Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Shield] buff on all allies for 2 turns. The [Shield] buff is equal to 20% of this Champion's MAX HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Last Gasp [P]",
+      "description": "Places a [Block Damage] buff on this Champion for 1 turn whenever their HP drops below 30%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Leg Wrack: Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4.2*ATK; Rating: Average - View Breakdown",
+    "Transfer Rush: Attacks all enemies. Has a 75% chance of stealing one random buff from each enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Weak - View Breakdown",
+    "Scales of the Ages: Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Shield] buff on all allies for 2 turns. The [Shield] buff is equal to 20% of this Champion's MAX HP. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Last Gasp [P]: Places a [Block Damage] buff on this Champion for 1 turn whenever their HP drops below 30%. (6 Turns)"
   ]
 }

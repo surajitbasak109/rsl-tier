@@ -545,5 +545,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Heckler of Legends",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a [Provoke] debuff for 1 turn. The chance increases to 55% against Legendary Champions.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rats Off To Ya",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has an 80% chance of placing a [Fear] debuff for 1 turn on each Legendary Champion.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Get Comfy Everyone",
+      "description": "Places a [Shield] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. The value of the [Shield] buff is proportional to this Champion’s DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 2.5*DEF"
+      ]
+    },
+    {
+      "name": "Too Awesome To Die [P]",
+      "description": "Whenever an ally is attacked, has a 100% chance of completely blocking 1 hit, decreasing the incoming damage to zero. This Champion will receive that damage instead. It will also redirect any debuffs from the hit to this Champion. The chance of blocking a hit and redirecting the debuffs decreases to 50% if the attacker is a Boss. Does not work if the attack on the ally was an AoE attack. Whenever an enemy is healed, heals this Champion by 20% of that heal.",
+      "multipliers": [
+        "Heal Multiplier: 0.2*Enemy Heal Amount"
+      ]
+    },
+    {
+      "name": "Didn't Need 'Em [P]",
+      "description": "Increases this Champion’s HP, DEF, and SPD by 10% for each dead ally."
+    }
+  ],
+  "skills_text": [
+    "Heckler of Legends: Attacks 1 enemy. Has a 30% chance of placing a [Provoke] debuff for 1 turn. The chance increases to 55% against Legendary Champions. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Legendary - View Breakdown",
+    "Rats Off To Ya: Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has an 80% chance of placing a [Fear] debuff for 1 turn on each Legendary Champion. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 4*DEF; Rating: Legendary - View Breakdown",
+    "Get Comfy Everyone: Places a [Shield] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. The value of the [Shield] buff is proportional to this Champion’s DEF. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 2.5*DEF",
+    "Too Awesome To Die [P]: Whenever an ally is attacked, has a 100% chance of completely blocking 1 hit, decreasing the incoming damage to zero. This Champion will receive that damage instead. It will also redirect any debuffs from the hit to this Champion. The chance of blocking a hit and redirecting the debuffs decreases to 50% if the attacker is a Boss. Does not work if the attack on the ally was an AoE attack. Whenever an enemy is healed, heals this Champion by 20% of that heal. | Heal Multiplier: 0.2*Enemy Heal Amount",
+    "Didn't Need 'Em [P]: Increases this Champion’s HP, DEF, and SPD by 10% for each dead ally."
   ]
 }

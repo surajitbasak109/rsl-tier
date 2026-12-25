@@ -583,5 +583,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Drake's Swiftness",
+      "description": "Attacks 1 enemy. Has a 20% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also has a 30% chance of decreasing the target's Turn Meter by 15%.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wingbeat Flurry",
+      "description": "Attacks all enemies 2 times. Each hit has a 20% chance of placing a [Stun] debuff for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.55*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Phoenix Rite",
+      "description": "Revives an ally with 50% HP and places a 50% [Ally Protection] buff on them for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Boundless Life [P]",
+      "description": "Heals all allies by 10% of their MAX HP at the start of each turn. Also places a 30% [Increase SPD] buff on a random ally for 2 turns.",
+      "effects": [
+        "Increase Speed"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Drake's Swiftness: Attacks 1 enemy. Has a 20% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also has a 30% chance of decreasing the target's Turn Meter by 15%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Wingbeat Flurry: Attacks all enemies 2 times. Each hit has a 20% chance of placing a [Stun] debuff for 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 1.55*DEF; Rating: Average - View Breakdown",
+    "Phoenix Rite: Revives an ally with 50% HP and places a 50% [Ally Protection] buff on them for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Boundless Life [P]: Heals all allies by 10% of their MAX HP at the start of each turn. Also places a 30% [Increase SPD] buff on a random ally for 2 turns. | Heal Multiplier: 0.1*Target Max HP"
   ]
 }

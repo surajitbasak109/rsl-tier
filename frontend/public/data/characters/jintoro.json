@@ -3,7 +3,7 @@
   "name": "Jintoro",
   "source_url": "https://hellhades.com/raid/champions/jintoro/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/03/Jintoro.jpg",
+  "image_url": "/assets/images/jintoro.png",
   "faction": "Shadowkin",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -545,5 +545,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Soul Drinker",
+      "description": "Attacks 1 enemy. Grants an Extra Turn if this attack kills an enemy.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Freeze",
+      "description": "Attacks 1 enemy. Steals 100% of the target’s Turn Meter. Decreases the cooldown of Oni's Rage by 1 turn if the target is immune to Turn Meter reduction effects.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Oni's Rage",
+      "description": "Attacks 1 enemy. Places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. Will attack 5 times instead of 1 on every 4th use of this skill against the same target in one round.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Vigorous [P]",
+      "description": "All Turn Meter fill effects are increased by 50% when used on this Champion."
+    }
+  ],
+  "skills_text": [
+    "Soul Drinker: Attacks 1 enemy. Grants an Extra Turn if this attack kills an enemy. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Blood Freeze: Attacks 1 enemy. Steals 100% of the target’s Turn Meter. Decreases the cooldown of Oni's Rage by 1 turn if the target is immune to Turn Meter reduction effects. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Legendary - View Breakdown",
+    "Oni's Rage: Attacks 1 enemy. Places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. Will attack 5 times instead of 1 on every 4th use of this skill against the same target in one round. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.7*ATK; Rating: Legendary - View Breakdown",
+    "Vigorous [P]: All Turn Meter fill effects are increased by 50% when used on this Champion."
   ]
 }

@@ -541,5 +541,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Inspiring Violence",
+      "description": "Attacks 1 enemy. Has a 50% chance of removing 1 random debuff from a random ally. Cannot remove a debuff from this Champion.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%",
+        "Level 6: Damage +5%",
+        "Level 7: Damage +10%",
+        "Level 8: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sheer Grit",
+      "description": "Places a [Shield] buff on all allies equal to 20% of this Champion’s MAX HP for 2 turns. Also places a 15% [Continuous heal] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Shield +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Shield +5%",
+        "Level 4: Shield +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.20*HP"
+      ]
+    },
+    {
+      "name": "Glorious Return",
+      "description": "Revives 2 random allies with 20% HP and 20% Turn Meter. Also places a [Shield] buff on the revived allies for 2 turns equal to 30% of their MAX HP.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.30*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Inspiring Violence: Attacks 1 enemy. Has a 50% chance of removing 1 random debuff from a random ally. Cannot remove a debuff from this Champion. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5%; Level 6: Damage +5%; Level 7: Damage +10%; Level 8: Buff/Debuff Chance +10% | Multiplier: 0.15*HP; Rating: Weak - View Breakdown",
+    "Sheer Grit: Places a [Shield] buff on all allies equal to 20% of this Champion’s MAX HP for 2 turns. Also places a 15% [Continuous heal] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Shield +5%; Level 2: Shield +5%; Level 3: Shield +5%; Level 4: Shield +5%; Level 5: Cooldown -1 | Shield Multiplier: 0.20*HP",
+    "Glorious Return: Revives 2 random allies with 20% HP and 20% Turn Meter. Also places a [Shield] buff on the revived allies for 2 turns equal to 30% of their MAX HP. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.30*Target Max HP"
   ]
 }

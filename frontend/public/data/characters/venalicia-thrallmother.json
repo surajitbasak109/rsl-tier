@@ -542,5 +542,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Torturous Bolts",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Purge The Impure",
+      "description": "Attacks all enemies. Before attacking, removes all buffs from all enemies. Has a 75% chance of placing a [Block Buffs] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mother Knows Best",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. If all other allies are dead, revives them with 75% HP and 75% Turn Meter instead, and decreases the cooldown of all revived ally skills by 1 turn. Also increases the cooldown of all enemy skills by 2 turns.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Warped Benevolence [P]",
+      "description": "Fills this Champion's Turn Meter by 20% whenever an ally dies. Heals this Champion by 20% of their MAX HP whenever they are attacked by an enemy under a [Pain Link] debuff. Occurs once per turn. Places a [Pain Link] debuff for 2 turns on enemies who deal damage equal to 25% or more of an ally’s MAX HP with a single skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Pain Link"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Torturous Bolts: Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.1*ATK; Rating: Strong - View Breakdown",
+    "Purge The Impure: Attacks all enemies. Before attacking, removes all buffs from all enemies. Has a 75% chance of placing a [Block Buffs] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 6*ATK; Rating: Strong - View Breakdown",
+    "Mother Knows Best: Revives all dead allies with 50% HP and 50% Turn Meter. If all other allies are dead, revives them with 75% HP and 75% Turn Meter instead, and decreases the cooldown of all revived ally skills by 1 turn. Also increases the cooldown of all enemy skills by 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Warped Benevolence [P]: Fills this Champion's Turn Meter by 20% whenever an ally dies. Heals this Champion by 20% of their MAX HP whenever they are attacked by an enemy under a [Pain Link] debuff. Occurs once per turn. Places a [Pain Link] debuff for 2 turns on enemies who deal damage equal to 25% or more of an ally’s MAX HP with a single skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Heal Multiplier: 0.2*HP"
   ]
 }

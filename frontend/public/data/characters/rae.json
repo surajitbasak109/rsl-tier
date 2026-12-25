@@ -3,7 +3,7 @@
   "name": "Rae",
   "source_url": "https://hellhades.com/raid/champions/rae/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Rae.jpg",
+  "image_url": "/assets/images/rae.png",
   "faction": "Dark Elves",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -541,5 +541,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Corrode",
+      "description": "Attacks all enemies. Has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Arcane Wave",
+      "description": "Attacks all enemies. Inflicts 50% more damage against targets under debuffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Banish",
+      "description": "Attacks all enemies. Removes all buffs. Has a 50% chance of placing a [Freeze] debuff for 1 turn.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Corrode: Attacks all enemies. Has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10% | Multiplier: 2.5*ATK; Rating: Weak - View Breakdown",
+    "Arcane Wave: Attacks all enemies. Inflicts 50% more damage against targets under debuffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +15% | Multiplier: 4.3*ATK; Rating: Legendary - View Breakdown",
+    "Banish: Attacks all enemies. Removes all buffs. Has a 50% chance of placing a [Freeze] debuff for 1 turn. (7 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 5.3*ATK; Rating: Legendary - View Breakdown"
   ]
 }

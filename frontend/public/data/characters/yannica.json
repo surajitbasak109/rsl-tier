@@ -507,5 +507,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Even the Odds",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a [Leech] debuff for 2 turns. Attacks all enemies 2 times instead if this Champion is under a [Veil] buff.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Multiplier: 1.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Baffling Speed",
+      "description": "Attacks 1 enemy. Places a [Perfect Veil] buff on this Champion for 3 turns if this attack is critical. Grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Elven Judgment",
+      "description": "Attacks all enemies. Will ignore [Shield] buffs. Removes [Shield] buffs from targets if this Champion is under a [Veil] buff or [Perfect Veil] buff, then deals extra damage equal to 15% of the value of the removed [Shield] buffs.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Even the Odds: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a [Leech] debuff for 2 turns. Attacks all enemies 2 times instead if this Champion is under a [Veil] buff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 1.9*ATK; Multiplier: 1.5*ATK; Rating: Average - View Breakdown",
+    "Baffling Speed: Attacks 1 enemy. Places a [Perfect Veil] buff on this Champion for 3 turns if this attack is critical. Grants an Extra Turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Cooldown -1 | Multiplier: 6.3*ATK; Rating: Legendary - View Breakdown",
+    "Elven Judgment: Attacks all enemies. Will ignore [Shield] buffs. Removes [Shield] buffs from targets if this Champion is under a [Veil] buff or [Perfect Veil] buff, then deals extra damage equal to 15% of the value of the removed [Shield] buffs. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.6*ATK; Rating: Strong - View Breakdown"
   ]
 }

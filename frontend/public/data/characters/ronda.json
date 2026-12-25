@@ -534,5 +534,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flaming Flurry",
+      "description": "Attacks 1 enemy 3 times. Places an extra hit if the target has less than 50% HP after the third hit.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Phase Rushdown",
+      "description": "Attacks 1 enemy 3 times. Will ignore [Shield] buffs and 30% of the target's DEF. Places a [Block Passive Skills] debuff for 2 turns before attacking. This debuff cannot be resisted. Also places a [Block Active Skills] debuff for 2 turns after attacking. This debuff cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Passive Skills",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fury Tremor",
+      "description": "Attacks all enemies 2 times. Damage increases by 30% if this Champion has more than 50% HP. [Passive Effect] Immune to Turn Meter reduction effects from enemies when this skill is not on cooldown. Decreases all Turn Meter reduction effects from enemies used against this Champion by 50% when this skill is on cooldown.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "In Your Corner",
+      "description": "Whenever an ally attacks, this Champion has a 15% chance to activate their default skill against the same target. At the start of each Round, places a [Shield] buff on this Champion for 2 turns equal to 40% of their MAX HP.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.4*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flaming Flurry: Attacks 1 enemy 3 times. Places an extra hit if the target has less than 50% HP after the third hit. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.2*ATK; Rating: Strong - View Breakdown",
+    "Phase Rushdown: Attacks 1 enemy 3 times. Will ignore [Shield] buffs and 30% of the target's DEF. Places a [Block Passive Skills] debuff for 2 turns before attacking. This debuff cannot be resisted. Also places a [Block Active Skills] debuff for 2 turns after attacking. This debuff cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.9*ATK; Rating: Godlike - View Breakdown",
+    "Fury Tremor: Attacks all enemies 2 times. Damage increases by 30% if this Champion has more than 50% HP. [Passive Effect] Immune to Turn Meter reduction effects from enemies when this skill is not on cooldown. Decreases all Turn Meter reduction effects from enemies used against this Champion by 50% when this skill is on cooldown. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.9*ATK; Rating: Strong - View Breakdown",
+    "In Your Corner: Whenever an ally attacks, this Champion has a 15% chance to activate their default skill against the same target. At the start of each Round, places a [Shield] buff on this Champion for 2 turns equal to 40% of their MAX HP. | Shield Multiplier: 0.4*HP"
   ]
 }

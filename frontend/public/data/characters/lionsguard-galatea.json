@@ -506,5 +506,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pride Strike",
+      "description": "Attacks 1 enemy. Places an extra hit if the target is under a [Decrease DEF] debuff. Decreases the target’s Turn Meter by 10%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Apex Slice",
+      "description": "Attacks 1 enemy. Places a [Block Revive] debuff if the target is killed. Fills this Champion’s Turn Meter by 30%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Aspirant of Theosomi",
+      "description": "Attacks all enemies. Will ignore 15% of the target’s DEF if they are Spirit Affinity. Will ignore 25% of the target’s DEF if they are any other Affinity. Activates the Apex Slice skill on a random enemy whose HP was decreased by more than 50% from this skill. Occurs once per skill.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lionsguard Lessons [P]",
+      "description": "Before attacking, has a 25% chance of removing any [Decrease ATK] debuffs on this Champion and replacing them with their mirrored buff equivalent. Also has a 25% chance of removing any [Increase DEF] buffs on enemies and replacing them with their mirrored debuff equivalent.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Pride Strike: Attacks 1 enemy. Places an extra hit if the target is under a [Decrease DEF] debuff. Decreases the target’s Turn Meter by 10%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Apex Slice: Attacks 1 enemy. Places a [Block Revive] debuff if the target is killed. Fills this Champion’s Turn Meter by 30%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 6.3*ATK; Rating: Legendary - View Breakdown",
+    "Aspirant of Theosomi: Attacks all enemies. Will ignore 15% of the target’s DEF if they are Spirit Affinity. Will ignore 25% of the target’s DEF if they are any other Affinity. Activates the Apex Slice skill on a random enemy whose HP was decreased by more than 50% from this skill. Occurs once per skill. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Legendary - View Breakdown",
+    "Lionsguard Lessons [P]: Before attacking, has a 25% chance of removing any [Decrease ATK] debuffs on this Champion and replacing them with their mirrored buff equivalent. Also has a 25% chance of removing any [Increase DEF] buffs on enemies and replacing them with their mirrored debuff equivalent. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

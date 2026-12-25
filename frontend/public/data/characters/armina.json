@@ -3,7 +3,7 @@
   "name": "Armina",
   "source_url": "https://hellhades.com/raid/champions/armina/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/01/Armina.jpg",
+  "image_url": "/assets/images/armina.png",
   "faction": "Barbarians",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -520,5 +520,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Discipline Staff",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Trampling Rampage",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Steals 7.5% of the Turn Meter from targets under [Decrease DEF] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.05*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Earsplitter Bellow",
+      "description": "Decreases the Turn Meters of all enemies by 20%. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies who have their Turn Meters fully depleted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Head of Steam [P]",
+      "description": "Fills this Champion’s Turn Meter by 10% each time an enemy receives a [Stun] debuff."
+    }
+  ],
+  "skills_text": [
+    "Discipline Staff: Attacks 1 enemy. Has a 35% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.8*ATK; Rating: Average - View Breakdown",
+    "Trampling Rampage: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Steals 7.5% of the Turn Meter from targets under [Decrease DEF] debuffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 4.05*ATK; Rating: Strong - View Breakdown",
+    "Earsplitter Bellow: Decreases the Turn Meters of all enemies by 20%. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies who have their Turn Meters fully depleted. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1",
+    "Head of Steam [P]: Fills this Champion’s Turn Meter by 10% each time an enemy receives a [Stun] debuff."
   ]
 }

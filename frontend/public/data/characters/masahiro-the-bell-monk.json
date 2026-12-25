@@ -546,5 +546,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ring Of Dissonance",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 30% [Decrease C. RATE] debuff for 1 turn.",
+      "effects": [
+        "Decrease Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Redemptive Fervor",
+      "description": "Attacks 1 enemy. Before attacking, has a 75% chance of transferring all debuffs from all allies to the target. Heals all allies by 25% of this Champion’s MAX HP and places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Humble Savior",
+      "description": "Attacks all enemies. Before attacking, revives all dead allies with 50% HP and 50% Turn Meter. This skill can be used even if there are no dead allies. Has a 75% chance of placing a [Stun] debuff for 1 turn and a [Block Buffs] debuff for 2 turns. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Block Buffs] debuff for 2 turns instead, if the target is a Boss.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Stun",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "For My Sins [P]",
+      "description": "All allies receive 1% less damage for each turn taken by enemies and allies while they remain alive (stacks up to 15%). Each Champion’s damage reduction resets when they die, or between Rounds. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Allies revived by this Champion are immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs until the start of their turn. Resets when the revived ally takes their turn, is killed, or between Rounds. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Ring Of Dissonance: Attacks all enemies. Has a 50% chance of placing a 30% [Decrease C. RATE] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 0.15*HP; Rating: Weak - View Breakdown",
+    "Redemptive Fervor: Attacks 1 enemy. Before attacking, has a 75% chance of transferring all debuffs from all allies to the target. Heals all allies by 25% of this Champion’s MAX HP and places a 25% [Strengthen] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.35*HP; Rating: Average - View Breakdown; Heal Multiplier: 0.25*HP",
+    "Humble Savior: Attacks all enemies. Before attacking, revives all dead allies with 50% HP and 50% Turn Meter. This skill can be used even if there are no dead allies. Has a 75% chance of placing a [Stun] debuff for 1 turn and a [Block Buffs] debuff for 2 turns. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Block Buffs] debuff for 2 turns instead, if the target is a Boss. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "For My Sins [P]: All allies receive 1% less damage for each turn taken by enemies and allies while they remain alive (stacks up to 15%). Each Champion’s damage reduction resets when they die, or between Rounds. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Allies revived by this Champion are immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs until the start of their turn. Resets when the revived ally takes their turn, is killed, or between Rounds. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

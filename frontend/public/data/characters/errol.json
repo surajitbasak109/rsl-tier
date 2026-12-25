@@ -3,7 +3,7 @@
   "name": "Errol",
   "source_url": "https://hellhades.com/raid/champions/errol/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Errol.jpg",
+  "image_url": "/assets/images/errol.png",
   "faction": "Sacred Order",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -507,5 +507,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blazing Sword",
+      "description": "Attacks 1 enemy. Has an extra 30% chance of inflicting a critical hit.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Helmbreaker",
+      "description": "Attacks all enemies 2 times. Has an extra 30% chance of inflicting a critical hit. Each hit will ignore 15% of the target's DEF.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.85*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Negation",
+      "description": "Attacks 1 enemy. Removes all debuffs from this Champion and steals all buffs from the target before attacking. Has an extra 30% chance of inflicting a critical hit. Grants an Extra Turn if the target is killed.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Damage +15%",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Blazing Sword: Attacks 1 enemy. Has an extra 30% chance of inflicting a critical hit. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.9*ATK; Rating: Legendary - View Breakdown",
+    "Helmbreaker: Attacks all enemies 2 times. Has an extra 30% chance of inflicting a critical hit. Each hit will ignore 15% of the target's DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Damage +15%; Level 5: Cooldown -1 | Multiplier: 1.85*ATK; Rating: Legendary - View Breakdown",
+    "Negation: Attacks 1 enemy. Removes all debuffs from this Champion and steals all buffs from the target before attacking. Has an extra 30% chance of inflicting a critical hit. Grants an Extra Turn if the target is killed. (4 Turns) | Books: Level 1: Damage +15%; Level 2: Damage +15%; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: 5.2*ATK; Rating: Legendary - View Breakdown"
   ]
 }

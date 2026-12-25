@@ -534,5 +534,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Burning Comet",
+      "description": "Attacks 1 enemy 2 times. Each hit transfers a random debuff from this Champion to the target. If this Champion is under any debuffs when attacked, counterattacks with this skill.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.14*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Calculated Volley",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Fear] debuff, a 25% [Decrease C. DMG] debuff and a 30% [Decrease C. RATE] debuff on all enemies for 2 turns. These debuffs cannot be resisted by enemies who are already under 2 or more debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear",
+        "Decrease Critical Damage",
+        "Decrease Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Finish Them",
+      "description": "Attacks 1 enemy. Will ignore 25% of the target’s DEF. Will ignore 50% of the target’s DEF instead, if the target is under 2 or more debuffs. Places a [Block Damage] buff on this Champion for 2 turns if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.34*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "The Immovable [P]",
+      "description": "Whenever an enemy resists a debuff attempt from this Champion, the next debuff placed by this Champion cannot be resisted. Each debuff placed by this Champion increases their MAX HP by 3% (stacks up to 30%.)"
+    }
+  ],
+  "skills_text": [
+    "Burning Comet: Attacks 1 enemy 2 times. Each hit transfers a random debuff from this Champion to the target. If this Champion is under any debuffs when attacked, counterattacks with this skill. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.14*HP; Rating: Average - View Breakdown",
+    "Calculated Volley: Attacks all enemies. Has a 75% chance of placing a [Fear] debuff, a 25% [Decrease C. DMG] debuff and a 30% [Decrease C. RATE] debuff on all enemies for 2 turns. These debuffs cannot be resisted by enemies who are already under 2 or more debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.3*HP; Rating: Average - View Breakdown",
+    "Finish Them: Attacks 1 enemy. Will ignore 25% of the target’s DEF. Will ignore 50% of the target’s DEF instead, if the target is under 2 or more debuffs. Places a [Block Damage] buff on this Champion for 2 turns if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.34*HP; Rating: Godlike - View Breakdown",
+    "The Immovable [P]: Whenever an enemy resists a debuff attempt from this Champion, the next debuff placed by this Champion cannot be resisted. Each debuff placed by this Champion increases their MAX HP by 3% (stacks up to 30%.)"
   ]
 }

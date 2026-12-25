@@ -584,5 +584,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Eviscerating Swing",
+      "description": "Attacks all enemies. Transfers all debuffs from this Champion to all enemies.",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.18*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Twisted Creation",
+      "description": "Attacks all enemies. Places a 50% [Decrease RES] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. Places a 50% [Increase RES] buff and two 15% [Continuous Heal] buffs on all allies for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Resistance",
+        "Decrease Speed",
+        "Increase Resistance",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bred For War",
+      "description": "Swaps HP with an enemy. Fully heals this Champion instead, if the target is a Boss. Places a [Stone Skin] buff on all allies, except this Champion, for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stone Skin"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: HP"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Geneforged Resilience [P]",
+      "description": "This Champion is immune to having their stats decreased or destroyed by enemy skills, Blessings or Gear Sets, as well as [Provoke] debuffs and having their cooldowns increased. Whenever this Champion is hit, deals 25% of the damage received to all enemies. This damage is always normal and doesn’t count as a hit. Will also ignore 100% of the target’s DEF. This attack will not trigger counterattacks.",
+      "multipliers": [
+        "Multiplier: 0.25*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Eviscerating Swing: Attacks all enemies. Transfers all debuffs from this Champion to all enemies. | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 0.18*HP; Rating: Weak - View Breakdown",
+    "Twisted Creation: Attacks all enemies. Places a 50% [Decrease RES] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. Places a 50% [Increase RES] buff and two 15% [Continuous Heal] buffs on all allies for 2 turns. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 0.26*HP; Rating: Weak - View Breakdown",
+    "Bred For War: Swaps HP with an enemy. Fully heals this Champion instead, if the target is a Boss. Places a [Stone Skin] buff on all allies, except this Champion, for 1 turn. (5 Turns) | Books: Level 1: Cooldown -1 | Heal Multiplier: HP",
+    "Metamorph: Transforms this Champion into their Alternate Form. Grants an Extra Turn. (4 Turns)",
+    "Geneforged Resilience [P]: This Champion is immune to having their stats decreased or destroyed by enemy skills, Blessings or Gear Sets, as well as [Provoke] debuffs and having their cooldowns increased. Whenever this Champion is hit, deals 25% of the damage received to all enemies. This damage is always normal and doesn’t count as a hit. Will also ignore 100% of the target’s DEF. This attack will not trigger counterattacks. | Multiplier: 0.25*Damage Dealt"
   ]
 }

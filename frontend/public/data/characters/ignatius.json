@@ -3,7 +3,7 @@
   "name": "Ignatius",
   "source_url": "https://hellhades.com/raid/champions/ignatius/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Ignatius.jpg",
+  "image_url": "/assets/images/ignatius.png",
   "faction": "Ogryn Tribes",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -555,5 +555,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Skull Rattle",
+      "description": "Attacks 1 enemy. Has a 15% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battle Shout",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Turn to Ash",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. This debuff cannot be resisted.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Skull Rattle: Attacks 1 enemy. Has a 15% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown",
+    "Battle Shout: Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.9*DEF; Rating: Strong - View Breakdown",
+    "Turn to Ash: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. This debuff cannot be resisted. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.6*DEF; Rating: Legendary - View Breakdown"
   ]
 }

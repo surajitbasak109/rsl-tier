@@ -111,8 +111,69 @@
     "pvp_stats": "ACC, SPD, C.RATE, C.DMG, HP%, ATK%",
     "pvp_sets": "Savage, Cruel, Speed, Accuracy, Perception, Crit Damage"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Softening Drive",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Charged Assault",
+      "description": "Attacks 1 enemy. Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on this Champion for 2 turns before attacking if the target has higher MAX HP than this Champion. Will ignore DEF if the target is under a [Weaken] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unyielding Flurry",
+      "description": "Attacks 1 enemy 2 times. Grants an Extra Turn if the target is under [Decrease DEF] and [Weaken] debuffs.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unrelenting [P]",
+      "description": "Has a 10% chance of granting an Extra Turn whenever this Champion lands a critical hit. Increases damage inflicted on Bosses by 20%."
+    }
+  ],
+  "skills_text": [
+    "Softening Drive: Attacks 1 enemy. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Charged Assault: Attacks 1 enemy. Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on this Champion for 2 turns before attacking if the target has higher MAX HP than this Champion. Will ignore DEF if the target is under a [Weaken] debuff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Godlike - View Breakdown",
+    "Unyielding Flurry: Attacks 1 enemy 2 times. Grants an Extra Turn if the target is under [Decrease DEF] and [Weaken] debuffs. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 2.6*ATK; Rating: Legendary - View Breakdown",
+    "Unrelenting [P]: Has a 10% chance of granting an Extra Turn whenever this Champion lands a critical hit. Increases damage inflicted on Bosses by 20%."
+  ],
   "tip": null,
   "ratings": [
     {

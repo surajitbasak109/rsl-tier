@@ -3,7 +3,7 @@
   "name": "Claidna",
   "source_url": "https://hellhades.com/raid/champions/claidna/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/04/claidna-splash-art.jpg",
+  "image_url": "/assets/images/claidna.png",
   "faction": "Sylvan Watchers",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -499,5 +499,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Touch of Slumber",
+      "description": "Attacks 1 enemy. Has a 80% chance of placing a [Sleep] debuff for 1 turn. Fills this Champion's Turn Meter by 15% if the [Sleep] debuff is placed.",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lost In The Woods",
+      "description": "Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Leech] debuff on all enemies for 2 turns. Restores 100% of each ally's destroyed MAX HP, then heals all allies by 20% of this Champion's MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Otherworld Infusion",
+      "description": "Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive on Death] buff on them for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Fey Monarch [P]",
+      "description": "Has a 30% chance of completely blocking the incoming damage of the first hit of an attack on a random ally. Occurs once per turn.",
+      "cooldown": "1 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +15%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Touch of Slumber: Attacks 1 enemy. Has a 80% chance of placing a [Sleep] debuff for 1 turn. Fills this Champion's Turn Meter by 15% if the [Sleep] debuff is placed. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Lost In The Woods: Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Leech] debuff on all enemies for 2 turns. Restores 100% of each ally's destroyed MAX HP, then heals all allies by 20% of this Champion's MAX HP. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Heal Multiplier: 0.2*HP",
+    "Otherworld Infusion: Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive on Death] buff on them for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Fey Monarch [P]: Has a 30% chance of completely blocking the incoming damage of the first hit of an attack on a random ally. Occurs once per turn. (1 Turns) | Books: Level 1: Buff/Debuff Chance +15%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

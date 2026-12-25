@@ -502,5 +502,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Axe Solo",
+      "description": "Attacks 1 enemy 3 times. Has a 15% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Robber's Tale",
+      "description": "Attacks 1 enemy. Has an 80% chance of stealing 2 random buff from the target. Has an 80% chance of placing a [Stun] debuff for 1 turn instead if the target has no active buffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Awful Crooning",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Axe Solo: Attacks 1 enemy 3 times. Has a 15% chance of placing a 100% [Heal Reduction] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.2*ATK; Rating: Average - View Breakdown",
+    "Robber's Tale: Attacks 1 enemy. Has an 80% chance of stealing 2 random buff from the target. Has an 80% chance of placing a [Stun] debuff for 1 turn instead if the target has no active buffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown",
+    "Awful Crooning: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 3.4*ATK; Rating: Average - View Breakdown"
   ]
 }

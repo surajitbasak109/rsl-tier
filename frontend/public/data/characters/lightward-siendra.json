@@ -528,5 +528,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Luminant Strike",
+      "description": "Attacks 1 enemy. Has a 25% chance of stealing 1 random buff from the target. If this attack is critical, has a 100% chance of stealing 1 random buff from the target instead.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blinding Thrust",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 75% chance of stealing 15% of the target's Turn Meter. If a hit is critical, has a 75% chance of stealing 30% of the target’s Turn Meter instead.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Resplendent Burst",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff and a 30% [Increase C. RATE] buff on this Champion for 2 turns. Increases the duration of all buffs on this Champion by 1 turn if this attack is critical.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.85*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lightward's Boon [P]",
+      "description": "Increases this Champion’s ATK by 2% for each buff they receive (stacks up to 30%)."
+    }
+  ],
+  "skills_text": [
+    "Luminant Strike: Attacks 1 enemy. Has a 25% chance of stealing 1 random buff from the target. If this attack is critical, has a 100% chance of stealing 1 random buff from the target instead. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.8*ATK; Rating: Legendary - View Breakdown",
+    "Blinding Thrust: Attacks 1 enemy 2 times. Each hit has a 75% chance of stealing 15% of the target's Turn Meter. If a hit is critical, has a 75% chance of stealing 30% of the target’s Turn Meter instead. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2.8*ATK; Rating: Legendary - View Breakdown",
+    "Resplendent Burst: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff and a 30% [Increase C. RATE] buff on this Champion for 2 turns. Increases the duration of all buffs on this Champion by 1 turn if this attack is critical. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.85*ATK; Rating: Legendary - View Breakdown",
+    "Lightward's Boon [P]: Increases this Champion’s ATK by 2% for each buff they receive (stacks up to 30%)."
   ]
 }

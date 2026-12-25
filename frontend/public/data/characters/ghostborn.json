@@ -3,7 +3,7 @@
   "name": "Ghostborn",
   "source_url": "https://hellhades.com/raid/champions/ghostborn/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Ghostborn.jpg",
+  "image_url": "/assets/images/ghostborn.png",
   "faction": "Dark Elves",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -520,5 +520,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Energy Bolt",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Petrify",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*(2+SPD/100)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ancestral Spirits",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted. Places a 50% [Increase ATK] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Energy Bolt: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +20% | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Petrify: Attacks all enemies. Has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: ATK*(2+SPD/100); Rating: Legendary - View Breakdown",
+    "Ancestral Spirits: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted. Places a 50% [Increase ATK] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Weak - View Breakdown"
   ]
 }

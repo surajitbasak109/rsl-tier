@@ -503,5 +503,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Reekblade",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 25% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.13*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spearstench",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff on all enemies for 2 turns. Also increases the duration of all ally buffs by 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Healing Spritz",
+      "description": "Removes 2 random debuffs from all allies, and heals them by 10% of their MAX HP. Also places a 50% [Increase ACC] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.10*Target Max HP"
+      ]
+    },
+    {
+      "name": "Antibiotic Spray [P]",
+      "description": "Decreases the damage all allies receive from [Poison] debuffs by 50%."
+    }
+  ],
+  "skills_text": [
+    "Reekblade: Attacks 1 enemy 2 times. Each hit has a 25% chance of placing a 100% [Heal Reduction] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 0.13*HP; Rating: Weak - View Breakdown",
+    "Spearstench: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff on all enemies for 2 turns. Also increases the duration of all ally buffs by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "Healing Spritz: Removes 2 random debuffs from all allies, and heals them by 10% of their MAX HP. Also places a 50% [Increase ACC] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.10*Target Max HP",
+    "Antibiotic Spray [P]: Decreases the damage all allies receive from [Poison] debuffs by 50%."
   ]
 }

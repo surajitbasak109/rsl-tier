@@ -3,7 +3,7 @@
   "name": "Magnarr",
   "source_url": "https://hellhades.com/raid/champions/magnarr/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/07/magnarr.png",
+  "image_url": "/assets/images/magnarr.png",
   "faction": "Demonspawn",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -493,5 +493,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Superheated Hammer",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Has a 100% chance instead if the target is under a [HP Burn] debuff.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Percussive Pound",
+      "description": "Attacks all enemies. Places an extra hit on enemies without [HP Burn] debuffs. Has a 50% chance of placing a [Stun] debuff for 1 turn on enemies under [HP Burn] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fan the Flames",
+      "description": "Attacks 1 enemy. Applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies under [HP Burn] debuffs. Also increases duration of [HP Burn] debuffs on all enemies by 1 turn. [Will not spread [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , or [Stun] debuffs.]",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.37*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fleshmelter [P]",
+      "description": "This Champion heals by 1% of their MAX HP every time anyone in the battle takes damage from a [HP Burn] debuff.",
+      "multipliers": [
+        "Heal Multiplier: 0.01*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Superheated Hammer: Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Has a 100% chance instead if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Percussive Pound: Attacks all enemies. Places an extra hit on enemies without [HP Burn] debuffs. Has a 50% chance of placing a [Stun] debuff for 1 turn on enemies under [HP Burn] debuffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 0.22*HP; Rating: Weak - View Breakdown",
+    "Fan the Flames: Attacks 1 enemy. Applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies under [HP Burn] debuffs. Also increases duration of [HP Burn] debuffs on all enemies by 1 turn. [Will not spread [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , or [Stun] debuffs.] (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.37*HP; Rating: Average - View Breakdown",
+    "Fleshmelter [P]: This Champion heals by 1% of their MAX HP every time anyone in the battle takes damage from a [HP Burn] debuff. | Heal Multiplier: 0.01*HP"
   ]
 }

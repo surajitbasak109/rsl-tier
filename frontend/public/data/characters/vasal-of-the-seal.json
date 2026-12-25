@@ -524,5 +524,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Abyssal Seal",
+      "description": "Attacks 1 enemy. Places a [HP Burn] debuff on the target for 2 turns if they are under a [True Fear] debuff or a [Decrease ATK] debuff. Also places a [Shield] buff on this Champion for 2 turns equal to 10% of their MAX HP.",
+      "effects": [
+        "Shield",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Infernal Darkness",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [True Fear] debuff and a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fear",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Daemon Possession",
+      "description": "Balances the HP of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. After balancing HP, grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Legion of Doom [P]",
+      "description": "Receives 20% less damage from Champions from the Banner Lord, High Elf, and Sacred Order Factions. If there are 2 or more Demonspawn Champions on the team alongside this Champion, increases the C. DMG of all Demonspawn Champions on the team by 20%. [C. DMG increase only works when this Champion is alive.]"
+    }
+  ],
+  "skills_text": [
+    "Abyssal Seal: Attacks 1 enemy. Places a [HP Burn] debuff on the target for 2 turns if they are under a [True Fear] debuff or a [Decrease ATK] debuff. Also places a [Shield] buff on this Champion for 2 turns equal to 10% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.25*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Infernal Darkness: Attacks all enemies. Has a 75% chance of placing a [True Fear] debuff and a 50% [Decrease ATK] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Daemon Possession: Balances the HP of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. After balancing HP, grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Legion of Doom [P]: Receives 20% less damage from Champions from the Banner Lord, High Elf, and Sacred Order Factions. If there are 2 or more Demonspawn Champions on the team alongside this Champion, increases the C. DMG of all Demonspawn Champions on the team by 20%. [C. DMG increase only works when this Champion is alive.]"
   ]
 }

@@ -524,5 +524,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sword of the Glades",
+      "description": "Attacks 1 enemy. Transfers all debuffs from this Champion to the target. Heals this Champion by 5% of their MAX HP for each debuff transferred.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*DEF",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: Debuffs Transffered*0.05*HP"
+      ]
+    },
+    {
+      "name": "Rust Consume You",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also steals all [Continuous Heal] buffs from each enemy. This effect cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Call of the Wild",
+      "description": "Places a [Taunt] buff, a 60% [Increase DEF] buff, and a 25% [Strengthen] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Strengthen",
+        "Increase Defence",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Knight of Vines [P]",
+      "description": "Whenever an ally loses 10% or more of their MAX HP from a single hit, places a [Shield] buff on that ally for 2 turns equal to 10% of their MAX HP.",
+      "cooldown": "1 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sword of the Glades: Attacks 1 enemy. Transfers all debuffs from this Champion to the target. Heals this Champion by 5% of their MAX HP for each debuff transferred. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 2.5*DEF; Rating: Weak - View Breakdown; Heal Multiplier: Debuffs Transffered*0.05*HP",
+    "Rust Consume You: Attacks all enemies. Has an 80% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also steals all [Continuous Heal] buffs from each enemy. This effect cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 3.3*DEF; Rating: Average - View Breakdown",
+    "Call of the Wild: Places a [Taunt] buff, a 60% [Increase DEF] buff, and a 25% [Strengthen] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Knight of Vines [P]: Whenever an ally loses 10% or more of their MAX HP from a single hit, places a [Shield] buff on that ally for 2 turns equal to 10% of their MAX HP. (1 Turns) | Books: Level 1: Cooldown -1 | Shield Multiplier: 0.1*Target Max HP"
   ]
 }

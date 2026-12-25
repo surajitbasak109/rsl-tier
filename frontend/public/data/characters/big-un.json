@@ -559,5 +559,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Head Splitter",
+      "description": "Attacks 1 enemy. Then, attacks all enemies 1 time and places a 50% [Decrease ACC] debuff on all enemies for 1 turn. Both hits will ignore 15% of each target's DEF.",
+      "effects": [
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Forward Charge",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Stun",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Molten Slag",
+      "description": "Attacks all enemies 2 times. Will ignore [Shield] buffs. Decreases each target's Turn Meter by 25% and places a 30% [Decrease SPD] debuff for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Feral Wallop [P]",
+      "description": "[Passive Effect] This Champion & their allies deal 10% more damage with AoE attacks. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever an enemy fills their Turn Meter using a skill, activates the Molten Slag skill. Occurs once per turn.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Head Splitter: Attacks 1 enemy. Then, attacks all enemies 1 time and places a 50% [Decrease ACC] debuff on all enemies for 1 turn. Both hits will ignore 15% of each target's DEF. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +15% | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Forward Charge: Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +15%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Molten Slag: Attacks all enemies 2 times. Will ignore [Shield] buffs. Decreases each target's Turn Meter by 25% and places a 30% [Decrease SPD] debuff for 2 turns. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Feral Wallop [P]: [Passive Effect] This Champion & their allies deal 10% more damage with AoE attacks. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever an enemy fills their Turn Meter using a skill, activates the Molten Slag skill. Occurs once per turn. (3 Turns)"
   ]
 }

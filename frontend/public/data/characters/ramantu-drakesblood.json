@@ -567,5 +567,81 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Psychic Overload",
+      "description": "Attacks 1 enemy. Has a 75% chance of increasing the cooldown of 1 of the target’s skills, at random, by 1 turn. Has a 25% chance of placing a [Stun] debuff on the target for 1 turn if a skill has its cooldown increased to the max. If the cooldown increase is successful, will also decrease the cooldown of one random skill (by 1 turn) of the ally with the highest Turn Meter and a skill on cooldown.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Drake's Fury",
+      "description": "Attacks 1 enemy 4 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. The third hit has a 75% chance of placing a a 30% [Decrease SPD] debuff for 2 turns. The fourth hit has a 75% chance of placing a [Block Buffs] debuff for 2 turns. Also has a 75% chance of placing a [True Fear] debuff on all enemies (excluding the initial target) for 1 turn if the target has 4 or more debuffs after the attack.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken",
+        "Decrease Speed",
+        "Block Buffs",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Wings",
+      "description": "Attacks all enemies. Has an 80% chance of removing all buffs from all enemies before attacking. Also has an 80% chance of placing a [Block Active Skills] debuff for 2 turns on enemies without Passive skills. Also has an 80% chance of placing a [Block Passive Skills] debuff for 2 turns on enemies with Passive skills.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Block Passive Skills"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Arrogance [P]",
+      "description": "Whenever an enemy places a [Stun] , [Sleep] , [Freeze] , [Fear] , [True Fear] , or [Provoke] debuff on this Champion, will instantly fill this Champion’s Turn Meter by 30% and place a 30% [Increase SPD] buff and a [Shield] buff on them for 2 turns. The [Shield] buff is equal to 30% of this Champion’s MAX HP.",
+      "effects": [
+        "Shield",
+        "Increase Speed"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Psychic Overload: Attacks 1 enemy. Has a 75% chance of increasing the cooldown of 1 of the target’s skills, at random, by 1 turn. Has a 25% chance of placing a [Stun] debuff on the target for 1 turn if a skill has its cooldown increased to the max. If the cooldown increase is successful, will also decrease the cooldown of one random skill (by 1 turn) of the ally with the highest Turn Meter and a skill on cooldown. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.2*ATK; Rating: Average - View Breakdown",
+    "Drake's Fury: Attacks 1 enemy 4 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. The third hit has a 75% chance of placing a a 30% [Decrease SPD] debuff for 2 turns. The fourth hit has a 75% chance of placing a [Block Buffs] debuff for 2 turns. Also has a 75% chance of placing a [True Fear] debuff on all enemies (excluding the initial target) for 1 turn if the target has 4 or more debuffs after the attack. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 1.8*ATK; Rating: Legendary - View Breakdown",
+    "Blood Wings: Attacks all enemies. Has an 80% chance of removing all buffs from all enemies before attacking. Also has an 80% chance of placing a [Block Active Skills] debuff for 2 turns on enemies without Passive skills. Also has an 80% chance of placing a [Block Passive Skills] debuff for 2 turns on enemies with Passive skills. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Strong - View Breakdown",
+    "Arrogance [P]: Whenever an enemy places a [Stun] , [Sleep] , [Freeze] , [Fear] , [True Fear] , or [Provoke] debuff on this Champion, will instantly fill this Champion’s Turn Meter by 30% and place a 30% [Increase SPD] buff and a [Shield] buff on them for 2 turns. The [Shield] buff is equal to 30% of this Champion’s MAX HP. | Shield Multiplier: 0.3*HP"
   ]
 }

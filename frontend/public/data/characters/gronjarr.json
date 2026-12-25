@@ -3,7 +3,7 @@
   "name": "Gronjarr",
   "source_url": "https://hellhades.com/raid/champions/gronjarr/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/04/gronjarr-splash-art.png",
+  "image_url": "/assets/images/gronjarr.png",
   "faction": "Dwarves",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -471,5 +471,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pyro Pummel",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of increasing the duration of [HP Burn] debuffs by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shatter Falsity",
+      "description": "Attacks 1 enemy 2 times. The first hit has a 75% chance of removing any [Block Debuffs] buffs. The second hit has a 75% chance of removing 1 random buff except [Block Debuffs] buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fires of Auld",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Also fills this Champion’s Turn Meter by 5% for every [HP Burn] debuff the enemy team had before this attack.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Keeper of Flame [P]",
+      "description": "[Passive Effect] This Champion will not receive any damage from [HP Burn] debuffs. Instead, [HP Burn] debuffs will heal this Champion by 5% MAX HP each time the debuff activates. [Active Effect] Whenever an enemy attempts to place a [Freeze] debuff on this Champion, instantly removes it and places it on the attacker. Also places a [HP Burn] debuff on the attacker for 1 turn. The [HP Burn] debuff cannot be resisted.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Freeze",
+        "HP Burn"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.05*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Pyro Pummel: Attacks 1 enemy 2 times. Each hit has a 30% chance of increasing the duration of [HP Burn] debuffs by 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown",
+    "Shatter Falsity: Attacks 1 enemy 2 times. The first hit has a 75% chance of removing any [Block Debuffs] buffs. The second hit has a 75% chance of removing 1 random buff except [Block Debuffs] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.15*HP; Rating: Average - View Breakdown",
+    "Fires of Auld: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Also fills this Champion’s Turn Meter by 5% for every [HP Burn] debuff the enemy team had before this attack. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Keeper of Flame [P]: [Passive Effect] This Champion will not receive any damage from [HP Burn] debuffs. Instead, [HP Burn] debuffs will heal this Champion by 5% MAX HP each time the debuff activates. [Active Effect] Whenever an enemy attempts to place a [Freeze] debuff on this Champion, instantly removes it and places it on the attacker. Also places a [HP Burn] debuff on the attacker for 1 turn. The [HP Burn] debuff cannot be resisted. (3 Turns) | Heal Multiplier: 0.05*HP"
   ]
 }

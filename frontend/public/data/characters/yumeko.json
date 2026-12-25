@@ -503,5 +503,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wereclaws",
+      "description": "Attacks 1 enemy 2 times. Each hit steals 7.5% of the target’s Turn Meter if this Champion has 50% HP or more. Each hit heals this Champion by 30% of the damage inflicted if this Champion has less than 50% HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Destiny's Mirror",
+      "description": "Attacks 1 enemy. Has an 80% chance of placing a [Hex] debuff for 3 turns. [Passive Effect] Whenever an enemy tries to place debuffs on either this Champion or an ally, has a 55% chance of transferring those debuffs to a random enemy under a [Hex] debuff placed by this Champion. This happens before any debuffs are placed on the initial target. Has a 30% chance instead against Bosses. Whenever someone fills the Turn Meter of an enemy under a [Hex] debuff placed by this Champion, this Champion's Turn Meter will be filled instead. Only available when Karato Foxhunter is on the same team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dance of Time",
+      "description": "Decreases the cooldowns of all ally skills by 3 turns and increases the cooldowns of all enemy skills by 3 turns. Will not decrease the cooldowns of this Champion's skills. This skill can have its cooldown reset or reduced by other skills.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Deep Cover [P]",
+      "description": "Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. This Champion is immune to all enemy debuffs if they are under a [Veil] or [Perfect Veil] buff. Whenever a [Veil] or a [Perfect Veil] buff is placed on an enemy, has a 75% chance of stealing the buff. This happens before the buff is placed on the initial target. Only available when Karato Foxhunter is on the same team.",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wereclaws: Attacks 1 enemy 2 times. Each hit steals 7.5% of the target’s Turn Meter if this Champion has 50% HP or more. Each hit heals this Champion by 30% of the damage inflicted if this Champion has less than 50% HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 2.8*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Destiny's Mirror: Attacks 1 enemy. Has an 80% chance of placing a [Hex] debuff for 3 turns. [Passive Effect] Whenever an enemy tries to place debuffs on either this Champion or an ally, has a 55% chance of transferring those debuffs to a random enemy under a [Hex] debuff placed by this Champion. This happens before any debuffs are placed on the initial target. Has a 30% chance instead against Bosses. Whenever someone fills the Turn Meter of an enemy under a [Hex] debuff placed by this Champion, this Champion's Turn Meter will be filled instead. Only available when Karato Foxhunter is on the same team. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 6*ATK; Rating: Strong - View Breakdown",
+    "Dance of Time: Decreases the cooldowns of all ally skills by 3 turns and increases the cooldowns of all enemy skills by 3 turns. Will not decrease the cooldowns of this Champion's skills. This skill can have its cooldown reset or reduced by other skills. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Deep Cover [P]: Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. This Champion is immune to all enemy debuffs if they are under a [Veil] or [Perfect Veil] buff. Whenever a [Veil] or a [Perfect Veil] buff is placed on an enemy, has a 75% chance of stealing the buff. This happens before the buff is placed on the initial target. Only available when Karato Foxhunter is on the same team."
   ]
 }

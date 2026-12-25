@@ -563,5 +563,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dreadtone",
+      "description": "Attacks 1 enemy. Transfers all debuffs from this Champion to the target before the attack. This effect cannot be resisted by Bosses. Has a 75% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted by Bosses.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Seismic Dissonance",
+      "description": "Attacks all enemies 2 times. After the first hit, has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. These debuffs cannot be resisted by Bosses. After the second hit, has a 75% chance of placing a 50% [Decrease ACC] debuff and a 50% [Decrease RES] debuff on all enemies for 2 turns. These debuffs cannot be resisted by Bosses.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken",
+        "Decrease Accuracy",
+        "Decrease Resistance"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mindless Muscle",
+      "description": "Places a [Counterattack] buff and an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff on this Champion for 2 turns. If a Boss is present in the current Round, these buffs are protected.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Counterattack",
+        "Unkillable",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Drone of Agony [P]",
+      "description": "Whenever this Champion places a debuff on an enemy from one of their skills, deals damage equal to 1% of their MAX HP for each debuff they are currently under. (Stacks up to 10%). Occurs once per skill and once per target.",
+      "multipliers": [
+        "Multiplier: 0.01*Target Max HP*Target Debuffs",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Dreadtone: Attacks 1 enemy. Transfers all debuffs from this Champion to the target before the attack. This effect cannot be resisted by Bosses. Has a 75% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted by Bosses. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.3*DEF; Rating: Strong - View Breakdown",
+    "Seismic Dissonance: Attacks all enemies 2 times. After the first hit, has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. These debuffs cannot be resisted by Bosses. After the second hit, has a 75% chance of placing a 50% [Decrease ACC] debuff and a 50% [Decrease RES] debuff on all enemies for 2 turns. These debuffs cannot be resisted by Bosses. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2*DEF; Rating: Legendary - View Breakdown",
+    "Mindless Muscle: Places a [Counterattack] buff and an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff on this Champion for 2 turns. If a Boss is present in the current Round, these buffs are protected. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Drone of Agony [P]: Whenever this Champion places a debuff on an enemy from one of their skills, deals damage equal to 1% of their MAX HP for each debuff they are currently under. (Stacks up to 10%). Occurs once per skill and once per target. | Multiplier: 0.01*Target Max HP*Target Debuffs; Rating: Weak - View Breakdown"
   ]
 }

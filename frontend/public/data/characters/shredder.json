@@ -534,5 +534,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rage of Saki",
+      "description": "Attacks 1 enemy 3 times. The second and third hits of this skill will ignore 5% and 10% of the target's DEF respectively. The second and third hits of this skill will deal 10% and 20% more C. DMG respectively.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shadow Shinobi",
+      "description": "Attacks all enemies 2 times. Each critical hit decreases the enemy's DEF by 5% (stacks up to 30%). Each critical hit also increases this Champion's MAX HP by 5% (stacks up to 30%). Each hit has a 75% chance of placing a [Leech] debuff for 2 turns. This debuff cannot be resisted if this Champion is under a [Veil] or a [Perfect Veil] buff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.16*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "This Is True Ninjutsu!",
+      "description": "Attacks all enemies. Before attacking, steals all buffs from a single target enemy. This effect cannot be resisted if this Champion is under a [Veil] or a [Perfect Veil] buff. Fills this Champion's Turn Meter by 15% for each buff stolen. Will ignore 15% of each enemy's DEF, as well as [Shield] and [Block Damage] buffs. If this Champion is under a [Veil] or [Perfect Veil] buff, will ignore 30% of each enemy's DEF instead.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dimensional Tyrant [P]",
+      "description": "[Passive Effect] Decreases all incoming damage by 30%. This damage is split equally among all allies, except this Champion. Increases this Champion’s damage dealt by 15% for each dead ally. [Active Effect] Whenever this Champion loses 20% of their MAX HP in one attack, has a 100% chance to Evade the next attack. When this guaranteed Evade effect activates, places a [Perfect Veil] buff on this Champion for 2 turns and has a 50% chance of placing a [True Fear] debuff on all enemies for 1 turn. The [True Fear] debuff cannot be resisted.",
+      "cooldown": "1 Turns",
+      "effects": [
+        "Veil",
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Rage of Saki: Attacks 1 enemy 3 times. The second and third hits of this skill will ignore 5% and 10% of the target's DEF respectively. The second and third hits of this skill will deal 10% and 20% more C. DMG respectively. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 0.1*HP; Rating: Legendary - View Breakdown",
+    "Shadow Shinobi: Attacks all enemies 2 times. Each critical hit decreases the enemy's DEF by 5% (stacks up to 30%). Each critical hit also increases this Champion's MAX HP by 5% (stacks up to 30%). Each hit has a 75% chance of placing a [Leech] debuff for 2 turns. This debuff cannot be resisted if this Champion is under a [Veil] or a [Perfect Veil] buff. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.16*HP; Rating: Legendary - View Breakdown",
+    "This Is True Ninjutsu!: Attacks all enemies. Before attacking, steals all buffs from a single target enemy. This effect cannot be resisted if this Champion is under a [Veil] or a [Perfect Veil] buff. Fills this Champion's Turn Meter by 15% for each buff stolen. Will ignore 15% of each enemy's DEF, as well as [Shield] and [Block Damage] buffs. If this Champion is under a [Veil] or [Perfect Veil] buff, will ignore 30% of each enemy's DEF instead. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.27*HP; Rating: Godlike - View Breakdown",
+    "Dimensional Tyrant [P]: [Passive Effect] Decreases all incoming damage by 30%. This damage is split equally among all allies, except this Champion. Increases this Champion’s damage dealt by 15% for each dead ally. [Active Effect] Whenever this Champion loses 20% of their MAX HP in one attack, has a 100% chance to Evade the next attack. When this guaranteed Evade effect activates, places a [Perfect Veil] buff on this Champion for 2 turns and has a 50% chance of placing a [True Fear] debuff on all enemies for 1 turn. The [True Fear] debuff cannot be resisted. (1 Turns)"
   ]
 }

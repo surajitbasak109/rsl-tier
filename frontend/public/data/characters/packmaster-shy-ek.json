@@ -532,5 +532,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Kill Command",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Then, teams up with any ally Terrorbeasts, Goremasks, Hound Spawns, Hellfangs, Fellhounds, Stitched Beasts, and Kro'khad the Throatrippers to attack. The allies joining the attack will use their default skills.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pack Alpha",
+      "description": "Removes all debuffs from this Champion and heals them by 50% of their MAX HP. Then, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to any surplus heal. The [Shield] buff cannot be removed, stolen, or transferred if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team. Finally, places a [Taunt] buff and a 30% [Reflect Damage] buff on this Champion for 2 turns. These buffs cannot be removed, stolen, or transferred if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield",
+        "Taunt",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP",
+        "Shield Multiplier: Remaining Heal Amount"
+      ]
+    },
+    {
+      "name": "Blood Howl",
+      "description": "Fills the Turn Meters of all allies by 25%. Also has an 80% chance of placing a [Block Buffs] debuff on all enemies for 2 turns. This debuff cannot be resisted if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "We Hunt As One [P]",
+      "description": "When attacked, places a [Hex] debuff on the attacker for 1 turn. Ally attacks on targets under a [Hex] debuff placed by this Champion deal 20% more damage. When this Champion is attacked, all ally Terrorbeasts, Goremasks, Hound Spawns, Hellfangs, Fellhounds, Stitched Beasts, and Kro'khad the Throatrippers will counterattack.",
+      "effects": [
+        "Hex"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Kill Command: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Then, teams up with any ally Terrorbeasts, Goremasks, Hound Spawns, Hellfangs, Fellhounds, Stitched Beasts, and Kro'khad the Throatrippers to attack. The allies joining the attack will use their default skills. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Pack Alpha: Removes all debuffs from this Champion and heals them by 50% of their MAX HP. Then, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to any surplus heal. The [Shield] buff cannot be removed, stolen, or transferred if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team. Finally, places a [Taunt] buff and a 30% [Reflect Damage] buff on this Champion for 2 turns. These buffs cannot be removed, stolen, or transferred if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.5*HP; Shield Multiplier: Remaining Heal Amount",
+    "Blood Howl: Fills the Turn Meters of all allies by 25%. Also has an 80% chance of placing a [Block Buffs] debuff on all enemies for 2 turns. This debuff cannot be resisted if at least one Terrorbeast, Goremask, Hound Spawn, Hellfang, Fellhound, Stitched Beast, or Kro'khad the Throatripper is on the same team. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1",
+    "We Hunt As One [P]: When attacked, places a [Hex] debuff on the attacker for 1 turn. Ally attacks on targets under a [Hex] debuff placed by this Champion deal 20% more damage. When this Champion is attacked, all ally Terrorbeasts, Goremasks, Hound Spawns, Hellfangs, Fellhounds, Stitched Beasts, and Kro'khad the Throatrippers will counterattack."
   ]
 }

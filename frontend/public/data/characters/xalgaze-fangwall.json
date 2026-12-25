@@ -100,8 +100,72 @@
     "pvp_stats": "DEF%, C.RATE, C.DMG, SPD, ACC",
     "pvp_sets": "Savage, Lethal, Stoneskin, Perception, Mecurial"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Unsettling Warrior",
+      "description": "Attacks 1 enemy 1 time. Has a 50% chance to place a [True Fear] debuff for 1 turn. Also has a 50% chance to place a [Block Active Skills] debuff for 1 turn, if the target is under a [Leech] debuff.",
+      "effects": [
+        "Fear",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Horrific Mission",
+      "description": "Attacks all enemies 2 times. Each hit will ignore 15% of each target’s DEF. The first hit has a 75% chance of placing a [Leech] debuff for 2 turns. The second hit has a 75% chance of placing a 50% [Decrease RES] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech",
+        "Decrease Resistance"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unholy Resilience",
+      "description": "Places a 60% [Increase DEF] buff, a 50% [Increase ACC] buff, and a 30% [Reflect Damage] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Reflect Damage",
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Construct Of Siroth [P]",
+      "description": "All [Reflect Damage] buffs on this Champion and their allies reflect 30% more damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever this Champion is attacked, reflects 50% of the damage this Champion receives back to the attacker. Heals this Champion by 50% of any damage received from enemy skills while under a [Reflect Damage] buff.",
+      "multipliers": [
+        "Heal Multiplier: 0.5*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Unsettling Warrior: Attacks 1 enemy 1 time. Has a 50% chance to place a [True Fear] debuff for 1 turn. Also has a 50% chance to place a [Block Active Skills] debuff for 1 turn, if the target is under a [Leech] debuff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 4.3*DEF; Rating: Strong - View Breakdown",
+    "Horrific Mission: Attacks all enemies 2 times. Each hit will ignore 15% of each target’s DEF. The first hit has a 75% chance of placing a [Leech] debuff for 2 turns. The second hit has a 75% chance of placing a 50% [Decrease RES] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2.1*DEF; Rating: Legendary - View Breakdown",
+    "Unholy Resilience: Places a 60% [Increase DEF] buff, a 50% [Increase ACC] buff, and a 30% [Reflect Damage] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Construct Of Siroth [P]: All [Reflect Damage] buffs on this Champion and their allies reflect 30% more damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever this Champion is attacked, reflects 50% of the damage this Champion receives back to the attacker. Heals this Champion by 50% of any damage received from enemy skills while under a [Reflect Damage] buff. | Heal Multiplier: 0.5*Damage Dealt"
+  ],
   "tip": null,
   "ratings": [
     {

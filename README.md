@@ -68,7 +68,7 @@ tracing, stacked layers, and SVG cleanup are the defaults. Run
 `png-to-svg --help` for all options. You can also run it without installing
 the console script using `python -m rsl_tier.vectorize INPUT OUTPUT`.
 
-Each scrape writes a champion file such as `frontend/public/data/gnut.json` and updates `frontend/public/data/champions.json`, the manifest used by the frontend. Existing `characters.json`, `ratings.json`, and `stages.json` records under the old config directory are copied into the new data directory the first time their stores are opened.
+Each scrape writes one full champion file under `frontend/public/data/characters/` and updates the `champions.json` manifest. `characters.json` and `ratings.json` remain as compact summary indexes: the first contains basic champion display fields, and the second contains only character ID, stage ID, stage name, group, and score. The full skills, gear, summaries, and other champion details stay in the individual files. The small `stages.json` store remains for shared stage display names. Existing aggregate character and rating files are migrated into the champion files and rewritten as compact summaries.
 
 ## Netlify frontend
 

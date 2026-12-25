@@ -580,5 +580,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gigantic Cudgel",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a [Block Active Skills] debuff for 1 turn.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Barrel Through",
+      "description": "Attacks all enemies. Places a 25% [Decrease C. DMG] debuff and a 50% [Decrease ATK] debuff for 2 turns on targets whose ATK is higher than their DEF. Places a 30% [Decrease SPD] debuff and a 60% [Decrease DEF] debuff for 2 turns on targets whose ATK is equal to or lower than their DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Critical Damage",
+        "Decrease Attack",
+        "Decrease Speed",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bottoms Up",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 3 turns. Places a 25% [Strengthen] buff on this Champion for 3 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Golden Guard [P]",
+      "description": "Decreases the damage all allies receive from critical hits by 30%. This Champion will receive that damage instead."
+    }
+  ],
+  "skills_text": [
+    "Gigantic Cudgel: Attacks 1 enemy. Has a 45% chance of placing a [Block Active Skills] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Barrel Through: Attacks all enemies. Places a 25% [Decrease C. DMG] debuff and a 50% [Decrease ATK] debuff for 2 turns on targets whose ATK is higher than their DEF. Places a 30% [Decrease SPD] debuff and a 60% [Decrease DEF] debuff for 2 turns on targets whose ATK is equal to or lower than their DEF. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Bottoms Up: Places a 50% [Ally Protection] buff on all allies except this Champion for 3 turns. Places a 25% [Strengthen] buff on this Champion for 3 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Golden Guard [P]: Decreases the damage all allies receive from critical hits by 30%. This Champion will receive that damage instead."
   ]
 }

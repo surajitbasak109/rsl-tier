@@ -3,7 +3,7 @@
   "name": "Cardinal",
   "source_url": "https://hellhades.com/raid/champions/cardinal/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Cardinal.jpg",
+  "image_url": "/assets/images/cardinal.png",
   "faction": "Sacred Order",
   "affinity": "Void",
   "overall_rating": 3.5,
@@ -516,5 +516,54 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Evaporation",
+      "description": "Attacks 1 enemy. Has a 10% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mending Touch",
+      "description": "Heals a target ally by 30% of their MAX HP. Places a 60% [Increase DEF] buff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.3*Target Max HP"
+      ]
+    },
+    {
+      "name": "Redemption",
+      "description": "Revives all dead allies, heals them by 25% of their MAX HP, and boosts their Turn Meter to max.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Evaporation: Attacks 1 enemy. Has a 10% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Mending Touch: Heals a target ally by 30% of their MAX HP. Places a 60% [Increase DEF] buff for 2 turns. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Cooldown -1 | Heal Multiplier: 0.3*Target Max HP",
+    "Redemption: Revives all dead allies, heals them by 25% of their MAX HP, and boosts their Turn Meter to max. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

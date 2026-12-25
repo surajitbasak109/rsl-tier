@@ -527,5 +527,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ruthless Axmaster",
+      "description": "Attacks 1 enemy. Has a 20% chance of granting an Extra Turn. If this attack kills an enemy, grants an Extra Turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stone-Hearted",
+      "description": "Attacks all enemies. Before attacking, reduces the value of any [Shield] buffs on all enemies by 100%, and places a 60% [Decrease DEF] debuff on them for 2 turns. These effects cannot be resisted if this skill was used on an Extra Turn. Has a 20% chance of granting an Extra Turn. This chance increases by 10% for each critical hit.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Royal Fury",
+      "description": "Attacks 1 enemy. Will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Also ignores [Stone Skin] buffs and 100% of the target’s DEF if this skill was used on an Extra Turn or an Instant Turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Jade King [P]",
+      "description": "If an ally has a chance to gain an Extra Turn, increases that chance by an additional 5%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion deals 25% more damage on Extra Turns."
+    }
+  ],
+  "skills_text": [
+    "Ruthless Axmaster: Attacks 1 enemy. Has a 20% chance of granting an Extra Turn. If this attack kills an enemy, grants an Extra Turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.7*ATK; Rating: Legendary - View Breakdown",
+    "Stone-Hearted: Attacks all enemies. Before attacking, reduces the value of any [Shield] buffs on all enemies by 100%, and places a 60% [Decrease DEF] debuff on them for 2 turns. These effects cannot be resisted if this skill was used on an Extra Turn. Has a 20% chance of granting an Extra Turn. This chance increases by 10% for each critical hit. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Royal Fury: Attacks 1 enemy. Will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Also ignores [Stone Skin] buffs and 100% of the target’s DEF if this skill was used on an Extra Turn or an Instant Turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Godlike - View Breakdown",
+    "Jade King [P]: If an ally has a chance to gain an Extra Turn, increases that chance by an additional 5%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion deals 25% more damage on Extra Turns."
   ]
 }

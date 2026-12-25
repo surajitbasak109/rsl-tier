@@ -512,6 +512,70 @@
       "name": "cruelty"
     }
   ],
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Libation of Pain",
+      "description": "Attacks 2 times at random. Each hit has an 80% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sigil of Toxic Glory",
+      "description": "Attacks all enemies. Places a [Hex] debuff for 2 turns. Also places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex",
+        "Increase Defence",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brimming Cylix",
+      "description": "Removes all debuffs from all allies, then places a 25% [Strengthen] buff and a [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Strengthen",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Gaze of Stone [P]",
+      "description": "Whenever this Champion is attacked by an enemy under a [Hex] debuff, has a 50% chance of applying a [Petrification] debuff on the attacker for 1 turn. Whenever an ally is attacked by an enemy under a [Hex] debuff, has a 30% chance of applying a [Petrification] debuff on the attacker for 1 turn. Also increases this Champion’s RES. The amount by which it is increased is equal to the amount of ACC this Champion has.",
+      "effects": [
+        "Petrification"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Libation of Pain: Attacks 2 times at random. Each hit has an 80% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2*DEF; Rating: Weak - View Breakdown",
+    "Sigil of Toxic Glory: Attacks all enemies. Places a [Hex] debuff for 2 turns. Also places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 4*DEF; Rating: Average - View Breakdown",
+    "Brimming Cylix: Removes all debuffs from all allies, then places a 25% [Strengthen] buff and a [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Gaze of Stone [P]: Whenever this Champion is attacked by an enemy under a [Hex] debuff, has a 50% chance of applying a [Petrification] debuff on the attacker for 1 turn. Whenever an ally is attacked by an enemy under a [Hex] debuff, has a 30% chance of applying a [Petrification] debuff on the attacker for 1 turn. Also increases this Champion’s RES. The amount by which it is increased is equal to the amount of ACC this Champion has."
+  ]
 }

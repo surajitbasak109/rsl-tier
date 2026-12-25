@@ -554,5 +554,79 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dagger Swirl",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 100%. Then has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 100%.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Up In Smoke",
+      "description": "Attacks all enemies. Will ignore 15% of each target’s DEF. Will ignore 30% of each target’s DEF instead if this Champion is under a [Veil] or [Perfect Veil] buff. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. This debuff will ignore any [Block Debuffs] buffs if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Winds of Baghdad",
+      "description": "Attacks 1 enemy 2 times. Deals 5% more damage for each buff and debuff on this Champion and 5% more damage for each buff and debuff on the target (stacks up to 100%). Places a [Perfect Veil] buff on this Champion for 3 turns, and grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Everything Is Permitted [P]",
+      "description": "Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical.",
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Masterful Thief [P]",
+      "description": "Whenever this Champion is attacked, steals 1 random buff from the attacker and transfers 1 random debuff from this Champion to the attacker. These effects will ignore [Polymorph] . Occurs once per skill. Will ignore 25% of a target's RES when using skills if this Champion is under a [Veil] or [Perfect Veil] buff."
+    }
+  ],
+  "skills_text": [
+    "Dagger Swirl: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 100%. Then has a 50% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 100%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
+    "Up In Smoke: Attacks all enemies. Will ignore 15% of each target’s DEF. Will ignore 30% of each target’s DEF instead if this Champion is under a [Veil] or [Perfect Veil] buff. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. This debuff will ignore any [Block Debuffs] buffs if this Champion is under a [Veil] or [Perfect Veil] buff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Winds of Baghdad: Attacks 1 enemy 2 times. Deals 5% more damage for each buff and debuff on this Champion and 5% more damage for each buff and debuff on the target (stacks up to 100%). Places a [Perfect Veil] buff on this Champion for 3 turns, and grants an Extra Turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.2*ATK; Rating: Godlike - View Breakdown",
+    "Everything Is Permitted [P]: Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical. | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Masterful Thief [P]: Whenever this Champion is attacked, steals 1 random buff from the attacker and transfers 1 random debuff from this Champion to the attacker. These effects will ignore [Polymorph] . Occurs once per skill. Will ignore 25% of a target's RES when using skills if this Champion is under a [Veil] or [Perfect Veil] buff."
   ]
 }

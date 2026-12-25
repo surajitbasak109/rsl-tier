@@ -555,5 +555,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Echobolt",
+      "description": "Attacks 1 enemy 2 times. The first hit has a 75% chance to place a [Hex] debuff on the target for 2 turns. Places a 30% [Increase C. DMG] buff on this Champion for 2 turns.",
+      "effects": [
+        "Hex",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.55*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wily Hunter",
+      "description": "Attacks 1 enemy 2 times. Has a 20% chance of repeating the attack. When this Champion counterattacks or teams up with allies to join an attack, will use this skill instead of their default skill. The damage inflicted with this skill increases by 10% each time an ally is devoured (stacks up to 50%).",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Runed Snares",
+      "description": "Attacks all enemies 2 times. Each hit has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff for 2 turns. If a target is under a [Hex] debuff, places these debuffs before attacking.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Survivalist Supreme [P]",
+      "description": "Will ignore [Life Barrier] and [Ally Protection] buffs. Increases this Champion’s DEF by 5% for each active buff on this Champion (stacks up to 50%)."
+    }
+  ],
+  "skills_text": [
+    "Echobolt: Attacks 1 enemy 2 times. The first hit has a 75% chance to place a [Hex] debuff on the target for 2 turns. Places a 30% [Increase C. DMG] buff on this Champion for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 1.55*DEF; Rating: Strong - View Breakdown",
+    "Wily Hunter: Attacks 1 enemy 2 times. Has a 20% chance of repeating the attack. When this Champion counterattacks or teams up with allies to join an attack, will use this skill instead of their default skill. The damage inflicted with this skill increases by 10% each time an ally is devoured (stacks up to 50%). (5 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 2.5*DEF; Rating: Legendary - View Breakdown",
+    "Runed Snares: Attacks all enemies 2 times. Each hit has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff for 2 turns. If a target is under a [Hex] debuff, places these debuffs before attacking. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 1.9*DEF; Rating: Legendary - View Breakdown",
+    "Survivalist Supreme [P]: Will ignore [Life Barrier] and [Ally Protection] buffs. Increases this Champion’s DEF by 5% for each active buff on this Champion (stacks up to 50%)."
   ]
 }

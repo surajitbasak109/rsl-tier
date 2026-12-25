@@ -559,5 +559,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Vorpal Sword",
+      "description": "Attacks 1 enemy 2 times. Places an extra hit if the target has any active skills on cooldown. Each hit has an 80% chance of decreasing the duration of a random buff on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Clockwork Cyclone",
+      "description": "Attacks all enemies. Has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns. Also has a 75% chance of decreasing each target’s Turn Meter by 15%. If at least one of a target’s skills has its cooldown increased to the max, decreases their Turn Meter by 30% instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Queenslayer",
+      "description": "Attacks 1 enemy. Will ignore 20% of the target’s DEF. If the initial target is killed, also attacks the enemy with the lowest HP. Will also ignore 20% of the target’s DEF.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Tick Tock [P]",
+      "description": "[Passive Effect] Whenever this Champion attacks, inflicts 3% more damage to each target for each turn remaining on all of their skills' cooldowns. The bonus damage is counted individually for each target. [Active Effect] Resets the cooldown of one of this Champion’s skills each time they kill an enemy. Occurs once per skill.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Vorpal Sword: Attacks 1 enemy 2 times. Places an extra hit if the target has any active skills on cooldown. Each hit has an 80% chance of decreasing the duration of a random buff on the target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.7*ATK; Rating: Legendary - View Breakdown",
+    "Clockwork Cyclone: Attacks all enemies. Has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns. Also has a 75% chance of decreasing each target’s Turn Meter by 15%. If at least one of a target’s skills has its cooldown increased to the max, decreases their Turn Meter by 30% instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.2*ATK; Rating: Legendary - View Breakdown",
+    "Queenslayer: Attacks 1 enemy. Will ignore 20% of the target’s DEF. If the initial target is killed, also attacks the enemy with the lowest HP. Will also ignore 20% of the target’s DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown",
+    "Tick Tock [P]: [Passive Effect] Whenever this Champion attacks, inflicts 3% more damage to each target for each turn remaining on all of their skills' cooldowns. The bonus damage is counted individually for each target. [Active Effect] Resets the cooldown of one of this Champion’s skills each time they kill an enemy. Occurs once per skill. (3 Turns)"
   ]
 }

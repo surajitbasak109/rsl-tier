@@ -555,5 +555,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blind Hunger",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 10% of the target’s DEF. Will ignore an additional 5% DEF for each debuff on the target. Also steals 10% of the target’s Turn Meter. Has a 50% chance of repeating the attack against another target, except the initial target, who is under 2 or more debuffs. Occurs once per attack.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Inducer of Panic",
+      "description": "Attacks 1 enemy 2 times. The first hit places a [Block Passive Skills] debuff and a 60% [Decrease DEF] debuff for 2 turns. The second hit applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. The [Debuff Spread] effect will work even if the initial target is killed. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Passive Skills",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unrelenting Violence",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on this Champion for 2 turns. Decreases the duration of all enemy buffs by 2 turns, and places a 30% [Decrease SPD] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bottomless Maw [P]",
+      "description": "This Champion is immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs. Whenever an enemy attempts to place one of these debuffs on this Champion, instantly activates Inducer of Panic skill against that enemy. Doesn't set Inducer of Panic skill on cooldown. Increases damage dealt by 5% for each debuff placed by this Champion or an ally. The damage increase resets each time a skill is used on this Champion's turn (stacks up to 50%)."
+    }
+  ],
+  "skills_text": [
+    "Blind Hunger: Attacks 1 enemy 2 times. Each hit will ignore 10% of the target’s DEF. Will ignore an additional 5% DEF for each debuff on the target. Also steals 10% of the target’s Turn Meter. Has a 50% chance of repeating the attack against another target, except the initial target, who is under 2 or more debuffs. Occurs once per attack. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.8*ATK; Rating: Legendary - View Breakdown",
+    "Inducer of Panic: Attacks 1 enemy 2 times. The first hit places a [Block Passive Skills] debuff and a 60% [Decrease DEF] debuff for 2 turns. The second hit applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies. The [Debuff Spread] effect will work even if the initial target is killed. Grants an Extra Turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Unrelenting Violence: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on this Champion for 2 turns. Decreases the duration of all enemy buffs by 2 turns, and places a 30% [Decrease SPD] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Bottomless Maw [P]: This Champion is immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs. Whenever an enemy attempts to place one of these debuffs on this Champion, instantly activates Inducer of Panic skill against that enemy. Doesn't set Inducer of Panic skill on cooldown. Increases damage dealt by 5% for each debuff placed by this Champion or an ally. The damage increase resets each time a skill is used on this Champion's turn (stacks up to 50%)."
   ]
 }

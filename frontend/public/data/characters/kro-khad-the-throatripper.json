@@ -555,5 +555,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hound-Tyrant",
+      "description": "Attacks all enemies. This attack deals single-target damage to each target individually, rather than AoE damage. Will also ignore all [Reflect Damage] buffs and effects, [Ally Protection] buffs and effects, and [Pain Link] debuffs. This attack also deals double damage when counterattacking if Packmaster Shy'ek is on the team.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Festering Jaw",
+      "description": "Attacks all enemies. Places an extra hit on enemies under 2 or more debuffs. Has a 75% chance of placing a [Leech] debuff and a 25% [Weaken] debuff for 2 turns. These debuffs cannot be resisted if Packmaster Shy'ek is on the team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dominant Predator",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target’s DEF, as well as [Life Barrier] and [Poison Cloud] buffs, and effects that redirect attacks, damage, or debuffs to another target. Repeats this attack once if Packmaster Shy'ek is on the team.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Primal Ambition [P]",
+      "description": "Increases this Champion’s ATK by 5% when killing an enemy or decapitating a Hydra Head (stacks up to 25%). Increases this Champion’s ATK by 10% when killing an enemy or decapitating a Hydra Head instead if Packmaster Shy'ek is on the team (stacks up to 50%). Instantly activates the Dominant Predator skill against a Hydra Head, when an ally is devoured by that Head, if Packmaster Shy'ek is on the team."
+    }
+  ],
+  "skills_text": [
+    "Hound-Tyrant: Attacks all enemies. This attack deals single-target damage to each target individually, rather than AoE damage. Will also ignore all [Reflect Damage] buffs and effects, [Ally Protection] buffs and effects, and [Pain Link] debuffs. This attack also deals double damage when counterattacking if Packmaster Shy'ek is on the team. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 2.2*ATK; Rating: Legendary - View Breakdown",
+    "Festering Jaw: Attacks all enemies. Places an extra hit on enemies under 2 or more debuffs. Has a 75% chance of placing a [Leech] debuff and a 25% [Weaken] debuff for 2 turns. These debuffs cannot be resisted if Packmaster Shy'ek is on the team. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.3*ATK; Rating: Godlike - View Breakdown",
+    "Dominant Predator: Attacks 1 enemy. Will ignore 50% of the target’s DEF, as well as [Life Barrier] and [Poison Cloud] buffs, and effects that redirect attacks, damage, or debuffs to another target. Repeats this attack once if Packmaster Shy'ek is on the team. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Godlike - View Breakdown",
+    "Primal Ambition [P]: Increases this Champion’s ATK by 5% when killing an enemy or decapitating a Hydra Head (stacks up to 25%). Increases this Champion’s ATK by 10% when killing an enemy or decapitating a Hydra Head instead if Packmaster Shy'ek is on the team (stacks up to 50%). Instantly activates the Dominant Predator skill against a Hydra Head, when an ally is devoured by that Head, if Packmaster Shy'ek is on the team."
   ]
 }

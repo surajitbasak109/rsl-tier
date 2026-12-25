@@ -528,5 +528,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Trip Up",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 35% chance of stealing 30% of the target's current Turn Meter.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Inflict Misfortune",
+      "description": "Attacks all enemies. Has an 85% chance of placing a [Block Active Skills] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Head Ringer",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 2 turns and stealing 50% of the target's current Turn Meter. Resets the cooldown of this Skill if the target is killed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Damage +20%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Charmed Life [P]",
+      "description": "Places two of the following buffs on this Champion for 2 turns at the start of each turn: a 50% [Increase ATK] buff, a 30% [Increase C. DMG] buff, a 30% [Increase C. RATE] buff, a 25% [Strengthen] buff, a [Block Damage] buff, or a 50% [Increase ACC] buff.",
+      "effects": [
+        "Increase Attack"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Trip Up: Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 35% chance of stealing 30% of the target's current Turn Meter. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5% | Multiplier: 1.6*ATK; Rating: Average - View Breakdown",
+    "Inflict Misfortune: Attacks all enemies. Has an 85% chance of placing a [Block Active Skills] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Strong - View Breakdown",
+    "Head Ringer: Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 2 turns and stealing 50% of the target's current Turn Meter. Resets the cooldown of this Skill if the target is killed. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Damage +20%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown",
+    "Charmed Life [P]: Places two of the following buffs on this Champion for 2 turns at the start of each turn: a 50% [Increase ATK] buff, a 30% [Increase C. DMG] buff, a 30% [Increase C. RATE] buff, a 25% [Strengthen] buff, a [Block Damage] buff, or a 50% [Increase ACC] buff."
   ]
 }

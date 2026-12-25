@@ -84,14 +84,9 @@ def download_image(image_url, stem, directory=IMAGE_DIR):
 def sync_character_images(data_dir=DEFAULT_DIR, image_dir=IMAGE_DIR):
     data_dir = Path(data_dir)
     image_dir = Path(image_dir)
-    manifest_path = data_dir / "champions.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    characters_path = data_dir / "characters.json"
-    try:
-        characters = json.loads(characters_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        characters = []
-    updated = succeeded = failed = 0
+    file_store = ChampionFileStore(data_dir)
+    manifest = file_store.load_manifest()
+    succeeded = failed = 0
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()
         try:
@@ -120,12 +115,12 @@ def sync_character_images(data_dir=DEFAULT_DIR, image_dir=IMAGE_DIR):
                     target = download_image(remote_url, query, image_dir)
                     relative_url = f"/assets/images/{target.name}"
                     character["image_url"] = relative_url
-                    ChampionFileStore._write_json(character_path, character)
-                    for item in characters:
-                        if item.get("id") == character.get("id"):
-                            item["image_url"] = relative_url
-                            updated += 1
-                            break
+                    file_store.upsert(
+                        character,
+                        character.get("ratings", []),
+                        character.get("stages", []),
+                        fetch_ratings=True,
+                    )
                     succeeded += 1
                     print(f"Saved {character.get('name', query)} portrait: {relative_url}")
                 except Exception as error:
@@ -134,6 +129,4 @@ def sync_character_images(data_dir=DEFAULT_DIR, image_dir=IMAGE_DIR):
         finally:
             browser.close()
 
-    if characters:
-        ChampionFileStore._write_json(characters_path, characters)
-    print(f"Image sync complete: {succeeded} downloaded, {failed} failed, {updated} central records updated.")
+    print(f"Image sync complete: {succeeded} downloaded, {failed} failed.")

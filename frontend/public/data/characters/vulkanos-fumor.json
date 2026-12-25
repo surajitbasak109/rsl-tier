@@ -520,5 +520,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Molten Blade",
+      "description": "Attacks 1 enemy. Each time this skill is used, permanently increases the damage inflicted by this skill by 10% (stacks up to 100%). Has a 50% chance to counterattack with this skill each time an enemy under a [HP Burn] debuff attacks this Champion or their allies.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flaming Terror",
+      "description": "Attacks all enemies. Places a [Fear] debuff for 2 turns. This debuff cannot be resisted by enemies under a [HP Burn] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Demolition Burn",
+      "description": "Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for the turns left remaining of any [HP Burn] debuffs on the enemy team (stacks up to 100%).",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: (3+(0.3*Total Burn Duration on Enemies))*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Surging Demonfyre [P]",
+      "description": "Whenever an enemy receives a buff or has their Turn Meter increased, has a 50% chance to place a [HP Burn] debuff on that enemy for 2 turns. If an enemy already has a [HP Burn] debuff, has a 50% chance to instantly activate it instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "HP Burn",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Molten Blade: Attacks 1 enemy. Each time this skill is used, permanently increases the damage inflicted by this skill by 10% (stacks up to 100%). Has a 50% chance to counterattack with this skill each time an enemy under a [HP Burn] debuff attacks this Champion or their allies. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 3.5*DEF; Rating: Legendary - View Breakdown",
+    "Flaming Terror: Attacks all enemies. Places a [Fear] debuff for 2 turns. This debuff cannot be resisted by enemies under a [HP Burn] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.6*DEF; Rating: Legendary - View Breakdown",
+    "Demolition Burn: Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for the turns left remaining of any [HP Burn] debuffs on the enemy team (stacks up to 100%). (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: (3+(0.3*Total Burn Duration on Enemies))*DEF; Rating: Godlike - View Breakdown",
+    "Surging Demonfyre [P]: Whenever an enemy receives a buff or has their Turn Meter increased, has a 50% chance to place a [HP Burn] debuff on that enemy for 2 turns. If an enemy already has a [HP Burn] debuff, has a 50% chance to instantly activate it instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%"
   ]
 }

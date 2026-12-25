@@ -513,5 +513,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Satrap's Secrets",
+      "description": "Attacks 1 enemy. Has a 100% chance of stealing 1 random buff from the target. Also has a 50% chance of placing a [Leech] debuff for 2 turns.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dragonkin Knowledge",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease RES] debuff, a [Pain Link] debuff, and a 30% [Decrease SPD] debuff for 2 turns. These debuffs are protected when placed on Bosses. Heals all allies by 5% of this Champion’s MAX HP for each debuff placed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Resistance",
+        "Pain Link",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.05*HP*Debuffs Applied to Enemy Team (Current Turn)"
+      ]
+    },
+    {
+      "name": "Ward of the Heritage",
+      "description": "Places a [Block Debuffs] buff on all allies for 2 turns. Heals all allies by 15% of this Champion's MAX HP. Heals each ally by an additional 3% for each debuff on them. Removes any debuffs from allies negatively affecting stats, and replaces them with their mirrored buff equivalent, such as [Decrease ATK] being replaced with [Increase ATK] . Debuffs such as [Block Buffs] , [Heal Reduction] and [Weaken] will be replaced with [Block Debuffs] , [Continuous Heal] and [Strengthen] buffs respectively. Does not convert [Decrease C. RATE] and [Decrease C. DMG] debuffs into [Increase C. RATE] and [Increase C. DMG] buffs respectively.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: (0.15*HP)+(0.03*HP*Target Debuffs)"
+      ]
+    },
+    {
+      "name": "Resilient Caste [P]",
+      "description": "Increases this Champion’s MAX HP by 10% whenever this Champion heals themselves using a skill (stacks up to 50%)."
+    }
+  ],
+  "skills_text": [
+    "Satrap's Secrets: Attacks 1 enemy. Has a 100% chance of stealing 1 random buff from the target. Also has a 50% chance of placing a [Leech] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 5.5*ATK; Rating: Strong - View Breakdown",
+    "Dragonkin Knowledge: Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease RES] debuff, a [Pain Link] debuff, and a 30% [Decrease SPD] debuff for 2 turns. These debuffs are protected when placed on Bosses. Heals all allies by 5% of this Champion’s MAX HP for each debuff placed. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.05*HP*Debuffs Applied to Enemy Team (Current Turn)",
+    "Ward of the Heritage: Places a [Block Debuffs] buff on all allies for 2 turns. Heals all allies by 15% of this Champion's MAX HP. Heals each ally by an additional 3% for each debuff on them. Removes any debuffs from allies negatively affecting stats, and replaces them with their mirrored buff equivalent, such as [Decrease ATK] being replaced with [Increase ATK] . Debuffs such as [Block Buffs] , [Heal Reduction] and [Weaken] will be replaced with [Block Debuffs] , [Continuous Heal] and [Strengthen] buffs respectively. Does not convert [Decrease C. RATE] and [Decrease C. DMG] debuffs into [Increase C. RATE] and [Increase C. DMG] buffs respectively. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: (0.15*HP)+(0.03*HP*Target Debuffs)",
+    "Resilient Caste [P]: Increases this Champion’s MAX HP by 10% whenever this Champion heals themselves using a skill (stacks up to 50%)."
   ]
 }

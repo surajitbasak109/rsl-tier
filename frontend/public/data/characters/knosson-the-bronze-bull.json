@@ -513,5 +513,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Strength Of Lakon",
+      "description": "Attacks 1 enemy. Destroys 10% of the target’s MAX HP. Destroys 20% of the target’s MAX HP instead if the target is under a [Provoke] debuff (stacks up to 50%). Increases this Champion’s Turn Meter by 20%. Increases this Champion’s Turn Meter by 40% instead if the target is under a [Provoke] debuff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "By The Horns",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target’s DEF and any [Stone Skin] buffs if this Champion’s MAX HP is greater than the target’s. If the target is killed, instantly activates the Hard-earned Confidence skill. If the target survives, heals all allies by an amount equal to the difference between the target's current HP and MAX HP.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: Target Max HP % - Target Current HP% (Cap: 50k Heal)"
+      ]
+    },
+    {
+      "name": "Hard-earned Confidence",
+      "description": "Attacks all enemies. Has a 80% chance of placing a [Provoke] debuff on all enemies for 1 turn. Will ignore 50% RES against targets whose MAX HP is lower than this Champion’s. Places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Is That All You've Got? [P]",
+      "description": "Enemies under [Provoke] debuffs deal 50% less damage. Allies deal 20% more damage against enemies under [Provoke] debuffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Strength Of Lakon: Attacks 1 enemy. Destroys 10% of the target’s MAX HP. Destroys 20% of the target’s MAX HP instead if the target is under a [Provoke] debuff (stacks up to 50%). Increases this Champion’s Turn Meter by 20%. Increases this Champion’s Turn Meter by 40% instead if the target is under a [Provoke] debuff. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +15% | Multiplier: 0.23*HP; Rating: Average - View Breakdown",
+    "By The Horns: Attacks 1 enemy. Will ignore 50% of the target’s DEF and any [Stone Skin] buffs if this Champion’s MAX HP is greater than the target’s. If the target is killed, instantly activates the Hard-earned Confidence skill. If the target survives, heals all allies by an amount equal to the difference between the target's current HP and MAX HP. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: 0.35*HP; Rating: Godlike - View Breakdown; Heal Multiplier: Target Max HP % - Target Current HP% (Cap: 50k Heal)",
+    "Hard-earned Confidence: Attacks all enemies. Has a 80% chance of placing a [Provoke] debuff on all enemies for 1 turn. Will ignore 50% RES against targets whose MAX HP is lower than this Champion’s. Places a [Counterattack] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.27*HP; Rating: Average - View Breakdown",
+    "Is That All You've Got? [P]: Enemies under [Provoke] debuffs deal 50% less damage. Allies deal 20% more damage against enemies under [Provoke] debuffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

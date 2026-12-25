@@ -545,5 +545,55 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Devour",
+      "description": "Attacks 1 enemy 2 times. Has a 25% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%",
+        "Level 7: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "description": "Fills the Turn Meter of all allies by 30%. Places a 50% [Increase ATK] buff on all allies for 2 turns. Grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Dark Blood [P]",
+      "description": "Heals this Champion by 20% HP and places a 60% [Increase DEF] buff on all allies for 2 turns when hit with a critical hit.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Devour: Attacks 1 enemy 2 times. Has a 25% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10%; Level 7: Damage +10% | Multiplier: 2.2*ATK; Rating: Average - View Breakdown",
+    "Tailwind: Fills the Turn Meter of all allies by 30%. Places a 50% [Increase ATK] buff on all allies for 2 turns. Grants an Extra Turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Dark Blood [P]: Heals this Champion by 20% HP and places a 60% [Increase DEF] buff on all allies for 2 turns when hit with a critical hit. (5 Turns) | Heal Multiplier: 0.2*HP"
   ]
 }

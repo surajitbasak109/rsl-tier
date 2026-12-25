@@ -524,5 +524,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Antique Staff",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Increase DEF] buff for 1 turn on the ally with the lowest HP. Will not be placed on this Champion. Has a 100% chance instead if this attack is critical.",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Souls of Old Stone",
+      "description": "Removes 1 random debuff from all allies, then places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Shield +10%",
+        "Level 4: Shield +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Rune of Energy",
+      "description": "Places a 50% [Increase RES] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Resistance",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Boragar's Blazon [P]",
+      "description": "Allies receive 10% less damage from Champions whose RES is lower than or equal to theirs."
+    }
+  ],
+  "skills_text": [
+    "Antique Staff: Attacks 1 enemy. Has a 50% chance of placing a 60% [Increase DEF] buff for 1 turn on the ally with the lowest HP. Will not be placed on this Champion. Has a 100% chance instead if this attack is critical. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Damage +10% | Multiplier: 0.3*HP; Rating: Weak - View Breakdown",
+    "Souls of Old Stone: Removes 1 random debuff from all allies, then places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP. (4 Turns) | Books: Level 1: Shield +5%; Level 2: Shield +5%; Level 3: Shield +10%; Level 4: Shield +10%; Level 5: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Rune of Energy: Places a 50% [Increase RES] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Boragar's Blazon [P]: Allies receive 10% less damage from Champions whose RES is lower than or equal to theirs."
   ]
 }

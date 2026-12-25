@@ -538,5 +538,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Talon Knives",
+      "description": "Attacks all enemies. Heals by 15% of the damage inflicted if this Champion has less than 50% HP. Boosts this Champion’s Turn Meter by 20% instead if this Champion has 50% HP or higher.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%",
+        "Level 5: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.15*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Immortal Skies",
+      "description": "Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive On Death] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Bloodstain Ritual [P]",
+      "description": "Damages this Champion by 10% of their MAX HP at the start of each turn. Heals all allies except this Champion equal to half of the Champion's current lost HP. Places a 30% [Decrease SPD] debuff on this Champion for 1 turn at the start of each turn. Also has a 50% chance of placing a [Fear] debuff on this Champion for 1 turn.",
+      "effects": [
+        "Decrease Speed",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +5%",
+        "Level 4: Heal +5%"
+      ],
+      "multipliers": [
+        "Heal Multiplier: (HP-Current HP %)*0.5"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Talon Knives: Attacks all enemies. Heals by 15% of the damage inflicted if this Champion has less than 50% HP. Boosts this Champion’s Turn Meter by 20% instead if this Champion has 50% HP or higher. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10%; Level 5: Damage +10% | Multiplier: 2.2*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.15*Damage Dealt",
+    "Immortal Skies: Removes all debuffs from all allies, then places a [Block Debuffs] buff and a [Revive On Death] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Bloodstain Ritual [P]: Damages this Champion by 10% of their MAX HP at the start of each turn. Heals all allies except this Champion equal to half of the Champion's current lost HP. Places a 30% [Decrease SPD] debuff on this Champion for 1 turn at the start of each turn. Also has a 50% chance of placing a [Fear] debuff on this Champion for 1 turn. | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +5%; Level 4: Heal +5% | Heal Multiplier: (HP-Current HP %)*0.5"
   ]
 }

@@ -514,5 +514,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Vanity Fists",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.12*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Explosive Temper",
+      "description": "Attacks all enemies. Removes all [Increase DEF] buffs from enemies before attacking. Places an extra hit if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.29*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Roar of Victory",
+      "description": "Places a 50% [Increase ACC] buff on all allies for 3 turns. Also places a 30% [Increase C. DMG] buff on this Champion for 3 turns, then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Affronted [P]",
+      "description": "Decreases the damage this Champion receives from critical hits by 20%. Counterattacks the attacker when hit with a critical hit. Has a 50% chance of counterattacking the attacker when hit with a strong, normal or weak hit."
+    }
+  ],
+  "skills_text": [
+    "Vanity Fists: Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.12*HP; Rating: Weak - View Breakdown",
+    "Explosive Temper: Attacks all enemies. Removes all [Increase DEF] buffs from enemies before attacking. Places an extra hit if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.29*HP; Rating: Legendary - View Breakdown",
+    "Roar of Victory: Places a 50% [Increase ACC] buff on all allies for 3 turns. Also places a 30% [Increase C. DMG] buff on this Champion for 3 turns, then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Affronted [P]: Decreases the damage this Champion receives from critical hits by 20%. Counterattacks the attacker when hit with a critical hit. Has a 50% chance of counterattacking the attacker when hit with a strong, normal or weak hit."
   ]
 }

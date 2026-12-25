@@ -528,5 +528,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Necrobolt",
+      "description": "Attacks 1 enemy. Has a 30% chance of decreasing the cooldown of a random ally’s skill by 2 turns (except this Champion). If Wight King Narses is on the same team and has any active skills on cooldown, decreases the cooldown of one of their skills by 2 turns. If Wight King Narses is on the same team and has no active skills on cooldown, decreases the cooldown of a random ally’s skill by 2 turns (except this Champion). If the cooldown on a skill is fully reset, also heals that ally by 10% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Shield of Emaria",
+      "description": "Removes all debuffs from all allies, and places a [Shield] buff on them equal to 25% of this Champion's MAX HP for 2 turns. If Wight King Narses is on the same team, also places a 25% [Strengthen] buff on all allies for 2 turns. Then, fills the Turn Meters of all allies by 10%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Shield +10%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Rise, My Love",
+      "description": "Revives a dead ally with 50% HP and 75% Turn Meter. Resets the cooldowns of the revived ally’s skills. If the target is Wight King Narses, revives them with 75% HP and 100% Turn Meter instead. After the revival, decreases the Turn Meters of all enemies by 10%. If Wight King Narses is revived, decreases the Turn Meters of all enemies by 20% instead. This effect cannot be resisted.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Queen Consort [P]",
+      "description": "Whenever an enemy tries to place a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff on the ally with the highest C. DMG., transfer those debuffs to this Champion instead. Fills the Turn Meter of this Champion by 50% if this Champion misses their turn due to one of these debuffs. At the start of this Champion's turn, remove any [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuffs from this Champion, if Wight King Narses is on the same team. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Necrobolt: Attacks 1 enemy. Has a 30% chance of decreasing the cooldown of a random ally’s skill by 2 turns (except this Champion). If Wight King Narses is on the same team and has any active skills on cooldown, decreases the cooldown of one of their skills by 2 turns. If Wight King Narses is on the same team and has no active skills on cooldown, decreases the cooldown of a random ally’s skill by 2 turns (except this Champion). If the cooldown on a skill is fully reset, also heals that ally by 10% of this Champion’s MAX HP. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 5.6*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Shield of Emaria: Removes all debuffs from all allies, and places a [Shield] buff on them equal to 25% of this Champion's MAX HP for 2 turns. If Wight King Narses is on the same team, also places a 25% [Strengthen] buff on all allies for 2 turns. Then, fills the Turn Meters of all allies by 10%. (4 Turns) | Books: Level 1: Shield +10%; Level 2: Cooldown -1 | Shield Multiplier: 0.25*HP",
+    "Rise, My Love: Revives a dead ally with 50% HP and 75% Turn Meter. Resets the cooldowns of the revived ally’s skills. If the target is Wight King Narses, revives them with 75% HP and 100% Turn Meter instead. After the revival, decreases the Turn Meters of all enemies by 10%. If Wight King Narses is revived, decreases the Turn Meters of all enemies by 20% instead. This effect cannot be resisted. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Queen Consort [P]: Whenever an enemy tries to place a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff on the ally with the highest C. DMG., transfer those debuffs to this Champion instead. Fills the Turn Meter of this Champion by 50% if this Champion misses their turn due to one of these debuffs. At the start of this Champion's turn, remove any [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuffs from this Champion, if Wight King Narses is on the same team. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (3 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1"
   ]
 }

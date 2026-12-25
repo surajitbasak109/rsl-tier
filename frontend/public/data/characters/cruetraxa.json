@@ -3,7 +3,7 @@
   "name": "Cruetraxa",
   "source_url": "https://hellhades.com/raid/champions/cruetraxa/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Cruetraxa.jpg",
+  "image_url": "/assets/images/cruetraxa.png",
   "faction": "Demonspawn",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -511,5 +511,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dire Perforation",
+      "description": "Attacks 1 enemy 4 times. Will ignore 50% of enemy DEF and [Block Damage] buffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Curse of Writhing",
+      "description": "Attacks 1 enemy. Before attacking, has a 75% chance of removing all buffs from the target and has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Will ignore 25% of the target's DEF. If the target is killed by this skill, places a [Block Revive] debuff on them. Grants an Extra Turn.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Weaken",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 6.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rite of Rebirth [P]",
+      "description": "Places a protected [Revive On Death] buff on this Champion for 2 turns at the beginning of each Round. Places a protected [Revive On Death] buff on this Champion for 1 turn whenever this Champion kills an enemy with a critical hit (except Boss' minions). When this Champion is revived by a [Revive On Death] buff, fills their Turn Meter by 100% and places a 50% [Increase ATK] buff on them for 1 turn. This Champion then attacks the enemy with the highest Turn Meter using their default skill.",
+      "effects": [
+        "Revive on Death",
+        "Increase Attack"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Dire Perforation: Attacks 1 enemy 4 times. Will ignore 50% of enemy DEF and [Block Damage] buffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 0.8*ATK; Rating: Godlike - View Breakdown",
+    "Curse of Writhing: Attacks 1 enemy. Before attacking, has a 75% chance of removing all buffs from the target and has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Will ignore 25% of the target's DEF. If the target is killed by this skill, places a [Block Revive] debuff on them. Grants an Extra Turn. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 6.9*ATK; Rating: Godlike - View Breakdown",
+    "Rite of Rebirth [P]: Places a protected [Revive On Death] buff on this Champion for 2 turns at the beginning of each Round. Places a protected [Revive On Death] buff on this Champion for 1 turn whenever this Champion kills an enemy with a critical hit (except Boss' minions). When this Champion is revived by a [Revive On Death] buff, fills their Turn Meter by 100% and places a 50% [Increase ATK] buff on them for 1 turn. This Champion then attacks the enemy with the highest Turn Meter using their default skill."
   ]
 }

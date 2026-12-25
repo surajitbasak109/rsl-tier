@@ -507,5 +507,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Northron Killer",
+      "description": "Attacks 1 enemy. Will ignore 20% of the target’s DEF. Has a 50% chance of placing a [True Fear] debuff for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Great Slaughterer",
+      "description": "Attacks all enemies 2 times. Will ignore any [Shield] buffs. Each hit destroys each target's MAX HP by 50% of the damage inflicted (stacks up to 60%). Deals 20% more damage for each enemy killed during the battle by any ally (stacks up to 200%). Doesn't reset between Rounds.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dragonkin Vengeance",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 30% of the target's DEF. If the initial target is killed by this skill, destroys 20% of each other enemy's MAX HP (stacks up to 60%). Will destroy 15% of Bosses’ MAX HP instead (stacks up to 60%). Also places a [True Fear] debuff on all other enemies for 2 turns. If the initial target survives, places a [True Fear] debuff on them for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed. Grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Norrstalker [P]",
+      "description": "This Champion’s attacks will ignore [Strengthen] , [Increase DEF] , and [Block Damage] buffs on targets that have any of their MAX HP destroyed, and targets under [Fear] or [True Fear] debuffs. This Champion receives 3% less damage for every 1% of the attacker’s destroyed MAX HP (stacks up to 50% damage reduction)."
+    }
+  ],
+  "skills_text": [
+    "Northron Killer: Attacks 1 enemy. Will ignore 20% of the target’s DEF. Has a 50% chance of placing a [True Fear] debuff for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 3.6*ATK; Rating: Legendary - View Breakdown",
+    "Great Slaughterer: Attacks all enemies 2 times. Will ignore any [Shield] buffs. Each hit destroys each target's MAX HP by 50% of the damage inflicted (stacks up to 60%). Deals 20% more damage for each enemy killed during the battle by any ally (stacks up to 200%). Doesn't reset between Rounds. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2*ATK; Rating: Godlike - View Breakdown",
+    "Dragonkin Vengeance: Attacks 1 enemy 2 times. Each hit will ignore 30% of the target's DEF. If the initial target is killed by this skill, destroys 20% of each other enemy's MAX HP (stacks up to 60%). Will destroy 15% of Bosses’ MAX HP instead (stacks up to 60%). Also places a [True Fear] debuff on all other enemies for 2 turns. If the initial target survives, places a [True Fear] debuff on them for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed. Grants an Extra Turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.6*ATK; Rating: Godlike - View Breakdown",
+    "Norrstalker [P]: This Champion’s attacks will ignore [Strengthen] , [Increase DEF] , and [Block Damage] buffs on targets that have any of their MAX HP destroyed, and targets under [Fear] or [True Fear] debuffs. This Champion receives 3% less damage for every 1% of the attacker’s destroyed MAX HP (stacks up to 50% damage reduction)."
   ]
 }

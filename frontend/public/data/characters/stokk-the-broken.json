@@ -521,5 +521,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Doom Flasks",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 25% chance of increasing the duration of all [Poison] and [HP Burn] debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Volatile Mixture",
+      "description": "Attacks all enemies 2 times. The first hit instantly activates one tick of all [Poison] and [HP Burn] debuffs on all enemies, and one tick of all [Continuous Heal] buffs on all allies. The second hit has a 75% chance of destroying each target's MAX HP by 3% for each [Poison] and [HP Burn] debuff activated on them by this skill (stacks up to 60%). Then fills the Turn Meters of all allies by 20%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Vengefire Flood",
+      "description": "Attacks all enemies. Has an 80% chance of placing two 5% [Poison] debuffs on all enemies for 2 turns. If any targets are under a [HP Burn] debuff, places three 5% [Poison] debuffs and a 25% [Weaken] debuff on them for 2 turns instead. Also places two 15% [Continuous Heal] buffs on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison",
+        "Continuous Heal",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rigged To Blow [P]",
+      "description": "The damage inflicted by [Poison] and [HP Burn] debuffs will ignore [Block Damage] and [Unkillable] buffs. Whenever allies attack enemies with destroyed MAX HP, increases the damage dealt by 10%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Doom Flasks: Attacks 1 enemy 2 times. Each hit has a 25% chance of increasing the duration of all [Poison] and [HP Burn] debuffs on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.4*ATK; Rating: Strong - View Breakdown",
+    "Volatile Mixture: Attacks all enemies 2 times. The first hit instantly activates one tick of all [Poison] and [HP Burn] debuffs on all enemies, and one tick of all [Continuous Heal] buffs on all allies. The second hit has a 75% chance of destroying each target's MAX HP by 3% for each [Poison] and [HP Burn] debuff activated on them by this skill (stacks up to 60%). Then fills the Turn Meters of all allies by 20%. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2.2*ATK; Rating: Average - View Breakdown",
+    "Vengefire Flood: Attacks all enemies. Has an 80% chance of placing two 5% [Poison] debuffs on all enemies for 2 turns. If any targets are under a [HP Burn] debuff, places three 5% [Poison] debuffs and a 25% [Weaken] debuff on them for 2 turns instead. Also places two 15% [Continuous Heal] buffs on all allies for 2 turns. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 4.4*ATK; Rating: Average - View Breakdown",
+    "Rigged To Blow [P]: The damage inflicted by [Poison] and [HP Burn] debuffs will ignore [Block Damage] and [Unkillable] buffs. Whenever allies attack enemies with destroyed MAX HP, increases the damage dealt by 10%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

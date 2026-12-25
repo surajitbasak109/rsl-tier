@@ -513,5 +513,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Battering Ram",
+      "description": "Attacks 1 enemy. Decreases the target's Turn Meter by 15% if the target is under a [Decrease DEF] debuff or [Decrease SPD] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thrashing Fit",
+      "description": "Places a 50% [Increase ATK] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Siege Breaker",
+      "description": "Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns, then attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff on the target for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Critical Damage",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Battering Ram: Attacks 1 enemy. Decreases the target's Turn Meter by 15% if the target is under a [Decrease DEF] debuff or [Decrease SPD] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.1*ATK; Rating: Average - View Breakdown",
+    "Thrashing Fit: Places a 50% [Increase ATK] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Average - View Breakdown",
+    "Siege Breaker: Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns, then attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff on the target for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.7*ATK; Rating: Legendary - View Breakdown"
   ]
 }

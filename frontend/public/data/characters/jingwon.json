@@ -3,7 +3,7 @@
   "name": "Jingwon",
   "source_url": "https://hellhades.com/raid/champions/jingwon/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/01/jingwon-splash.png",
+  "image_url": "/assets/images/jingwon.png",
   "faction": "Shadowkin",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -507,5 +507,79 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Doom Exchange",
+      "description": "Attacks 1 enemy. Transfers all debuffs from this Champion to the target. Also has a 50% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Compound Calamity",
+      "description": "Attacks all enemies. Has a 75% chance of increasing the duration of all debuffs on all enemies by 1 turn. Also places a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Power Flare",
+      "description": "Attacks all enemies 2 times. The first hit has an 80% chance of removing all buffs from all enemies. The second hit has an 80% chance of placing a 50% [Decrease ACC] debuff and a 25% [Decrease C. DMG] debuff for 2 turns. Also places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Decrease Critical Damage",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.14*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unchained [P]",
+      "description": "[Passive Effect] This Champion is immune to [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , and [Petrification] debuffs. [Active Effect] At the end of each enemy or ally turn, removes all [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , and [Petrification] debuffs from all allies and places a [Block Debuffs] buff for 1 turn on allies who have debuffs removed.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Doom Exchange: Attacks 1 enemy. Transfers all debuffs from this Champion to the target. Also has a 50% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Compound Calamity: Attacks all enemies. Has a 75% chance of increasing the duration of all debuffs on all enemies by 1 turn. Also places a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Power Flare: Attacks all enemies 2 times. The first hit has an 80% chance of removing all buffs from all enemies. The second hit has an 80% chance of placing a 50% [Decrease ACC] debuff and a 25% [Decrease C. DMG] debuff for 2 turns. Also places a 25% [Strengthen] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1 | Multiplier: 0.14*HP; Rating: Weak - View Breakdown",
+    "Unchained [P]: [Passive Effect] This Champion is immune to [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , and [Petrification] debuffs. [Active Effect] At the end of each enemy or ally turn, removes all [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , and [Petrification] debuffs from all allies and places a [Block Debuffs] buff for 1 turn on allies who have debuffs removed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

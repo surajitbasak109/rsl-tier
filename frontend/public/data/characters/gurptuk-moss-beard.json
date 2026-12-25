@@ -517,5 +517,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Biotic Staff",
+      "description": "Attacks 1 enemy 2 times. Places a 15% [Continuous Heal] buff for 1 turn on all allies under [Poison] debuffs.",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Druidic Boon",
+      "description": "Removes all debuffs except [Poison] debuffs from an ally, then heals them by 30% of their MAX HP and places a [Shield] buff on the target equal to 20% of their MAX HP for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Shield +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.30*Target Max HP",
+        "Shield Multiplier: 0.2*Target Max HP"
+      ]
+    },
+    {
+      "name": "Cloud of Spores",
+      "description": "Places three 2.5% [Poison] debuffs on all allies for 3 turns. These debuffs cannot be resisted or blocked. Also has an 80% chance of placing a [Block Buffs] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Symbiotes [P]",
+      "description": "Allies under [Poison] debuffs inflict 7.5% more damage for each [Poison] debuff on them, stacking up to a maximum of 30%. This damage increase applies to all of their skills. Also increases each ally's RES by 15 for each [Poison] debuff on them."
+    }
+  ],
+  "skills_text": [
+    "Biotic Staff: Attacks 1 enemy 2 times. Places a 15% [Continuous Heal] buff for 1 turn on all allies under [Poison] debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 2.2*ATK; Rating: Legendary - View Breakdown",
+    "Druidic Boon: Removes all debuffs except [Poison] debuffs from an ally, then heals them by 30% of their MAX HP and places a [Shield] buff on the target equal to 20% of their MAX HP for 2 turns. (3 Turns) | Books: Level 1: Heal +5%; Level 2: Shield +5%; Level 3: Heal +10%; Level 4: Shield +10%; Level 5: Cooldown -1 | Heal Multiplier: 0.30*Target Max HP; Shield Multiplier: 0.2*Target Max HP",
+    "Cloud of Spores: Places three 2.5% [Poison] debuffs on all allies for 3 turns. These debuffs cannot be resisted or blocked. Also has an 80% chance of placing a [Block Buffs] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1",
+    "Symbiotes [P]: Allies under [Poison] debuffs inflict 7.5% more damage for each [Poison] debuff on them, stacking up to a maximum of 30%. This damage increase applies to all of their skills. Also increases each ally's RES by 15 for each [Poison] debuff on them."
   ]
 }

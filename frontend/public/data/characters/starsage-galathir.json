@@ -584,5 +584,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Astral Storm",
+      "description": "Attacks all enemies. Fills the Turn Meters of all allies by 10%. Also fills the Turn Meter of each ally by an extra 5% if they have any active buffs placed on them by this Champion.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stellar Embryo",
+      "description": "Removes all debuffs from all allies, then heals them by 25% of this Champion’s MAX HP. Also fills the Turn Meters of all allies by 15%, and places a [Block Debuffs] buff on them for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Heal +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Part the Veil",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. Also places a [Perfect Veil] buff on all allies, except this Champion, for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Eternal Beyonder [P]",
+      "description": "[Passive Effect] This Champion receives 5% less damage for each 100 RES on this Champion (stacks up to 25%). [Active Effect] Prevents this Champion's death and keeps them alive on 1 HP when receiving fatal damage, then equalizes their HP. The HP level of this Champion will be brought up to the average HP level of the team.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Astral Storm: Attacks all enemies. Fills the Turn Meters of all allies by 10%. Also fills the Turn Meter of each ally by an extra 5% if they have any active buffs placed on them by this Champion. | Books: Level 1: Damage +20% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Stellar Embryo: Removes all debuffs from all allies, then heals them by 25% of this Champion’s MAX HP. Also fills the Turn Meters of all allies by 15%, and places a [Block Debuffs] buff on them for 2 turns. (4 Turns) | Books: Level 1: Heal +20%; Level 2: Cooldown -1 | Heal Multiplier: 0.25*HP",
+    "Part the Veil: Revives all dead allies with 50% HP and 50% Turn Meter. Also places a [Perfect Veil] buff on all allies, except this Champion, for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Eternal Beyonder [P]: [Passive Effect] This Champion receives 5% less damage for each 100 RES on this Champion (stacks up to 25%). [Active Effect] Prevents this Champion's death and keeps them alive on 1 HP when receiving fatal damage, then equalizes their HP. The HP level of this Champion will be brought up to the average HP level of the team. (3 Turns)"
   ]
 }

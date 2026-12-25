@@ -538,5 +538,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Thornblade",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a [Provoke] debuff for 1 turn. Each hit also heals the ally with the lowest HP by 3% of this Champion’s MAX HP.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.03*HP"
+      ]
+    },
+    {
+      "name": "Gallant Knave",
+      "description": "Attacks all enemies. Has a 75% chance of stealing 2 random buffs from each target. Places a 15% [Continuous Heal] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff and a [Taunt] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Continuous Heal",
+        "Unkillable",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stout Defense",
+      "description": "Swaps HP with a target enemy, and places a 100% [Heal Reduction] on that enemy for 2 turns. This debuff cannot be removed, transferred, or have its duration decreased by enemies. Then equalizes the HP levels of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. Also places a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Heal Reduction",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Eternal Sentinel [P]",
+      "description": "At the start of this Champion’s turn, fully restores this Champion’s destroyed MAX HP. When attacked, destroys the attacker's MAX HP by 20% of the damage received (stacks up to 50%)."
+    }
+  ],
+  "skills_text": [
+    "Thornblade: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a [Provoke] debuff for 1 turn. Each hit also heals the ally with the lowest HP by 3% of this Champion’s MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.03*HP",
+    "Gallant Knave: Attacks all enemies. Has a 75% chance of stealing 2 random buffs from each target. Places a 15% [Continuous Heal] buff on all allies except this Champion for 2 turns. Also places an [Unkillable] buff and a [Taunt] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Stout Defense: Swaps HP with a target enemy, and places a 100% [Heal Reduction] on that enemy for 2 turns. This debuff cannot be removed, transferred, or have its duration decreased by enemies. Then equalizes the HP levels of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. Also places a 60% [Increase DEF] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Eternal Sentinel [P]: At the start of this Champion’s turn, fully restores this Champion’s destroyed MAX HP. When attacked, destroys the attacker's MAX HP by 20% of the damage received (stacks up to 50%)."
   ]
 }

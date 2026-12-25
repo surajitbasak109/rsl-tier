@@ -520,5 +520,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shining Cleave",
+      "description": "Attacks 1 enemy 2 times. Damage increases by 5% for each buff on the target. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.75*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Glimmerforce",
+      "description": "Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for each 10% HP this Champion has lost. If the target is under 2 or more buffs, will also ignore 35% of the target's DEF. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wrath of Hrothglime",
+      "description": "Attacks all enemies. Will ignore [Increase DEF] , [Strengthen] and [Shield] buffs. If this attack kills at least 1 enemy, decreases the Turn Meters of all enemies by 50%. This effect cannot be resisted.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Golden King [P]",
+      "description": "[Passive Effect] Increases this Champion’s ATK by 5% for each active buff on the enemy team (stacks up to 100%). [Active Effect] Prevents this Champion’s death and keep them alive on 1 HP when hit by a fatal hit. Places a [Stone Skin] buff on them for 1 turn. Then, instantly activates the [Wrath of Hrothglime] skill. This will not place the [Wrath of Hrothglime] skill on cooldown. If there are multiple Champions on the team with this skill, this effect will only activate once.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stone Skin"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Shining Cleave: Attacks 1 enemy 2 times. Damage increases by 5% for each buff on the target. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.75*ATK; Rating: Legendary - View Breakdown",
+    "Glimmerforce: Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for each 10% HP this Champion has lost. If the target is under 2 or more buffs, will also ignore 35% of the target's DEF. Grants an Extra Turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 2.7*ATK; Rating: Godlike - View Breakdown",
+    "Wrath of Hrothglime: Attacks all enemies. Will ignore [Increase DEF] , [Strengthen] and [Shield] buffs. If this attack kills at least 1 enemy, decreases the Turn Meters of all enemies by 50%. This effect cannot be resisted. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: 3.4*ATK; Rating: Legendary - View Breakdown",
+    "Golden King [P]: [Passive Effect] Increases this Champion’s ATK by 5% for each active buff on the enemy team (stacks up to 100%). [Active Effect] Prevents this Champion’s death and keep them alive on 1 HP when hit by a fatal hit. Places a [Stone Skin] buff on them for 1 turn. Then, instantly activates the [Wrath of Hrothglime] skill. This will not place the [Wrath of Hrothglime] skill on cooldown. If there are multiple Champions on the team with this skill, this effect will only activate once. (4 Turns)"
   ]
 }

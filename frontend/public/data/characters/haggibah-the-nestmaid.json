@@ -517,5 +517,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blast Of Purification",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Then places a [Perfect Veil] buff on this Champion for 1 turn.",
+      "effects": [
+        "HP Burn",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Insidious Eruption",
+      "description": "Attacks all enemies. Instantly detonates all [Bomb] debuffs and activates one tick of all [HP Burn] debuffs on all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Larval Consumption",
+      "description": "Steals all buffs from all enemies. Then has a 75% chance of placing two [Bomb] debuffs on all enemies that detonate after 2 turns. Will place [Bomb] debuffs that detonate after 1 turn instead against enemies with no buffs. The damage dealt by the [Bomb] debuffs is based on this Champion's HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Bomb Multiplier: 0.32*HP"
+      ]
+    },
+    {
+      "name": "Insect Lord's Vessel [P]",
+      "description": "This Champion is immune to [HP Burn] and [Bomb] debuffs, and will not receive any damage from [HP Burn] debuffs. Whenever an enemy tries to place a [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , or [Petrification] debuff on this Champion or increase the cooldown of their skills, places a [Bomb] debuff on that enemy that detonates after 1 turn. These debuffs will ignore any [Block Debuffs] buffs. The damage dealt by the [Bomb] debuffs is based on this Champion's HP.",
+      "effects": [
+        "Bomb"
+      ],
+      "multipliers": [
+        "Bomb Multiplier: 0.32*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Blast Of Purification: Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Then places a [Perfect Veil] buff on this Champion for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "Insidious Eruption: Attacks all enemies. Instantly detonates all [Bomb] debuffs and activates one tick of all [HP Burn] debuffs on all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Larval Consumption: Steals all buffs from all enemies. Then has a 75% chance of placing two [Bomb] debuffs on all enemies that detonate after 2 turns. Will place [Bomb] debuffs that detonate after 1 turn instead against enemies with no buffs. The damage dealt by the [Bomb] debuffs is based on this Champion's HP. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Bomb Multiplier: 0.32*HP",
+    "Insect Lord's Vessel [P]: This Champion is immune to [HP Burn] and [Bomb] debuffs, and will not receive any damage from [HP Burn] debuffs. Whenever an enemy tries to place a [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , or [Petrification] debuff on this Champion or increase the cooldown of their skills, places a [Bomb] debuff on that enemy that detonates after 1 turn. These debuffs will ignore any [Block Debuffs] buffs. The damage dealt by the [Bomb] debuffs is based on this Champion's HP. | Bomb Multiplier: 0.32*HP"
   ]
 }

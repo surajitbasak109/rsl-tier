@@ -517,5 +517,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Deadbolt",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a [Provoke] debuff for 1 turn. If the target is a Boss, the chance increases to 80%.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Tempest of Knowledge",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also increases the duration of all ally buffs by 1 turn. Then increases the value of all [Shield] s on all allies. The value of each [Shield] is increased proportional to the total number of buffs which had their duration increased.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Codex Intercipio",
+      "description": "Places 2 [Intercept] stacks on a target ally. Also places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Intercept",
+        "Increase Defence",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 3*DEF"
+      ]
+    },
+    {
+      "name": "Isolated Lunacy [P]",
+      "description": "At the start of each Round, places a [Counterattack] buff on this Champion for 1 turn. This buff cannot be removed. At the end of this Champion’s turn, places a [Counterattack] buff on them for 1 turn.",
+      "effects": [
+        "Counterattack"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Deadbolt: Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a [Provoke] debuff for 1 turn. If the target is a Boss, the chance increases to 80%. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.5*DEF; Rating: Average - View Breakdown",
+    "Tempest of Knowledge: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also increases the duration of all ally buffs by 1 turn. Then increases the value of all [Shield] s on all allies. The value of each [Shield] is increased proportional to the total number of buffs which had their duration increased. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Codex Intercipio: Places 2 [Intercept] stacks on a target ally. Also places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 3*DEF",
+    "Isolated Lunacy [P]: At the start of each Round, places a [Counterattack] buff on this Champion for 1 turn. This buff cannot be removed. At the end of this Champion’s turn, places a [Counterattack] buff on them for 1 turn."
   ]
 }

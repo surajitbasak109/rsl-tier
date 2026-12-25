@@ -541,5 +541,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Eldritch Flames",
+      "description": "Attacks 1 enemy 3 times. Has a 30% chance of placing an [HP Burn] debuff for 2 turns. Heals this Champion by 20% of the damage inflicted if the target is under a [HP Burn] debuff.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1*DEF",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.2*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Burning Lash",
+      "description": "Attacks all enemies. Has a 40% chance of placing a [Provoke] debuff for 1 turn. This chance increases to 100% if the target is under a [HP Burn] debuff. Also places a 50% [Decrease ATK] debuff for 2 turns if the [Provoke] debuff is placed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fiery Blood [P]",
+      "description": "Has a 55% chance of placing a [HP Burn] debuff for 2 turns on the attacker when hit. This Champion's RES increases by 10 for every enemy under a [HP Burn] debuff. Stacks up to 50.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Eldritch Flames: Attacks 1 enemy 3 times. Has a 30% chance of placing an [HP Burn] debuff for 2 turns. Heals this Champion by 20% of the damage inflicted if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 1*DEF; Rating: Average - View Breakdown; Heal Multiplier: 0.2*Damage Dealt",
+    "Burning Lash: Attacks all enemies. Has a 40% chance of placing a [Provoke] debuff for 1 turn. This chance increases to 100% if the target is under a [HP Burn] debuff. Also places a 50% [Decrease ATK] debuff for 2 turns if the [Provoke] debuff is placed. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 5.2*DEF; Rating: Legendary - View Breakdown",
+    "Fiery Blood [P]: Has a 55% chance of placing a [HP Burn] debuff for 2 turns on the attacker when hit. This Champion's RES increases by 10 for every enemy under a [HP Burn] debuff. Stacks up to 50. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%"
   ]
 }

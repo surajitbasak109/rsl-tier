@@ -514,5 +514,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Golden Mallet",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.85*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cloak of Ages",
+      "description": "Attacks 1 enemy, then attacks all other enemies with a second hit, dealing 60% of the damage inflicted from the first hit and ignoring 50% of the target's DEF. Only the second hit of the skill ignores 50% of the target's DEF. This second hit is always normal.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Multiplier: 0.6*Damage Dealt",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Forge Rhythm",
+      "description": "Attacks all enemies. Has a 70% chance of placing a [Stun] debuff for 1 turn. Also places a [HP Burn] debuff for 2 turns. Places an extra hit on enemies not under [Stun] debuffs. Both hits of this skill deal 50% more damage to a [Stone Skin] shield.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Swift Justice [P]",
+      "description": "This Champion's ATK increases by 10% for each [Stun] or [HP Burn] debuff this Champion places on enemies (stacks up to 50% per Round). This Champion's SPD increases by 5 for each enemy currently under a [HP Burn] or [Stun] debuff (stacks up to 15). Only counts active [HP Burn] or [Stun] debuffs."
+    }
+  ],
+  "skills_text": [
+    "Golden Mallet: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Damage +10% | Multiplier: 1.85*ATK; Rating: Legendary - View Breakdown",
+    "Cloak of Ages: Attacks 1 enemy, then attacks all other enemies with a second hit, dealing 60% of the damage inflicted from the first hit and ignoring 50% of the target's DEF. Only the second hit of the skill ignores 50% of the target's DEF. This second hit is always normal. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 6*ATK; Multiplier: 0.6*Damage Dealt; Rating: Godlike - View Breakdown",
+    "Forge Rhythm: Attacks all enemies. Has a 70% chance of placing a [Stun] debuff for 1 turn. Also places a [HP Burn] debuff for 2 turns. Places an extra hit on enemies not under [Stun] debuffs. Both hits of this skill deal 50% more damage to a [Stone Skin] shield. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3*ATK; Rating: Legendary - View Breakdown",
+    "Swift Justice [P]: This Champion's ATK increases by 10% for each [Stun] or [HP Burn] debuff this Champion places on enemies (stacks up to 50% per Round). This Champion's SPD increases by 5 for each enemy currently under a [HP Burn] or [Stun] debuff (stacks up to 15). Only counts active [HP Burn] or [Stun] debuffs."
   ]
 }

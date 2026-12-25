@@ -563,5 +563,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Foecrusher",
+      "description": "Attacks 1 enemy. Before attacking, removes all buffs from the target. Increases the cooldown of a random skill on the target by 2 turns, even if this attack lands as a weak hit.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP+1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hammerquake",
+      "description": "Attacks all enemies. Places a [Provoke] debuff on all enemies for 1 turn. This debuff will ignore [Block Debuffs] buff and can be placed even if this attack lands as a weak hit. Also places a protected [Unkillable] buff and a [Counterattack] buff on this Champion for 3 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP+1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bonded by Blood",
+      "description": "Removes all debuffs from all allies and places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Increases the value of the [Shield] by an additional 3% of this Champion's MAX HP per each debuff removed by this skill.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: ((0.03*Removed Debuffs)+0.3)*HP"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Kill or Cure [P]",
+      "description": "When attacked, decreases the duration of all buffs on the attacker by 1 turn. Occurs once per hit. Also heals all allies except this Champion by 50% of the damage taken, and heals this Champion by 25% of the damage taken, whenever this Champion is hit. Occurs once per hit.",
+      "multipliers": [
+        "Heal Multiplier: 0.5*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Foecrusher: Attacks 1 enemy. Before attacking, removes all buffs from the target. Increases the cooldown of a random skill on the target by 2 turns, even if this attack lands as a weak hit. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 0.28*HP+1*ATK; Rating: Average - View Breakdown",
+    "Hammerquake: Attacks all enemies. Places a [Provoke] debuff on all enemies for 1 turn. This debuff will ignore [Block Debuffs] buff and can be placed even if this attack lands as a weak hit. Also places a protected [Unkillable] buff and a [Counterattack] buff on this Champion for 3 turns. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 0.25*HP+1*ATK; Rating: Average - View Breakdown",
+    "Bonded by Blood: Removes all debuffs from all allies and places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Increases the value of the [Shield] by an additional 3% of this Champion's MAX HP per each debuff removed by this skill. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: ((0.03*Removed Debuffs)+0.3)*HP",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Kill or Cure [P]: When attacked, decreases the duration of all buffs on the attacker by 1 turn. Occurs once per hit. Also heals all allies except this Champion by 50% of the damage taken, and heals this Champion by 25% of the damage taken, whenever this Champion is hit. Occurs once per hit. | Heal Multiplier: 0.5*Damage Dealt"
   ]
 }

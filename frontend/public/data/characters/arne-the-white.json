@@ -570,5 +570,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Song of Steel",
+      "description": "Attacks 1 enemy. Places an extra hit if the target is under a [Deathbrand] debuff. Decreases the target’s HP and DEF by 10% (stacks up to 30%). This effect does not work against Bosses.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*4",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "White-Hot Rage",
+      "description": "Attacks 1 enemy. Before attacking, places a [Block Passive Skills] debuff for 1 turn. Will ignore 50% of the target’s DEF, as well as [Block Damage] and [Unkillable] buffs. If the initial target is killed, will repeat the attack against all enemies and ignore 25% of each target’s DEF. Will also decrease the cooldown of the Arctic Howl skill by 2 turns if the initial target is killed while under a [Deathbrand] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Passive Skills"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*6",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Arctic Howl",
+      "description": "Places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 3 turns. Places a [Deathbrand] debuff on all enemies for 2 turns. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Accuracy",
+        "Deathbrand"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Will Of The Tundra [P]",
+      "description": "[Passive Effect] Enemies under a [Deathbrand] debuff receive 20% more damage and inflict 20% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion is immune to [Freeze] , [Stun] and [Provoke] debuffs. [Active Effect] Whenever this Champion is killed, revives them with 50% HP, 100% Turn Meter, and places a [Block Damage] buff on them for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Song of Steel: Attacks 1 enemy. Places an extra hit if the target is under a [Deathbrand] debuff. Decreases the target’s HP and DEF by 10% (stacks up to 30%). This effect does not work against Bosses. | Books: Level 1: Damage +20% | Multiplier: ATK*4; Rating: Godlike - View Breakdown",
+    "White-Hot Rage: Attacks 1 enemy. Before attacking, places a [Block Passive Skills] debuff for 1 turn. Will ignore 50% of the target’s DEF, as well as [Block Damage] and [Unkillable] buffs. If the initial target is killed, will repeat the attack against all enemies and ignore 25% of each target’s DEF. Will also decrease the cooldown of the Arctic Howl skill by 2 turns if the initial target is killed while under a [Deathbrand] debuff. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: ATK*6; Rating: Godlike - View Breakdown",
+    "Arctic Howl: Places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 3 turns. Places a [Deathbrand] debuff on all enemies for 2 turns. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Will Of The Tundra [P]: [Passive Effect] Enemies under a [Deathbrand] debuff receive 20% more damage and inflict 20% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion is immune to [Freeze] , [Stun] and [Provoke] debuffs. [Active Effect] Whenever this Champion is killed, revives them with 50% HP, 100% Turn Meter, and places a [Block Damage] buff on them for 1 turn. (5 Turns)"
   ]
 }

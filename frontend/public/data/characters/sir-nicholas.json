@@ -555,5 +555,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Boreal Blade",
+      "description": "Attacks 1 enemy. Has a 65% chance of placing a [Freeze] debuff for 1 turn. This debuff cannot be resisted. If Lady Noelle is on the same team, the chance increases to 100% and the debuff cannot be blocked or resisted.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Polar Protection",
+      "description": "Attacks all enemies. Will ignore 30% of each target's DEF if Lady Noelle is on the same team. Places a 25% [Strengthen] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to 30% of the damage inflicted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Legendary - View Breakdown",
+        "Shield Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Goodwill",
+      "description": "Places an [Unkillable] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. If Lady Noelle is on the same team, also places a [Taunt] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable",
+        "Continuous Heal",
+        "Counterattack",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Winter's Warden [P]",
+      "description": "Enemy Ignore DEF effects used against allies under [Shield] buffs are decreased by 30%. Enemy Ignore DEF effects used against Lady Noelle while she's under a [Shield] buff are decreased by 60%."
+    }
+  ],
+  "skills_text": [
+    "Boreal Blade: Attacks 1 enemy. Has a 65% chance of placing a [Freeze] debuff for 1 turn. This debuff cannot be resisted. If Lady Noelle is on the same team, the chance increases to 100% and the debuff cannot be blocked or resisted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Polar Protection: Attacks all enemies. Will ignore 30% of each target's DEF if Lady Noelle is on the same team. Places a 25% [Strengthen] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to 30% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Legendary - View Breakdown; Shield Multiplier: 0.3*Damage Dealt",
+    "Goodwill: Places an [Unkillable] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. If Lady Noelle is on the same team, also places a [Taunt] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Winter's Warden [P]: Enemy Ignore DEF effects used against allies under [Shield] buffs are decreased by 30%. Enemy Ignore DEF effects used against Lady Noelle while she's under a [Shield] buff are decreased by 60%."
   ]
 }

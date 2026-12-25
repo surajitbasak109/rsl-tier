@@ -542,5 +542,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Chaff-Reaper",
+      "description": "Attacks 1 enemy. Will ignore 25% of the target’s DEF. Heals all allies with less than 50% HP by 10% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Culler of the Weak",
+      "description": "Attacks all enemies 2 times. Each hit will ignore 25% DEF against targets with less than 50% HP. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff on each enemy for 2 turns. The second hit has a 75% chance of placing a [Block Buffs] debuff on each enemy for 2 turns. Each hit will ignore 25% RES against targets with less than 50% HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dragonkin Warcry",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a [Block Damage] buff on all allies for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Ferocious Ambition [P]",
+      "description": "If an ally has more than 50% HP and is under any buffs placed by this Champion, that ally deals 10% more damage. If an ally has less than 50% HP and is attacked by an enemy under any debuffs placed by this Champion, that ally receives 10% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Chaff-Reaper: Attacks 1 enemy. Will ignore 25% of the target’s DEF. Heals all allies with less than 50% HP by 10% of this Champion’s MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.23*HP; Rating: Average - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Culler of the Weak: Attacks all enemies 2 times. Each hit will ignore 25% DEF against targets with less than 50% HP. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff on each enemy for 2 turns. The second hit has a 75% chance of placing a [Block Buffs] debuff on each enemy for 2 turns. Each hit will ignore 25% RES against targets with less than 50% HP. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.15*HP; Rating: Average - View Breakdown",
+    "Dragonkin Warcry: Places a 60% [Increase DEF] buff on all allies for 2 turns. Also places a [Block Damage] buff on all allies for 1 turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Ferocious Ambition [P]: If an ally has more than 50% HP and is under any buffs placed by this Champion, that ally deals 10% more damage. If an ally has less than 50% HP and is attacked by an enemy under any debuffs placed by this Champion, that ally receives 10% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

@@ -542,5 +542,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Scepter of Thriving",
+      "description": "Attacks 1 enemy. Places a 15% [Continuous Heal] buff for 2 turns on the ally with the lowest HP.",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Nature's Paths",
+      "description": "Has a 75% chance of removing all debuffs from all allies. Places a [Block Debuffs] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Sprouting Season",
+      "description": "Revives a target ally with 40% HP and 50% Turn Meter, then places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on that ally for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Leaf Shroud [P]",
+      "description": "Heals each ally by 10% of their MAX HP at the start of their turn. Places a [Perfect Veil] buff for 1 turn on the ally with the lowest HP at the end of this Champion's turn.",
+      "effects": [
+        "Veil"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Scepter of Thriving: Attacks 1 enemy. Places a 15% [Continuous Heal] buff for 2 turns on the ally with the lowest HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4.8*ATK; Rating: Strong - View Breakdown",
+    "Nature's Paths: Has a 75% chance of removing all debuffs from all allies. Places a [Block Debuffs] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Sprouting Season: Revives a target ally with 40% HP and 50% Turn Meter, then places a 60% [Increase DEF] buff and a 50% [Increase ATK] buff on that ally for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Leaf Shroud [P]: Heals each ally by 10% of their MAX HP at the start of their turn. Places a [Perfect Veil] buff for 1 turn on the ally with the lowest HP at the end of this Champion's turn. | Heal Multiplier: 0.1*Target Max HP"
   ]
 }

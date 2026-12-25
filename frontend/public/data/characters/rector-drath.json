@@ -563,5 +563,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Scepter of Authority",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Necro Mutation",
+      "description": "Heals all allies by 20% of this Champion's MAX HP. After healing, places a [Perfect Veil] buff for 2 turns on all allies with full HP. Places a 15% [Continuous Heal] buff for 1 turn instead on all allies with less than 100% HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Spirit Form",
+      "description": "Revives a single ally with 60% HP and fills their Turn Meter by 60%. Places a [Perfect Veil] buff on them for 3 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Master of Ghosts [P]",
+      "description": "Whenever an ally under a [Veil] or [Perfect Veil] buff gets a turn, heals them by 10% of their MAX HP. Also increases the RES of allies under [Veil] or [Perfect Veil] buffs by 50. [Will only increase RES once per ally if there are multiple Rectors on the team.]",
+      "multipliers": [
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Scepter of Authority: Attacks 1 enemy. Has a 35% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5% | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Necro Mutation: Heals all allies by 20% of this Champion's MAX HP. After healing, places a [Perfect Veil] buff for 2 turns on all allies with full HP. Places a 15% [Continuous Heal] buff for 1 turn instead on all allies with less than 100% HP. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: 0.2*HP",
+    "Spirit Form: Revives a single ally with 60% HP and fills their Turn Meter by 60%. Places a [Perfect Veil] buff on them for 3 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Master of Ghosts [P]: Whenever an ally under a [Veil] or [Perfect Veil] buff gets a turn, heals them by 10% of their MAX HP. Also increases the RES of allies under [Veil] or [Perfect Veil] buffs by 50. [Will only increase RES once per ally if there are multiple Rectors on the team.] | Heal Multiplier: 0.1*Target Max HP"
   ]
 }

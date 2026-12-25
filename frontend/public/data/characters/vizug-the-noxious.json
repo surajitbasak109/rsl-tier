@@ -521,5 +521,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Render Flesh",
+      "description": "Attacks all enemies. Has a 35% chance of instantly activating any [Poison] and [HP Burn] debuffs on each enemy.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.16*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Venge-fire",
+      "description": "Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs and a [HP Burn] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Despoiler of Anhelt",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Then increases the duration of all enemy debuffs by 1 turn. Also decreases the duration of all ally debuffs by 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.29*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: (0.05*HP)+((0.02*HP)*(Total Duration Increased+Total Duration Decreased))"
+      ]
+    },
+    {
+      "name": "Bonegrinder Brand [P]",
+      "description": "Increases each ally’s ACC by 10 for each [HP Burn] and [Poison] debuff on the enemy team. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Render Flesh: Attacks all enemies. Has a 35% chance of instantly activating any [Poison] and [HP Burn] debuffs on each enemy. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.16*HP; Rating: Weak - View Breakdown",
+    "Venge-fire: Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs and a [HP Burn] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.26*HP; Rating: Weak - View Breakdown",
+    "Despoiler of Anhelt: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Then increases the duration of all enemy debuffs by 1 turn. Also decreases the duration of all ally debuffs by 1 turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 0.29*HP; Rating: Weak - View Breakdown; Heal Multiplier: (0.05*HP)+((0.02*HP)*(Total Duration Increased+Total Duration Decreased))",
+    "Bonegrinder Brand [P]: Increases each ally’s ACC by 10 for each [HP Burn] and [Poison] debuff on the enemy team. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

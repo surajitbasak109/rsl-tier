@@ -528,5 +528,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hell Crescent",
+      "description": "Attacks 1 enemy. Has a 50% chance of increasing the duration of all debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Weirding Dance",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 3 turns. Also has a 75% chance of placing a [Leech] debuff on all enemies for 2 turns. Then instantly activates all [Poison] debuffs on all enemies. Heals all allies by 25% of this Champion's MAX HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Toxin Trance",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing three 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff for 3 turns. If the initial target is already under 3 or more debuffs, places three 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff on all enemies for 3 turns instead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison",
+        "Poison Sensitivity"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Caustic Rebuttal [P]",
+      "description": "Whenever an ally is attacked, has a 25% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Whenever this Champion is attacked, the chance increases to 50%. Enemies under [Poison] debuffs inflict 5% less damage per each [Poison] debuff on them (stacks up to 25%). If there are multiple Champions on the team with this skill, only one will activate.",
+      "effects": [
+        "Poison"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hell Crescent: Attacks 1 enemy. Has a 50% chance of increasing the duration of all debuffs on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4.9*ATK; Rating: Average - View Breakdown",
+    "Weirding Dance: Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 3 turns. Also has a 75% chance of placing a [Leech] debuff on all enemies for 2 turns. Then instantly activates all [Poison] debuffs on all enemies. Heals all allies by 25% of this Champion's MAX HP. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.25*HP",
+    "Toxin Trance: Attacks 1 enemy. Has a 75% chance of placing three 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff for 3 turns. If the initial target is already under 3 or more debuffs, places three 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff on all enemies for 3 turns instead. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 6.8*ATK; Rating: Legendary - View Breakdown",
+    "Caustic Rebuttal [P]: Whenever an ally is attacked, has a 25% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Whenever this Champion is attacked, the chance increases to 50%. Enemies under [Poison] debuffs inflict 5% less damage per each [Poison] debuff on them (stacks up to 25%). If there are multiple Champions on the team with this skill, only one will activate."
   ]
 }

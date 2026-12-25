@@ -498,5 +498,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wee Filcher",
+      "description": "Attacks 1 enemy. Has a 50% chance of stealing 1 random buff from the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rainbow of Woe",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 50% [Decrease RES] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Decrease Resistance"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Irresistible Wealth",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Provoke",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Joyful Song [P]",
+      "description": "At the start of this Champion's turn, transfers 1 random buff from a random enemy to a random ally. This Champion’s ACC is increased by 5 for each buff on each ally."
+    }
+  ],
+  "skills_text": [
+    "Wee Filcher: Attacks 1 enemy. Has a 50% chance of stealing 1 random buff from the target. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.1*DEF; Rating: Weak - View Breakdown",
+    "Rainbow of Woe: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 50% [Decrease RES] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.3*DEF; Rating: Average - View Breakdown",
+    "Irresistible Wealth: Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Also places a [Counterattack] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.7*DEF; Rating: Average - View Breakdown",
+    "Joyful Song [P]: At the start of this Champion's turn, transfers 1 random buff from a random enemy to a random ally. This Champion’s ACC is increased by 5 for each buff on each ally."
   ]
 }

@@ -531,5 +531,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sizzling Strike",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brand of Shame",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff and two 5% [Poison] debuffs for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 7.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Beatdown",
+      "description": "Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on all allies except this Champion for 3 turns. Then, all allies except this Champion will attack 1 target enemy.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Damage",
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Body Block [P]",
+      "description": "Deflects 20% of all incoming damage this Champion receives onto all allies. The damage will be spread equally across all allies."
+    }
+  ],
+  "skills_text": [
+    "Sizzling Strike: Attacks 1 enemy. Has a 40% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 4.3*ATK; Rating: Average - View Breakdown",
+    "Brand of Shame: Attacks 1 enemy. Has a 75% chance of placing a [HP Burn] debuff and two 5% [Poison] debuffs for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 7.3*ATK; Rating: Legendary - View Breakdown",
+    "Beatdown: Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on all allies except this Champion for 3 turns. Then, all allies except this Champion will attack 1 target enemy. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Body Block [P]: Deflects 20% of all incoming damage this Champion receives onto all allies. The damage will be spread equally across all allies."
   ]
 }

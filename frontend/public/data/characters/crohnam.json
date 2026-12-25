@@ -3,7 +3,7 @@
   "name": "Crohnam",
   "source_url": "https://hellhades.com/raid/champions/crohnam/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/07/Crohnam-Splash.png",
+  "image_url": "/assets/images/crohnam.png",
   "faction": "Barbarians",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -538,5 +538,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Djinn Swords",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of increasing the duration of a random debuff on the target by 1 turn. If Djamarsa is on the same team, each hit also increases the duration of any [HP Burn] debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Berserker's Delight",
+      "description": "Attacks 3 times at random. Each hit has an 80% chance of instantly activating any [HP Burn] debuffs on each target. Heals this Champion by 10% of their MAX HP for each [HP Burn] debuff activated by this skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Blazing Zephyr",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [HP Burn] debuff for 2 turns. Fills this Champion’s Turn Meter by 15% for each [HP Burn] debuff placed by this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Simmering Anger [P]",
+      "description": "[Passive Effect] Every 10 times Active Skills are used in battle by either enemy or allied Champions, this Champion instantly activates the Berserker's Delight skill. This happens every 5 times Active Skills are used if Djamarsa is on the same team. [Active Effect] If Djamarsa is on the same team, revives this Champion with 50% HP and 50% Turn Meter when killed.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Djinn Swords: Attacks 1 enemy 2 times. Each hit has a 30% chance of increasing the duration of a random debuff on the target by 1 turn. If Djamarsa is on the same team, each hit also increases the duration of any [HP Burn] debuffs on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.5*ATK; Rating: Average - View Breakdown",
+    "Berserker's Delight: Attacks 3 times at random. Each hit has an 80% chance of instantly activating any [HP Burn] debuffs on each target. Heals this Champion by 10% of their MAX HP for each [HP Burn] debuff activated by this skill. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Blazing Zephyr: Attacks all enemies. Has an 80% chance of placing a [HP Burn] debuff for 2 turns. Fills this Champion’s Turn Meter by 15% for each [HP Burn] debuff placed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Simmering Anger [P]: [Passive Effect] Every 10 times Active Skills are used in battle by either enemy or allied Champions, this Champion instantly activates the Berserker's Delight skill. This happens every 5 times Active Skills are used if Djamarsa is on the same team. [Active Effect] If Djamarsa is on the same team, revives this Champion with 50% HP and 50% Turn Meter when killed. (4 Turns)"
   ]
 }

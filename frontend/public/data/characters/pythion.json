@@ -3,7 +3,7 @@
   "name": "Pythion",
   "source_url": "https://hellhades.com/raid/champions/pythion/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/01/pythion-splash-art.png",
+  "image_url": "/assets/images/pythion.png",
   "faction": "Lizardmen",
   "affinity": "Force",
   "overall_rating": 5.0,
@@ -584,5 +584,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rapacious Staff",
+      "description": "Attacks 1 enemy 2 times. Heals the ally with the lowest HP by 5% of this Champion’s MAX HP after each hit.",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Shed Skin",
+      "description": "Removes all debuffs from all allies, then heals them by 10% of their MAX HP. Heals each ally by an extra 5% of their MAX HP for each debuff removed from them. Also places a [Block Debuffs] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: (0.1*Target Max HP)+(0.05*Target Max HP*Debuffs Removed)"
+      ]
+    },
+    {
+      "name": "Immortal Serpent",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter, then places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Overlay [P]",
+      "description": "Allies receive 5% less damage from skills for each buff on them. Stacks up to 25%."
+    }
+  ],
+  "skills_text": [
+    "Rapacious Staff: Attacks 1 enemy 2 times. Heals the ally with the lowest HP by 5% of this Champion’s MAX HP after each hit. | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10% | Multiplier: 3*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Shed Skin: Removes all debuffs from all allies, then heals them by 10% of their MAX HP. Heals each ally by an extra 5% of their MAX HP for each debuff removed from them. Also places a [Block Debuffs] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: (0.1*Target Max HP)+(0.05*Target Max HP*Debuffs Removed)",
+    "Immortal Serpent: Revives all dead allies with 50% HP and 50% Turn Meter, then places a 25% [Strengthen] buff on all allies for 2 turns. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Overlay [P]: Allies receive 5% less damage from skills for each buff on them. Stacks up to 25%."
   ]
 }

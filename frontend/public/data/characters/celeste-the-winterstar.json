@@ -83,8 +83,71 @@
     "pvp_stats": "SPD, ACC, HP%, DEF%, RES",
     "pvp_sets": "Supersonic, Mecurial, Speed, Feral/Pinpoint, Stoneskin"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Frostburn",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target's Turn Meter by 10%. Decreases the target's Turn Meter by 20% instead if the target is under a [HP Burn] or a [Freeze] debuff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.14*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blinding Piety",
+      "description": "Attacks all enemies. Before attacking, places a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of stealing 25% of a target's Turn Meter. Steals 50% of a target’s Turn Meter instead if the target is under a [HP Burn] or a [Freeze] debuff. Also has a 75% chance of placing a 100% [Ensnare] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Speed",
+        "Ensnare"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Winterstar's Radiance",
+      "description": "Attacks all enemies 2 times. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. The first hit has a 75% chance of removing all buffs from each target. The second hit has a 75% chance of placing a [HP Burn] debuff and a 30% [Decrease SPD] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "HP Burn",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.95*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blazing Power [P]",
+      "description": "Enemies under [HP Burn] debuffs inflict 25% less damage. [HP Burn] debuffs placed by this Champion inflict 25% more damage. Inflicts 50% more damage instead, if the target is also under a [Freeze] debuff. Each time a [HP Burn] debuff placed by this Champion activates, decreases the target's DEF by 2% (stacks up to 20%)."
+    }
+  ],
+  "skills_text": [
+    "Frostburn: Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target's Turn Meter by 10%. Decreases the target's Turn Meter by 20% instead if the target is under a [HP Burn] or a [Freeze] debuff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.14*ATK; Rating: Strong - View Breakdown",
+    "Blinding Piety: Attacks all enemies. Before attacking, places a 30% [Increase SPD] buff on all allies for 2 turns. Has a 75% chance of stealing 25% of a target's Turn Meter. Steals 50% of a target’s Turn Meter instead if the target is under a [HP Burn] or a [Freeze] debuff. Also has a 75% chance of placing a 100% [Ensnare] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.9*ATK; Rating: Strong - View Breakdown",
+    "Winterstar's Radiance: Attacks all enemies 2 times. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. The first hit has a 75% chance of removing all buffs from each target. The second hit has a 75% chance of placing a [HP Burn] debuff and a 30% [Decrease SPD] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 2.95*ATK; Rating: Strong - View Breakdown",
+    "Blazing Power [P]: Enemies under [HP Burn] debuffs inflict 25% less damage. [HP Burn] debuffs placed by this Champion inflict 25% more damage. Inflicts 50% more damage instead, if the target is also under a [Freeze] debuff. Each time a [HP Burn] debuff placed by this Champion activates, decreases the target's DEF by 2% (stacks up to 20%)."
+  ],
   "tip": null,
   "ratings": [
     {

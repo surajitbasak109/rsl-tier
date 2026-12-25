@@ -513,5 +513,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Opal Thrust",
+      "description": "Attacks 1 enemy. When counterattacking, will repeat this attack against a random enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Agent Of Light",
+      "description": "Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns, and a 15% [Shatter] buff on this Champion for 2 turns. Will ignore 25% of the target's DEF, as well as [Unkillable] and [Block Damage] buffs. Will ignore 50% of the target's DEF instead, if the target is under any [Increase DEF] or [Strengthen] buffs, [Decrease DEF] , [Stun] , [Fear] or [True Fear] debuffs.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Eternal Defender",
+      "description": "Attacks all enemies. Places an extra hit on enemies under any [Increase DEF] , [Decrease DEF] , [Strengthen] , [Stun] , [Fear] or [True Fear] debuffs. Will ignore any [Increase DEF] and [Strengthen] buffs. Increases the damage each enemy receives by 5% for each buff and debuff on them. (Stacks up to 100%). Places an [Unkillable] buff on all allies for 1 turn, and a [Counterattack] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Glittering Guardian [P]",
+      "description": "[Passive Effect] This Champion is immune to [Decrease DEF] , [Fear] , [True Fear] and [Stun] debuffs. [Active Effect] Activates this Champion’s Agent Of Light skill whenever an enemy tries to place a [Decrease DEF] , [Fear] , [True Fear] or [Stun] debuff on this Champion. Does not set the Agent Of Light skill on cooldown.",
+      "cooldown": "1 Turns"
+    }
+  ],
+  "skills_text": [
+    "Opal Thrust: Attacks 1 enemy. When counterattacking, will repeat this attack against a random enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3*DEF; Rating: Average - View Breakdown",
+    "Agent Of Light: Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns, and a 15% [Shatter] buff on this Champion for 2 turns. Will ignore 25% of the target's DEF, as well as [Unkillable] and [Block Damage] buffs. Will ignore 50% of the target's DEF instead, if the target is under any [Increase DEF] or [Strengthen] buffs, [Decrease DEF] , [Stun] , [Fear] or [True Fear] debuffs. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 4.1*DEF; Rating: Legendary - View Breakdown",
+    "Eternal Defender: Attacks all enemies. Places an extra hit on enemies under any [Increase DEF] , [Decrease DEF] , [Strengthen] , [Stun] , [Fear] or [True Fear] debuffs. Will ignore any [Increase DEF] and [Strengthen] buffs. Increases the damage each enemy receives by 5% for each buff and debuff on them. (Stacks up to 100%). Places an [Unkillable] buff on all allies for 1 turn, and a [Counterattack] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.4*DEF; Rating: Godlike - View Breakdown",
+    "Glittering Guardian [P]: [Passive Effect] This Champion is immune to [Decrease DEF] , [Fear] , [True Fear] and [Stun] debuffs. [Active Effect] Activates this Champion’s Agent Of Light skill whenever an enemy tries to place a [Decrease DEF] , [Fear] , [True Fear] or [Stun] debuff on this Champion. Does not set the Agent Of Light skill on cooldown. (1 Turns)"
   ]
 }

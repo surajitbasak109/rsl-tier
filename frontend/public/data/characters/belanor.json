@@ -3,7 +3,7 @@
   "name": "Belanor",
   "source_url": "https://hellhades.com/raid/champions/belanor/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Belanor.jpg",
+  "image_url": "/assets/images/belanor.png",
   "faction": "High Elves",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -534,5 +534,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Swordleader",
+      "description": "Attacks 1 enemy. Places a 30% [Increase C. RATE] buff on all allies for 1 turn if this attack is critical.",
+      "effects": [
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Insurmountable",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. These debuffs cannot be resisted when Zavia is on the same team. Also places a [Perfect Veil] buff on this Champion for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Overkill",
+      "description": "Attacks 1 enemy. Will attack the enemy with the lowest HP with any surplus damage if this attack kills an enemy. The surplus damage cannot be critical.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.8*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Tactical Partner",
+      "description": "Activates this Champion's Overkill skill. Also activates Zavia's Poison Rain skill. [Only available when Zavia is on the same team.]",
+      "cooldown": "4 Turns",
+      "multipliers": [
+        "Multiplier: 6.8*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Swordleader: Attacks 1 enemy. Places a 30% [Increase C. RATE] buff on all allies for 1 turn if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.6*ATK; Rating: Strong - View Breakdown",
+    "Insurmountable: Attacks all enemies. Places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. These debuffs cannot be resisted when Zavia is on the same team. Also places a [Perfect Veil] buff on this Champion for 2 turns. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 4.2*ATK; Rating: Legendary - View Breakdown",
+    "Overkill: Attacks 1 enemy. Will attack the enemy with the lowest HP with any surplus damage if this attack kills an enemy. The surplus damage cannot be critical. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1 | Multiplier: 6.8*ATK; Multiplier: Remaining Damage Amount; Rating: Legendary - View Breakdown",
+    "Tactical Partner: Activates this Champion's Overkill skill. Also activates Zavia's Poison Rain skill. [Only available when Zavia is on the same team.] (4 Turns) | Multiplier: 6.8*ATK; Multiplier: Remaining Damage Amount; Rating: Legendary - View Breakdown"
   ]
 }

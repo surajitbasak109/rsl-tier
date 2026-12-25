@@ -525,5 +525,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blazing Glory",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. [Passive Effect] Activates this skill on an enemy whenever their HP drops below 50%. The 100% [Heal Reduction] debuff cannot be removed, resisted, or blocked when this skill is activated in this way. Occurs once per turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Halcyon Boons",
+      "description": "Attacks all enemies. Before attacking, has a 75% chance of transferring all debuffs from all allies to all enemies. Places a 25% [Fortify] buff and a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fortify",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Avatar Of Victory",
+      "description": "Attacks all enemies. Has a 75% chance of stealing all buffs from all enemies. Also has a 75% chance of placing a [True Fear] debuff for 1 turn, and a [Block Passive Skills] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fear",
+        "Block Passive Skills"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Surefire Success [P]",
+      "description": "Before the start of each enemy’s turn, decreases the Turn Meters of all enemies by 5%. Does not work against Bosses and their minions. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Enemy Ignore DEF effects against this Champion are decreased by 50%."
+    }
+  ],
+  "skills_text": [
+    "Blazing Glory: Attacks 1 enemy. Has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. [Passive Effect] Activates this skill on an enemy whenever their HP drops below 50%. The 100% [Heal Reduction] debuff cannot be removed, resisted, or blocked when this skill is activated in this way. Occurs once per turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 3.3*DEF; Rating: Strong - View Breakdown",
+    "Halcyon Boons: Attacks all enemies. Before attacking, has a 75% chance of transferring all debuffs from all allies to all enemies. Places a 25% [Fortify] buff and a 25% [Strengthen] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Avatar Of Victory: Attacks all enemies. Has a 75% chance of stealing all buffs from all enemies. Also has a 75% chance of placing a [True Fear] debuff for 1 turn, and a [Block Passive Skills] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown",
+    "Surefire Success [P]: Before the start of each enemy’s turn, decreases the Turn Meters of all enemies by 5%. Does not work against Bosses and their minions. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Enemy Ignore DEF effects against this Champion are decreased by 50%."
   ]
 }

@@ -507,5 +507,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Protective Cleave",
+      "description": "Attacks 1 enemy. Places a [Shield] buff on this Champion equal to 10% of the damage dealt for 2 turns. Also heals this Champion by 10% of the damage dealt if their HP is less than 50%.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 0.1*Damage Dealt",
+        "Heal Multiplier: 0.1*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Paralyzing Stakes",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. The second hit has a 75% chance of placing a [True Fear] debuff for 1 turn if enemies are not under a [Block Active Skills] debuff.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1",
+        "Level 7: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Glimmering Gold",
+      "description": "Places a 30% [Increase C. DMG] buff on this Champion for 3 turns, and a 50% [Increase ACC] buff on this Champion for 2 turns. Then, grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Damage",
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Strike at the Heart [P]",
+      "description": "Ignores 10% of DEF when attacking Support, DEF, and HP Champions. [Does not work against Bosses]"
+    }
+  ],
+  "skills_text": [
+    "Protective Cleave: Attacks 1 enemy. Places a [Shield] buff on this Champion equal to 10% of the damage dealt for 2 turns. Also heals this Champion by 10% of the damage dealt if their HP is less than 50%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Damage +10% | Multiplier: 3.4*ATK; Rating: Average - View Breakdown; Shield Multiplier: 0.1*Damage Dealt; Heal Multiplier: 0.1*Damage Dealt",
+    "Paralyzing Stakes: Attacks all enemies 2 times. The first hit has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. The second hit has a 75% chance of placing a [True Fear] debuff for 1 turn if enemies are not under a [Block Active Skills] debuff. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1; Level 7: Cooldown -1 | Multiplier: 2.1*ATK; Rating: Strong - View Breakdown",
+    "Glimmering Gold: Places a 30% [Increase C. DMG] buff on this Champion for 3 turns, and a 50% [Increase ACC] buff on this Champion for 2 turns. Then, grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Strike at the Heart [P]: Ignores 10% of DEF when attacking Support, DEF, and HP Champions. [Does not work against Bosses]"
   ]
 }

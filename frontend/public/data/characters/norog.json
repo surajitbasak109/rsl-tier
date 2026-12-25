@@ -3,7 +3,7 @@
   "name": "Norog",
   "source_url": "https://hellhades.com/raid/champions/norog/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/norog.png",
+  "image_url": "/assets/images/norog.png",
   "faction": "Skinwalkers",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -517,5 +517,46 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Maul",
+      "description": "Attacks 1 enemy. Has a 55% chance of decreasing the duration of all buffs on the target by 1 turn. Also has an 80% chance of placing a [Block Active Skills] debuff for 1 turn.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ice Pillar",
+      "description": "Attacks all enemies. Places a [Block Buffs] debuff and a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Maul: Attacks 1 enemy. Has a 55% chance of decreasing the duration of all buffs on the target by 1 turn. Also has an 80% chance of placing a [Block Active Skills] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*DEF; Rating: Strong - View Breakdown",
+    "Ice Pillar: Attacks all enemies. Places a [Block Buffs] debuff and a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown"
   ]
 }

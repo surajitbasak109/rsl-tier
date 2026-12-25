@@ -513,5 +513,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ravaging Leech",
+      "description": "Attacks 1 enemy. Heals this Champion by 30% of the damage inflicted.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Lay Waste",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Also places a 50% [Decrease ATK] debuff for 2 turns on those enemies who receive a [Weaken] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Calamity Torrent",
+      "description": "Attacks 1 enemy. Will ignore 30% of the target’s DEF. Destroys the target’s MAX HP by 50% of the damage inflicted. Places a [Block Damage] buff on this Champion for 1 turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mass Murder [P]",
+      "description": "Increases this Champion’s ATK by 10% each time they use an Active Skill (stacks up to 100%). Resets each round."
+    }
+  ],
+  "skills_text": [
+    "Ravaging Leech: Attacks 1 enemy. Heals this Champion by 30% of the damage inflicted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Lay Waste: Attacks all enemies. Has a 75% chance of placing a 25% [Weaken] debuff for 2 turns. Also places a 50% [Decrease ATK] debuff for 2 turns on those enemies who receive a [Weaken] debuff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Calamity Torrent: Attacks 1 enemy. Will ignore 30% of the target’s DEF. Destroys the target’s MAX HP by 50% of the damage inflicted. Places a [Block Damage] buff on this Champion for 1 turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.6*ATK; Rating: Godlike - View Breakdown",
+    "Mass Murder [P]: Increases this Champion’s ATK by 10% each time they use an Active Skill (stacks up to 100%). Resets each round."
   ]
 }

@@ -533,5 +533,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shatter Confidence",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 60% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted, if this Champion's C.DMG is higher than the target’s. If an enemy is from the High Elves, Dark Elves, or Sylvan Watchers Factions, this debuff cannot be blocked or resisted.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bane of Elves",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff for 2 turns and a [True Fear] debuff for 1 turn. These debuffs cannot be resisted, if this Champion's C.DMG is higher than the target's. If an enemy is from the High Elves, Dark Elves, or Sylvan Watchers Factions, this debuff cannot be blocked or resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battle Flow",
+      "description": "Attacks 1 enemy. Before attacking, places a 30% [Increase C.DMG] buff on this Champion for 2 turns. Will ignore [Shield] , [Unkillable] and [Strengthen] buffs, as well as 20% of the target’s DEF. Will ignore 40% of the target’s DEF if the target is from the High Elves, Dark Elves, or Sylvan Watchers Factions. Fills this Champion's Turn Meter by 50% and resets the cooldown of this skill if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Healthy Grudge [P]",
+      "description": "Heals this Champion by 50% of their MAX HP every time this Champion kills an enemy. Also grants an Extra Turn every time this Champion kills an enemy from the High Elves, Dark Elves, or Sylvan Watchers Factions. Counterattacks whenever this Champion is attacked by an enemy from the High Elves, Dark Elves, or Sylvan Watchers Factions.",
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Shatter Confidence: Attacks 1 enemy 2 times. Each hit has a 60% chance of placing a 60% [Decrease DEF] debuff for 2 turns. This debuff cannot be resisted, if this Champion's C.DMG is higher than the target’s. If an enemy is from the High Elves, Dark Elves, or Sylvan Watchers Factions, this debuff cannot be blocked or resisted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.3*ATK; Rating: Strong - View Breakdown",
+    "Bane of Elves: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff for 2 turns and a [True Fear] debuff for 1 turn. These debuffs cannot be resisted, if this Champion's C.DMG is higher than the target's. If an enemy is from the High Elves, Dark Elves, or Sylvan Watchers Factions, this debuff cannot be blocked or resisted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Strong - View Breakdown",
+    "Battle Flow: Attacks 1 enemy. Before attacking, places a 30% [Increase C.DMG] buff on this Champion for 2 turns. Will ignore [Shield] , [Unkillable] and [Strengthen] buffs, as well as 20% of the target’s DEF. Will ignore 40% of the target’s DEF if the target is from the High Elves, Dark Elves, or Sylvan Watchers Factions. Fills this Champion's Turn Meter by 50% and resets the cooldown of this skill if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.9*ATK; Rating: Godlike - View Breakdown",
+    "Healthy Grudge [P]: Heals this Champion by 50% of their MAX HP every time this Champion kills an enemy. Also grants an Extra Turn every time this Champion kills an enemy from the High Elves, Dark Elves, or Sylvan Watchers Factions. Counterattacks whenever this Champion is attacked by an enemy from the High Elves, Dark Elves, or Sylvan Watchers Factions. | Heal Multiplier: 0.5*HP"
   ]
 }

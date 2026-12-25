@@ -545,5 +545,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bamboo Splinter",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Will attack all enemies instead if the initial target is under 2 or more debuffs. This attack has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Then places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted.",
+      "effects": [
+        "Decrease Speed",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Multiplier: 5.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Grovetender",
+      "description": "Attacks all enemies. Before attacking, places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Also increases the duration of all buffs on all allies by 1 turn. After attacking, has a 75% chance of decreasing the duration of all enemy buffs by 1 turn, even if the attack lands as a weak hit. Also increases the value of any [Shield] buffs on all allies by 3% for each enemy buff that had its duration decreased by this skill. Then places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*ATK",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Dream Sight",
+      "description": "Target an enemy. First, places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Then, has a 75% chance of placing an [Enfeeble] debuff and a 50% [Decrease ACC] debuff on all enemies for 2 turns. The [Enfeeble] debuff cannot be placed on Bosses. Has a 75% chance of placing a 50% [Decrease ATK] debuff on Bosses for 2 turns instead. Finally, places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Attack",
+        "Enfeeble",
+        "Decrease Accuracy",
+        "Decrease Attack",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Sleeping Sage [P]",
+      "description": "[Passive Effect] Has a 75% chance of transferring any debuffs placed on an ally to this Champion while they are under a [Sleep] debuff. Will not transfer [Block Revive] , [Stun] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] , and [Sheep] debuffs. At the start of this Champion's turn, remove any [Sleep] debuffs from this Champion. [Active Effect] Transfers all debuffs from this Champion to the enemy with the highest RES if a [Sleep] debuff was removed from this Champion by this Champion's passive skill or by an enemy attack. This effect cannot be resisted or blocked."
+    }
+  ],
+  "skills_text": [
+    "Bamboo Splinter: Attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Will attack all enemies instead if the initial target is under 2 or more debuffs. This attack has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Then places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.8*ATK; Multiplier: 5.6*ATK; Rating: Weak - View Breakdown",
+    "Grovetender: Attacks all enemies. Before attacking, places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Also increases the duration of all buffs on all allies by 1 turn. After attacking, has a 75% chance of decreasing the duration of all enemy buffs by 1 turn, even if the attack lands as a weak hit. Also increases the value of any [Shield] buffs on all allies by 3% for each enemy buff that had its duration decreased by this skill. Then places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.6*ATK; Rating: Strong - View Breakdown; Shield Multiplier: 0.3*HP",
+    "Dream Sight: Target an enemy. First, places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Then, has a 75% chance of placing an [Enfeeble] debuff and a 50% [Decrease ACC] debuff on all enemies for 2 turns. The [Enfeeble] debuff cannot be placed on Bosses. Has a 75% chance of placing a 50% [Decrease ATK] debuff on Bosses for 2 turns instead. Finally, places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be blocked or resisted. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Sleeping Sage [P]: [Passive Effect] Has a 75% chance of transferring any debuffs placed on an ally to this Champion while they are under a [Sleep] debuff. Will not transfer [Block Revive] , [Stun] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] , and [Sheep] debuffs. At the start of this Champion's turn, remove any [Sleep] debuffs from this Champion. [Active Effect] Transfers all debuffs from this Champion to the enemy with the highest RES if a [Sleep] debuff was removed from this Champion by this Champion's passive skill or by an enemy attack. This effect cannot be resisted or blocked."
   ]
 }

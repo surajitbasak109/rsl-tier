@@ -503,5 +503,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bolts of Cold",
+      "description": "Attacks 3 times at random. Has a 25% chance of placing a [Freeze] debuff for 1 turn.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rejuvenating Wave",
+      "description": "Heals 1 ally by 50% and other allies by 20% of their MAX HP. Places a 15% [Continuous Heal] buff for 2 turns on targets with full HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*Target Max HP"
+      ]
+    },
+    {
+      "name": "Ice Storm",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [Freeze] debuff for 1 turn. Fills this Champion's Turn Meter by 10% for each attacked enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Bolts of Cold: Attacks 3 times at random. Has a 25% chance of placing a [Freeze] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 1.4*ATK; Rating: Weak - View Breakdown",
+    "Rejuvenating Wave: Heals 1 ally by 50% and other allies by 20% of their MAX HP. Places a 15% [Continuous Heal] buff for 2 turns on targets with full HP. (4 Turns) | Books: Level 1: Cooldown -1 | Heal Multiplier: 0.5*Target Max HP",
+    "Ice Storm: Attacks all enemies. Has an 80% chance of placing a [Freeze] debuff for 1 turn. Fills this Champion's Turn Meter by 10% for each attacked enemy. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Damage +5%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Average - View Breakdown"
   ]
 }

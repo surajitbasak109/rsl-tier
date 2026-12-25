@@ -559,5 +559,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Malignant Thorns",
+      "description": "Attacks 1 enemy. Before attacking, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. Has a 50% chance of placing a 25% [Poison Sensitivity] debuff for 2 turns.",
+      "effects": [
+        "Shield",
+        "Poison Sensitivity"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 4*ATK"
+      ]
+    },
+    {
+      "name": "Twyster of Life",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Leech] debuff on all enemies for 2 turns. Instantly activates all [Poison] debuffs on all enemies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Monstrous Growth",
+      "description": "Attacks 1 enemy. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a 50% [Decrease RES] debuff on all enemies for 2 turns. Places three 5% [Poison] debuffs on the initial target for 2 turns. If this attack is critical, places three 5% [Poison] debuffs for 2 turns on all enemies instead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Decrease Resistance",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lost to Chaos [P]",
+      "description": "Increases this Champion’s Ignore DEF effect by 1% for each [Poison] debuff instantly activated by this Champion (stacks up to 20%). Fills this Champion’s Turn Meter by 5% whenever a [Poison] debuff is placed on an enemy."
+    }
+  ],
+  "skills_text": [
+    "Malignant Thorns: Attacks 1 enemy. Before attacking, places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. Has a 50% chance of placing a 25% [Poison Sensitivity] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown; Shield Multiplier: 4*ATK",
+    "Twyster of Life: Attacks 1 enemy. Has a 75% chance of placing a [Leech] debuff on all enemies for 2 turns. Instantly activates all [Poison] debuffs on all enemies. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown",
+    "Monstrous Growth: Attacks 1 enemy. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a 50% [Decrease RES] debuff on all enemies for 2 turns. Places three 5% [Poison] debuffs on the initial target for 2 turns. If this attack is critical, places three 5% [Poison] debuffs for 2 turns on all enemies instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Legendary - View Breakdown",
+    "Lost to Chaos [P]: Increases this Champion’s Ignore DEF effect by 1% for each [Poison] debuff instantly activated by this Champion (stacks up to 20%). Fills this Champion’s Turn Meter by 5% whenever a [Poison] debuff is placed on an enemy."
   ]
 }

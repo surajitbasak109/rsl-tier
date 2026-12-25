@@ -507,5 +507,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ever-Sharp Ax",
+      "description": "Attacks all enemies. Decreases every target’s RES and DEF by 5% (stacks up to 30%).",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "One Clean Cut",
+      "description": "Attacks 1 enemy. Before attacking, places a [Hunter's Gaze] and a [Deathbrand] debuff on the target for 2 turns. Will ignore 30% of the target's DEF. Resets the cooldown of the Righteous Killing skill if the enemy is killed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hunters Gaze",
+        "Deathbrand"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Righteous Killing",
+      "description": "Attacks all enemies 3 times. Each hit decreases the duration of all buffs on each target by 1 turn. If this effect leaves any enemy with no buffs, grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Any Last Words? [P]",
+      "description": "Activates the Ever-Sharp Ax skill every time an enemy is killed. Occurs once per turn. Increases this Champion’s C.DMG by 10% for each enemy killed. Stacks up to 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the beginning of this Champion’s turn, heals them by 5% of their MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "multipliers": [
+        "Heal Multiplier: 0.05*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Ever-Sharp Ax: Attacks all enemies. Decreases every target’s RES and DEF by 5% (stacks up to 30%). | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "One Clean Cut: Attacks 1 enemy. Before attacking, places a [Hunter's Gaze] and a [Deathbrand] debuff on the target for 2 turns. Will ignore 30% of the target's DEF. Resets the cooldown of the Righteous Killing skill if the enemy is killed. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Legendary - View Breakdown",
+    "Righteous Killing: Attacks all enemies 3 times. Each hit decreases the duration of all buffs on each target by 1 turn. If this effect leaves any enemy with no buffs, grants an Extra Turn. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.1*HP; Rating: Average - View Breakdown",
+    "Any Last Words? [P]: Activates the Ever-Sharp Ax skill every time an enemy is killed. Occurs once per turn. Increases this Champion’s C.DMG by 10% for each enemy killed. Stacks up to 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the beginning of this Champion’s turn, heals them by 5% of their MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Heal Multiplier: 0.05*HP"
   ]
 }

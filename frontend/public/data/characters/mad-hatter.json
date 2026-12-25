@@ -525,5 +525,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dastardly Distillation",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 25% chance of stealing 1 random buff. Each hit also has a 75% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under a [Hex] debuff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mixture Most Foul",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill. The damage dealt by the ally joining the attack will increase by 10% per each debuff on the target.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "A Whiff of Madness",
+      "description": "Increases the duration of all buffs on all allies by 1 turn, and decreases the duration of all debuffs on all allies by 1 turn. Also fills the Turn Meters of all allies by 20%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Time For Tea! [P]",
+      "description": "Every 10 turns taken by allies, heals all allies by 20% of their MAX HP. Every 6 turns taken by enemies, places a [True Fear] debuff on all enemies for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Fear"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Dastardly Distillation: Attacks 1 enemy 2 times. Each hit has a 25% chance of stealing 1 random buff. Each hit also has a 75% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under a [Hex] debuff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown",
+    "Mixture Most Foul: Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill. The damage dealt by the ally joining the attack will increase by 10% per each debuff on the target. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "A Whiff of Madness: Increases the duration of all buffs on all allies by 1 turn, and decreases the duration of all debuffs on all allies by 1 turn. Also fills the Turn Meters of all allies by 20%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Time For Tea! [P]: Every 10 turns taken by allies, heals all allies by 20% of their MAX HP. Every 6 turns taken by enemies, places a [True Fear] debuff on all enemies for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Heal Multiplier: 0.2*Target Max HP"
   ]
 }

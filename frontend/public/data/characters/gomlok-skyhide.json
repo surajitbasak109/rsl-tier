@@ -502,5 +502,78 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Soulsuck Tendrils",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Leech] debuff for 2 turns. Has a 50% chance of placing a [Leech] debuff for 2 turns on 2 random enemies if this Champion has full HP.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fateful Trickster",
+      "description": "Attacks 1 enemy. Has a 60% chance of stealing all buffs from the target. Also has a 60% chance of stealing 50% of the target's max Turn Meter.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wild Surge",
+      "description": "Attacks all enemies 2 times. Each hit has a 75% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. The first hit on each target also has a 75% chance of decreasing the target's Turn Meter by 10%. The second hit on each target also has a 75% chance of placing a 25% [Weaken] debuff for 2 turns if this Champion has full HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Enchanter [P]",
+      "description": "Whenever 4 or more buffs are placed on the enemy team in a single turn, places a [Shield] buff on this Champion equal to 30% of this Champion's MAX HP for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Soulsuck Tendrils: Attacks 1 enemy. Has a 50% chance of placing a [Leech] debuff for 2 turns. Has a 50% chance of placing a [Leech] debuff for 2 turns on 2 random enemies if this Champion has full HP. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Fateful Trickster: Attacks 1 enemy. Has a 60% chance of stealing all buffs from the target. Also has a 60% chance of stealing 50% of the target's max Turn Meter. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Legendary - View Breakdown",
+    "Wild Surge: Attacks all enemies 2 times. Each hit has a 75% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. The first hit on each target also has a 75% chance of decreasing the target's Turn Meter by 10%. The second hit on each target also has a 75% chance of placing a 25% [Weaken] debuff for 2 turns if this Champion has full HP. (6 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 2.3*ATK; Rating: Average - View Breakdown",
+    "Enchanter [P]: Whenever 4 or more buffs are placed on the enemy team in a single turn, places a [Shield] buff on this Champion equal to 30% of this Champion's MAX HP for 2 turns. (3 Turns) | Shield Multiplier: 0.3*HP"
   ]
 }

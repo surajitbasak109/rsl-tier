@@ -559,5 +559,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Crushing Blow",
+      "description": "Attacks 1 enemy. Heals all allies by 25% of the damage inflicted. Has a 50% chance of placing a [Stun] debuff for 1 turn. When counterattacking, will also ignore 20% of the target's DEF.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: 0.25*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Bodyguard",
+      "description": "Places a 60% [Increase DEF] buff and a [Shield] buff equal to 30% of this Champion's MAX HP on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Ally Protect",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Mark of Silence",
+      "description": "Attacks all enemies. Has an 80% chance of decreasing the duration of all enemy buffs by 2 turns. Also has an 80% chance of placing a [Block Active Skills] debuff for 2 turns. Will ignore 25% of each target's DEF if this Champion is under a [Shield] buff.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stoic Solidarity [P]",
+      "description": "Whenever an enemy attacks an ally under a [Shield] buff, counterattacks with this Champion's default skill. The damage inflicted by this Champion increases by 10% for each active buff on allies placed by this Champion."
+    }
+  ],
+  "skills_text": [
+    "Crushing Blow: Attacks 1 enemy. Heals all allies by 25% of the damage inflicted. Has a 50% chance of placing a [Stun] debuff for 1 turn. When counterattacking, will also ignore 20% of the target's DEF. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 0.26*HP; Rating: Godlike - View Breakdown; Heal Multiplier: 0.25*Damage Dealt",
+    "Bodyguard: Places a 60% [Increase DEF] buff and a [Shield] buff equal to 30% of this Champion's MAX HP on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Mark of Silence: Attacks all enemies. Has an 80% chance of decreasing the duration of all enemy buffs by 2 turns. Also has an 80% chance of placing a [Block Active Skills] debuff for 2 turns. Will ignore 25% of each target's DEF if this Champion is under a [Shield] buff. (3 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Damage +5%; Level 5: Buff/Debuff Chance +10%; Level 6: Damage +10% | Multiplier: 0.3*HP; Rating: Godlike - View Breakdown",
+    "Stoic Solidarity [P]: Whenever an enemy attacks an ally under a [Shield] buff, counterattacks with this Champion's default skill. The damage inflicted by this Champion increases by 10% for each active buff on allies placed by this Champion."
   ]
 }

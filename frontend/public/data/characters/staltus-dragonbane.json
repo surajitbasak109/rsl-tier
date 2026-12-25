@@ -559,5 +559,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Axe of Glory",
+      "description": "Attacks 1 enemy 2 times. If the target is under any debuff, each hit decreases the target's Turn Meter by 10%.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Drakehunter Tactics",
+      "description": "Attacks all enemies 2 times. Each hit has a 50% chance of placing a [Stun] debuff for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dragon Heart",
+      "description": "Places a 60% [Increase DEF] buff on this Champion for 3 turns, then attacks all enemies. Has a 75% chance of placing a 25% [Decrease C. DMG] debuff for 2 turns on enemies whose ATK is higher than their DEF. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns on enemies whose ATK is equal to or lower than their DEF.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Decrease Critical Damage",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Untarnished [P]",
+      "description": "Whenever an enemy attempts to place a [Weaken] debuff, a [Decrease DEF] debuff, or a [Poison] debuff on this Champion, reflects them back onto the attacker. Damage increases by 5% for each debuff on the target."
+    }
+  ],
+  "skills_text": [
+    "Axe of Glory: Attacks 1 enemy 2 times. If the target is under any debuff, each hit decreases the target's Turn Meter by 10%. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.9*DEF; Rating: Legendary - View Breakdown",
+    "Drakehunter Tactics: Attacks all enemies 2 times. Each hit has a 50% chance of placing a [Stun] debuff for 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2.1*DEF; Rating: Legendary - View Breakdown",
+    "Dragon Heart: Places a 60% [Increase DEF] buff on this Champion for 3 turns, then attacks all enemies. Has a 75% chance of placing a 25% [Decrease C. DMG] debuff for 2 turns on enemies whose ATK is higher than their DEF. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns on enemies whose ATK is equal to or lower than their DEF. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*DEF; Rating: Legendary - View Breakdown",
+    "Untarnished [P]: Whenever an enemy attempts to place a [Weaken] debuff, a [Decrease DEF] debuff, or a [Poison] debuff on this Champion, reflects them back onto the attacker. Damage increases by 5% for each debuff on the target."
   ]
 }

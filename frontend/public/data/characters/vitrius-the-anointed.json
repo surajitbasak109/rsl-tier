@@ -517,5 +517,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Holy Terror",
+      "description": "Attacks 1 enemy 2 times. The first hit heals this Champion by 30% of the damage inflicted. The second hit has a 65% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted if the first hit fully healed this Champion. If the target is a Boss, the second hit has a 65% chance of placing a 30% [Decrease SPD] debuff for 2 turns instead.",
+      "effects": [
+        "Fear",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Storm of Righteousness",
+      "description": "Attacks all enemies. Before attacking, removes all [Increase DEF] , [Ally Protection] , and [Strengthen] buffs from all enemies. This effect cannot be resisted. If at least one buff was removed, also places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Will also ignore 30% of each target's DEF. Boosts this Champion's Turn Meter by 30% for each enemy alive after the attack.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "By My Hand!",
+      "description": "Attacks 1 enemy 2 times. Each hit ignores 30% of the target's DEF and destroys the enemy's MAX HP by 25% of the damage dealt. Cannot destroy a single enemy's MAX HP by more than 75%. If the target is a Boss, destroys MAX HP equal to 35% of the damage dealt. If the target has any active skills on cooldown, both hits will ignore 50% of the target's DEF instead. Ignores [Shield] , [Unkillable] , and [Block Damage] buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Inexorable [P]",
+      "description": "Instantly resets the cooldown on one of this Champion’s random active skills, whenever an enemy increases the cooldown of any of their skills. Grants an Extra Turn if a skill’s cooldown was reset. After granting an Extra Turn, places this skill on cooldown. Will also grant an Extra Turn if an ally, Mastery, Artifact Set, or Accessory decreases the cooldown of any of this Champion’s skills. After granting an Extra Turn, places this skill on cooldown.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Holy Terror: Attacks 1 enemy 2 times. The first hit heals this Champion by 30% of the damage inflicted. The second hit has a 65% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted if the first hit fully healed this Champion. If the target is a Boss, the second hit has a 65% chance of placing a 30% [Decrease SPD] debuff for 2 turns instead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 1.7*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Storm of Righteousness: Attacks all enemies. Before attacking, removes all [Increase DEF] , [Ally Protection] , and [Strengthen] buffs from all enemies. This effect cannot be resisted. If at least one buff was removed, also places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Will also ignore 30% of each target's DEF. Boosts this Champion's Turn Meter by 30% for each enemy alive after the attack. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.1*ATK; Rating: Legendary - View Breakdown",
+    "By My Hand!: Attacks 1 enemy 2 times. Each hit ignores 30% of the target's DEF and destroys the enemy's MAX HP by 25% of the damage dealt. Cannot destroy a single enemy's MAX HP by more than 75%. If the target is a Boss, destroys MAX HP equal to 35% of the damage dealt. If the target has any active skills on cooldown, both hits will ignore 50% of the target's DEF instead. Ignores [Shield] , [Unkillable] , and [Block Damage] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.5*ATK; Rating: Godlike - View Breakdown",
+    "Inexorable [P]: Instantly resets the cooldown on one of this Champion’s random active skills, whenever an enemy increases the cooldown of any of their skills. Grants an Extra Turn if a skill’s cooldown was reset. After granting an Extra Turn, places this skill on cooldown. Will also grant an Extra Turn if an ally, Mastery, Artifact Set, or Accessory decreases the cooldown of any of this Champion’s skills. After granting an Extra Turn, places this skill on cooldown. (4 Turns)"
   ]
 }

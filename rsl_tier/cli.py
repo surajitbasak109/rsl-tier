@@ -65,7 +65,6 @@ def do_scrape(url, cfg, fetch_override=None, progress_label=None,
     char["tip"] = None
     chars = CharacterStore()
     stages = StageStore()
-    ratings = RatingStore()
     # Keep disabled fields, but don't let an enabled fetch silently retain stale
     # data when the page no longer contains that section.
     fetch_fields = {
@@ -89,11 +88,8 @@ def do_scrape(url, cfg, fetch_override=None, progress_label=None,
                         char[field] = old[field]
                 elif field not in char and field in old:
                     char[field] = None
-    chars.upsert(char)
     for s in result["stages"]:
         stages.upsert(s)
-    for r in result["ratings"]:
-        ratings.upsert(r)
     ChampionFileStore().upsert(
         char,
         result["ratings"],

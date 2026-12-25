@@ -585,6 +585,63 @@
     }
   ],
   "aura": "Increases  Ally HP in All Battles by 35%",
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Fetid Glaive",
+      "description": "Attacks all enemies. Destroys each target’s MAX HP by 3% (stacks up to 30%). Also increases the duration of 1 random debuff on all enemies by 1 turn. This effect cannot be resisted if enemies have any [Necrosis] stacks.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.19*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Voidstare",
+      "description": "Places a [True Fear] debuff on all enemies for 1 turn, and a 50% [Decrease ATK] debuff on all enemies for 2 turns. These effects cannot be resisted if enemies have any [Necrosis] stacks. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fear",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "The Unmaking",
+      "description": "Attacks all enemies. Removes any [Stone Skin] buffs and replaces them with [True Fear] debuffs. [Block Debuffs] buffs will be replaced with [Block Buffs] debuffs. Also removes any buffs positively affecting stats, and replaces them with their mirrored debuff equivalent, such as [Increase ATK] being replaced with [Decrease ATK] . Buffs such as [Continuous Heal] and [Strengthen] will be replaced with [Heal Reduction] and [Weaken] debuffs respectively. The mirrored debuffs will have the same duration as the buffs before they were replaced. Then steals 5% of each target's Turn Meter for each buff converted into a debuff by this skill. Also decreases the Turn Meters of all enemies by 20%. These effects cannot be resisted if enemies have any [Necrosis] stacks.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Wrongful Existence [P]",
+      "description": "Whenever an enemy is killed, places one [Necrosis] stack on all other enemies. This works even if this Champion is dead. [Necrosis] stacks cannot be resisted or blocked. [Necrosis] stacks can only be removed by reviving dead allies. This effect does not work against Bosses and their minions. If there are multiple Champions on the team with this skill, this effect will only activate once. At the start and the end of this Champion's turn, instantly activates any [Necrosis] stacks on all enemies.",
+      "effects": [
+        "Necrosis Source"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fetid Glaive: Attacks all enemies. Destroys each target’s MAX HP by 3% (stacks up to 30%). Also increases the duration of 1 random debuff on all enemies by 1 turn. This effect cannot be resisted if enemies have any [Necrosis] stacks. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 0.19*HP; Rating: Weak - View Breakdown",
+    "Voidstare: Places a [True Fear] debuff on all enemies for 1 turn, and a 50% [Decrease ATK] debuff on all enemies for 2 turns. These effects cannot be resisted if enemies have any [Necrosis] stacks. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "The Unmaking: Attacks all enemies. Removes any [Stone Skin] buffs and replaces them with [True Fear] debuffs. [Block Debuffs] buffs will be replaced with [Block Buffs] debuffs. Also removes any buffs positively affecting stats, and replaces them with their mirrored debuff equivalent, such as [Increase ATK] being replaced with [Decrease ATK] . Buffs such as [Continuous Heal] and [Strengthen] will be replaced with [Heal Reduction] and [Weaken] debuffs respectively. The mirrored debuffs will have the same duration as the buffs before they were replaced. Then steals 5% of each target's Turn Meter for each buff converted into a debuff by this skill. Also decreases the Turn Meters of all enemies by 20%. These effects cannot be resisted if enemies have any [Necrosis] stacks. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Wrongful Existence [P]: Whenever an enemy is killed, places one [Necrosis] stack on all other enemies. This works even if this Champion is dead. [Necrosis] stacks cannot be resisted or blocked. [Necrosis] stacks can only be removed by reviving dead allies. This effect does not work against Bosses and their minions. If there are multiple Champions on the team with this skill, this effect will only activate once. At the start and the end of this Champion's turn, instantly activates any [Necrosis] stacks on all enemies."
+  ]
 }

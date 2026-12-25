@@ -520,5 +520,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Timbermaker",
+      "description": "Attacks 1 enemy. Before attacking, removes 1 random buff from the target. This effect cannot be resisted if this Champion is under a [Shield] buff. Places a [Block Revive] debuff if this attack kills an enemy. Increases the value of any [Shield] buffs on this Champion by 30% of damage dealt. Cannot increase by more than 10,000.",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Barkbreaker",
+      "description": "Attacks all enemies. Ignores a percentage of each target’s DEF equal to 50% of the difference between this Champion’s MAX HP and any [Shield] s on them. Also destroys each target's MAX HP by 20% of the damage inflicted (stacks up to 50%). This effect will ignore any [Shield] buffs.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hardy Soul",
+      "description": "Places a [Shield] buff proportional to this Champion's DEF and a 25% [Strengthen] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield",
+        "Strengthen",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 3.5*DEF"
+      ]
+    },
+    {
+      "name": "Mistwood's Bane [P]",
+      "description": "Removes 1 random debuff from this Champion at the start of their turn. At the start of every 4th turn by this Champion, removes all debuffs from them and places a 60% [Increase DEF] buff on them for 2 turns. Increases this Champion's DEF by 3% for each debuff removed by this skill (stacks up to 30%).",
+      "effects": [
+        "Increase Defence"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Timbermaker: Attacks 1 enemy. Before attacking, removes 1 random buff from the target. This effect cannot be resisted if this Champion is under a [Shield] buff. Places a [Block Revive] debuff if this attack kills an enemy. Increases the value of any [Shield] buffs on this Champion by 30% of damage dealt. Cannot increase by more than 10,000. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Barkbreaker: Attacks all enemies. Ignores a percentage of each target’s DEF equal to 50% of the difference between this Champion’s MAX HP and any [Shield] s on them. Also destroys each target's MAX HP by 20% of the damage inflicted (stacks up to 50%). This effect will ignore any [Shield] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Legendary - View Breakdown",
+    "Hardy Soul: Places a [Shield] buff proportional to this Champion's DEF and a 25% [Strengthen] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 3.5*DEF",
+    "Mistwood's Bane [P]: Removes 1 random debuff from this Champion at the start of their turn. At the start of every 4th turn by this Champion, removes all debuffs from them and places a 60% [Increase DEF] buff on them for 2 turns. Increases this Champion's DEF by 3% for each debuff removed by this skill (stacks up to 30%)."
   ]
 }

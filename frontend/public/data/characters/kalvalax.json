@@ -3,7 +3,7 @@
   "name": "Kalvalax",
   "source_url": "https://hellhades.com/raid/champions/kalvalax/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/08/kalvalax-1.png",
+  "image_url": "/assets/images/kalvalax.png",
   "faction": "Knight Revenant",
   "affinity": "Spirit",
   "overall_rating": 4.5,
@@ -111,8 +111,68 @@
     "pvp_stats": "SPD, Acc, C.Rate, C.DMG",
     "pvp_sets": "Savage, Cruel, Perception, Speed"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Oozing Greatsword",
+      "description": "Attacks 1 enemy. Has a 40% chance of increasing the duration of all [Poison] debuffs on the target by 1 turn. Heals this Champion by 2.5% of their MAX HP for each [Poison] debuff on the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: Poison Count*0.025*HP"
+      ]
+    },
+    {
+      "name": "Corruption Locus",
+      "description": "Attacks 1 enemy. Places an extra hit for each [Poison] debuff on the target (up to 3 extra hits).",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Storm of Vitriol",
+      "description": "Attacks all enemies. Damage increases according to the number of [Poison] debuffs on each target.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: (3.5*ATK)+(Poison Count*0.01*Target Max HP)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pestilence [P]",
+      "description": "Places four 5% [Poison] debuffs on all enemies for 2 turns at the start of each round. Has a 50% chance of placing a 5% [Poison] debuff on all enemies for 1 turn at the start of each turn. Whenever an enemy places a [Poison] debuff on this Champion, instantly removes it and replaces it with a 15% [Continuous Heal] buff for 2 turns instead.",
+      "cooldown": "1 Turns",
+      "effects": [
+        "Poison",
+        "Continuous Heal"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Oozing Greatsword: Attacks 1 enemy. Has a 40% chance of increasing the duration of all [Poison] debuffs on the target by 1 turn. Heals this Champion by 2.5% of their MAX HP for each [Poison] debuff on the target. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown; Heal Multiplier: Poison Count*0.025*HP",
+    "Corruption Locus: Attacks 1 enemy. Places an extra hit for each [Poison] debuff on the target (up to 3 extra hits). (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Storm of Vitriol: Attacks all enemies. Damage increases according to the number of [Poison] debuffs on each target. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: (3.5*ATK)+(Poison Count*0.01*Target Max HP); Rating: Legendary - View Breakdown",
+    "Pestilence [P]: Places four 5% [Poison] debuffs on all enemies for 2 turns at the start of each round. Has a 50% chance of placing a 5% [Poison] debuff on all enemies for 1 turn at the start of each turn. Whenever an enemy places a [Poison] debuff on this Champion, instantly removes it and replaces it with a 15% [Continuous Heal] buff for 2 turns instead. (1 Turns)"
+  ],
   "tip": null,
   "ratings": [
     {

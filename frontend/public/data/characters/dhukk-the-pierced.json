@@ -499,5 +499,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Mad Chopper",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 50% [Decrease ACC] debuff for 2 turns.",
+      "effects": [
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lunatic Outburst",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns on each critical hit.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shrieking Display",
+      "description": "Places a [Provoke] debuff for 1 turn on the target enemy. Also has a 75% chance of placing a [Provoke] debuff for 1 turn on 2 random enemies. Places a 30% [Reflect Damage] buff on this Champion for 2 turns and an [Unkillable] buff on this Champion for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Provoke",
+        "Unkillable",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Mad Chopper: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 50% [Decrease ACC] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.9*DEF; Rating: Average - View Breakdown",
+    "Lunatic Outburst: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns on each critical hit. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Shrieking Display: Places a [Provoke] debuff for 1 turn on the target enemy. Also has a 75% chance of placing a [Provoke] debuff for 1 turn on 2 random enemies. Places a 30% [Reflect Damage] buff on this Champion for 2 turns and an [Unkillable] buff on this Champion for 1 turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

@@ -562,5 +562,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Frostbark Blade",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 25% chance of placing a [Freeze] debuff for 1 turn.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Razor Hail",
+      "description": "Attacks all enemies 2 times. Each hit has a 45% chance of placing a [Freeze] debuff for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blessing of the Blue",
+      "description": "Places a 30% [Increase SPD] buff on all allies for 2 turns. Also fills the Turn Meters of all allies by 15%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Snow Dancer [P]",
+      "description": "Fills this Champion’s Turn Meter by 5% for each [Freeze] debuff placed by this Champion."
+    }
+  ],
+  "skills_text": [
+    "Frostbark Blade: Attacks 1 enemy 3 times. Each hit has a 25% chance of placing a [Freeze] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.2*ATK; Rating: Weak - View Breakdown",
+    "Razor Hail: Attacks all enemies 2 times. Each hit has a 45% chance of placing a [Freeze] debuff for 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 1.9*ATK; Rating: Weak - View Breakdown",
+    "Blessing of the Blue: Places a 30% [Increase SPD] buff on all allies for 2 turns. Also fills the Turn Meters of all allies by 15%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Snow Dancer [P]: Fills this Champion’s Turn Meter by 5% for each [Freeze] debuff placed by this Champion."
   ]
 }

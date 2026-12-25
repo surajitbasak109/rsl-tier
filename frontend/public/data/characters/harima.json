@@ -3,7 +3,7 @@
   "name": "Harima",
   "source_url": "https://hellhades.com/raid/champions/harima/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/11/harima-splash-art.png",
+  "image_url": "/assets/images/harima.png",
   "faction": "Shadowkin",
   "affinity": "Force",
   "overall_rating": 4.5,
@@ -520,5 +520,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Debasement",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has a 25% chance of placing a 50% [Decrease ATK] debuff on all other enemies for 2 turns if this attack is critical.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Purgative Punishment",
+      "description": "Attacks 1 enemy 3 times. Each hit decreases the target's DEF by 5% (Stacks up to 30%). Each hit also increases this Champion's DEF by 5% (Stacks up to 100%). Instantly activates the Celestial Awe skill if this skill kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Celestial Awe",
+      "description": "Attacks all enemies. Places a [Provoke] debuff for 1 turn. This debuff cannot be blocked or resisted if the target Champion is from the Demonspawn Faction.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Demon Slayer [P]",
+      "description": "Enemy Ignore DEF effects are decreased by 50%. Champions from the Demonspawn Faction cannot inflict critical hits on this Champion. This Champion cannot land weak hits on Champions from the Demonspawn Faction."
+    }
+  ],
+  "skills_text": [
+    "Debasement: Attacks 1 enemy. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Also has a 25% chance of placing a 50% [Decrease ATK] debuff on all other enemies for 2 turns if this attack is critical. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +15%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.3*DEF; Rating: Legendary - View Breakdown",
+    "Purgative Punishment: Attacks 1 enemy 3 times. Each hit decreases the target's DEF by 5% (Stacks up to 30%). Each hit also increases this Champion's DEF by 5% (Stacks up to 100%). Instantly activates the Celestial Awe skill if this skill kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 1.6*DEF; Rating: Legendary - View Breakdown",
+    "Celestial Awe: Attacks all enemies. Places a [Provoke] debuff for 1 turn. This debuff cannot be blocked or resisted if the target Champion is from the Demonspawn Faction. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Legendary - View Breakdown",
+    "Demon Slayer [P]: Enemy Ignore DEF effects are decreased by 50%. Champions from the Demonspawn Faction cannot inflict critical hits on this Champion. This Champion cannot land weak hits on Champions from the Demonspawn Faction."
   ]
 }

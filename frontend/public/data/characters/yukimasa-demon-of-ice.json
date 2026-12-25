@@ -538,5 +538,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Winnowing Winter",
+      "description": "Attacks all enemies. Has a 25% chance of placing a [Block Active Skills] debuff for 1 turn. This debuff cannot be resisted if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Instantly activates this skill whenever this Champion skips a turn because of a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blizzard Of Strikes",
+      "description": "Attacks all enemies. Will ignore [Block Damage] buffs. Has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. This debuff cannot be resisted, if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Revives one random ally with 50% HP and 50% Turn Meter, if this skill did not kill an enemy. Revives all allies with 50% HP and 50% Turn Meter, if this skill kills at least one enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stain The Snows",
+      "description": "Attacks 1 enemy. Before attacking, steals all Turn Meter from the target. This effect cannot be resisted if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Also equalizes the target's DEF with this Champion's DEF for this attack. The damage inflicted by this skill increases by the amount of Turn Meter stolen.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Solitary Demon [P]",
+      "description": "Fills this Champion’s Turn Meter by 50% whenever this Champion skips a turn because of a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Whenever this Champion skips a turn because of one of those debuffs, their next active skill will ignore 50% of the target’s DEF."
+    }
+  ],
+  "skills_text": [
+    "Winnowing Winter: Attacks all enemies. Has a 25% chance of placing a [Block Active Skills] debuff for 1 turn. This debuff cannot be resisted if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Instantly activates this skill whenever this Champion skips a turn because of a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.7*ATK; Rating: Average - View Breakdown",
+    "Blizzard Of Strikes: Attacks all enemies. Will ignore [Block Damage] buffs. Has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. This debuff cannot be resisted, if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Revives one random ally with 50% HP and 50% Turn Meter, if this skill did not kill an enemy. Revives all allies with 50% HP and 50% Turn Meter, if this skill kills at least one enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Stain The Snows: Attacks 1 enemy. Before attacking, steals all Turn Meter from the target. This effect cannot be resisted if there is at least 1 enemy under a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Also equalizes the target's DEF with this Champion's DEF for this attack. The damage inflicted by this skill increases by the amount of Turn Meter stolen. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Godlike - View Breakdown",
+    "Solitary Demon [P]: Fills this Champion’s Turn Meter by 50% whenever this Champion skips a turn because of a [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , or [Petrification] debuff. Whenever this Champion skips a turn because of one of those debuffs, their next active skill will ignore 50% of the target’s DEF."
   ]
 }

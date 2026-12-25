@@ -3,7 +3,7 @@
   "name": "Ninja",
   "source_url": "https://hellhades.com/raid/champions/ninja/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/07/ninja-splash.png",
+  "image_url": "/assets/images/ninja.png",
   "faction": "Shadowkin",
   "affinity": "Magic",
   "overall_rating": 4.5,
@@ -575,5 +575,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shatterbolt",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also fills this Champion's Turn Meter by 15% when used against Bosses.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hailburn",
+      "description": "Attacks 3 times at random. Each hit has a 75% chance of placing a [HP Burn] debuff for 3 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns. When used against Bosses, instantly activates one tick of all [HP Burn] debuffs, including [HP Burn] debuffs placed by this Skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cyan Slash",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Freeze] debuff for 1 turn. When targeting a Boss, will only attack the Boss (not all enemies) and will ignore 50% of the target's DEF. Will also decrease the cooldown of the Hailburn skill by 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Multiplier: 3.95*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Escalation [P]",
+      "description": "Increases Ninja's ATK by 10% (up to 100%) and C. DMG by 5% (up to 25%) each time a single enemy is hit by all three of Ninja's active skills in a single Round. This effect is multiplicative, & can occur multiple times against the same enemy. When fighting Bosses, will increase Ninja's ATK by 20% (up to 100%) and C. DMG by 10% (up to 25%) instead."
+    }
+  ],
+  "skills_text": [
+    "Shatterbolt: Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also fills this Champion's Turn Meter by 15% when used against Bosses. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Hailburn: Attacks 3 times at random. Each hit has a 75% chance of placing a [HP Burn] debuff for 3 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns. When used against Bosses, instantly activates one tick of all [HP Burn] debuffs, including [HP Burn] debuffs placed by this Skill. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Cyan Slash: Attacks all enemies. Has a 75% chance of placing a [Freeze] debuff for 1 turn. When targeting a Boss, will only attack the Boss (not all enemies) and will ignore 50% of the target's DEF. Will also decrease the cooldown of the Hailburn skill by 1 turn. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 3*ATK; Multiplier: 3.95*ATK; Rating: Strong - View Breakdown",
+    "Escalation [P]: Increases Ninja's ATK by 10% (up to 100%) and C. DMG by 5% (up to 25%) each time a single enemy is hit by all three of Ninja's active skills in a single Round. This effect is multiplicative, & can occur multiple times against the same enemy. When fighting Bosses, will increase Ninja's ATK by 20% (up to 100%) and C. DMG by 10% (up to 25%) instead."
   ]
 }

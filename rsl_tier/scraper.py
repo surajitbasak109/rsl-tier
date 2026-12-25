@@ -370,7 +370,10 @@ def parse_relics(soup):
 def parse_skills(soup):
     skills = []
     for card in soup.select("#raid-skills .raid-skill"):
-        title = card.select_one(".raid-skill-title-row h4")
+        # HellHades currently renders skill names in h3 elements; older pages
+        # used h4. Accept either heading so syncs keep capturing skills as the
+        # site markup changes.
+        title = card.select_one(".raid-skill-title-row h3, .raid-skill-title-row h4")
         description = card.select_one(".raid-skill-description")
         if not title or not description:
             continue

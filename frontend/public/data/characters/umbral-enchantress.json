@@ -519,5 +519,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Essence Scepter",
+      "description": "Attacks 1 enemy. Damage increases as current HP decreases.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: (3.3+(1-Current HP %))*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Immolate",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [Block Buffs] debuff for 3 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Undying Evil",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [Provoke] debuff for 2 turns. Places an [Unkillable] buff on this Champion for 2 turns. Places a [Block Active Skills] debuff on this Champion for 5 turns. The [Block Active Skills] debuff cannot be resisted or blocked and cannot be removed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Unkillable",
+        "Provoke",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Essence Scepter: Attacks 1 enemy. Damage increases as current HP decreases. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: (3.3+(1-Current HP %))*DEF; Rating: Strong - View Breakdown",
+    "Immolate: Attacks all enemies. Has an 80% chance of placing a [Block Buffs] debuff for 3 turns. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10% | Multiplier: 3.6*DEF; Rating: Average - View Breakdown",
+    "Undying Evil: Attacks all enemies. Has an 80% chance of placing a [Provoke] debuff for 2 turns. Places an [Unkillable] buff on this Champion for 2 turns. Places a [Block Active Skills] debuff on this Champion for 5 turns. The [Block Active Skills] debuff cannot be resisted or blocked and cannot be removed. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4*DEF; Rating: Strong - View Breakdown"
   ]
 }

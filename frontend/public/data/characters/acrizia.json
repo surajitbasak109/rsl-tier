@@ -3,7 +3,7 @@
   "name": "Acrizia",
   "source_url": "https://hellhades.com/raid/champions/acrizia/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/09/acrizia-splash.png",
+  "image_url": "/assets/images/acrizia.png",
   "faction": "Dwarves",
   "affinity": "Void",
   "overall_rating": 5.0,
@@ -535,6 +535,70 @@
     }
   ],
   "aura": "Increases  Ally C.RATE in All Battles by 19%",
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Unflagging Assault",
+      "description": "Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The damage of this skill increases by 10% every time this skill is used. Stacks up to 100%.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2% Enemy MAX HP or 2.5*ATK",
+        "Multiplier: 0.02*Target Max HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battlefield Domination",
+      "description": "Attacks all enemies 2 times. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] buff is equal to 5% of this Champion’s MAX HP for each critical hit.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5% Enemy MAX HP or 2*ATK",
+        "Multiplier: 0.05*Target Max HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.05*HP*Critical Hits"
+      ]
+    },
+    {
+      "name": "Shut Down",
+      "description": "Attacks 1 enemy 2 times. Has an 80% chance of stealing 100% of the target’s Turn Meter before attacking. This effect cannot be resisted if the target has higher MAX HP than this Champion.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Multiplier: 5% Enemy MAX HP or 3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Grandeur [P]",
+      "description": "Decreases the damage taken from AoE attacks by 50%. If a target’s MAX HP is more than double this Champion's MAX HP, this Champion’s attacks will deal damage based on the target's MAX HP, instead of this Champion's ATK."
+    }
+  ],
+  "skills_text": [
+    "Unflagging Assault: Attacks 1 enemy. Has a 45% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The damage of this skill increases by 10% every time this skill is used. Stacks up to 100%. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2% Enemy MAX HP or 2.5*ATK; Multiplier: 0.02*Target Max HP; Rating: Weak - View Breakdown",
+    "Battlefield Domination: Attacks all enemies 2 times. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] buff is equal to 5% of this Champion’s MAX HP for each critical hit. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5% Enemy MAX HP or 2*ATK; Multiplier: 0.05*Target Max HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.05*HP*Critical Hits",
+    "Shut Down: Attacks 1 enemy 2 times. Has an 80% chance of stealing 100% of the target’s Turn Meter before attacking. This effect cannot be resisted if the target has higher MAX HP than this Champion. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 3*ATK; Multiplier: 5% Enemy MAX HP or 3*ATK; Rating: Weak - View Breakdown",
+    "Grandeur [P]: Decreases the damage taken from AoE attacks by 50%. If a target’s MAX HP is more than double this Champion's MAX HP, this Champion’s attacks will deal damage based on the target's MAX HP, instead of this Champion's ATK."
+  ]
 }

@@ -534,5 +534,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pulverizing Pummel",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 30% chance of decreasing the detonation countdown of all [Bomb] debuffs on the target by 1 turn. Also has a 30% chance of placing a [Stun] debuff on the target for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*1.5",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battlefield Sapper",
+      "description": "Has a 75% chance of placing 2 [Bomb] debuffs on each enemy that detonate after 2 turns. The damage dealt by the [Bomb] debuffs is based on this Champion's ATK. Fills this Champion's Turn Meter by 25% for each enemy with a [Bomb] debuff.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Bomb Multiplier: 5*ATK"
+      ]
+    },
+    {
+      "name": "Mangonel Maul",
+      "description": "Attacks all enemies. Has a 75% chance of decreasing the detonation countdown of all [Bomb] debuffs by 1 turn. Also has a 75% chance of placing a [Block Active Skills] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*4.35",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bomb Breacher [P]",
+      "description": "Fills all allies’ Turn Meters by 5% each time a [Bomb] debuff detonates. Has a 20% chance of activating an [Instant Turn] effect on this Champion whenever an ally or an enemy is killed by a [Bomb] debuff."
+    }
+  ],
+  "skills_text": [
+    "Pulverizing Pummel: Attacks 1 enemy 3 times. Each hit has a 30% chance of decreasing the detonation countdown of all [Bomb] debuffs on the target by 1 turn. Also has a 30% chance of placing a [Stun] debuff on the target for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: ATK*1.5; Rating: Strong - View Breakdown",
+    "Battlefield Sapper: Has a 75% chance of placing 2 [Bomb] debuffs on each enemy that detonate after 2 turns. The damage dealt by the [Bomb] debuffs is based on this Champion's ATK. Fills this Champion's Turn Meter by 25% for each enemy with a [Bomb] debuff. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Bomb Multiplier: 5*ATK",
+    "Mangonel Maul: Attacks all enemies. Has a 75% chance of decreasing the detonation countdown of all [Bomb] debuffs by 1 turn. Also has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: ATK*4.35; Rating: Strong - View Breakdown",
+    "Bomb Breacher [P]: Fills all allies’ Turn Meters by 5% each time a [Bomb] debuff detonates. Has a 20% chance of activating an [Instant Turn] effect on this Champion whenever an ally or an enemy is killed by a [Bomb] debuff."
   ]
 }

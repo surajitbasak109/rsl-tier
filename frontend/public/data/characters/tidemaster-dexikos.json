@@ -539,5 +539,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Aqueuos Bolt",
+      "description": "Attacks 1 enemy 2 times. Each hit heals the ally with the lowest HP by 5% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Heal +5%",
+        "Level 4: Heal +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Tidemaster's Wrath",
+      "description": "Attacks all enemies. Places a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rejuvenating Waters",
+      "description": "Revives 2 random allies with 40% HP and 20% Turn Meter. Heals all allies by 15% of this Champion’s MAX HP. Will heal all allies even if no allies were revived. Places a [Perfect Veil] buff on all allies except this Champion for 1 turn. Will place the buff even if no allies were revived.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "Safety of the Waves [P]",
+      "description": "At the start of this Champion's turn, places a [Shield] buff for 1 turn on all allies whose HP is less than 100%. The value of the [Shield] is equal to 15% of the receiving Champion’s MAX HP.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.15*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Aqueuos Bolt: Attacks 1 enemy 2 times. Each hit heals the ally with the lowest HP by 5% of this Champion’s MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Heal +5%; Level 4: Heal +5% | Multiplier: 2.4*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Tidemaster's Wrath: Attacks all enemies. Places a 60% [Increase DEF] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Rejuvenating Waters: Revives 2 random allies with 40% HP and 20% Turn Meter. Heals all allies by 15% of this Champion’s MAX HP. Will heal all allies even if no allies were revived. Places a [Perfect Veil] buff on all allies except this Champion for 1 turn. Will place the buff even if no allies were revived. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.15*HP",
+    "Safety of the Waves [P]: At the start of this Champion's turn, places a [Shield] buff for 1 turn on all allies whose HP is less than 100%. The value of the [Shield] is equal to 15% of the receiving Champion’s MAX HP. | Shield Multiplier: 0.15*Target Max HP"
   ]
 }

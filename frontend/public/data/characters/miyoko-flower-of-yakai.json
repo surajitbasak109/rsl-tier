@@ -534,5 +534,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Murderous Slice",
+      "description": "Attacks 1 enemy. Will ignore 25% of the target’s DEF. Has a 50% chance of randomly increasing the cooldown of one of the target’s skills by 2 turns. This effect cannot be resisted if the target has at least one skill on cooldown.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Seductive Saboteur",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Stone Skin] buffs. If the target is killed by this skill, randomly puts one of each other enemy's skills on cooldown and grants this Champion an Extra Turn. This effect cannot be resisted.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Graceful Bladework",
+      "description": "Attacks all enemies. Places a number of extra hits on each target, proportional to the number of active skills they have on cooldown (stacks up to 2 extra hits). The damage inflicted by this skill increases by 5% against each enemy for each turn of cooldown remaining on all of their skills (stacks up to 50%). Places a [Magma Shield] buff on this Champion equal to 300% of their MAX HP for 2 turns if at least one extra hit was placed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Magma Shield"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Two Steps Ahead [P]",
+      "description": "[Passive Effect] This Champion cannot have their skill’s cooldowns increased. Enemies with any skills put on cooldown by this Champion cannot land a critical hit against this Champion. [Active Effect] Whenever an enemy applies a cooldown reduction effect with a skill, reduces the cooldown of all allies' skills, except this Champion's, by 2 turns.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Murderous Slice: Attacks 1 enemy. Will ignore 25% of the target’s DEF. Has a 50% chance of randomly increasing the cooldown of one of the target’s skills by 2 turns. This effect cannot be resisted if the target has at least one skill on cooldown. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.3*ATK; Rating: Legendary - View Breakdown",
+    "Seductive Saboteur: Attacks 1 enemy 2 times. Each hit will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Stone Skin] buffs. If the target is killed by this skill, randomly puts one of each other enemy's skills on cooldown and grants this Champion an Extra Turn. This effect cannot be resisted. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.6*ATK; Rating: Godlike - View Breakdown",
+    "Graceful Bladework: Attacks all enemies. Places a number of extra hits on each target, proportional to the number of active skills they have on cooldown (stacks up to 2 extra hits). The damage inflicted by this skill increases by 5% against each enemy for each turn of cooldown remaining on all of their skills (stacks up to 50%). Places a [Magma Shield] buff on this Champion equal to 300% of their MAX HP for 2 turns if at least one extra hit was placed. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 3.6*ATK; Rating: Godlike - View Breakdown",
+    "Two Steps Ahead [P]: [Passive Effect] This Champion cannot have their skill’s cooldowns increased. Enemies with any skills put on cooldown by this Champion cannot land a critical hit against this Champion. [Active Effect] Whenever an enemy applies a cooldown reduction effect with a skill, reduces the cooldown of all allies' skills, except this Champion's, by 2 turns. (4 Turns)"
   ]
 }

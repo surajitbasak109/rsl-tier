@@ -580,5 +580,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Magma Ball",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Block Buffs] debuff for 2 turns.",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sweeping Dismissal",
+      "description": "Has a 75% chance of removing all buffs from all enemies. Also has a 75% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Master of Summons",
+      "description": "Revives a dead ally with 50% HP, then fills their Turn Meter by 50%. Will then also place a [Block Debuffs] buff on them for 2 turns. Will also revive Akoth the Seared and Urost the Soulcage with 30% HP if they are on the same team and not the target of the skill. Will then also fill their Turn Meters by 30% after reviving. If either Akoth the Seared or Urost the Soulcage are the target of the skill, that Champion will be revived with 50% HP and 50% Turn Meter, and a [Block Debuffs] buff for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Magma Ball: Attacks 1 enemy. Has a 50% chance of placing a [Block Buffs] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 4.6*ATK; Rating: Average - View Breakdown",
+    "Sweeping Dismissal: Has a 75% chance of removing all buffs from all enemies. Also has a 75% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1",
+    "Master of Summons: Revives a dead ally with 50% HP, then fills their Turn Meter by 50%. Will then also place a [Block Debuffs] buff on them for 2 turns. Will also revive Akoth the Seared and Urost the Soulcage with 30% HP if they are on the same team and not the target of the skill. Will then also fill their Turn Meters by 30% after reviving. If either Akoth the Seared or Urost the Soulcage are the target of the skill, that Champion will be revived with 50% HP and 50% Turn Meter, and a [Block Debuffs] buff for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

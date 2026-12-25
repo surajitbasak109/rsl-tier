@@ -3,7 +3,7 @@
   "name": "Pestilus",
   "source_url": "https://hellhades.com/raid/champions/pestilus/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/02/Pestilus.jpg",
+  "image_url": "/assets/images/pestilus.png",
   "faction": "Knight Revenant",
   "affinity": "Spirit",
   "overall_rating": 3.5,
@@ -524,5 +524,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blood Call",
+      "description": "Attacks 2 times at random. Has a 30% chance of placing a [Leech] debuff for 2 turns.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +5%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flames Within",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns. Heals all allies by 15% of their MAX HP if the [HP Burn] debuff is placed. Fills the Turn Meters of all allies by 15% if the [HP Burn] debuff is not placed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Damage +5%",
+        "Level 6: Buff/Debuff Chance +10%",
+        "Level 7: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.15*Target Max HP"
+      ]
+    },
+    {
+      "name": "Battle Weirding",
+      "description": "Places a 50% [Increase ACC] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Blood Call: Attacks 2 times at random. Has a 30% chance of placing a [Leech] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +5%; Level 6: Buff/Debuff Chance +10% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Flames Within: Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns. Heals all allies by 15% of their MAX HP if the [HP Burn] debuff is placed. Fills the Turn Meters of all allies by 15% if the [HP Burn] debuff is not placed. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Damage +5%; Level 6: Buff/Debuff Chance +10%; Level 7: Cooldown -1 | Multiplier: 5*ATK; Rating: Average - View Breakdown; Heal Multiplier: 0.15*Target Max HP",
+    "Battle Weirding: Places a 50% [Increase ACC] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

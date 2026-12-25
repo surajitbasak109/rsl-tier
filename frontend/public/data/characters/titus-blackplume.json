@@ -563,5 +563,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ravenblade",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a [Block Active Skills] debuff for 2 turns. This effect cannot be resisted if this Champion is under a [Shield] buff. Whenever an ally counterattacks, teams up with allies to attack, or instantly activates a skill, also has a 40% chance to place a [Block Active Skills] debuff for 2 turns on the target enemy. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Student of War",
+      "description": "Attacks 1 enemy. This attack is always critical if this Champion is under a [Shield] buff. This attack also gains a damage boost equal to the percentage difference between this Champion's MAX HP and the value of any [Shield] buffs on them. Removes all debuffs from all allies if the target is killed. If the target survives, places a [Provoke] debuff on all enemies for 1 turn instead. This effect cannot be resisted if this Champion is under a [Shield] buff.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*DEF*(1+Shield Value/HP)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Androc's Confidant",
+      "description": "Places a 50% [Ally Protection] buff, a 50% [Increase ATK] buff, and a 30% [Increase SPD] buff on a single ally for 2 turns. Also fills that ally’s Turn Meter by 40%. Instantly activates this skill at the end of an ally’s turn if that ally has no buffs and their HP is lower than 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Increase Attack",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "For Lord & Land [P]",
+      "description": "Each time an enemy hits an ally, that ally’s next attack will deal 10% more damage for each hit they take (stacks up to 100%). The damage increase resets after that ally deals damage."
+    }
+  ],
+  "skills_text": [
+    "Ravenblade: Attacks 1 enemy. Has a 40% chance of placing a [Block Active Skills] debuff for 2 turns. This effect cannot be resisted if this Champion is under a [Shield] buff. Whenever an ally counterattacks, teams up with allies to attack, or instantly activates a skill, also has a 40% chance to place a [Block Active Skills] debuff for 2 turns on the target enemy. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Student of War: Attacks 1 enemy. This attack is always critical if this Champion is under a [Shield] buff. This attack also gains a damage boost equal to the percentage difference between this Champion's MAX HP and the value of any [Shield] buffs on them. Removes all debuffs from all allies if the target is killed. If the target survives, places a [Provoke] debuff on all enemies for 1 turn instead. This effect cannot be resisted if this Champion is under a [Shield] buff. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 5.5*DEF*(1+Shield Value/HP); Rating: Godlike - View Breakdown",
+    "Androc's Confidant: Places a 50% [Ally Protection] buff, a 50% [Increase ATK] buff, and a 30% [Increase SPD] buff on a single ally for 2 turns. Also fills that ally’s Turn Meter by 40%. Instantly activates this skill at the end of an ally’s turn if that ally has no buffs and their HP is lower than 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "For Lord & Land [P]: Each time an enemy hits an ally, that ally’s next attack will deal 10% more damage for each hit they take (stacks up to 100%). The damage increase resets after that ally deals damage."
   ]
 }

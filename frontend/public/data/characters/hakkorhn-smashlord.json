@@ -538,5 +538,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Inhuman Force",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rallying Bellow",
+      "description": "Removes all debuffs from all allies, then places a [Block Debuffs] buff on all allies for 2 turns. Heals all allies by 15% of this Champion's HP. Heals each ally by an extra 10% of this Champion's MAX HP for each debuff removed from them.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +5%",
+        "Level 4: Heal +5%"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.15*HP+(0.1*HP*Debuffs Removed)"
+      ]
+    },
+    {
+      "name": "Blood Offering",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to 20% of the damage dealt.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.2*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Inhuman Force: Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Rallying Bellow: Removes all debuffs from all allies, then places a [Block Debuffs] buff on all allies for 2 turns. Heals all allies by 15% of this Champion's HP. Heals each ally by an extra 10% of this Champion's MAX HP for each debuff removed from them. (3 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +5%; Level 4: Heal +5% | Heal Multiplier: 0.15*HP+(0.1*HP*Debuffs Removed)",
+    "Blood Offering: Attacks all enemies. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to 20% of the damage dealt. (5 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 0.28*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.2*Damage Dealt"
   ]
 }

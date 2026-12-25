@@ -573,5 +573,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Roast",
+      "description": "Attacks 1 enemy. Damage increases by 50% if the target is under a [HP Burn] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bar Brawl",
+      "description": "Places a [Provoke] debuff on all enemies for 1 turn. Has a 50% chance of placing a [Provoke] debuff for 2 turns instead. Places a 30% [Reflect Damage] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Cheers!",
+      "description": "Revives an ally with 50% HP and fills their Turn Meter by 50%. Places a [Block Damage] buff on that ally for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Rowdy Crowd [P]",
+      "description": "Fills the Turn Meters of all allies by 15% when this Champion is hit. Fills the Turn Meters of all allies by 25% when this Champion is hit by a Boss.",
+      "cooldown": "2 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Roast: Attacks 1 enemy. Damage increases by 50% if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 3.3*DEF; Rating: Legendary - View Breakdown",
+    "Bar Brawl: Places a [Provoke] debuff on all enemies for 1 turn. Has a 50% chance of placing a [Provoke] debuff for 2 turns instead. Places a 30% [Reflect Damage] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Cheers!: Revives an ally with 50% HP and fills their Turn Meter by 50%. Places a [Block Damage] buff on that ally for 1 turn. (6 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +10%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Rowdy Crowd [P]: Fills the Turn Meters of all allies by 15% when this Champion is hit. Fills the Turn Meters of all allies by 25% when this Champion is hit by a Boss. (2 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

@@ -528,5 +528,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Deathknell",
+      "description": "Attacks all enemies. Has a 35% chance of decreasing the duration of all enemy buffs by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Canticle of Cold",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff for 2 turns. If the target is under a [Freeze] debuff, has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff for 3 turns instead.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Hex",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Polar Vortex",
+      "description": "Places a [Freeze] debuff on all enemies for 1 turn. Fully depletes the Turn Meters of all enemies that receive [Freeze] debuffs from this skill. Fills the Turn Meters of all allies by 10% for each [Freeze] debuff attempt blocked or resisted by the enemy team.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Rime Hammer [P]",
+      "description": "Allies will ignore 10% of the target's DEF if the target is under [Freeze] debuffs. If the [Freeze] debuff was placed by this Champion, allies will ignore 20% of the target’s DEF instead."
+    }
+  ],
+  "skills_text": [
+    "Deathknell: Attacks all enemies. Has a 35% chance of decreasing the duration of all enemy buffs by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.6*ATK; Rating: Average - View Breakdown",
+    "Canticle of Cold: Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff for 2 turns. If the target is under a [Freeze] debuff, has a 75% chance of placing a [Hex] debuff and a 25% [Weaken] debuff for 3 turns instead. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown",
+    "Polar Vortex: Places a [Freeze] debuff on all enemies for 1 turn. Fully depletes the Turn Meters of all enemies that receive [Freeze] debuffs from this skill. Fills the Turn Meters of all allies by 10% for each [Freeze] debuff attempt blocked or resisted by the enemy team. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Rime Hammer [P]: Allies will ignore 10% of the target's DEF if the target is under [Freeze] debuffs. If the [Freeze] debuff was placed by this Champion, allies will ignore 20% of the target’s DEF instead."
   ]
 }

@@ -541,5 +541,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Moonclaw",
+      "description": "Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.05*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scarlet Crescent",
+      "description": "Attacks 1 enemy 2 times. Will ignore 15% of the target's DEF, as well as [Stone Skin] , [Strengthen] , [Ally Protection] , and [Shield] buffs. Places a [Block Revive] debuff if the target is killed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Moonlight Gift",
+      "description": "Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 3 turns. Grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Relentless Hunt [P]",
+      "description": "Heals this Champion by 20% of the damage inflicted. Places a [Revive On Death] buff on this Champion for 2 turns every time they kill an enemy.",
+      "effects": [
+        "Revive on Death"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Moonclaw: Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 4.05*ATK; Rating: Strong - View Breakdown",
+    "Scarlet Crescent: Attacks 1 enemy 2 times. Will ignore 15% of the target's DEF, as well as [Stone Skin] , [Strengthen] , [Ally Protection] , and [Shield] buffs. Places a [Block Revive] debuff if the target is killed. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 2.8*ATK; Rating: Godlike - View Breakdown",
+    "Moonlight Gift: Places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 3 turns. Grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Relentless Hunt [P]: Heals this Champion by 20% of the damage inflicted. Places a [Revive On Death] buff on this Champion for 2 turns every time they kill an enemy. | Heal Multiplier: 0.2*Damage Dealt"
   ]
 }

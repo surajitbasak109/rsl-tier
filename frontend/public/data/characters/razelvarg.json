@@ -503,5 +503,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hopping Mad",
+      "description": "Attacks 1 enemy 3 times. Each hit will fill this Champion’s Turn Meter by 5%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*(0.45*SPD/100)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Night of the Rabbit",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. Heals this Champion by 10% of their MAX HP for each [Leech] debuff placed by this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*(1.5+SPD/100)",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Keep Up If You Can",
+      "description": "Attacks all enemies. Places a 30% [Increase SPD] buff and a 50% [Increase ACC] buff on all allies for 2 turns before attacking.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*(1.5+SPD/100)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Built For Speed [P]",
+      "description": "Each [Increase SPD] buff placed by this Champion increases this Champion's SPD by 5 (Stacks up to 100)."
+    }
+  ],
+  "skills_text": [
+    "Hopping Mad: Attacks 1 enemy 3 times. Each hit will fill this Champion’s Turn Meter by 5%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: ATK*(0.45*SPD/100); Rating: Godlike - View Breakdown",
+    "Night of the Rabbit: Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. Heals this Champion by 10% of their MAX HP for each [Leech] debuff placed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: ATK*(1.5+SPD/100); Rating: Legendary - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Keep Up If You Can: Attacks all enemies. Places a 30% [Increase SPD] buff and a 50% [Increase ACC] buff on all allies for 2 turns before attacking. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: ATK*(1.5+SPD/100); Rating: Legendary - View Breakdown",
+    "Built For Speed [P]: Each [Increase SPD] buff placed by this Champion increases this Champion's SPD by 5 (Stacks up to 100)."
   ]
 }

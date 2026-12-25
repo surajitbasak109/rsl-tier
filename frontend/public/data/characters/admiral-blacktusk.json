@@ -521,5 +521,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blacktusk's Ax",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted when this Champion is attacking out of their active turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF+0.2*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Admiral's Orders",
+      "description": "Removes all debuffs from all allies. Then teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Defender of Skyiron",
+      "description": "Removes all buffs from a target enemy and places a [Stun] debuff on them for 2 turns. Fills this Champion’s Turn Meter by 50%. Fills this Champion’s Turn Meter by an additional 10% for each buff removed from the target.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Uniter of Dwarves [P]",
+      "description": "Allies will counterattack whenever they lose 10% or more of their MAX HP from a single hit. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Decrease Resistance",
+        "Decrease Speed",
+        "Stone Skin"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Blacktusk's Ax: Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted when this Champion is attacking out of their active turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3*DEF+0.2*HP; Rating: Godlike - View Breakdown",
+    "Admiral's Orders: Removes all debuffs from all allies. Then teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Defender of Skyiron: Removes all buffs from a target enemy and places a [Stun] debuff on them for 2 turns. Fills this Champion’s Turn Meter by 50%. Fills this Champion’s Turn Meter by an additional 10% for each buff removed from the target. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Uniter of Dwarves [P]: Allies will counterattack whenever they lose 10% or more of their MAX HP from a single hit. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

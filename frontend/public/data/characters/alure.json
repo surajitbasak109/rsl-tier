@@ -3,7 +3,7 @@
   "name": "Alure",
   "source_url": "https://hellhades.com/raid/champions/alure/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Alure.jpg",
+  "image_url": "/assets/images/alure.png",
   "faction": "Demonspawn",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -503,5 +503,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Psychic Whip",
+      "description": "Attacks 3 times at random. Decreases the target's Turn Meter by 25% on each critical hit.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Temptation",
+      "description": "Attacks all enemies 2 times. Each hit has a 30% chance of placing a 30% [Decrease DEF] debuff for 1 turn. Places a [Sleep] debuff for 1 turn on targets under [Decrease DEF] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Cooldown -1",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hellish Blaze",
+      "description": "Attacks 1 enemy. Has an extra 30% chance of inflicting a critical hit. Will ignore 50% of the target's DEF.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Psychic Whip: Attacks 3 times at random. Decreases the target's Turn Meter by 25% on each critical hit. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1*ATK; Rating: Weak - View Breakdown",
+    "Temptation: Attacks all enemies 2 times. Each hit has a 30% chance of placing a 30% [Decrease DEF] debuff for 1 turn. Places a [Sleep] debuff for 1 turn on targets under [Decrease DEF] debuffs. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Cooldown -1; Level 6: Buff/Debuff Chance +10% | Multiplier: 1.7*ATK; Rating: Average - View Breakdown",
+    "Hellish Blaze: Attacks 1 enemy. Has an extra 30% chance of inflicting a critical hit. Will ignore 50% of the target's DEF. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5% | Multiplier: 4.6*ATK; Rating: Godlike - View Breakdown"
   ]
 }

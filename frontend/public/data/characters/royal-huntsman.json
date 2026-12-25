@@ -507,5 +507,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Confident Shot",
+      "description": "Attacks 1 enemy. Places a 50% [Increase ATK] buff on this Champion for 2 turns if this attack is critical.",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Slaughter Volley",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff on the target for 2 turns if this attack is critical.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dead Aim",
+      "description": "Attacks 1 enemy. Will ignore DEF by 100%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Confident Shot: Attacks 1 enemy. Places a 50% [Increase ATK] buff on this Champion for 2 turns if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 3.1*ATK; Rating: Average - View Breakdown",
+    "Slaughter Volley: Attacks all enemies. Places a 60% [Decrease DEF] debuff on the target for 2 turns if this attack is critical. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.6*ATK; Rating: Strong - View Breakdown",
+    "Dead Aim: Attacks 1 enemy. Will ignore DEF by 100%. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 5*ATK; Rating: Godlike - View Breakdown"
   ]
 }

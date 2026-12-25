@@ -514,5 +514,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Charged Slash",
+      "description": "Attacks 1 enemy. Ignores 15% of the target's DEF if this attack is critical. Also has a 20% chance of granting an Extra Turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wide Slash",
+      "description": "Attacks 1 enemy. Will ignore [Strengthen] , [Stone Skin] , [Increase DEF] , and [Ally Protection] buffs. Also ignores 15% of the target's DEF if this attack is critical. Decreases the target’s ATK by 10% (stacks up to 30%).",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Strong Wide Slash",
+      "description": "Attacks all enemies. Ignores 15% of the target's DEF if this attack is critical. Decreases the target’s DEF by 5% (stacks up to 30%).",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "True Charged Slash",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target's DEF. Fills this Champion’s Turn Meter by 50% if the attack is critical. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. This is a secret skill and only becomes available when any 3 of this Champion’s skills were used in a Round.",
+      "multipliers": [
+        "Multiplier: 0.36*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fatalis Legend [P]",
+      "description": "Places a [Shield] buff on this Champion, equal to 25% of their MAX HP, for 2 turns at the end of their turn. This Champion cannot receive critical hits while under a [Shield] buff placed by this Champion.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.25*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Charged Slash: Attacks 1 enemy. Ignores 15% of the target's DEF if this attack is critical. Also has a 20% chance of granting an Extra Turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 0.22*HP; Rating: Average - View Breakdown",
+    "Wide Slash: Attacks 1 enemy. Will ignore [Strengthen] , [Stone Skin] , [Increase DEF] , and [Ally Protection] buffs. Also ignores 15% of the target's DEF if this attack is critical. Decreases the target’s ATK by 10% (stacks up to 30%). (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Strong - View Breakdown",
+    "Strong Wide Slash: Attacks all enemies. Ignores 15% of the target's DEF if this attack is critical. Decreases the target’s DEF by 5% (stacks up to 30%). (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.26*HP; Rating: Strong - View Breakdown",
+    "True Charged Slash: Attacks 1 enemy. Will ignore 50% of the target's DEF. Fills this Champion’s Turn Meter by 50% if the attack is critical. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. This is a secret skill and only becomes available when any 3 of this Champion’s skills were used in a Round. | Multiplier: 0.36*HP; Rating: Godlike - View Breakdown",
+    "Fatalis Legend [P]: Places a [Shield] buff on this Champion, equal to 25% of their MAX HP, for 2 turns at the end of their turn. This Champion cannot receive critical hits while under a [Shield] buff placed by this Champion. | Shield Multiplier: 0.25*HP"
   ]
 }

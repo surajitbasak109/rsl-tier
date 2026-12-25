@@ -518,5 +518,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Spirit Thrust",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If the target is a Boss, this debuff cannot be resisted.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spirit Step Slash",
+      "description": "Attacks 1 enemy. Every second use of this skill in a Round will attack all enemies instead. Will also ignore 25% of the target’s DEF. If the target is a Boss, will ignore 100% of the target’s DEF.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Overhead Slash",
+      "description": "Attacks all enemies. Before attacking, places a 30% [Increase C. DMG] buff and a 30% [Increase SPD] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Damage",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rathalos Mastery [P]",
+      "description": "Inflicts 50% more damage against targets under [HP Burn] debuffs. Receives 25% less damage from enemies under [HP Burn] debuffs. Every fifth skill used by this Champion deals 200% more damage."
+    }
+  ],
+  "skills_text": [
+    "Spirit Thrust: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If the target is a Boss, this debuff cannot be resisted. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.2*ATK; Rating: Godlike - View Breakdown",
+    "Spirit Step Slash: Attacks 1 enemy. Every second use of this skill in a Round will attack all enemies instead. Will also ignore 25% of the target’s DEF. If the target is a Boss, will ignore 100% of the target’s DEF. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Overhead Slash: Attacks all enemies. Before attacking, places a 30% [Increase C. DMG] buff and a 30% [Increase SPD] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Godlike - View Breakdown",
+    "Rathalos Mastery [P]: Inflicts 50% more damage against targets under [HP Burn] debuffs. Receives 25% less damage from enemies under [HP Burn] debuffs. Every fifth skill used by this Champion deals 200% more damage."
   ]
 }

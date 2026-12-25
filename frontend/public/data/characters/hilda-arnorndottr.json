@@ -538,5 +538,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ax Pirouette",
+      "description": "Attacks 1 enemy 3 times. Each hit will ignore 10% of the target’s DEF. Each critical hit has a 75% chance of stealing 1 random buff from the target.",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.25*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shatter Limbs",
+      "description": "Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for each debuff on the target (stacks up to 100%). Each hit has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "For Hrothglime!",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Has a 40% chance of placing a [Stun] debuff for 1 turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fight Dirty [P]",
+      "description": "Allies deal 15% more damage to targets under a [Heal Reduction] or a [Stun] debuff placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Ax Pirouette: Attacks 1 enemy 3 times. Each hit will ignore 10% of the target’s DEF. Each critical hit has a 75% chance of stealing 1 random buff from the target. | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 1.25*ATK; Rating: Legendary - View Breakdown",
+    "Shatter Limbs: Attacks 1 enemy 2 times. The damage inflicted by this skill increases by 10% for each debuff on the target (stacks up to 100%). Each hit has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.4*ATK; Rating: Godlike - View Breakdown",
+    "For Hrothglime!: Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Has a 40% chance of placing a [Stun] debuff for 1 turn. (6 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Fight Dirty [P]: Allies deal 15% more damage to targets under a [Heal Reduction] or a [Stun] debuff placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

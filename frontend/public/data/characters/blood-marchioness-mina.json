@@ -513,5 +513,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hatespine",
+      "description": "Attacks 1 enemy 2 times. Will repeat the attack against the enemy with the highest Turn Meter if the initial target is under a [Leech] debuff.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crimson Steel",
+      "description": "Attacks all enemies. Places a [Stun] debuff for 1 turn, and decreases the Turn Meters of all enemies by 50%. These effects cannot be resisted by targets whose ATK is lower than this Champion’s.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hemaelstrom",
+      "description": "Attacks all enemies. Before attacking, removes all buffs from enemies. This effect cannot be resisted by targets whose ATK is lower than this Champion’s. Places a [Leech] debuff and a 50% [Decrease ATK] debuff on all enemies for 2 turns. These debuffs cannot be resisted by targets whose ATK is lower than this Champion’s.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph [P]",
+      "description": "Transforms this Champion into their Alternate Form whenever this Champion is revived by a skill, effect, or [Revive On Death] buff. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Engine of Murder [P]",
+      "description": "Whenever an enemy has their Turn Meter filled, this Champion inflicts pure damage on that enemy equal to 3% of their MAX HP for every 10% Turn Meter filled. Will inflict 6% of their MAX HP as pure damage instead, if the enemy is under a [Leech] debuff. This damage cannot be critical and will ignore [Stone Skin] , [Ally Protection] , [Shield] , [Strengthen] , and [Fervor] buffs, [Bone Armor] stacks, and any damage modifying skills or effects. If the enemy is a Boss, the damage cannot exceed 50,000 HP per hit. Whenever an enemy has their Turn Meter filled, also destroys their SPD by 3 for every 10% Turn Meter filled (stacks up to 100). Will destroy 6 SPD for every 10% Turn Meter filled instead, if the enemy is under a [Leech] debuff. This effect does not work against Bosses. Revives this Champion with 100% HP every 2 turns if at least one ally is alive. Once per Round, instantly revives this Champion with 100% HP if all allies are dead.",
+      "multipliers": [
+        "Multiplier: 0.03*Target Max HP*(Turn Meter %/10)",
+        "Multiplier: 0.06*Target Max HP*(Turn Meter %/10)"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hatespine: Attacks 1 enemy 2 times. Will repeat the attack against the enemy with the highest Turn Meter if the initial target is under a [Leech] debuff. | Books: Level 1: Damage +20% | Multiplier: 2.3*ATK; Rating: Legendary - View Breakdown",
+    "Crimson Steel: Attacks all enemies. Places a [Stun] debuff for 1 turn, and decreases the Turn Meters of all enemies by 50%. These effects cannot be resisted by targets whose ATK is lower than this Champion’s. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Legendary - View Breakdown",
+    "Hemaelstrom: Attacks all enemies. Before attacking, removes all buffs from enemies. This effect cannot be resisted by targets whose ATK is lower than this Champion’s. Places a [Leech] debuff and a 50% [Decrease ATK] debuff on all enemies for 2 turns. These debuffs cannot be resisted by targets whose ATK is lower than this Champion’s. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Legendary - View Breakdown",
+    "Metamorph [P]: Transforms this Champion into their Alternate Form whenever this Champion is revived by a skill, effect, or [Revive On Death] buff. Then grants an Extra Turn. (4 Turns)",
+    "Engine of Murder [P]: Whenever an enemy has their Turn Meter filled, this Champion inflicts pure damage on that enemy equal to 3% of their MAX HP for every 10% Turn Meter filled. Will inflict 6% of their MAX HP as pure damage instead, if the enemy is under a [Leech] debuff. This damage cannot be critical and will ignore [Stone Skin] , [Ally Protection] , [Shield] , [Strengthen] , and [Fervor] buffs, [Bone Armor] stacks, and any damage modifying skills or effects. If the enemy is a Boss, the damage cannot exceed 50,000 HP per hit. Whenever an enemy has their Turn Meter filled, also destroys their SPD by 3 for every 10% Turn Meter filled (stacks up to 100). Will destroy 6 SPD for every 10% Turn Meter filled instead, if the enemy is under a [Leech] debuff. This effect does not work against Bosses. Revives this Champion with 100% HP every 2 turns if at least one ally is alive. Once per Round, instantly revives this Champion with 100% HP if all allies are dead. | Multiplier: 0.03*Target Max HP*(Turn Meter %/10); Multiplier: 0.06*Target Max HP*(Turn Meter %/10)"
   ]
 }

@@ -580,5 +580,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shadestrike",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing an [Enfeeble] debuff for 2 turns. If the target is a Boss, places a 25% [Weaken] debuff for 2 turns instead. This debuff cannot be resisted if Solanar the Gleaming is on the same team.",
+      "effects": [
+        "Enfeeble",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*6",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Umbral Purge",
+      "description": "Has a 75% chance of removing all buffs from all enemies. This effect cannot be resisted if Solanar the Gleaming is on the same team. Then has a 75% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. This debuff cannot be resisted if Solanar the Gleaming is on the same team. If Solanar the Gleaming is on the same team, also places a 50% [Increase ATK] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Moonbloom's Blessing",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. If Solanar the Gleaming is on the same team and is dead, revives him with 100% Turn Meter instead. Places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: HP*0.3"
+      ]
+    },
+    {
+      "name": "Scholar Of Shadows [P]",
+      "description": "All Turn Meter fill effects used by enemies are 30% less effective. If Solanar the Gleaming is on the same team, fills this Champion's Turn Meter by 30% of the enemy’s Turn Meter fill effect. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Only counts Turn Meter fill effects from skills."
+    }
+  ],
+  "skills_text": [
+    "Shadestrike: Attacks 1 enemy. Has a 50% chance of placing an [Enfeeble] debuff for 2 turns. If the target is a Boss, places a 25% [Weaken] debuff for 2 turns instead. This debuff cannot be resisted if Solanar the Gleaming is on the same team. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: ATK*6; Rating: Strong - View Breakdown",
+    "Umbral Purge: Has a 75% chance of removing all buffs from all enemies. This effect cannot be resisted if Solanar the Gleaming is on the same team. Then has a 75% chance of placing a 60% [Decrease DEF] debuff on all enemies for 2 turns. This debuff cannot be resisted if Solanar the Gleaming is on the same team. If Solanar the Gleaming is on the same team, also places a 50% [Increase ATK] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Moonbloom's Blessing: Revives all dead allies with 50% HP and 50% Turn Meter. If Solanar the Gleaming is on the same team and is dead, revives him with 100% Turn Meter instead. Places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: HP*0.3",
+    "Scholar Of Shadows [P]: All Turn Meter fill effects used by enemies are 30% less effective. If Solanar the Gleaming is on the same team, fills this Champion's Turn Meter by 30% of the enemy’s Turn Meter fill effect. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Only counts Turn Meter fill effects from skills."
   ]
 }

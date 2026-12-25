@@ -538,5 +538,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shadow Lash",
+      "description": "Attacks 1 enemy with 1 random ally from the Shadowkin Faction. The ally joining the attack will use their default skill. Places a [Shield] buff equal to 10% of this Champion's MAX HP on the ally with the lowest HP for 2 turns.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Silkensnare",
+      "description": "Attacks all enemies. Decreases the duration of all enemy buffs and all ally debuffs by 1 turn. Then, increases the duration of all enemy debuffs and all ally buffs by 1 turn.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Imperial Decree",
+      "description": "Places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns, then teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Will of the Mikage [P]",
+      "description": "At the start of this Champion’s turn, removes all debuffs from the ally with the highest ATK."
+    }
+  ],
+  "skills_text": [
+    "Shadow Lash: Attacks 1 enemy with 1 random ally from the Shadowkin Faction. The ally joining the attack will use their default skill. Places a [Shield] buff equal to 10% of this Champion's MAX HP on the ally with the lowest HP for 2 turns. | Books: Level 1: Damage +10% | Multiplier: 3.9*ATK; Rating: Average - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Silkensnare: Attacks all enemies. Decreases the duration of all enemy buffs and all ally debuffs by 1 turn. Then, increases the duration of all enemy debuffs and all ally buffs by 1 turn. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 3.8*ATK; Rating: Average - View Breakdown",
+    "Imperial Decree: Places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns, then teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Will of the Mikage [P]: At the start of this Champion’s turn, removes all debuffs from the ally with the highest ATK."
   ]
 }

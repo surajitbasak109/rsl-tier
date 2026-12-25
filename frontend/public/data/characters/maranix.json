@@ -3,7 +3,7 @@
   "name": "Maranix",
   "source_url": "https://hellhades.com/raid/champions/maranix/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/09/maranix-splash-art.png",
+  "image_url": "/assets/images/maranix.png",
   "faction": "Dark Elves",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -492,5 +492,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Reaper's Due",
+      "description": "Attacks 1 enemy 2 times. Has a 50% chance to place up to 2 extra hits if the target is under a [Hex] debuff. The chance to place each extra hit is calculated individually per hit.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Excruciate",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Inexorable End",
+      "description": "Attacks all enemies. Will ignore [Unkillable] buffs and [Shield] buffs if targets are under a [Hex] debuff. Places an [Unkillable] buff on this Champion for 1 turn if this attack kills an enemy without a [Hex] debuff. Places an [Unkillable] buff for 2 turns instead if this attack kills an enemy under a [Hex] debuff.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death's Collector [P]",
+      "description": "Resets the cooldown of the Inexorable End skill whenever this Champion kills an enemy under a [Hex] debuff. Increases this Champion’s ATK by 5% for each enemy under a [Hex] debuff."
+    }
+  ],
+  "skills_text": [
+    "Reaper's Due: Attacks 1 enemy 2 times. Has a 50% chance to place up to 2 extra hits if the target is under a [Hex] debuff. The chance to place each extra hit is calculated individually per hit. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.9*ATK; Rating: Godlike - View Breakdown",
+    "Excruciate: Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Inexorable End: Attacks all enemies. Will ignore [Unkillable] buffs and [Shield] buffs if targets are under a [Hex] debuff. Places an [Unkillable] buff on this Champion for 1 turn if this attack kills an enemy without a [Hex] debuff. Places an [Unkillable] buff for 2 turns instead if this attack kills an enemy under a [Hex] debuff. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 4.1*ATK; Rating: Legendary - View Breakdown",
+    "Death's Collector [P]: Resets the cooldown of the Inexorable End skill whenever this Champion kills an enemy under a [Hex] debuff. Increases this Champion’s ATK by 5% for each enemy under a [Hex] debuff."
   ]
 }

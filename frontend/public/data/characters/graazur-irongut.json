@@ -563,5 +563,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Defend The Wall!",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies except this Champion for 1 turn. The value of the [Shield] is proportional to this Champion’s DEF.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Shield +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Shield +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*DEF",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 1.1*DEF"
+      ]
+    },
+    {
+      "name": "Healing Bombardment",
+      "description": "Attacks all enemies. Heals this Champion by 10% of the damage dealt. Increases the duration of all buffs on all allies by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*Target Max HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Let None Pass!",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Also places a 50% [Increase RES] buff and a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Increase Resistance",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "This Wall Won't Fall! [P]",
+      "description": "[Passive Effect] Whenever this Champion is attacked, heals all allies except this Champion by 70% of the damage received. Only heals by 35% of the damage received from Boss attacks. This effect has no cooldown. [Active Effect] Places an [Unkillable] buff on this Champion for 1 turn before receiving a fatal hit.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.7*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Defend The Wall!: Attacks all enemies. Places a [Shield] buff on all allies except this Champion for 1 turn. The value of the [Shield] is proportional to this Champion’s DEF. | Books: Level 1: Damage +10%; Level 2: Shield +10%; Level 3: Damage +10%; Level 4: Shield +10% | Multiplier: 3.1*DEF; Rating: Average - View Breakdown; Shield Multiplier: 1.1*DEF",
+    "Healing Bombardment: Attacks all enemies. Heals this Champion by 10% of the damage dealt. Increases the duration of all buffs on all allies by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.1*Target Max HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*Damage Dealt",
+    "Let None Pass!: Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff for 1 turn. Also places a 50% [Increase RES] buff and a 60% [Increase DEF] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4*DEF; Rating: Average - View Breakdown",
+    "This Wall Won't Fall! [P]: [Passive Effect] Whenever this Champion is attacked, heals all allies except this Champion by 70% of the damage received. Only heals by 35% of the damage received from Boss attacks. This effect has no cooldown. [Active Effect] Places an [Unkillable] buff on this Champion for 1 turn before receiving a fatal hit. (4 Turns) | Heal Multiplier: 0.7*Damage Dealt"
   ]
 }

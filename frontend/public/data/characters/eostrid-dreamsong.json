@@ -545,5 +545,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Slumberwisp",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Sleep] debuff for 1 turn. If the target is under a [Decrease SPD] or [Weaken] debuff placed by this Champion, has a 75% chance of placing a [Sleep] debuff for 1 turn instead.",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Burst of Spring",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff for 2 turns. Also decreases the Turn Meters of all enemies by 15%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blessed Dreamsong",
+      "description": "Places a 30% [Increase SPD] buff and a 50% [Increase ATK] buff on all allies for 3 turns. Also fills the Turn Meters of all allies by 15%. Then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Speed",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Lifebloom [P]",
+      "description": "Whenever this Champion or an ally has their Turn Meter increased, heals all allies based on their MAX HP. The percentage value of the heal is equal to half of the Turn Meter increase.",
+      "cooldown": "1 Turns",
+      "multipliers": [
+        "Heal Multiplier: (Turn Meter %/100)/2*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Slumberwisp: Attacks 1 enemy. Has a 50% chance of placing a [Sleep] debuff for 1 turn. If the target is under a [Decrease SPD] or [Weaken] debuff placed by this Champion, has a 75% chance of placing a [Sleep] debuff for 1 turn instead. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 5.4*ATK; Rating: Strong - View Breakdown",
+    "Burst of Spring: Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff for 2 turns. Also decreases the Turn Meters of all enemies by 15%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.9*ATK; Rating: Strong - View Breakdown",
+    "Blessed Dreamsong: Places a 30% [Increase SPD] buff and a 50% [Increase ATK] buff on all allies for 3 turns. Also fills the Turn Meters of all allies by 15%. Then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Lifebloom [P]: Whenever this Champion or an ally has their Turn Meter increased, heals all allies based on their MAX HP. The percentage value of the heal is equal to half of the Turn Meter increase. (1 Turns) | Heal Multiplier: (Turn Meter %/100)/2*Target Max HP"
   ]
 }

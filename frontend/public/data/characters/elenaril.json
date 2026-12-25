@@ -3,7 +3,7 @@
   "name": "Elenaril",
   "source_url": "https://hellhades.com/raid/champions/elenaril/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Elenaril.jpg",
+  "image_url": "/assets/images/elenaril.png",
   "faction": "High Elves",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -486,5 +486,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Searing Rebuke",
+      "description": "Attacks 1 enemy. Places a [HP Burn] debuff for 2 turns. This debuff cannot be resisted.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Smolder",
+      "description": "Attacks all enemies. Places a 5% [Poison] debuff for 2 turns. Places a second 5% [Poison] debuff for 2 turns if the attack is critical.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Combust",
+      "description": "Instantly activates all [Poison] debuffs on all enemies.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Searing Rebuke: Attacks 1 enemy. Places a [HP Burn] debuff for 2 turns. This debuff cannot be resisted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.6*ATK; Rating: Strong - View Breakdown",
+    "Smolder: Attacks all enemies. Places a 5% [Poison] debuff for 2 turns. Places a second 5% [Poison] debuff for 2 turns if the attack is critical. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 4.7*ATK; Rating: Legendary - View Breakdown",
+    "Combust: Instantly activates all [Poison] debuffs on all enemies. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

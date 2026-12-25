@@ -3,7 +3,7 @@
   "name": "Nobel",
   "source_url": "https://hellhades.com/raid/champions/nobel/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/06/nobel-splash.png",
+  "image_url": "/assets/images/nobel.png",
   "faction": "Shadowkin",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -523,5 +523,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Smell Fear",
+      "description": "Attacks 1 enemy. Has a 40% chance of decreasing the duration of 2 random buffs on the target by 1 turn. If the target is under a [Fear] or [True Fear] debuff, decreases the duration of all of the target's buffs by 1 turn instead.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Harbinger",
+      "description": "Attacks 1 enemy. Will ignore 30% of the target's DEF. Before attacking, if the target is under a [Fear] or [True Fear] debuff, places a 50% [Increase ATK] buff on this Champion for 2 turns. After attacking, if the target is under a [Fear] or [True Fear] debuff, decreases the cooldown of the Dismay skill by 1 turn. Then fills this Champion's Turn Meter by 25%.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.82*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dismay",
+      "description": "Attacks all enemies. Has a 75% chance of stealing 50% of the target's current Turn Meter. If this attack kills a target under a [Fear] or [True Fear] debuff, decrease the cooldown of the Harbinger skill by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Desolation [P]",
+      "description": "Whenever an enemy's Turn Meter is reduced by any Champion, has a 20% chance of placing a [Fear] debuff on that enemy for 1 turn.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Smell Fear: Attacks 1 enemy. Has a 40% chance of decreasing the duration of 2 random buffs on the target by 1 turn. If the target is under a [Fear] or [True Fear] debuff, decreases the duration of all of the target's buffs by 1 turn instead. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.9*ATK; Rating: Strong - View Breakdown",
+    "Harbinger: Attacks 1 enemy. Will ignore 30% of the target's DEF. Before attacking, if the target is under a [Fear] or [True Fear] debuff, places a 50% [Increase ATK] buff on this Champion for 2 turns. After attacking, if the target is under a [Fear] or [True Fear] debuff, decreases the cooldown of the Dismay skill by 1 turn. Then fills this Champion's Turn Meter by 25%. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.82*ATK; Rating: Godlike - View Breakdown",
+    "Dismay: Attacks all enemies. Has a 75% chance of stealing 50% of the target's current Turn Meter. If this attack kills a target under a [Fear] or [True Fear] debuff, decrease the cooldown of the Harbinger skill by 1 turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Desolation [P]: Whenever an enemy's Turn Meter is reduced by any Champion, has a 20% chance of placing a [Fear] debuff on that enemy for 1 turn. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

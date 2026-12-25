@@ -537,5 +537,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Skyfall Arrow",
+      "description": "Attacks all enemies. This attack will not trigger counterattacks. Fills this Champion's Turn Meter by 5% for each living enemy after the attack.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Falcon Shot",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a [Block Buffs] debuff for 2 turns. The second hit has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Fills this Champion's Turn Meter by 5% for each living enemy after the attack.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK+0.035*Target Max HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Forever Marked",
+      "description": "Places a 50% [Increase ATK] buff, a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on this Champion for 3 turns. Then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Accuracy",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "No Foe Too Great [P]",
+      "description": "Increases this Champion’s MAX HP by 20% for each enemy killed or Hydra Head decapitated by this Champion (stacks up to 50,000)."
+    }
+  ],
+  "skills_text": [
+    "Skyfall Arrow: Attacks all enemies. This attack will not trigger counterattacks. Fills this Champion's Turn Meter by 5% for each living enemy after the attack. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2.5*ATK; Rating: Weak - View Breakdown",
+    "Falcon Shot: Attacks all enemies 2 times. The first hit has a 75% chance of placing a [Block Buffs] debuff for 2 turns. The second hit has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Fills this Champion's Turn Meter by 5% for each living enemy after the attack. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.5*ATK+0.035*Target Max HP; Rating: Strong - View Breakdown",
+    "Forever Marked: Places a 50% [Increase ATK] buff, a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on this Champion for 3 turns. Then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "No Foe Too Great [P]: Increases this Champion’s MAX HP by 20% for each enemy killed or Hydra Head decapitated by this Champion (stacks up to 50,000)."
   ]
 }

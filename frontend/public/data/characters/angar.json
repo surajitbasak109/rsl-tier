@@ -3,7 +3,7 @@
   "name": "Angar",
   "source_url": "https://hellhades.com/raid/champions/angar/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Angar.jpg",
+  "image_url": "/assets/images/angar.png",
   "faction": "Orcs",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -524,5 +524,57 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exacerbate",
+      "description": "Attacks 1 enemy 2 times. Places an extra hit if the enemy has a [Provoke] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.12*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Infuriate",
+      "description": "Attacks all enemies. Places a [Provoke] debuff on them for 1 turn. Also has a 75% chance of placing a [Provoke] debuff on them for 2 turns instead. Then places a 30% [Reflect Damage] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Reflect Damage",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bravado [P]",
+      "description": "If an enemy with a [Provoke] debuff attacks this Champion, has a 40% chance of replacing it with another [Provoke] debuff for 1 turn. Also has a 90% chance of placing a 50% [Decrease ATK] debuff on an enemy for 1 turn when an enemy under a [Provoke] debuff attacks an ally. Each hit taken will reduce damage taken by 5% (up to 30% in one round).",
+      "effects": [
+        "Provoke",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Exacerbate: Attacks 1 enemy 2 times. Places an extra hit if the enemy has a [Provoke] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 0.12*HP; Rating: Average - View Breakdown",
+    "Infuriate: Attacks all enemies. Places a [Provoke] debuff on them for 1 turn. Also has a 75% chance of placing a [Provoke] debuff on them for 2 turns instead. Then places a 30% [Reflect Damage] buff on all allies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Bravado [P]: If an enemy with a [Provoke] debuff attacks this Champion, has a 40% chance of replacing it with another [Provoke] debuff for 1 turn. Also has a 90% chance of placing a 50% [Decrease ATK] debuff on an enemy for 1 turn when an enemy under a [Provoke] debuff attacks an ally. Each hit taken will reduce damage taken by 5% (up to 30% in one round). | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%"
   ]
 }

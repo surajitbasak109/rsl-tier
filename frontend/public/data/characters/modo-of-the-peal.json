@@ -534,5 +534,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Skull Clapper",
+      "description": "Attacks 1 enemy 2 times. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ear-Splitter",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. Places an extra hit on enemies under [Stun] debuffs. If Esme the Dancer is on the same team, will always place an extra hit and ignore 20% of each enemy’s DEF.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Peal of Breaking",
+      "description": "Attacks all enemies. Will ignore [Shield] buffs. Damage increases by 75% while attacking enemies under [Stone Skin] buffs. If this attack removes one or more [Stone Skin] buffs, grants this Champion an Extra Turn.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Beloved Companion [P]",
+      "description": "Whenever this Champion kills an enemy, places a [Stun] debuff on the enemy with the highest Turn Meter for 2 turns. Occurs once per skill. If Esme the Dancer is on the same team, this Champion’s skills will ignore 50% of each enemy’s RES. Also, if Esme the Dancer is on the same team, places an [Intercept] stack on this Champion at the start of their turn.",
+      "effects": [
+        "Stun",
+        "Intercept"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Skull Clapper: Attacks 1 enemy 2 times. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.8*ATK; Rating: Strong - View Breakdown",
+    "Ear-Splitter: Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. Places an extra hit on enemies under [Stun] debuffs. If Esme the Dancer is on the same team, will always place an extra hit and ignore 20% of each enemy’s DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Godlike - View Breakdown",
+    "Peal of Breaking: Attacks all enemies. Will ignore [Shield] buffs. Damage increases by 75% while attacking enemies under [Stone Skin] buffs. If this attack removes one or more [Stone Skin] buffs, grants this Champion an Extra Turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Beloved Companion [P]: Whenever this Champion kills an enemy, places a [Stun] debuff on the enemy with the highest Turn Meter for 2 turns. Occurs once per skill. If Esme the Dancer is on the same team, this Champion’s skills will ignore 50% of each enemy’s RES. Also, if Esme the Dancer is on the same team, places an [Intercept] stack on this Champion at the start of their turn."
   ]
 }

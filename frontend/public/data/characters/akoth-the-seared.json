@@ -524,5 +524,82 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Molten Punch",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 30% [Decrease C. RATE] debuff for 2 turns.",
+      "effects": [
+        "Decrease Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pyroclasm",
+      "description": "Attacks all enemies. Has a 20% chance of placing a [HP Burn] debuff for 2 turns. The chance of placing the debuff increases by 20% for each alive enemy.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pyretic Release",
+      "description": "Attacks all enemies. Has a 50% chance of increasing the cooldowns of all skills by 2 turns on enemies under [HP Burn] debuffs. Also places a [Shield] buff equal to 20% of this Champion's MAX HP on all allies for 2 turns. [Instantly activates this skill when this Champion is revived by Rian the Conjurer.]",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Shield +5%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Fiery Swath [P]",
+      "description": "Has a 10% chance of placing a [Fear] debuff on an enemy for 1 turn whenever they receive damage from a [HP Burn] debuff placed on themselves.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Molten Punch: Attacks 1 enemy. Has a 50% chance of placing a 30% [Decrease C. RATE] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 4*DEF; Rating: Average - View Breakdown",
+    "Pyroclasm: Attacks all enemies. Has a 20% chance of placing a [HP Burn] debuff for 2 turns. The chance of placing the debuff increases by 20% for each alive enemy. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Pyretic Release: Attacks all enemies. Has a 50% chance of increasing the cooldowns of all skills by 2 turns on enemies under [HP Burn] debuffs. Also places a [Shield] buff equal to 20% of this Champion's MAX HP on all allies for 2 turns. [Instantly activates this skill when this Champion is revived by Rian the Conjurer.] (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Shield +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Shield +5%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Weak - View Breakdown; Shield Multiplier: 0.2*HP",
+    "Fiery Swath [P]: Has a 10% chance of placing a [Fear] debuff on an enemy for 1 turn whenever they receive damage from a [HP Burn] debuff placed on themselves. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%"
   ]
 }

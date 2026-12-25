@@ -3,7 +3,7 @@
   "name": "Khoronar",
   "source_url": "https://hellhades.com/raid/champions/khoronar/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Khoronar.jpg",
+  "image_url": "/assets/images/khoronar.png",
   "faction": "Skinwalkers",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -584,5 +584,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flourish of Slaughter",
+      "description": "Attacks all enemies. Has a 50% chance of decreasing each target's Turn Meter by 10%. If Minaya is on the same team, attacks all enemies 2 times and the chance to decrease each target's Turn Meter becomes 100% instead. The damage of each hit will be decreased by 50%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.16*HP",
+        "Multiplier: 0.08*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Beastly Bellow",
+      "description": "Has a 75% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also places a [Block Debuffs] buff and a 60% [Increase DEF] buff on this Champion for 2 turns. If Minaya is on the same team, the [Provoke] debuff placed by this Champion cannot be resisted. If Minaya is on the same team, also removes all debuffs from all allies and then places a [Block Debuffs] buff and [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Block Debuffs",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Battle Waltz",
+      "description": "Attacks all enemies. Places a 50% [Decrease ATK] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns. If Minaya is on the team, these debuffs cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ferocious Guard [P]",
+      "description": "Counterattacks when hit by enemies under [Decrease ATK] , [Decrease DEF] , or [Decrease SPD] debuffs. Always counterattacks when hit if Minaya is on the same team."
+    },
+    {
+      "name": "Spectacle [P]",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns if this Champion kills an enemy.",
+      "effects": [
+        "Increase Defence"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flourish of Slaughter: Attacks all enemies. Has a 50% chance of decreasing each target's Turn Meter by 10%. If Minaya is on the same team, attacks all enemies 2 times and the chance to decrease each target's Turn Meter becomes 100% instead. The damage of each hit will be decreased by 50%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.16*HP; Multiplier: 0.08*HP; Rating: Weak - View Breakdown",
+    "Beastly Bellow: Has a 75% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also places a [Block Debuffs] buff and a 60% [Increase DEF] buff on this Champion for 2 turns. If Minaya is on the same team, the [Provoke] debuff placed by this Champion cannot be resisted. If Minaya is on the same team, also removes all debuffs from all allies and then places a [Block Debuffs] buff and [Increase DEF] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Battle Waltz: Attacks all enemies. Places a 50% [Decrease ATK] debuff and a 60% [Decrease DEF] debuff on all enemies for 2 turns. If Minaya is on the team, these debuffs cannot be resisted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP; Rating: Average - View Breakdown",
+    "Ferocious Guard [P]: Counterattacks when hit by enemies under [Decrease ATK] , [Decrease DEF] , or [Decrease SPD] debuffs. Always counterattacks when hit if Minaya is on the same team.",
+    "Spectacle [P]: Places a 60% [Increase DEF] buff on all allies for 2 turns if this Champion kills an enemy."
   ]
 }

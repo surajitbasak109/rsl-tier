@@ -528,5 +528,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Mournsword",
+      "description": "Attacks 1 enemy. Heals this Champion by 50% of the damage inflicted. If there is any surplus heal, places a [Shield] buff on this Champion for 2 turns equal to the surplus heal. Will attack using the Burning Courage skill instead if the target is from the Corrupted Alliance.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.5*Damage Dealt",
+        "Shield Multiplier: Remaining Heal Amount"
+      ]
+    },
+    {
+      "name": "In Lumaya's Name",
+      "description": "Attack all enemies. Damage inflicted by this skill increases by 5% for each buff and debuff on the target. Will ignore 25% DEF of targets that have no buffs.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Burning Courage",
+      "description": "Attacks 1 enemy. Before attacking, removes all buffs from the target. Damage increases by 20% for each buff removed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK*(1+0.2*Buffs Removed)",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Til My Last Breath [P]",
+      "description": "Decreases the damage from hits taken by this Champion by 10% for each turn taken by an ally or enemy before this Champion's next turn. Resets at the end of this Champion's next turn.",
+      "effects": [
+        "Revive on Death"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Mournsword: Attacks 1 enemy. Heals this Champion by 50% of the damage inflicted. If there is any surplus heal, places a [Shield] buff on this Champion for 2 turns equal to the surplus heal. Will attack using the Burning Courage skill instead if the target is from the Corrupted Alliance. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.5*Damage Dealt; Shield Multiplier: Remaining Heal Amount",
+    "In Lumaya's Name: Attack all enemies. Damage inflicted by this skill increases by 5% for each buff and debuff on the target. Will ignore 25% DEF of targets that have no buffs. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.7*ATK; Rating: Legendary - View Breakdown",
+    "Burning Courage: Attacks 1 enemy. Before attacking, removes all buffs from the target. Damage increases by 20% for each buff removed. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 6*ATK*(1+0.2*Buffs Removed); Multiplier: Remaining Damage Amount; Rating: Godlike - View Breakdown",
+    "Til My Last Breath [P]: Decreases the damage from hits taken by this Champion by 10% for each turn taken by an ally or enemy before this Champion's next turn. Resets at the end of this Champion's next turn."
   ]
 }

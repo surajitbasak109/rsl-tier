@@ -534,5 +534,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Stunning Strength",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. Grants an Extra Turn if this debuff is successfully placed.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wild Swing",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on this Champion for 2 turns. Has a 75% chance of placing a 60% [Decrease DEF] and a [True Fear] debuffs for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Fear",
+        "Increase Accuracy",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Merciless Assault",
+      "description": "Attacks all enemies. Will ignore 20% of each target's DEF and [Shield] buffs. Damage increases if the target is under [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , [Petrification] debuffs.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Orc Brotherhood [P]",
+      "description": "Fills this Champion's Turn Meter by 15% whenever a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] or [Stun] is placed on an ally (excluding this Champion). Fills all allies' Turn Meter by 15% whenever this Champion places a [Stun] debuff on an enemy. Counterattacks with the Stunning Strength skill whenever an ally from the Orcs Faction is attacked. Occurs once per turn."
+    }
+  ],
+  "skills_text": [
+    "Stunning Strength: Attacks 1 enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. Grants an Extra Turn if this debuff is successfully placed. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 3.4*ATK; Rating: Strong - View Breakdown",
+    "Wild Swing: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on this Champion for 2 turns. Has a 75% chance of placing a 60% [Decrease DEF] and a [True Fear] debuffs for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Strong - View Breakdown",
+    "Merciless Assault: Attacks all enemies. Will ignore 20% of each target's DEF and [Shield] buffs. Damage increases if the target is under [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , [Petrification] debuffs. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 4.2*ATK; Rating: Godlike - View Breakdown",
+    "Orc Brotherhood [P]: Fills this Champion's Turn Meter by 15% whenever a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] or [Stun] is placed on an ally (excluding this Champion). Fills all allies' Turn Meter by 15% whenever this Champion places a [Stun] debuff on an enemy. Counterattacks with the Stunning Strength skill whenever an ally from the Orcs Faction is attacked. Occurs once per turn."
   ]
 }

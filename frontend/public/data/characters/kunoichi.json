@@ -3,7 +3,7 @@
   "name": "Kunoichi",
   "source_url": "https://hellhades.com/raid/champions/kunoichi/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/01/kunoichi-splash.png",
+  "image_url": "/assets/images/kunoichi.png",
   "faction": "Shadowkin",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -544,5 +544,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sever Muscle",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Poison Piercing",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Interpose",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Fills this Champion’s Turn Meter by 50%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Blooded Grit [P]",
+      "description": "Places a [Block Damage] buff on this Champion for 1 turn whenever their HP drops below 50%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Sever Muscle: Attacks 1 enemy. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.1*DEF; Rating: Weak - View Breakdown",
+    "Poison Piercing: Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.7*DEF; Rating: Average - View Breakdown",
+    "Interpose: Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Fills this Champion’s Turn Meter by 50%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Blooded Grit [P]: Places a [Block Damage] buff on this Champion for 1 turn whenever their HP drops below 50%. (5 Turns)"
   ]
 }

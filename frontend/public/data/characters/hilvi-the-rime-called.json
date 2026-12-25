@@ -542,5 +542,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Frostflame Torch",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If Tormin the Cold is on the same team, has a 25% chance to instantly activate his Rimefire skill.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Embittering Cold",
+      "description": "Removes all buffs from all enemies, and places a [Freeze] debuff on all enemies for 1 turn. If Tormin the Cold is on the same team, instantly activates his Blizzard Rage skill. This skill's cooldown cannot be decreased or reset.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Ward Of The Glacier",
+      "description": "Revives all dead allies with 50% HP and 30% Turn Meter. Places a [Block Damage] buff on all allies for 1 turn and a 30% [Increase SPD] buff on all allies for 2 turns. Will place these buffs even if no allies were revived. If no allies were revived by this skill, also fills the Turn Meters of all allies by 25%. This skill's cooldown cannot be decreased or reset.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Damage",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Divine Mission [P]",
+      "description": "Whenever an enemy receives a [Freeze] debuff, this Champion steals 1 random buff from them, places a [HP Burn] debuff on them for 2 turns, and decreases their Turn Meter by 10%. If Tormin the Cold is on the same team, fills his Turn Meter by an amount equal to the enemy Turn Meter decreased by this skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "HP Burn"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Frostflame Torch: Attacks 1 enemy 2 times. Each hit has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. If Tormin the Cold is on the same team, has a 25% chance to instantly activate his Rimefire skill. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.6*ATK; Rating: Strong - View Breakdown",
+    "Embittering Cold: Removes all buffs from all enemies, and places a [Freeze] debuff on all enemies for 1 turn. If Tormin the Cold is on the same team, instantly activates his Blizzard Rage skill. This skill's cooldown cannot be decreased or reset. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Ward Of The Glacier: Revives all dead allies with 50% HP and 30% Turn Meter. Places a [Block Damage] buff on all allies for 1 turn and a 30% [Increase SPD] buff on all allies for 2 turns. Will place these buffs even if no allies were revived. If no allies were revived by this skill, also fills the Turn Meters of all allies by 25%. This skill's cooldown cannot be decreased or reset. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Divine Mission [P]: Whenever an enemy receives a [Freeze] debuff, this Champion steals 1 random buff from them, places a [HP Burn] debuff on them for 2 turns, and decreases their Turn Meter by 10%. If Tormin the Cold is on the same team, fills his Turn Meter by an amount equal to the enemy Turn Meter decreased by this skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

@@ -580,5 +580,59 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Mace of Contempt",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a [Leech] debuff for 2 turns.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sweeping Retribution",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 60% [Decrease DEF] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Time Compression",
+      "description": "Fills the Turn Meters of all allies by 15% and decreases the Turn Meters of all enemies by 15%. Grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Mace of Contempt: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a [Leech] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Sweeping Retribution: Attacks all enemies. Has an 80% chance of placing a 60% [Decrease DEF] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Time Compression: Fills the Turn Meters of all allies by 15% and decreases the Turn Meters of all enemies by 15%. Grants an Extra Turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

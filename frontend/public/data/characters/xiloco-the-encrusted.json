@@ -538,5 +538,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bejeweled Club",
+      "description": "Attacks 1 enemy. Has a 40% chance of decreasing the cooldown of a random ally's skill by 1 turn. Cannot decrease this Champion's cooldowns. Also heals the ally who had their skill cooldown decreased by 10% of this Champion's MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Primeval Secret",
+      "description": "Places an [Unkillable] buff and a [Counterattack] buff on a single ally for 2 turns. Also decreases the cooldown of all that ally's skills by 2 turns. This skill's cooldown cannot be decreased or reset.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Coccoon of Revival",
+      "description": "Revives a single ally with 50% HP and 75% Turn Meter. Places a 50% [Increase ATK] buff and a 60% [Increase DEF] buff on that ally for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Temporal Scholar [P]",
+      "description": "Whenever an enemy Champion’s passive skill activates, fills this Champion’s Turn Meter by 30%. Occurs once per turn."
+    }
+  ],
+  "skills_text": [
+    "Bejeweled Club: Attacks 1 enemy. Has a 40% chance of decreasing the cooldown of a random ally's skill by 1 turn. Cannot decrease this Champion's cooldowns. Also heals the ally who had their skill cooldown decreased by 10% of this Champion's MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Primeval Secret: Places an [Unkillable] buff and a [Counterattack] buff on a single ally for 2 turns. Also decreases the cooldown of all that ally's skills by 2 turns. This skill's cooldown cannot be decreased or reset. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Coccoon of Revival: Revives a single ally with 50% HP and 75% Turn Meter. Places a 50% [Increase ATK] buff and a 60% [Increase DEF] buff on that ally for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Temporal Scholar [P]: Whenever an enemy Champion’s passive skill activates, fills this Champion’s Turn Meter by 30%. Occurs once per turn."
   ]
 }

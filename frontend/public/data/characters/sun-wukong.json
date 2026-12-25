@@ -545,5 +545,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gotcha!",
+      "description": "Attacks 1 enemy. Has a 25% chance of placing a [Stun] debuff for 1 turn. The chance increases to 50% if the target has any buffs.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Staff of Wonder",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target’s DEF. Will attack all remaining enemies with any surplus damage if the target is killed. This attack will also ignore 50% of the target’s DEF. This attack cannot be critical. If the initial target survives, places a [Sheep] debuff on them for 1 turn. This debuff cannot be blocked.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Now You See Us",
+      "description": "Attacks all enemies. Before attacking, steals all buffs from all enemies and then places a [Block Buffs] debuff on them for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unbeatable Wukong [P]",
+      "description": "Revives this Champion with 100% HP and 100% Turn Meter 3 turns after they were killed."
+    }
+  ],
+  "skills_text": [
+    "Gotcha!: Attacks 1 enemy. Has a 25% chance of placing a [Stun] debuff for 1 turn. The chance increases to 50% if the target has any buffs. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown",
+    "Staff of Wonder: Attacks 1 enemy. Will ignore 50% of the target’s DEF. Will attack all remaining enemies with any surplus damage if the target is killed. This attack will also ignore 50% of the target’s DEF. This attack cannot be critical. If the initial target survives, places a [Sheep] debuff on them for 1 turn. This debuff cannot be blocked. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5*ATK; Multiplier: Remaining Damage Amount; Rating: Godlike - View Breakdown",
+    "Now You See Us: Attacks all enemies. Before attacking, steals all buffs from all enemies and then places a [Block Buffs] debuff on them for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Unbeatable Wukong [P]: Revives this Champion with 100% HP and 100% Turn Meter 3 turns after they were killed."
   ]
 }

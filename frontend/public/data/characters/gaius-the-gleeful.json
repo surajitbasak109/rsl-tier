@@ -541,5 +541,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Chuckling Sickles",
+      "description": "Attacks 1 enemy 2 times. Grants an Extra Turn if this attack kills an enemy.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Jester's Remedy",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Sleep] debuff on each enemy for 1 turn. Also has a 75% chance of placing 2 [Bomb] debuffs on each enemy that detonate after 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Sleep",
+        "Bomb"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown",
+        "Bomb Multiplier: 5*ATK"
+      ]
+    },
+    {
+      "name": "Explosive Wit",
+      "description": "Attacks 1 enemy 2 times. The first hit instantly detonates all [Bomb] debuffs on the target. The second hit will ignore all [Unkillable] buffs on the target.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mad Bomber [P]",
+      "description": "When attacked, has a 30% chance of placing a [Bomb] debuff on the attacker that detonates after 2 turns. Occurs once per hit. The damage dealt by the [Bomb] debuffs is based on this Champion's ATK. Instantly detonates all [Bomb] debuffs on all enemies whenever this Champion is killed.",
+      "effects": [
+        "Bomb"
+      ],
+      "multipliers": [
+        "Bomb Multiplier: 5*ATK"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Chuckling Sickles: Attacks 1 enemy 2 times. Grants an Extra Turn if this attack kills an enemy. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.8*ATK; Rating: Strong - View Breakdown",
+    "Jester's Remedy: Attacks all enemies. Has a 75% chance of placing a [Sleep] debuff on each enemy for 1 turn. Also has a 75% chance of placing 2 [Bomb] debuffs on each enemy that detonate after 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown; Bomb Multiplier: 5*ATK",
+    "Explosive Wit: Attacks 1 enemy 2 times. The first hit instantly detonates all [Bomb] debuffs on the target. The second hit will ignore all [Unkillable] buffs on the target. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.9*ATK; Rating: Legendary - View Breakdown",
+    "Mad Bomber [P]: When attacked, has a 30% chance of placing a [Bomb] debuff on the attacker that detonates after 2 turns. Occurs once per hit. The damage dealt by the [Bomb] debuffs is based on this Champion's ATK. Instantly detonates all [Bomb] debuffs on all enemies whenever this Champion is killed. | Bomb Multiplier: 5*ATK"
   ]
 }

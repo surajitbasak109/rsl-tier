@@ -503,5 +503,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Talonrake",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 30% chance to extend the duration of all debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sickle Boomerangs",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Leech] debuff on all enemies for 2 turns. Also places a 50% [Decrease ACC] debuff on enemies under 2 or more debuffs for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Leech",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Plumedart",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of stealing all [Block Debuffs] buffs from all enemies. If at least 1 [Block Debuffs] buff was stolen from the enemy, places a [Block Debuffs] buff on all allies for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bird of Prey [P]",
+      "description": "This Champion’s C. DMG increases by 1% for every 10 points of ACC they have. Grants an Extra Turn after this Champions uses any 3 skills."
+    }
+  ],
+  "skills_text": [
+    "Talonrake: Attacks 1 enemy 3 times. Each hit has a 30% chance to extend the duration of all debuffs on the target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.1*ATK; Rating: Strong - View Breakdown",
+    "Sickle Boomerangs: Attacks all enemies. Has a 75% chance of placing a 30% [Decrease SPD] debuff and a [Leech] debuff on all enemies for 2 turns. Also places a 50% [Decrease ACC] debuff on enemies under 2 or more debuffs for 2 turns. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown",
+    "Plumedart: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of stealing all [Block Debuffs] buffs from all enemies. If at least 1 [Block Debuffs] buff was stolen from the enemy, places a [Block Debuffs] buff on all allies for 1 turn. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Bird of Prey [P]: This Champion’s C. DMG increases by 1% for every 10 points of ACC they have. Grants an Extra Turn after this Champions uses any 3 skills."
   ]
 }

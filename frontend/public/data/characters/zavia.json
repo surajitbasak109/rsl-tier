@@ -514,5 +514,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Transfix",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 40% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Poison Rain",
+      "description": "Attacks all enemies 2 times. Each hit has a 50% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Deadly Catalyst",
+      "description": "Attacks all enemies. Instantly activates all [Poison] debuffs on all enemies. Enemies killed by this skill cannot be revived.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Calamitous Partner",
+      "description": "Attacks 1 enemy. Applies a [Debuff Spread] effect, taking 4 random debuffs from the target and placing them on all enemies. [Only available when Belanor is on the same team.]",
+      "cooldown": "5 Turns",
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Transfix: Attacks 1 enemy 3 times. Each hit has a 40% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 1.1*ATK; Rating: Strong - View Breakdown",
+    "Poison Rain: Attacks all enemies 2 times. Each hit has a 50% chance of placing a 5% [Poison] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
+    "Deadly Catalyst: Attacks all enemies. Instantly activates all [Poison] debuffs on all enemies. Enemies killed by this skill cannot be revived. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 4.1*ATK; Rating: Strong - View Breakdown",
+    "Calamitous Partner: Attacks 1 enemy. Applies a [Debuff Spread] effect, taking 4 random debuffs from the target and placing them on all enemies. [Only available when Belanor is on the same team.] (5 Turns) | Multiplier: 4*ATK; Rating: Strong - View Breakdown"
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Baron",
   "source_url": "https://hellhades.com/raid/champions/baron/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/baron-splash-artwork.png",
+  "image_url": "/assets/images/baron.png",
   "faction": "Bannerlords",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -507,5 +507,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Trample",
+      "description": "Attacks 1 enemy. Will attack all remaining enemies with any surplus damage if the target is killed.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Multiplier: Remaining Damage Amount",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Split Asunder",
+      "description": "Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. This debuff is guaranteed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Righteous Charge",
+      "description": "Attacks 1 enemy. Damage increases according to the number of buffs on this Champion.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*3*(1+Active Buff Count*0.25)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Skypiercer",
+      "description": "Attacks all enemies. Will ignore [Shield] buffs and [Block Damage] buffs, as well as 50% of the target's DEF.",
+      "cooldown": "4 Turns",
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Trample: Attacks 1 enemy. Will attack all remaining enemies with any surplus damage if the target is killed. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.6*ATK; Multiplier: Remaining Damage Amount; Rating: Strong - View Breakdown",
+    "Split Asunder: Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. This debuff is guaranteed. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown",
+    "Righteous Charge: Attacks 1 enemy. Damage increases according to the number of buffs on this Champion. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: ATK*3*(1+Active Buff Count*0.25); Rating: Legendary - View Breakdown",
+    "Skypiercer: Attacks all enemies. Will ignore [Shield] buffs and [Block Damage] buffs, as well as 50% of the target's DEF. (4 Turns) | Multiplier: 4.3*ATK; Rating: Godlike - View Breakdown"
   ]
 }

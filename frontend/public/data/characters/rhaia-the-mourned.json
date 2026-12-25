@@ -534,5 +534,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Anguish & Agony",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 15% of the target’s DEF. Heals this Champion by 30% of the damage inflicted. Grants an Extra Turn if this attack kills the target.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Legacy Of Despair",
+      "description": "Attacks 1 enemy 2 times. Before attacking, has a 75% chance of placing a 25% [Weaken] debuff on the target for 2 turns. Will ignore 15% of the target's DEF and any [Block Damage] buffs. Will also ignore an additional 5% of the target's DEF for each buff on this Champion (stacks up to 35%). Reduces the cooldown of this Champion’s Discordant Fury skill by 1 turn and places a [Stun] debuff on all enemies for 1 turn if this attack kills the target. This debuff cannot be resisted or blocked.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.65*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Discordant Fury",
+      "description": "Attacks all enemies 3 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Each hit has a 75% chance of stealing 1 random buff from each enemy. Fills this Champion’s Turn Meter by 10% for each buff stolen.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.65*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Corrupted Majesty [P]",
+      "description": "This Champion deals 30% more damage while they’re under 3 or more buffs. While this Champion is under an [Increase ATK] buff, a [Block Debuffs] buff, and a [Veil] or a [Perfect Veil] buff at the same time, prevents this Champion's death and their debuffs and instant effects also cannot be resisted."
+    }
+  ],
+  "skills_text": [
+    "Anguish & Agony: Attacks 1 enemy 2 times. Each hit will ignore 15% of the target’s DEF. Heals this Champion by 30% of the damage inflicted. Grants an Extra Turn if this attack kills the target. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.7*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Legacy Of Despair: Attacks 1 enemy 2 times. Before attacking, has a 75% chance of placing a 25% [Weaken] debuff on the target for 2 turns. Will ignore 15% of the target's DEF and any [Block Damage] buffs. Will also ignore an additional 5% of the target's DEF for each buff on this Champion (stacks up to 35%). Reduces the cooldown of this Champion’s Discordant Fury skill by 1 turn and places a [Stun] debuff on all enemies for 1 turn if this attack kills the target. This debuff cannot be resisted or blocked. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2.65*ATK; Rating: Godlike - View Breakdown",
+    "Discordant Fury: Attacks all enemies 3 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Each hit has a 75% chance of stealing 1 random buff from each enemy. Fills this Champion’s Turn Meter by 10% for each buff stolen. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 1.65*ATK; Rating: Legendary - View Breakdown",
+    "Corrupted Majesty [P]: This Champion deals 30% more damage while they’re under 3 or more buffs. While this Champion is under an [Increase ATK] buff, a [Block Debuffs] buff, and a [Veil] or a [Perfect Veil] buff at the same time, prevents this Champion's death and their debuffs and instant effects also cannot be resisted."
   ]
 }

@@ -523,5 +523,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Heavy Blow",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lower Visor",
+      "description": "Places a 15% [Continuous Heal] buff and a 60% [Increase DEF] buff on all allies for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Continuous Heal",
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Last Breath",
+      "description": "Attacks all enemies. Damage increases according to the amount of HP this Champion has lost.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Valorous [P]",
+      "description": "Places an [Unkillable] buff on this Champion for 1 turn if incoming damage exceeds 15% MAX HP in one attack.",
+      "cooldown": "2 Turns",
+      "effects": [
+        "Unkillable"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Heavy Blow: Attacks 1 enemy. Has a 75% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Lower Visor: Places a 15% [Continuous Heal] buff and a 60% [Increase DEF] buff on all allies for 2 turns. (3 Turns) | Books: Level 1: Cooldown -1",
+    "Last Breath: Attacks all enemies. Damage increases according to the amount of HP this Champion has lost. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.25*HP; Rating: Strong - View Breakdown",
+    "Valorous [P]: Places an [Unkillable] buff on this Champion for 1 turn if incoming damage exceeds 15% MAX HP in one attack. (2 Turns)"
   ]
 }

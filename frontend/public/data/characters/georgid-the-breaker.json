@@ -89,8 +89,64 @@
     "pvp_stats": "C.RATE, C.DMG, ATK",
     "pvp_sets": "Lethal/Savage, Cruel, Stoneskin"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Breaker Suite",
+      "description": "Attacks 1 enemy 2 times. Has a 30% chance of repeating the attack.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "March of Tin",
+      "description": "Attacks all enemies. Decreases the Turn Meters of all targets by 30%. This effect cannot be resisted. Places an [Unkillable] buff on this Champion for 1 turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Deadly Ballet",
+      "description": "Attacks 1 enemy. Will ignore [Strengthen] , [Stone Skin] , [Unkillable] , [Block Damage] , [Increase DEF] , [Ally Protection] , and [Shield] buffs. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crack Any Shell [P]",
+      "description": "Has a 50% chance for this Champion to ignore 50% of the target's DEF from each hit placed by this Champion's skills."
+    }
+  ],
+  "skills_text": [
+    "Breaker Suite: Attacks 1 enemy 2 times. Has a 30% chance of repeating the attack. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.7*ATK; Rating: Godlike - View Breakdown",
+    "March of Tin: Attacks all enemies. Decreases the Turn Meters of all targets by 30%. This effect cannot be resisted. Places an [Unkillable] buff on this Champion for 1 turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Deadly Ballet: Attacks 1 enemy. Will ignore [Strengthen] , [Stone Skin] , [Unkillable] , [Block Damage] , [Increase DEF] , [Ally Protection] , and [Shield] buffs. Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.7*ATK; Rating: Godlike - View Breakdown",
+    "Crack Any Shell [P]: Has a 50% chance for this Champion to ignore 50% of the target's DEF from each hit placed by this Champion's skills."
+  ],
   "tip": null,
   "ratings": [
     {

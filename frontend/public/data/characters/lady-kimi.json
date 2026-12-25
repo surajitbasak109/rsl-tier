@@ -559,5 +559,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Lady's Touch",
+      "description": "Attacks 1 enemy, then attacks the enemy with the highest Turn Meter. Will attack the same enemy twice if the initial target also has the highest Turn Meter. The second hit has a 50% chance of decreasing the target’s Turn Meter by 15%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flurry of Petals",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 30% [Decrease SPD] debuff for 2 turns. Also has a 75% chance of decreasing each target’s Turn Meter by 15%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spirit Flux",
+      "description": "Removes one random buff from each enemy, then has a 75% chance of placing a [Block Buffs] debuff for 2 turns on enemies who have buffs removed. Also fills the Turn Meters of all allies by 15% and places a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Buffs",
+        "Increase Accuracy",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Imperious [P]",
+      "description": "Whenever this Champion places a debuff on an enemy, also decreases that enemy’s Turn Meter by 5% for each debuff placed. Whenever this Champion or an ally receives a debuff, fills their Turn Meter by 5% for each debuff received."
+    }
+  ],
+  "skills_text": [
+    "Lady's Touch: Attacks 1 enemy, then attacks the enemy with the highest Turn Meter. Will attack the same enemy twice if the initial target also has the highest Turn Meter. The second hit has a 50% chance of decreasing the target’s Turn Meter by 15%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 2.4*ATK; Rating: Average - View Breakdown",
+    "Flurry of Petals: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a 30% [Decrease SPD] debuff for 2 turns. Also has a 75% chance of decreasing each target’s Turn Meter by 15%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.2*ATK; Rating: Average - View Breakdown",
+    "Spirit Flux: Removes one random buff from each enemy, then has a 75% chance of placing a [Block Buffs] debuff for 2 turns on enemies who have buffs removed. Also fills the Turn Meters of all allies by 15% and places a 50% [Increase ACC] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Imperious [P]: Whenever this Champion places a debuff on an enemy, also decreases that enemy’s Turn Meter by 5% for each debuff placed. Whenever this Champion or an ally receives a debuff, fills their Turn Meter by 5% for each debuff received."
   ]
 }

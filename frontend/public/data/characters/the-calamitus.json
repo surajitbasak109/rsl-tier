@@ -555,5 +555,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Reaping Cull",
+      "description": "Attacks 1 enemy 2 times. Each hit has an extra 20% chance of inflicting a critical hit. Each hit restores this Champion's destroyed MAX HP, equal to the damage inflicted. Each hit also heals this Champion by 30% of the damage inflicted. Grants an Extra Turn if this attack kills an enemy.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Horde of Calamity",
+      "description": "Attacks 1 enemy 4 times. Each hit has an extra 20% chance of inflicting a critical hit. The first hit will ignore 10% of the target's DEF. Each subsequent hit will ignore an additional 5% of the target's DEF. The first hit places a [Block Buffs] debuff for 2 turns. The second hit places a 60% [Decrease DEF] debuff for 2 turns. The third hit places a 25% [Weaken] debuff for 2 turns. The fourth hit places a 30% [Decrease SPD] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Defense",
+        "Weaken",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Necroclysm",
+      "description": "Attacks all enemies. This attack is always critical, and will ignore 20% of each enemy's DEF. If this attack kills an enemy, places an [Unkillable] buff on this Champion for 1 turn. If this attack kills 2 or more enemies, places an [Unkillable] buff on this Champion for 2 turns instead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Immortal Creation [P]",
+      "description": "At the start of this Champion's turn, places a [Shield] buff equal to 50% of this Champion's MAX HP on them for 1 turn. Also places a 50% [Increase ATK] buff on this Champion for 1 turn.",
+      "effects": [
+        "Shield",
+        "Increase Attack"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.5*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Reaping Cull: Attacks 1 enemy 2 times. Each hit has an extra 20% chance of inflicting a critical hit. Each hit restores this Champion's destroyed MAX HP, equal to the damage inflicted. Each hit also heals this Champion by 30% of the damage inflicted. Grants an Extra Turn if this attack kills an enemy. | Books: Level 1: Damage +20% | Multiplier: 2.1*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Horde of Calamity: Attacks 1 enemy 4 times. Each hit has an extra 20% chance of inflicting a critical hit. The first hit will ignore 10% of the target's DEF. Each subsequent hit will ignore an additional 5% of the target's DEF. The first hit places a [Block Buffs] debuff for 2 turns. The second hit places a 60% [Decrease DEF] debuff for 2 turns. The third hit places a 25% [Weaken] debuff for 2 turns. The fourth hit places a 30% [Decrease SPD] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 1.8*ATK; Rating: Godlike - View Breakdown",
+    "Necroclysm: Attacks all enemies. This attack is always critical, and will ignore 20% of each enemy's DEF. If this attack kills an enemy, places an [Unkillable] buff on this Champion for 1 turn. If this attack kills 2 or more enemies, places an [Unkillable] buff on this Champion for 2 turns instead. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1 | Multiplier: 4.8*ATK; Rating: Legendary - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Immortal Creation [P]: At the start of this Champion's turn, places a [Shield] buff equal to 50% of this Champion's MAX HP on them for 1 turn. Also places a 50% [Increase ATK] buff on this Champion for 1 turn. | Shield Multiplier: 0.5*HP"
   ]
 }

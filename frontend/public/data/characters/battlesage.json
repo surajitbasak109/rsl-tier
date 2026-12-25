@@ -3,7 +3,7 @@
   "name": "Battlesage",
   "source_url": "https://hellhades.com/raid/champions/battlesage/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Battlesage.jpg",
+  "image_url": "/assets/images/battlesage.png",
   "faction": "High Elves",
   "affinity": "Void",
   "overall_rating": 3.5,
@@ -538,5 +538,49 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Lightning Slash",
+      "description": "Attacks all enemies.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Nature's Touch",
+      "description": "Places a 50% [Increase ATK] buff on all allies for 2 turns, then removes all debuffs on all allies. This buff cannot be removed.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Mother's Embrace",
+      "description": "Places a [Revive On Death] buff on a target ally for 3 turns. The ally will instantly revive if killed.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Lightning Slash: Attacks all enemies. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 2.8*ATK; Rating: Weak - View Breakdown",
+    "Nature's Touch: Places a 50% [Increase ATK] buff on all allies for 2 turns, then removes all debuffs on all allies. This buff cannot be removed. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Mother's Embrace: Places a [Revive On Death] buff on a target ally for 3 turns. The ally will instantly revive if killed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

@@ -507,5 +507,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Guerrilla Tactics",
+      "description": "Attacks 1 enemy 2 times. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill. The damage dealt by this Champion and the ally joining the attack will be increased by 10% for each debuff on the target (stacks up to 100%).",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Draconic Retribution",
+      "description": "Attacks 1 enemy 3 times. Each hit will ignore 10% of the target’s DEF for each debuff on the target (stacks up to 50%). Each hit will also increase this Champion’s ATK by 10% (stacks up to 50%). Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wrath of the Legion",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Places an extra hit on enemies under any debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Survival At All Costs [P]",
+      "description": "Fills this Champion's Turn Meter by 5% whenever an enemy or an ally receives a debuff."
+    }
+  ],
+  "skills_text": [
+    "Guerrilla Tactics: Attacks 1 enemy 2 times. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill. The damage dealt by this Champion and the ally joining the attack will be increased by 10% for each debuff on the target (stacks up to 100%). | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 2*ATK; Rating: Godlike - View Breakdown",
+    "Draconic Retribution: Attacks 1 enemy 3 times. Each hit will ignore 10% of the target’s DEF for each debuff on the target (stacks up to 50%). Each hit will also increase this Champion’s ATK by 10% (stacks up to 50%). Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.1*ATK; Rating: Godlike - View Breakdown",
+    "Wrath of the Legion: Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Places an extra hit on enemies under any debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Survival At All Costs [P]: Fills this Champion's Turn Meter by 5% whenever an enemy or an ally receives a debuff."
   ]
 }

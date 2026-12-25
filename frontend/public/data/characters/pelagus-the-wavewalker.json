@@ -525,5 +525,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wavethrust",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of stealing 5% of the target's Turn Meter. Fills all allies' Turn Meters by an amount equal to the total amount of Turn Meter stolen.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rip Current",
+      "description": "Removes all buffs from all enemies. Then has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Relentless Tide",
+      "description": "Has a 75% chance of placing a [Block Passive Skills] debuff and an [Enfeeble] debuff on a target enemy for 2 turns. Also steals all Turn Meter from the target.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Passive Skills",
+        "Enfeeble"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Crushing Depths [P]",
+      "description": "Places a 100% [Ensnare] debuff on the enemy with the lowest Turn Meter for 2 turns at the end of this Champion's turn. This debuff cannot be resisted. Whenever an enemy has their Turn Meter increased by a skill, also fills this Champion’s Turn Meter by 15%. Occurs once per turn.",
+      "effects": [
+        "Ensnare"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wavethrust: Attacks 1 enemy 3 times. Each hit has a 50% chance of stealing 5% of the target's Turn Meter. Fills all allies' Turn Meters by an amount equal to the total amount of Turn Meter stolen. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.2*ATK; Rating: Strong - View Breakdown",
+    "Rip Current: Removes all buffs from all enemies. Then has a 75% chance of placing a 30% [Decrease SPD] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Relentless Tide: Has a 75% chance of placing a [Block Passive Skills] debuff and an [Enfeeble] debuff on a target enemy for 2 turns. Also steals all Turn Meter from the target. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Crushing Depths [P]: Places a 100% [Ensnare] debuff on the enemy with the lowest Turn Meter for 2 turns at the end of this Champion's turn. This debuff cannot be resisted. Whenever an enemy has their Turn Meter increased by a skill, also fills this Champion’s Turn Meter by 15%. Occurs once per turn."
   ]
 }

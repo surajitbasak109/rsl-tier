@@ -524,5 +524,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Devour All Hope",
+      "description": "Attacks 1 enemy. Has a 30% chance of decreasing the duration of 1 random buff if the target is under a [HP Burn] debuff. Also has a 30% chance of decreasing the target’s Turn Meter by 15% if they are under a [Freeze] debuff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +5%",
+        "Level 6: Buff/Debuff Chance +5%",
+        "Level 7: Damage +5%",
+        "Level 8: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cannibal Might",
+      "description": "Places a [Block Debuffs] buff on all allies for 1 turn and a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Frostfire Gale",
+      "description": "Attacks all enemies. Has a 70% chance of placing a [Freeze] debuff for 1 turn on enemies whose ATK is higher than their DEF. Has a 70% chance of placing a [HP Burn] debuff for 1 turn on enemies whose DEF is equal to or higher than their ATK.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Twisted Hunger [P]",
+      "description": "Heals all allies by 5% of their MAX HP every time an enemy under a [HP Burn] debuff gets a turn. Fills the Turn Meters of all allies by 10% every time an enemy under a [Freeze] debuff gets a turn.",
+      "multipliers": [
+        "Heal Multiplier: 0.05*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Devour All Hope: Attacks 1 enemy. Has a 30% chance of decreasing the duration of 1 random buff if the target is under a [HP Burn] debuff. Also has a 30% chance of decreasing the target’s Turn Meter by 15% if they are under a [Freeze] debuff. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +5%; Level 6: Buff/Debuff Chance +5%; Level 7: Damage +5%; Level 8: Buff/Debuff Chance +5% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Cannibal Might: Places a [Block Debuffs] buff on all allies for 1 turn and a 25% [Strengthen] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Frostfire Gale: Attacks all enemies. Has a 70% chance of placing a [Freeze] debuff for 1 turn on enemies whose ATK is higher than their DEF. Has a 70% chance of placing a [HP Burn] debuff for 1 turn on enemies whose DEF is equal to or higher than their ATK. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Average - View Breakdown",
+    "Twisted Hunger [P]: Heals all allies by 5% of their MAX HP every time an enemy under a [HP Burn] debuff gets a turn. Fills the Turn Meters of all allies by 10% every time an enemy under a [Freeze] debuff gets a turn. | Heal Multiplier: 0.05*Target Max HP"
   ]
 }

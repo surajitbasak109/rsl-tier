@@ -3,7 +3,7 @@
   "name": "Arix",
   "source_url": "https://hellhades.com/raid/champions/arix/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/07/arix-splash.png",
+  "image_url": "/assets/images/arix.png",
   "faction": "Knight Revenant",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -541,5 +541,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Deathly Arts",
+      "description": "Attacks all enemies. Has a 25% chance of removing 1 random buff from each target.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thornchain Malison",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Stun] debuff for 1 turn. Transfers a random debuff from this Champion to the targets that receive [Stun] debuffs from this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Warped Guidance",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Cynical [P]",
+      "description": "Fills this Champion’s Turn Meter by 5% each time an ally inflicts a critical hit. Heals this Champion by 5% of their MAX HP each time an enemy inflicts a critical hit.",
+      "multipliers": [
+        "Heal Multiplier: 0.05*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Deathly Arts: Attacks all enemies. Has a 25% chance of removing 1 random buff from each target. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.22*HP; Rating: Weak - View Breakdown",
+    "Thornchain Malison: Attacks all enemies. Has a 50% chance of placing a [Stun] debuff for 1 turn. Transfers a random debuff from this Champion to the targets that receive [Stun] debuffs from this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.35*HP; Rating: Strong - View Breakdown",
+    "Warped Guidance: Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Cynical [P]: Fills this Champion’s Turn Meter by 5% each time an ally inflicts a critical hit. Heals this Champion by 5% of their MAX HP each time an enemy inflicts a critical hit. | Heal Multiplier: 0.05*HP"
   ]
 }

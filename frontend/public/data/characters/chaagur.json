@@ -3,7 +3,7 @@
   "name": "Chaagur",
   "source_url": "https://hellhades.com/raid/champions/chaagur/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/12/chaguur-splash.png",
+  "image_url": "/assets/images/chaagur.png",
   "faction": "Lizardmen",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -580,5 +580,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Stupor",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Sleep] debuff for 1 turn.",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Venom Storm",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a 5% [Poison] debuff for 4 turns. The second hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 3 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Heart Stopper",
+      "description": "Attacks 1 enemy, then attacks 1 time at random. If the target is under a [Poison] debuff, will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Grants an Extra Turn if this attack kills an enemy. Also resets the cooldown of the Venom Storm skill if this attack kills 2 enemies.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.9*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Constant Agony [P]",
+      "description": "Instantly attacks enemies with the default skill whenever they receive damage from [Poison] debuffs placed by this Champion. When hitting enemies under [Poison] debuffs, heals this Champion by 10% of the damage inflicted.",
+      "multipliers": [
+        "Heal Multiplier: 0.1*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Stupor: Attacks 1 enemy. Has a 50% chance of placing a [Sleep] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown",
+    "Venom Storm: Attacks all enemies 2 times. The first hit has a 75% chance of placing a 5% [Poison] debuff for 4 turns. The second hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 3 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.9*ATK; Rating: Strong - View Breakdown",
+    "Heart Stopper: Attacks 1 enemy, then attacks 1 time at random. If the target is under a [Poison] debuff, will ignore [Shield] , [Block Damage] , and [Unkillable] buffs. Grants an Extra Turn if this attack kills an enemy. Also resets the cooldown of the Venom Storm skill if this attack kills 2 enemies. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 2.9*ATK; Rating: Average - View Breakdown",
+    "Constant Agony [P]: Instantly attacks enemies with the default skill whenever they receive damage from [Poison] debuffs placed by this Champion. When hitting enemies under [Poison] debuffs, heals this Champion by 10% of the damage inflicted. | Heal Multiplier: 0.1*Damage Dealt"
   ]
 }

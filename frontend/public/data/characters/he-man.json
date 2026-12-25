@@ -513,5 +513,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Eternian Slash",
+      "description": "Attacks 1 enemy. Places an extra hit on enemies from The Corrupted. Also fills this Champion’s Turn Meter by 10%. Fills their Turn Meter by an additional 2% for each buff on this Champion.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK+0.12*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Luminous Cleave",
+      "description": "Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Will ignore [Stone Skin] buffs. If this attack kills an enemy, fills the Turn Meters of all allies by 30%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK+0.15*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "I Have The Power!",
+      "description": "Attacks all enemies. The damage inflicted by this skill increases by 10% for each buff placed on this Champion before this skill is used (stacks up to 500%). Resets after this skill is used.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK+0.2*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Master of the Universe [P]",
+      "description": "Increases this Champion’s ATK and HP by 5% for each buff placed on this Champion (stacks up to 50%). Places a 25% [Strengthen] buff on this Champion for 2 turns at the start of each Round. Also places a 25% [Strengthen] buff on this Champion for 2 turns whenever an enemy’s HP drops below 50% after this Champion’s attack. This Champion is immune to [Petrification] debuffs.",
+      "effects": [
+        "Strengthen"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Eternian Slash: Attacks 1 enemy. Places an extra hit on enemies from The Corrupted. Also fills this Champion’s Turn Meter by 10%. Fills their Turn Meter by an additional 2% for each buff on this Champion. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3*ATK+0.12*HP; Rating: Legendary - View Breakdown",
+    "Luminous Cleave: Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Will ignore [Stone Skin] buffs. If this attack kills an enemy, fills the Turn Meters of all allies by 30%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5.5*ATK+0.15*HP; Rating: Godlike - View Breakdown",
+    "I Have The Power!: Attacks all enemies. The damage inflicted by this skill increases by 10% for each buff placed on this Champion before this skill is used (stacks up to 500%). Resets after this skill is used. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.5*ATK+0.2*HP; Rating: Godlike - View Breakdown",
+    "Master of the Universe [P]: Increases this Champion’s ATK and HP by 5% for each buff placed on this Champion (stacks up to 50%). Places a 25% [Strengthen] buff on this Champion for 2 turns at the start of each Round. Also places a 25% [Strengthen] buff on this Champion for 2 turns whenever an enemy’s HP drops below 50% after this Champion’s attack. This Champion is immune to [Petrification] debuffs."
   ]
 }

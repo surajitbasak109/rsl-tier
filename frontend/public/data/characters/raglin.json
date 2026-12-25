@@ -3,7 +3,7 @@
   "name": "Raglin",
   "source_url": "https://hellhades.com/raid/champions/raglin/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Raglin.jpg",
+  "image_url": "/assets/images/raglin.png",
   "faction": "Bannerlords",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -559,5 +559,57 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Repent",
+      "description": "Attacks 1 enemy 3 times. Fills the Turn Meter of 3 random allies by 15%. Allies can only have their Turn Meter filled once per turn by this Skill.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mercy",
+      "description": "Removes all debuffs from all allies, and places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Then heals all allies. The value of the heal is proportional to this Champion's ATK and HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Heal Multiplier: (4*ATK)+(0.2*HP)"
+      ]
+    },
+    {
+      "name": "Miracle",
+      "description": "Revives an ally with 75% HP and 100% Turn Meter. Also decreases the cooldowns of all the revived ally's skills by 3 turns.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Blessed Invocation [P]",
+      "description": "This Champion is immune to [Block Active Skills] debuffs and cooldown increasing effects."
+    }
+  ],
+  "skills_text": [
+    "Repent: Attacks 1 enemy 3 times. Fills the Turn Meter of 3 random allies by 15%. Allies can only have their Turn Meter filled once per turn by this Skill. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 1.6*ATK; Rating: Strong - View Breakdown",
+    "Mercy: Removes all debuffs from all allies, and places a 50% [Increase ACC] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Then heals all allies. The value of the heal is proportional to this Champion's ATK and HP. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10%; Level 4: Heal +10% | Heal Multiplier: (4*ATK)+(0.2*HP)",
+    "Miracle: Revives an ally with 75% HP and 100% Turn Meter. Also decreases the cooldowns of all the revived ally's skills by 3 turns. (3 Turns) | Books: Level 1: Cooldown -1",
+    "Blessed Invocation [P]: This Champion is immune to [Block Active Skills] debuffs and cooldown increasing effects."
   ]
 }

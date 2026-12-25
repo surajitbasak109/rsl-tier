@@ -493,5 +493,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Befoulment",
+      "description": "Attacks 2 times at random. Has a 75% chance of placing a [Hex] debuff for 5 turns. This debuff cannot be resisted. Each critical hit decreases the cooldown of the Not Of This World skill by 1 turn.",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hexreaper",
+      "description": "Attacks all enemies. Damage increases by 50% for each [Hex] debuff on the enemy team. Stacks up to 300%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Not Of This World",
+      "description": "Places a [Perfect Veil] buff on this Champion for 3 turns. Grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Cruel Angel [P]",
+      "description": "Has a 50% chance of placing a [True Fear] debuff on all enemies for 1 turn when an enemy loses 30% or more of their MAX HP in a single hit.",
+      "effects": [
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Befoulment: Attacks 2 times at random. Has a 75% chance of placing a [Hex] debuff for 5 turns. This debuff cannot be resisted. Each critical hit decreases the cooldown of the Not Of This World skill by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10% | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Hexreaper: Attacks all enemies. Damage increases by 50% for each [Hex] debuff on the enemy team. Stacks up to 300%. (5 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Godlike - View Breakdown",
+    "Not Of This World: Places a [Perfect Veil] buff on this Champion for 3 turns. Grants an Extra Turn. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Cruel Angel [P]: Has a 50% chance of placing a [True Fear] debuff on all enemies for 1 turn when an enemy loses 30% or more of their MAX HP in a single hit."
   ]
 }

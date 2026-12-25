@@ -545,5 +545,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Horrendous Strength",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 30% chance of increasing the duration of 1 random debuff on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.07*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wave of Revulsion",
+      "description": "Attacks all enemies. Has a 60% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns on targets who receive the [Provoke] debuff from this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +5%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Festering Dynamo [P]",
+      "description": "Whenever this Champion is attacked, heals all allies by 50% of the damage received. [Only heals by 25% of the damage received from Boss attacks. This Champion only receives half of the heal that all other allies receive.]",
+      "multipliers": [
+        "Heal Multiplier: 0.5*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Eerie Presence [P]",
+      "description": "When attacked, places a [Leech] debuff on the attacker for 2 turns. If the attacker is under a [Provoke] debuff placed by this Champion, also has a 70% chance of increasing the cooldown of a random skill on the attacker by 2 turns. Occurs once per attack.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Horrendous Strength: Attacks 1 enemy 3 times. Each hit has a 30% chance of increasing the duration of 1 random debuff on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5% | Multiplier: 0.07*HP; Rating: Weak - View Breakdown",
+    "Wave of Revulsion: Attacks all enemies. Has a 60% chance of placing a [Provoke] debuff on all enemies for 1 turn. Also has a 60% chance of placing a 50% [Decrease ATK] debuff for 2 turns on targets who receive the [Provoke] debuff from this skill. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +5%; Level 6: Cooldown -1 | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Festering Dynamo [P]: Whenever this Champion is attacked, heals all allies by 50% of the damage received. [Only heals by 25% of the damage received from Boss attacks. This Champion only receives half of the heal that all other allies receive.] | Heal Multiplier: 0.5*Damage Dealt",
+    "Eerie Presence [P]: When attacked, places a [Leech] debuff on the attacker for 2 turns. If the attacker is under a [Provoke] debuff placed by this Champion, also has a 70% chance of increasing the cooldown of a random skill on the attacker by 2 turns. Occurs once per attack. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%"
   ]
 }

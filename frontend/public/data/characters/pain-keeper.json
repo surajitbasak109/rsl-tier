@@ -517,5 +517,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Unflagging Advance",
+      "description": "Attacks 1 enemy 2 times. Fills this Champion's Turn Meter by 10%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%",
+        "Level 5: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: DEF+ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spectacular Sweep",
+      "description": "Attacks all enemies, then heals all allies by 15% of this Champion's MAX HP.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Heal +10%",
+        "Level 5: Heal +15%",
+        "Level 6: Damage +15%",
+        "Level 7: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.12*HP+2*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "Combat Tactics",
+      "description": "Decreases the cooldowns of all ally skills by 1 turn. This skill can have its cooldown reduced by other skills that reduce cooldowns by 1 turn.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Unflagging Advance: Attacks 1 enemy 2 times. Fills this Champion's Turn Meter by 10%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10%; Level 5: Damage +10% | Multiplier: DEF+ATK; Rating: Weak - View Breakdown",
+    "Spectacular Sweep: Attacks all enemies, then heals all allies by 15% of this Champion's MAX HP. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Damage +5%; Level 4: Heal +10%; Level 5: Heal +15%; Level 6: Damage +15%; Level 7: Cooldown -1 | Multiplier: 0.12*HP+2*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.15*HP",
+    "Combat Tactics: Decreases the cooldowns of all ally skills by 1 turn. This skill can have its cooldown reduced by other skills that reduce cooldowns by 1 turn. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1"
   ]
 }

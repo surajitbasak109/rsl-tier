@@ -541,5 +541,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Molten Pummeling",
+      "description": "Attacks 1 enemy. Has a 20% chance of decreasing the duration of all buffs by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fearless Charge",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 3 turns, then attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. Has a 75% chance of placing a [Stun] debuff for 2 turns instead if the target is under two or more buffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.1*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battle Storm",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. Also places a 50% [Decrease ATK] debuff on all enemies for 2 turns if Iron Brago is under an [Increase DEF] buff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bestow Strength [P]",
+      "description": "Increases the DEF of all allies by 10% of this Champion’s DEF."
+    }
+  ],
+  "skills_text": [
+    "Molten Pummeling: Attacks 1 enemy. Has a 20% chance of decreasing the duration of all buffs by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.6*DEF; Rating: Strong - View Breakdown",
+    "Fearless Charge: Places a 60% [Increase DEF] buff on all allies for 3 turns, then attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. Has a 75% chance of placing a [Stun] debuff for 2 turns instead if the target is under two or more buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 5.1*DEF; Rating: Legendary - View Breakdown",
+    "Battle Storm: Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. Also places a 50% [Decrease ATK] debuff on all enemies for 2 turns if Iron Brago is under an [Increase DEF] buff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 3.7*DEF; Rating: Strong - View Breakdown",
+    "Bestow Strength [P]: Increases the DEF of all allies by 10% of this Champion’s DEF."
   ]
 }

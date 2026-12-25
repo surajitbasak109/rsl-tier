@@ -559,5 +559,77 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Jagged Knuckles",
+      "description": "Attacks 1 enemy. Places a [Shield] buff on this Champion equal to 10% of this Champion's MAX HP for 2 turns. The [Shield] 's value increases by 1% for each [Poison] debuff on the target.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Shield +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.1*HP+(0.01*HP*Poison Count)"
+      ]
+    },
+    {
+      "name": "Fetid Eruption",
+      "description": "Attacks all enemies. Has a 75% chance of decreasing the Turn Meters by 15% of enemies under 1 or more [Poison] debuffs. Also has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns on enemies under 2 or more [Poison] debuffs. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies under 3 or more [Poison] debuffs. [Instantly activates this skill when this Champion is revived by Rian the Conjurer.]",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Soul Bounty",
+      "description": "Places a 25% [Strengthen] buff on all allies for 2 turns and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Call of the Cage [P]",
+      "description": "When attacked, has a 50% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Whenever an ally is attacked while under a [Strengthen] buff, has a 50% chance of placing a [Provoke] debuff on the attacker for 1 turn. Increases this Champion’s MAX HP by 5% whenever an enemy receives damage from a [Poison] debuff placed by this Champion. Whenever an enemy receives damage from a [Poison] debuff placed by this Champion, also destroys their MAX HP by 5%. [Cannot destroy a single Champion's MAX HP by more than 25% in one Battle. Will not destroy Bosses' MAX HP. Cannot increase this Champion's MAX HP by more than 50%.]",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Jagged Knuckles: Attacks 1 enemy. Places a [Shield] buff on this Champion equal to 10% of this Champion's MAX HP for 2 turns. The [Shield] 's value increases by 1% for each [Poison] debuff on the target. | Books: Level 1: Damage +5%; Level 2: Shield +5%; Level 3: Damage +10%; Level 4: Shield +10% | Multiplier: 0.22*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.1*HP+(0.01*HP*Poison Count)",
+    "Fetid Eruption: Attacks all enemies. Has a 75% chance of decreasing the Turn Meters by 15% of enemies under 1 or more [Poison] debuffs. Also has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns on enemies under 2 or more [Poison] debuffs. Has a 75% chance of placing a [Stun] debuff for 1 turn on enemies under 3 or more [Poison] debuffs. [Instantly activates this skill when this Champion is revived by Rian the Conjurer.] (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Soul Bounty: Places a 25% [Strengthen] buff on all allies for 2 turns and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Call of the Cage [P]: When attacked, has a 50% chance of placing a 5% [Poison] debuff on the attacker for 2 turns. Whenever an ally is attacked while under a [Strengthen] buff, has a 50% chance of placing a [Provoke] debuff on the attacker for 1 turn. Increases this Champion’s MAX HP by 5% whenever an enemy receives damage from a [Poison] debuff placed by this Champion. Whenever an enemy receives damage from a [Poison] debuff placed by this Champion, also destroys their MAX HP by 5%. [Cannot destroy a single Champion's MAX HP by more than 25% in one Battle. Will not destroy Bosses' MAX HP. Cannot increase this Champion's MAX HP by more than 50%.] | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%"
   ]
 }

@@ -517,5 +517,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "The Hand of Diamant",
+      "description": "Attacks all enemies. Heals all allies by 5% of this Champion’s MAX HP. Heals by an additional 2% of this Champion’s MAX HP for each buff on this Champion.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP+(0.02*HP*Active Buff Count)"
+      ]
+    },
+    {
+      "name": "Charitable Donation",
+      "description": "Attacks all enemies. Increases the duration of all ally buffs by 1 turn. Fills the Turn Meter of all allies by 20%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Protection Racket",
+      "description": "Places 3 [Intercept] stacks on a target ally. Also places a 50% [Increase RES] buff and a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Intercept",
+        "Increase Resistance",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Kingpin [P]",
+      "description": "Has a 50% chance to convert a debuff into a buff before it is placed on an ally. Works with the following debuffs: - Converts a 25% and 50% [Decrease ATK] debuffs into a 50% [Increase ATK] buff - Converts a 30% and 60% [Decrease DEF] debuffs into a 60% [Increase DEF] buff - Converts a 15% and 30% [Decrease SPD] debuffs into a 30% [Increase SPD] buff - Converts a 15% and 25% [Decrease C. RATE] debuffs into a 30% [Increase C. RATE] buff - Converts a 15% and 25% [Decrease C. DMG] debuffs into a 30% [Increase C. DMG] buff"
+    }
+  ],
+  "skills_text": [
+    "The Hand of Diamant: Attacks all enemies. Heals all allies by 5% of this Champion’s MAX HP. Heals by an additional 2% of this Champion’s MAX HP for each buff on this Champion. | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10% | Multiplier: 3*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP+(0.02*HP*Active Buff Count)",
+    "Charitable Donation: Attacks all enemies. Increases the duration of all ally buffs by 1 turn. Fills the Turn Meter of all allies by 20%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Protection Racket: Places 3 [Intercept] stacks on a target ally. Also places a 50% [Increase RES] buff and a 25% [Strengthen] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Kingpin [P]: Has a 50% chance to convert a debuff into a buff before it is placed on an ally. Works with the following debuffs: - Converts a 25% and 50% [Decrease ATK] debuffs into a 50% [Increase ATK] buff - Converts a 30% and 60% [Decrease DEF] debuffs into a 60% [Increase DEF] buff - Converts a 15% and 30% [Decrease SPD] debuffs into a 30% [Increase SPD] buff - Converts a 15% and 25% [Decrease C. RATE] debuffs into a 30% [Increase C. RATE] buff - Converts a 15% and 25% [Decrease C. DMG] debuffs into a 30% [Increase C. DMG] buff"
   ]
 }

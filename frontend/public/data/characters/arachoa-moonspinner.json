@@ -605,5 +605,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Mesmeric Fangs",
+      "description": "Attacks 1 enemy 2 times. Each hit decreases the target’s Turn Meter by 5%. Each hit decreases the target’s Turn Meter by an additional 5% if the target is under any debuffs placed by this Champion.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Moon-Spider Maw",
+      "description": "Attacks all enemies. Decreases the Turn Meters of all enemies by 50%. Decreases the Turn Meters of all enemies by 100% instead if this skill is used on an Extra Turn or Instant Turn. Places a [True Fear] debuff for 1 turn. Places a [True Fear] debuff for 2 turns instead against enemies whose Turn Meter is fully decreased by this skill and Bosses.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.3*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dark Trance",
+      "description": "Removes all buffs from all enemies. Places a 60% [Decrease DEF] debuff and a [Block Active Skills] debuff on all enemies for 2 turns. Grants an Extra Turn if 8 or more debuffs were placed by this skill.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Spiderscuttle [P]",
+      "description": "Increases this Champion’s SPD by 4 for each debuff placed by this Champion and by 2 for each debuff resisted when this Champion attempts to place debuffs (stacks up to 100). Only counts debuffs placed by this Champion’s skills."
+    }
+  ],
+  "skills_text": [
+    "Mesmeric Fangs: Attacks 1 enemy 2 times. Each hit decreases the target’s Turn Meter by 5%. Each hit decreases the target’s Turn Meter by an additional 5% if the target is under any debuffs placed by this Champion. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 3.3*ATK; Rating: Legendary - View Breakdown",
+    "Moon-Spider Maw: Attacks all enemies. Decreases the Turn Meters of all enemies by 50%. Decreases the Turn Meters of all enemies by 100% instead if this skill is used on an Extra Turn or Instant Turn. Places a [True Fear] debuff for 1 turn. Places a [True Fear] debuff for 2 turns instead against enemies whose Turn Meter is fully decreased by this skill and Bosses. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 5.3*ATK; Rating: Average - View Breakdown",
+    "Dark Trance: Removes all buffs from all enemies. Places a 60% [Decrease DEF] debuff and a [Block Active Skills] debuff on all enemies for 2 turns. Grants an Extra Turn if 8 or more debuffs were placed by this skill. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Spiderscuttle [P]: Increases this Champion’s SPD by 4 for each debuff placed by this Champion and by 2 for each debuff resisted when this Champion attempts to place debuffs (stacks up to 100). Only counts debuffs placed by this Champion’s skills."
   ]
 }

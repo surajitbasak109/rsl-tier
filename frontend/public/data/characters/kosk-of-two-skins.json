@@ -528,5 +528,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Envenomed Sickles",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 15% chance of increasing the duration of all enemy debuffs by 1 turn. If the 2nd hit does not increase the duration of all enemy debuffs, instantly activates all [Poison] debuffs on the target instead.",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "They Will Regret...",
+      "description": "Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ACC] buff on this Champion for 2 turns. The first hit has a 75% chance of placing a 25% [Poison Sensitivity] debuff and two 5% [Poison] debuffs for 2 turns. The second hit applies a [Debuff Spread] effect, taking all [Poison] debuffs and the [Poison Sensitivity] debuff from the target and placing them on all other enemies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Poison Sensitivity",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.9*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Toxic Vitriol",
+      "description": "Attacks all enemies. Places a 50% [Decrease ATK] debuff on all enemies for 2 turns. Increases this Champion’s Turn Meter by 20% for each [Decrease ATK] debuff placed. Instantly activates all [Poison] debuffs on all enemies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Imbibed Immunity [P]",
+      "description": "This Champion is immune to [Poison] , [Stun] , and [Decrease SPD] debuffs. Increases this Champion’s damage dealt by 5% (stacks up to 50%) and Ignore DEF effect by 3% (stacks up to 30%) for each active debuff on the enemy team. Whenever this Champion is attacked by an enemy under a debuff placed by this Champion, counterattacks using their default skill."
+    }
+  ],
+  "skills_text": [
+    "Envenomed Sickles: Attacks 1 enemy 2 times. Each hit has a 15% chance of increasing the duration of all enemy debuffs by 1 turn. If the 2nd hit does not increase the duration of all enemy debuffs, instantly activates all [Poison] debuffs on the target instead. | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 1.9*ATK; Rating: Godlike - View Breakdown",
+    "They Will Regret...: Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ACC] buff on this Champion for 2 turns. The first hit has a 75% chance of placing a 25% [Poison Sensitivity] debuff and two 5% [Poison] debuffs for 2 turns. The second hit applies a [Debuff Spread] effect, taking all [Poison] debuffs and the [Poison Sensitivity] debuff from the target and placing them on all other enemies. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2.9*ATK; Rating: Godlike - View Breakdown",
+    "Toxic Vitriol: Attacks all enemies. Places a 50% [Decrease ATK] debuff on all enemies for 2 turns. Increases this Champion’s Turn Meter by 20% for each [Decrease ATK] debuff placed. Instantly activates all [Poison] debuffs on all enemies. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Imbibed Immunity [P]: This Champion is immune to [Poison] , [Stun] , and [Decrease SPD] debuffs. Increases this Champion’s damage dealt by 5% (stacks up to 50%) and Ignore DEF effect by 3% (stacks up to 30%) for each active debuff on the enemy team. Whenever this Champion is attacked by an enemy under a debuff placed by this Champion, counterattacks using their default skill."
   ]
 }

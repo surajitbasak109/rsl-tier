@@ -564,5 +564,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Surge of Chaos",
+      "description": "Attacks all enemies. Restores 10% of each ally's destroyed MAX HP and heals all allies. The value of the heal is proportional to this Champion's ATK.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 3*ATK"
+      ]
+    },
+    {
+      "name": "Anything for Siroth",
+      "description": "Removes all debuffs from all allies. Then places a 50% [Increase ATK] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's ATK.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 4.5*ATK"
+      ]
+    },
+    {
+      "name": "Running Rampant",
+      "description": "Places a 25% [Fortify] buff and an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Fortify",
+        "Unkillable",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "multipliers": [
+        "Heal Multiplier: HP*1"
+      ]
+    },
+    {
+      "name": "Collector of Pawns [P]",
+      "description": "[Passive Effect] Receives 15% less damage for each alive ally. This Champion is immune to [Fear] and [True Fear] debuffs. Whenever this Champion transforms into their Alternate Form, fully heals this Champion. [Active Effect] Instantly transforms this Champion into their Alternate Form whenever their last living ally is killed. Then grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "multipliers": [
+        "Heal Multiplier: HP*1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Surge of Chaos: Attacks all enemies. Restores 10% of each ally's destroyed MAX HP and heals all allies. The value of the heal is proportional to this Champion's ATK. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 3*ATK; Rating: Average - View Breakdown; Heal Multiplier: 3*ATK",
+    "Anything for Siroth: Removes all debuffs from all allies. Then places a 50% [Increase ATK] buff and a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's ATK. (4 Turns) | Books: Level 1: Cooldown -1 | Shield Multiplier: 4.5*ATK",
+    "Running Rampant: Places a 25% [Fortify] buff and an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns) | Heal Multiplier: HP*1",
+    "Collector of Pawns [P]: [Passive Effect] Receives 15% less damage for each alive ally. This Champion is immune to [Fear] and [True Fear] debuffs. Whenever this Champion transforms into their Alternate Form, fully heals this Champion. [Active Effect] Instantly transforms this Champion into their Alternate Form whenever their last living ally is killed. Then grants an Extra Turn. (4 Turns) | Heal Multiplier: HP*1"
   ]
 }

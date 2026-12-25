@@ -556,5 +556,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Blink Cut",
+      "description": "Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. Also places a [Perfect Veil] buff on this Champion for 1 turn.",
+      "effects": [
+        "Decrease Defense",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Umbral Stingers",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Will ignore 25% of a target's DEF if they are not under a [HP Burn] debuff. Will ignore 50% of a target's DEF if they are under a [HP Burn] debuff. Then, increases the duration of all enemy debuffs by 1 turn.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blisterbug Horde",
+      "description": "Attacks all enemies. Damage increases by 25% against targets under any debuffs. Instantly activates one tick of all [HP Burn] debuffs on all enemies. If an enemy is not under any [HP Burn] debuffs, place a [HP Burn] debuff on them for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Fleshsearer [P]",
+      "description": "Each time this Champion places a [HP Burn] debuff, decreases the target's DEF by 3% (stacks up to 30%). For each [HP Burn] debuff on the enemy team, increase this Champion's C.DMG by 10% (stacks up to 100%). Whenever an enemy [HP Burn] debuff activates, increase this Champion's ATK by 5% (stacks up to 50%). Resets each Round."
+    }
+  ],
+  "skills_text": [
+    "Blink Cut: Attacks 1 enemy. Places a 60% [Decrease DEF] debuff for 2 turns. Also places a [Perfect Veil] buff on this Champion for 1 turn. | Books: Level 1: Damage +20% | Multiplier: 3.9*ATK; Rating: Legendary - View Breakdown",
+    "Umbral Stingers: Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Will ignore 25% of a target's DEF if they are not under a [HP Burn] debuff. Will ignore 50% of a target's DEF if they are under a [HP Burn] debuff. Then, increases the duration of all enemy debuffs by 1 turn. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "Blisterbug Horde: Attacks all enemies. Damage increases by 25% against targets under any debuffs. Instantly activates one tick of all [HP Burn] debuffs on all enemies. If an enemy is not under any [HP Burn] debuffs, place a [HP Burn] debuff on them for 2 turns. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Fleshsearer [P]: Each time this Champion places a [HP Burn] debuff, decreases the target's DEF by 3% (stacks up to 30%). For each [HP Burn] debuff on the enemy team, increase this Champion's C.DMG by 10% (stacks up to 100%). Whenever an enemy [HP Burn] debuff activates, increase this Champion's ATK by 5% (stacks up to 50%). Resets each Round."
   ]
 }

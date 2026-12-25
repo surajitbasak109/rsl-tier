@@ -545,5 +545,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Syphon Symbol",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a [Leech] debuff for 2 turns.",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rune of Battle",
+      "description": "Places a 50% [Increase ATK] buff on all allies for 2 turns, then fills the Turn Meters of all allies by 25%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Purity Sigil",
+      "description": "Removes all debuffs from all allies, then heals all allies by 25% of this Champion's MAX HP. Places a 15% [Continuous Heal] buff for 2 turns on allies that have a debuff removed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Syphon Symbol: Attacks 1 enemy. Has a 35% chance of placing a [Leech] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.3*DEF; Rating: Weak - View Breakdown",
+    "Rune of Battle: Places a 50% [Increase ATK] buff on all allies for 2 turns, then fills the Turn Meters of all allies by 25%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Purity Sigil: Removes all debuffs from all allies, then heals all allies by 25% of this Champion's MAX HP. Places a 15% [Continuous Heal] buff for 2 turns on allies that have a debuff removed. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: 0.25*HP"
   ]
 }

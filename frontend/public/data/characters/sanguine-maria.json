@@ -559,5 +559,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hematic Blades",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 33% chance of granting an Extra Turn. Cannot gain more than one Extra Turn. Cannot gain an Extra Turn if the target is a Boss.",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sanguine Fissure",
+      "description": "Attacks 1 enemy. Will ignore 33% of the target’s DEF. Will ignore 99% of the target’s DEF, [Stone Skin] and [Block Damage] buffs instead if this skill is used on a Turn number that is divisible by 3. If the target is killed, increases the cooldowns of all enemy skills by 3 turns. This effect cannot be resisted if this skill is used on a Turn number that is divisible by 3.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Gorescream",
+      "description": "Attacks 1 enemy. Before attacking, removes all buffs from all enemies. This effect cannot be resisted by enemies with a number of buffs that is divisible by 3. Will attack all remaining enemies with less than 66% HP. Grants an Extra Turn if this Champion is under a number of buffs that is divisible by 3.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Say Her Name [P]",
+      "description": "Each subsequent hit from this Champion deals 33% more damage (stacks up to 99%). Resets after the 99% damage bonus is applied. Each subsequent hit this Champion receives deals 33% (11% from Bosses) less damage. Stacks up to 3 times. Resets after the damage reduction is applied for the third time. Whenever an enemy is revived, revives this Champion with 33% HP and 66% Turn Meter. After being revived, places a [True Fear] debuff on all enemies for 2 turns. This debuff cannot be resisted or blocked.",
+      "effects": [
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hematic Blades: Attacks 1 enemy 3 times. Each hit has a 33% chance of granting an Extra Turn. Cannot gain more than one Extra Turn. Cannot gain an Extra Turn if the target is a Boss. | Books: Level 1: Damage +15%; Level 2: Damage +15% | Multiplier: 0.7*ATK; Rating: Average - View Breakdown",
+    "Sanguine Fissure: Attacks 1 enemy. Will ignore 33% of the target’s DEF. Will ignore 99% of the target’s DEF, [Stone Skin] and [Block Damage] buffs instead if this skill is used on a Turn number that is divisible by 3. If the target is killed, increases the cooldowns of all enemy skills by 3 turns. This effect cannot be resisted if this skill is used on a Turn number that is divisible by 3. (4 Turns) | Books: Level 1: Damage +15%; Level 2: Damage +15%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown",
+    "Gorescream: Attacks 1 enemy. Before attacking, removes all buffs from all enemies. This effect cannot be resisted by enemies with a number of buffs that is divisible by 3. Will attack all remaining enemies with less than 66% HP. Grants an Extra Turn if this Champion is under a number of buffs that is divisible by 3. (4 Turns) | Books: Level 1: Damage +15%; Level 2: Damage +15%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Legendary - View Breakdown",
+    "Say Her Name [P]: Each subsequent hit from this Champion deals 33% more damage (stacks up to 99%). Resets after the 99% damage bonus is applied. Each subsequent hit this Champion receives deals 33% (11% from Bosses) less damage. Stacks up to 3 times. Resets after the damage reduction is applied for the third time. Whenever an enemy is revived, revives this Champion with 33% HP and 66% Turn Meter. After being revived, places a [True Fear] debuff on all enemies for 2 turns. This debuff cannot be resisted or blocked."
   ]
 }

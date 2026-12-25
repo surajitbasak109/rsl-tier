@@ -528,5 +528,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Nightmare Sludge",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also has a 30% chance of placing a [Fear] debuff for 1 turn on enemies with 50% or less Turn Meter.",
+      "effects": [
+        "Decrease Speed",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stagnation Sickness",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [Stun] debuff for 1 turn. After attacking, has an 80% chance of decreasing each enemy's Turn Meter by 30%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Beyond Emotions",
+      "description": "Removes all debuffs from all allies, then fills the Turn Meter of each ally by 15%. Also places a [Block Debuffs] buff on all allies for 2 turns. Fills the Turn Meter of each ally by a further 10% for every [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff removed. Fills the Turn Meter of each ally by a further 5% for any other debuff removed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Uncanny [P]",
+      "description": "Immune to [Sleep] , [Stun] , [Freeze] , [Fear] and [True Fear] debuffs. Fills this Champion's Turn Meter by 20% whenever an enemy tries to place a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff on this Champion."
+    }
+  ],
+  "skills_text": [
+    "Nightmare Sludge: Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Also has a 30% chance of placing a [Fear] debuff for 1 turn on enemies with 50% or less Turn Meter. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Stagnation Sickness: Attacks all enemies. Has an 80% chance of placing a [Stun] debuff for 1 turn. After attacking, has an 80% chance of decreasing each enemy's Turn Meter by 30%. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Beyond Emotions: Removes all debuffs from all allies, then fills the Turn Meter of each ally by 15%. Also places a [Block Debuffs] buff on all allies for 2 turns. Fills the Turn Meter of each ally by a further 10% for every [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff removed. Fills the Turn Meter of each ally by a further 5% for any other debuff removed. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Uncanny [P]: Immune to [Sleep] , [Stun] , [Freeze] , [Fear] and [True Fear] debuffs. Fills this Champion's Turn Meter by 20% whenever an enemy tries to place a [Fear] , [True Fear] , [Freeze] , [Provoke] , [Sleep] , [Stun] , or [Petrification] debuff on this Champion."
   ]
 }

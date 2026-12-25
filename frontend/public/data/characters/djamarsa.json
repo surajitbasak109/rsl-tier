@@ -3,7 +3,7 @@
   "name": "Djamarsa",
   "source_url": "https://hellhades.com/raid/champions/djamarsa/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/07/Djamarsa-Splash.png",
+  "image_url": "/assets/images/djamarsa.png",
   "faction": "Barbarians",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -538,5 +538,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Night's Finger",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a [Sleep] debuff for 1 turn. If Crohnam is on the same team, and the [Sleep] debuff was resisted or blocked, places a 30% [Decrease SPD] debuff instead for 2 turns. This debuff cannot be blocked.",
+      "effects": [
+        "Sleep",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +5%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Radiant Moon",
+      "description": "Heals a target ally by 30% of their MAX HP and fills their Turn Meter by 30%. If this skill is used on Crohnam, Crohnam will instantly activate their Berserker's Delight skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.3*Target Max HP"
+      ]
+    },
+    {
+      "name": "Moonlit March",
+      "description": "Revives all dead allies with 30% HP and 30% Turn Meter.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Phasing [P]",
+      "description": "Whenever an ally uses an Active Skill, has a 20% chance of decreasing the cooldown of that skill by 1 turn.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Night's Finger: Attacks 1 enemy. Has a 30% chance of placing a [Sleep] debuff for 1 turn. If Crohnam is on the same team, and the [Sleep] debuff was resisted or blocked, places a 30% [Decrease SPD] debuff instead for 2 turns. This debuff cannot be blocked. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +5%; Level 6: Buff/Debuff Chance +10% | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Radiant Moon: Heals a target ally by 30% of their MAX HP and fills their Turn Meter by 30%. If this skill is used on Crohnam, Crohnam will instantly activate their Berserker's Delight skill. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: 0.3*Target Max HP",
+    "Moonlit March: Revives all dead allies with 30% HP and 30% Turn Meter. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Phasing [P]: Whenever an ally uses an Active Skill, has a 20% chance of decreasing the cooldown of that skill by 1 turn. (3 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1"
   ]
 }

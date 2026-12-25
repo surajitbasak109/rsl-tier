@@ -534,5 +534,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Axe of Allwinter",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a [Freeze] debuff for 1 turn. Will ignore 25% of the target's DEF against targets under [Freeze] debuffs.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blizzard Rider",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 3 turns and a 75% chance of placing a [Freeze] debuff for 1 turn. Also steals 100% of the target’s Turn Meter and places a 30% [Increase SPD] buff on this Champion for 3 turns. Will ignore 50% of the target’s DEF against targets under [Freeze] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Speed",
+        "Freeze",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Glaciate",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Freeze] debuff for 1 turn. This chance increases to 100% against targets with 75% or more Turn Meter. This debuff cannot be resisted by targets with 75% or more Turn Meter.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lord of Ice [P]",
+      "description": "[Passive Effect] Increases the damage this Champion inflicts by 10% for each Champion in battle under a [Freeze] debuff. Also decreases the damage this Champion receives by 10% for each Champion in battle under a [Freeze] debuff. [Active Effect] Places an [Unkillable] buff on this Champion for 1 turn whenever they kill an enemy under a [Freeze] debuff.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Unkillable"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Axe of Allwinter: Attacks 1 enemy 2 times. Each hit has a 40% chance of placing a [Freeze] debuff for 1 turn. Will ignore 25% of the target's DEF against targets under [Freeze] debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.8*ATK; Rating: Godlike - View Breakdown",
+    "Blizzard Rider: Attacks 1 enemy. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 3 turns and a 75% chance of placing a [Freeze] debuff for 1 turn. Also steals 100% of the target’s Turn Meter and places a 30% [Increase SPD] buff on this Champion for 3 turns. Will ignore 50% of the target’s DEF against targets under [Freeze] debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 6*ATK; Rating: Godlike - View Breakdown",
+    "Glaciate: Attacks all enemies. Has a 75% chance of placing a [Freeze] debuff for 1 turn. This chance increases to 100% against targets with 75% or more Turn Meter. This debuff cannot be resisted by targets with 75% or more Turn Meter. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Legendary - View Breakdown",
+    "Lord of Ice [P]: [Passive Effect] Increases the damage this Champion inflicts by 10% for each Champion in battle under a [Freeze] debuff. Also decreases the damage this Champion receives by 10% for each Champion in battle under a [Freeze] debuff. [Active Effect] Places an [Unkillable] buff on this Champion for 1 turn whenever they kill an enemy under a [Freeze] debuff. (3 Turns)"
   ]
 }

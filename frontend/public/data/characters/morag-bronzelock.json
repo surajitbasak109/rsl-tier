@@ -519,5 +519,57 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Raw Iron Slab",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore [Shield] buffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.85*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Outrage",
+      "description": "Attacks all enemies. Places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Raider Captain",
+      "description": "Teams up with 2 random allies to attack a single enemy. The allies joining the attack will always use their default skills. Grants an Extra Turn if any enemy is killed.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Test This Might [P]",
+      "description": "Counterattacks when hit while under a [Strengthen] buff placed by this Champion."
+    }
+  ],
+  "skills_text": [
+    "Raw Iron Slab: Attacks 1 enemy 2 times. Each hit will ignore [Shield] buffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.85*DEF; Rating: Average - View Breakdown",
+    "Outrage: Attacks all enemies. Places a 25% [Strengthen] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Average - View Breakdown",
+    "Raider Captain: Teams up with 2 random allies to attack a single enemy. The allies joining the attack will always use their default skills. Grants an Extra Turn if any enemy is killed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Test This Might [P]: Counterattacks when hit while under a [Strengthen] buff placed by this Champion."
   ]
 }

@@ -563,5 +563,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Snakeroot",
+      "description": "Attacks 1 enemy. Has a 25% chance of decreasing the cooldown of a random ally’s active skill by 2 turns.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wyrd Spores",
+      "description": "Teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. Also fully restores all allies’ destroyed MAX HP, and places a 15% [Continuous Heal] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Inspiring Rhythm",
+      "description": "Fills the Turn Meters of all allies by 20%. Then, removes all debuffs from all allies, and places a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Grand Oak's Magick [P]",
+      "description": "At the start of this Champion’s turn, places a buff on each ally for 1 turn, depending on their Type: ATK - a 50% [Increase ATK] buff DEF - a 60% [Increase DEF] buff Support - a 50% [Increase ACC] buff HP - a [Shield] buff equal to 30% of the ally’s MAX HP.",
+      "cooldown": "1 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Defence",
+        "Shield",
+        "Increase Accuracy"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Snakeroot: Attacks 1 enemy. Has a 25% chance of decreasing the cooldown of a random ally’s active skill by 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.3*ATK; Rating: Weak - View Breakdown",
+    "Wyrd Spores: Teams up with all allies to attack a single enemy. The allies joining the attack will use their default skills. Also fully restores all allies’ destroyed MAX HP, and places a 15% [Continuous Heal] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Inspiring Rhythm: Fills the Turn Meters of all allies by 20%. Then, removes all debuffs from all allies, and places a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Grand Oak's Magick [P]: At the start of this Champion’s turn, places a buff on each ally for 1 turn, depending on their Type: ATK - a 50% [Increase ATK] buff DEF - a 60% [Increase DEF] buff Support - a 50% [Increase ACC] buff HP - a [Shield] buff equal to 30% of the ally’s MAX HP. (1 Turns) | Shield Multiplier: 0.3*Target Max HP"
   ]
 }

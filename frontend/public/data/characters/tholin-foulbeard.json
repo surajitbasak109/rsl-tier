@@ -528,5 +528,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Demonbreaker",
+      "description": "Attacks all enemies. Before attacking, has a 25% chance of placing a 25% [Weaken] debuff for 2 turns. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns, if the target is from the Corrupted Alliance, a Boss or a minion. This effect cannot be resisted by enemies from the Corrupted Alliance, Bosses or minions. Grants an Extra Turn if a [Weaken] debuff was placed on all enemies by this skill.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Back to the Abyss",
+      "description": "Attacks 1 enemy 2 times. Each hit will ignore 25% of the target’s DEF. If the target is from the Corrupted Alliance, a Boss or a minion, each hit ignores 50% of the target’s DEF instead. Each hit decreases the target’s ATK by 5% (stacks up to 25%). Each hit also increases this Champion’s ATK by 5% (stacks up to 50%).",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rabid Fury",
+      "description": "Attacks all enemies 2 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. For each critical hit landed on the first hit, increases the damage dealt on the second hit by 10%. Will ignore [Unkillable] and [Shield] buffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Evil's Nightmare [P]",
+      "description": "Activates Demonbreaker skill every fifth turn this Champion takes. Enemies from the Corrupted Alliance, Bosses and minions cannot land a critical hit on this Champion."
+    }
+  ],
+  "skills_text": [
+    "Demonbreaker: Attacks all enemies. Before attacking, has a 25% chance of placing a 25% [Weaken] debuff for 2 turns. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns, if the target is from the Corrupted Alliance, a Boss or a minion. This effect cannot be resisted by enemies from the Corrupted Alliance, Bosses or minions. Grants an Extra Turn if a [Weaken] debuff was placed on all enemies by this skill. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 2.5*ATK; Rating: Average - View Breakdown",
+    "Back to the Abyss: Attacks 1 enemy 2 times. Each hit will ignore 25% of the target’s DEF. If the target is from the Corrupted Alliance, a Boss or a minion, each hit ignores 50% of the target’s DEF instead. Each hit decreases the target’s ATK by 5% (stacks up to 25%). Each hit also increases this Champion’s ATK by 5% (stacks up to 50%). (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.4*ATK; Rating: Godlike - View Breakdown",
+    "Rabid Fury: Attacks all enemies 2 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. For each critical hit landed on the first hit, increases the damage dealt on the second hit by 10%. Will ignore [Unkillable] and [Shield] buffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Evil's Nightmare [P]: Activates Demonbreaker skill every fifth turn this Champion takes. Enemies from the Corrupted Alliance, Bosses and minions cannot land a critical hit on this Champion."
   ]
 }

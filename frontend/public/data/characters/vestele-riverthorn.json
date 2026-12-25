@@ -513,5 +513,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Raging River",
+      "description": "Attacks 1 enemy 2 times. Before attacking, has a 50% chance of removing all buffs from the target. Has a 100% chance to steal all buffs instead if this skill is used not on this Champion’s turn. This effect cannot be resisted by targets whose ATK is equal to or lower than this Champion’s. Will ignore 5% of the target’s DEF for each buff on this Champion.",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Erosive Force",
+      "description": "Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff and a 15% [Shatter] buff on this Champion for 2 turns. Will ignore [Block Damage] and [Stone Skin] buffs. Grants an Extra Turn if this attack kills an enemy. If the target survives, fills the Turn Meters of all allies by 30% instead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Meltwater Flood",
+      "description": "Attacks all enemies. Before attacking, has a 75% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. This debuff cannot be resisted by targets whose ATK is equal to or lower than this Champion’s. Will ignore 25% of each target's DEF. Places an extra hit on enemies whose ATK is equal to or lower than this Champion’s. Places an [Unkillable] and a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Weaken",
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Student Of Glaicad [P]",
+      "description": "Has a 50% chance to deal 100% more damage against enemies whose ATK is equal to or lower than this Champion’s. This Champion receives 30% less damage from enemies whose ATK is equal to or lower than this Champion’s."
+    }
+  ],
+  "skills_text": [
+    "Raging River: Attacks 1 enemy 2 times. Before attacking, has a 50% chance of removing all buffs from the target. Has a 100% chance to steal all buffs instead if this skill is used not on this Champion’s turn. This effect cannot be resisted by targets whose ATK is equal to or lower than this Champion’s. Will ignore 5% of the target’s DEF for each buff on this Champion. | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 1.7*ATK; Rating: Godlike - View Breakdown",
+    "Erosive Force: Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff and a 15% [Shatter] buff on this Champion for 2 turns. Will ignore [Block Damage] and [Stone Skin] buffs. Grants an Extra Turn if this attack kills an enemy. If the target survives, fills the Turn Meters of all allies by 30% instead. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5.2*ATK; Rating: Godlike - View Breakdown",
+    "Meltwater Flood: Attacks all enemies. Before attacking, has a 75% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. This debuff cannot be resisted by targets whose ATK is equal to or lower than this Champion’s. Will ignore 25% of each target's DEF. Places an extra hit on enemies whose ATK is equal to or lower than this Champion’s. Places an [Unkillable] and a [Counterattack] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Student Of Glaicad [P]: Has a 50% chance to deal 100% more damage against enemies whose ATK is equal to or lower than this Champion’s. This Champion receives 30% less damage from enemies whose ATK is equal to or lower than this Champion’s."
   ]
 }

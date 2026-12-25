@@ -3,7 +3,7 @@
   "name": "Dirandil",
   "source_url": "https://hellhades.com/raid/champions/dirandil/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/09/dirandil-splashart.png",
+  "image_url": "/assets/images/dirandil.png",
   "faction": "Dark Elves",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -549,5 +549,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Brumal Razors",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 20% chance of placing a [Freeze] debuff for 1 turn. This chance increases to 30% on each critical hit.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dispatch Them",
+      "description": "Attacks all enemies. Will ignore 15% of each target’s DEF. Fills this Champion's Turn Meter by 10% on each critical hit.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Royal Assassin",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target’s DEF. Places a [Perfect Veil] buff on this Champion for 2 turns if the hit is critical.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Brumal Razors: Attacks 1 enemy 2 times. Each hit has a 20% chance of placing a [Freeze] debuff for 1 turn. This chance increases to 30% on each critical hit. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*ATK; Rating: Average - View Breakdown",
+    "Dispatch Them: Attacks all enemies. Will ignore 15% of each target’s DEF. Fills this Champion's Turn Meter by 10% on each critical hit. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*ATK; Rating: Legendary - View Breakdown",
+    "Royal Assassin: Attacks 1 enemy. Will ignore 50% of the target’s DEF. Places a [Perfect Veil] buff on this Champion for 2 turns if the hit is critical. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Godlike - View Breakdown"
   ]
 }

@@ -545,5 +545,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Arctic Warfare",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Freeze] debuff for 1 turn. The chance increases to 75% against enemies from the Orc and Ogryn Tribe Factions.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spraydown",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 75% chance of placing a 25% [Weaken] debuff against enemies from the Orc and Ogryn Tribe Factions for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Born to Win",
+      "description": "Attacks 1 enemy. Removes all buffs from the target. Removes all buffs from the target before attacking when targeting enemies from the Orc and Ogryn Tribe Factions.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Arctic Warfare: Attacks 1 enemy. Has a 50% chance of placing a [Freeze] debuff for 1 turn. The chance increases to 75% against enemies from the Orc and Ogryn Tribe Factions. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Spraydown: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 75% chance of placing a 25% [Weaken] debuff against enemies from the Orc and Ogryn Tribe Factions for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.6*ATK; Rating: Strong - View Breakdown",
+    "Born to Win: Attacks 1 enemy. Removes all buffs from the target. Removes all buffs from the target before attacking when targeting enemies from the Orc and Ogryn Tribe Factions. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 7*ATK; Rating: Legendary - View Breakdown"
   ]
 }

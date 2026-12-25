@@ -3,7 +3,7 @@
   "name": "Fortus",
   "source_url": "https://hellhades.com/raid/champions/fortus/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/10/fortus-splash-art.png",
+  "image_url": "/assets/images/fortus.png",
   "faction": "Knight Revenant",
   "affinity": "Void",
   "overall_rating": 3.5,
@@ -499,5 +499,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Taste of Oblivion",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a [Fear] debuff for 1 turn. This attack will always be critical if the target is under a [Fear] or [True Fear] debuff.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Horrors Beyond",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted by targets under [Fear] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Astral Terrors",
+      "description": "Attacks all enemies. Will ignore 30% of each target’s DEF against targets under [Fear] or [True Fear] debuffs. This attack is always critical against targets under [Fear] or [True Fear] debuffs. The damage of this skill increases by 10% every time a [Fear] or [True Fear] debuff is placed on an enemy. [This skill has a 40% chance to be unlocked for 1 turn whenever a [Fear] or [True Fear] debuff is placed on an enemy.]",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF*(1+0.1*Fears Placed)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stars Align [P]",
+      "description": "[Passive Effect] Increases the chance of enemy skills failing by 15% when those enemies are under [Fear] or [True Fear] debuffs. [Active Effect] Prevents this Champion's death and keeps them alive on 1 HP when hit by a fatal hit, then removes all buffs and debuffs from this Champion. After preventing this Champion’s death, fully heals them and fully depletes their Turn Meter. Then, has an 80% chance of placing a [Fear] debuff on all enemies for 1 turn. Finally, places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be resisted or blocked.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear",
+        "Sleep"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 1*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Taste of Oblivion: Attacks 1 enemy. Has a 35% chance of placing a [Fear] debuff for 1 turn. This attack will always be critical if the target is under a [Fear] or [True Fear] debuff. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3*DEF; Rating: Average - View Breakdown",
+    "Horrors Beyond: Attacks all enemies. Has an 80% chance of placing a [True Fear] debuff for 1 turn. This debuff cannot be resisted by targets under [Fear] debuffs. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1 | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown",
+    "Astral Terrors: Attacks all enemies. Will ignore 30% of each target’s DEF against targets under [Fear] or [True Fear] debuffs. This attack is always critical against targets under [Fear] or [True Fear] debuffs. The damage of this skill increases by 10% every time a [Fear] or [True Fear] debuff is placed on an enemy. [This skill has a 40% chance to be unlocked for 1 turn whenever a [Fear] or [True Fear] debuff is placed on an enemy.] | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.5*DEF*(1+0.1*Fears Placed); Rating: Godlike - View Breakdown",
+    "Stars Align [P]: [Passive Effect] Increases the chance of enemy skills failing by 15% when those enemies are under [Fear] or [True Fear] debuffs. [Active Effect] Prevents this Champion's death and keeps them alive on 1 HP when hit by a fatal hit, then removes all buffs and debuffs from this Champion. After preventing this Champion’s death, fully heals them and fully depletes their Turn Meter. Then, has an 80% chance of placing a [Fear] debuff on all enemies for 1 turn. Finally, places a [Sleep] debuff on this Champion for 1 turn. This debuff cannot be resisted or blocked. (4 Turns) | Heal Multiplier: 1*HP"
   ]
 }

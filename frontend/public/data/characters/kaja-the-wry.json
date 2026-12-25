@@ -511,5 +511,57 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Firecracker",
+      "description": "Attacks 1 enemy. Heals this Champion by 10% of their MAX HP. If any Timits are on the same team, heals all of them by the same amount.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Back With A Bang",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter, then places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on them for 2 turns. If Timit the Fool is on the same team and dead, revives them with full HP and a full Turn Meter. If Timit the Fool is on the same team and alive, resets the cooldown and instantly activates their Kegs of Dread skill.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Royal Flush",
+      "description": "Fills the Turn Meter of all allies by 20%. Also removes two random debuffs from each ally. If Timit the Fool is on the same team, removes all debuffs from all allies. Then, places a [Block Debuffs] buff on all allies for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Dynamic Duo [P]",
+      "description": "All Turn Meter reduction effects from enemies are decreased by 50% when used against this Champion. If Timit the Fool is on the same team, this Champion is immune to Turn Meter reduction effects from enemies. If an enemy tries to decrease this Champion's Turn Meter when Timit the Fool is on the same team, fills this Champion's Turn Meter by the same percentage instead."
+    }
+  ],
+  "skills_text": [
+    "Firecracker: Attacks 1 enemy. Heals this Champion by 10% of their MAX HP. If any Timits are on the same team, heals all of them by the same amount. | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10% | Multiplier: 4.7*ATK; Rating: Average - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Back With A Bang: Revives all dead allies with 50% HP and 50% Turn Meter, then places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on them for 2 turns. If Timit the Fool is on the same team and dead, revives them with full HP and a full Turn Meter. If Timit the Fool is on the same team and alive, resets the cooldown and instantly activates their Kegs of Dread skill. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Royal Flush: Fills the Turn Meter of all allies by 20%. Also removes two random debuffs from each ally. If Timit the Fool is on the same team, removes all debuffs from all allies. Then, places a [Block Debuffs] buff on all allies for 1 turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Dynamic Duo [P]: All Turn Meter reduction effects from enemies are decreased by 50% when used against this Champion. If Timit the Fool is on the same team, this Champion is immune to Turn Meter reduction effects from enemies. If an enemy tries to decrease this Champion's Turn Meter when Timit the Fool is on the same team, fills this Champion's Turn Meter by the same percentage instead."
   ]
 }

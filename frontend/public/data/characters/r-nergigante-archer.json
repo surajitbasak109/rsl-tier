@@ -559,5 +559,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Charged Shot",
+      "description": "Attacks 1 enemy. Places a 50% [Increase ACC] buff on this Champion for 2 turns.",
+      "effects": [
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spinning Shot",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. If the target is a Boss, has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns instead. Also decreases the Turn Meters of enemies under a [Stun] debuff placed by this skill by 20%. Fills the Turn Meters of all allies by 10% if a 30% [Decrease SPD] debuff is placed by this skill instead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rapid Shot",
+      "description": "Attacks all enemies. Places a [Hex] debuff for 2 turns and a [Provoke] debuff for 1 turn. If the target is a Boss, places a [Hex] debuff for 3 turns and a [Provoke] debuff for 2 turns instead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Hex",
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Nergigante Ambition [P]",
+      "description": "Heals all allies by 10% of their MAX HP when attacking enemies under a [Hex] debuff. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Increases this Champion’s DEF by 5% each time this Champion receives a hit from an enemy under a [Hex] debuff (stacks up to 30%).",
+      "multipliers": [
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Charged Shot: Attacks 1 enemy. Places a 50% [Increase ACC] buff on this Champion for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3*DEF; Rating: Strong - View Breakdown",
+    "Spinning Shot: Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn. If the target is a Boss, has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns instead. Also decreases the Turn Meters of enemies under a [Stun] debuff placed by this skill by 20%. Fills the Turn Meters of all allies by 10% if a 30% [Decrease SPD] debuff is placed by this skill instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.1*DEF; Rating: Strong - View Breakdown",
+    "Rapid Shot: Attacks all enemies. Places a [Hex] debuff for 2 turns and a [Provoke] debuff for 1 turn. If the target is a Boss, places a [Hex] debuff for 3 turns and a [Provoke] debuff for 2 turns instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3*DEF; Rating: Strong - View Breakdown",
+    "Nergigante Ambition [P]: Heals all allies by 10% of their MAX HP when attacking enemies under a [Hex] debuff. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Increases this Champion’s DEF by 5% each time this Champion receives a hit from an enemy under a [Hex] debuff (stacks up to 30%). | Heal Multiplier: 0.1*Target Max HP"
   ]
 }

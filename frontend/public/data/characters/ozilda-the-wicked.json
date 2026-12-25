@@ -521,5 +521,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Enfeebling Curse",
+      "description": "Attacks all enemies. Has a 40% chance of placing a [Block Active Skills] debuff for 1 turn. Has a 100% chance instead against targets who are under a [Fear] or [True Fear] debuff.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "You Can't Escape Me!",
+      "description": "Removes all buffs from all enemies. Steals 30% of each enemy’s Turn Meter if they’re under a [Fear] or [True Fear] debuff. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 100% [Ensnare] debuff on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Ensnare"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Lambs To Slaughter",
+      "description": "Attacks all enemies. Places a [Master Seal] debuff on the initial target for 2 turns. Also has a 30% chance of placing a [Sheep] debuff on all other enemies for 1 turn. Places a [Block Passive Skills] debuff for 2 turns instead, if the 30% chance does not activate [Sheep] debuff.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Seal",
+        "Block Passive Skills"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Beyond Deranged [P]",
+      "description": "This Champion is immune to [Sheep] , [Fear] , [True Fear] , [Ensnare] , [Block Active Skills] , [Seal] , [Master Seal] , and [Block Passive Skills] debuffs. Whenever an enemy receives a buff, has a 50% chance of placing a [True Fear] debuff on that enemy for 1 turn. Will ignore any [Block Debuffs] buffs. This effect can only activate once per skill, and once per target. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion and their allies deal 20% more damage against enemies under [Fear] or [True Fear] debuffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Enfeebling Curse: Attacks all enemies. Has a 40% chance of placing a [Block Active Skills] debuff for 1 turn. Has a 100% chance instead against targets who are under a [Fear] or [True Fear] debuff. | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 3.8*ATK; Rating: Average - View Breakdown",
+    "You Can't Escape Me!: Removes all buffs from all enemies. Steals 30% of each enemy’s Turn Meter if they’re under a [Fear] or [True Fear] debuff. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 100% [Ensnare] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Lambs To Slaughter: Attacks all enemies. Places a [Master Seal] debuff on the initial target for 2 turns. Also has a 30% chance of placing a [Sheep] debuff on all other enemies for 1 turn. Places a [Block Passive Skills] debuff for 2 turns instead, if the 30% chance does not activate [Sheep] debuff. (6 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Strong - View Breakdown",
+    "Beyond Deranged [P]: This Champion is immune to [Sheep] , [Fear] , [True Fear] , [Ensnare] , [Block Active Skills] , [Seal] , [Master Seal] , and [Block Passive Skills] debuffs. Whenever an enemy receives a buff, has a 50% chance of placing a [True Fear] debuff on that enemy for 1 turn. Will ignore any [Block Debuffs] buffs. This effect can only activate once per skill, and once per target. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. This Champion and their allies deal 20% more damage against enemies under [Fear] or [True Fear] debuffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

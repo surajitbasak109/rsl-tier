@@ -527,5 +527,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flitter In Chaos",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a 25% [Weaken] debuff for 2 turns. This chance increases to 75% if the target is under a [HP Burn] debuff.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sup On Blood",
+      "description": "Attacks 1 enemy 2 times. Heals this Champion by 15% of their MAX HP on each critical hit. Places a 50% [Increase ATK] buff on this Champion for 2 turns if the target is under a [HP Burn] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "Unleash Havoc",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Fills this Champion's Turn Meter by 15% if at least one enemy is hit with a critical hit.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Pyromania [P]",
+      "description": "Increases this Champion’s ATK and C. DMG by 5% every time a [HP Burn] debuff triggers on any enemy. Stacks up to 25%."
+    }
+  ],
+  "skills_text": [
+    "Flitter In Chaos: Attacks 1 enemy. Has a 40% chance of placing a 25% [Weaken] debuff for 2 turns. This chance increases to 75% if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3*ATK; Rating: Strong - View Breakdown",
+    "Sup On Blood: Attacks 1 enemy 2 times. Heals this Champion by 15% of their MAX HP on each critical hit. Places a 50% [Increase ATK] buff on this Champion for 2 turns if the target is under a [HP Burn] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10%; Level 5: Cooldown -1 | Multiplier: 2.5*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.15*HP",
+    "Unleash Havoc: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 2 turns. Fills this Champion's Turn Meter by 15% if at least one enemy is hit with a critical hit. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Legendary - View Breakdown",
+    "Pyromania [P]: Increases this Champion’s ATK and C. DMG by 5% every time a [HP Burn] debuff triggers on any enemy. Stacks up to 25%."
   ]
 }

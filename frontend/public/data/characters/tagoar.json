@@ -524,5 +524,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Da Magic Stick",
+      "description": "Attacks 1 enemy 2 times. Places a 60% [Increase DEF] buff for 2 turns on the ally with the lowest current HP.",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Charge Cant",
+      "description": "Attacks all enemies. Places a 30% [Increase SPD] buff on all allies for 2 turns, then heals all allies by 15% of this Champion’s MAX HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "Rise And Fight",
+      "description": "Revives all dead allies with 30% HP. Also places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Aid the Feeble [P]",
+      "description": "Decreases the damage received by allies with 50% HP or less by 10%."
+    }
+  ],
+  "skills_text": [
+    "Da Magic Stick: Attacks 1 enemy 2 times. Places a 60% [Increase DEF] buff for 2 turns on the ally with the lowest current HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Charge Cant: Attacks all enemies. Places a 30% [Increase SPD] buff on all allies for 2 turns, then heals all allies by 15% of this Champion’s MAX HP. (5 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.7*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.15*HP",
+    "Rise And Fight: Revives all dead allies with 30% HP. Also places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Aid the Feeble [P]: Decreases the damage received by allies with 50% HP or less by 10%."
   ]
 }

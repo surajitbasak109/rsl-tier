@@ -541,5 +541,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Tiger's Greatclaws",
+      "description": "Attacks 1 enemy 2 times. Places a 60% [Increase DEF] buff on this Champion for 2 turns.",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fur Typhoon",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff on each enemy for 2 turns before attacking. Also has a 75% chance of placing a [Stun] debuff for 1 turn after attacking.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Felid Fleetness",
+      "description": "Places a 25% [Strengthen] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Strengthen",
+        "Increase Speed",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Art of Stealth [P]",
+      "description": "At the start of each turn, places a [Perfect Veil] buff for 1 turn on the ally with the highest ATK. Inflicts 20% more damage against targets whose DEF is lower than this Champion’s DEF.",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Tiger's Greatclaws: Attacks 1 enemy 2 times. Places a 60% [Increase DEF] buff on this Champion for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*DEF; Rating: Strong - View Breakdown",
+    "Fur Typhoon: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff on each enemy for 2 turns before attacking. Also has a 75% chance of placing a [Stun] debuff for 1 turn after attacking. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.3*DEF; Rating: Legendary - View Breakdown",
+    "Felid Fleetness: Places a 25% [Strengthen] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Also places a [Perfect Veil] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Art of Stealth [P]: At the start of each turn, places a [Perfect Veil] buff for 1 turn on the ally with the highest ATK. Inflicts 20% more damage against targets whose DEF is lower than this Champion’s DEF."
   ]
 }

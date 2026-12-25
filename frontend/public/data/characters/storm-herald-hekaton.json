@@ -534,5 +534,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fulminant Rupture",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Provoke] debuff and an [Enfeeble] debuff on the target for 1 turn. Also has a 25% chance that these debuffs cannot be resisted. If each enemy has a number of buffs that is equal to or less than this Champion’s, attacks all enemies instead. This attack is always critical. Has a 75% chance of placing a [Provoke] debuff and an [Enfeeble] debuff on all enemies for 1 turn. Also has a 25% chance that these debuffs cannot be resisted.",
+      "effects": [
+        "Provoke",
+        "Enfeeble"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.15*DEF",
+        "Multiplier: 2.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Eye of the Storm",
+      "description": "Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff for 2 turns and 1 [Stormcall] stack on all allies. This attack is always critical if the number of buffs on the target is equal to or less than this Champion's. Will ignore [Stone Skin] buff and 50% of the target's DEF if the number of buffs on the target is equal to or less than this Champion's. If this attack kills the target, decreases the Turn Meters of all other enemies by an amount equal to the Turn Meter that the target had.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Stormcall"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sky-Father's Boon",
+      "description": "Places a 30% [Increase C. RATE] buff, a [Block Damage] buff, and a [Counterattack] buff on a target ally for 2 turns. Fills the Turn Meters of all allies by 25%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Block Damage",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Boltmaster [P]",
+      "description": "Whenever an ally under a [Stormcall] stack placed by this Champion lands a critical hit, this Champion deals additional pure damage to the target. If the target is not a Boss or a minion, the pure damage dealt is equal to 2% of the target's MAX HP for each buff on this Champion (stacks up to 10%). If the target is a Boss or a minion, the pure damage dealt is equal to 3% of the target's MAX HP. This damage cannot be critical. Occurs once per skill and once per target. Does not count as an extra hit. This pure damage ignores [Shield] , [Block Damage] , and [Strengthen] buffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "multipliers": [
+        "Multiplier: Boss/Minion: 3%*Enemy Max HP or Champion: (2%*Active Buff Count)*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fulminant Rupture: Attacks 1 enemy. Has a 75% chance of placing a [Provoke] debuff and an [Enfeeble] debuff on the target for 1 turn. Also has a 25% chance that these debuffs cannot be resisted. If each enemy has a number of buffs that is equal to or less than this Champion’s, attacks all enemies instead. This attack is always critical. Has a 75% chance of placing a [Provoke] debuff and an [Enfeeble] debuff on all enemies for 1 turn. Also has a 25% chance that these debuffs cannot be resisted. | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 3.15*DEF; Multiplier: 2.3*DEF; Rating: Average - View Breakdown",
+    "Eye of the Storm: Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff for 2 turns and 1 [Stormcall] stack on all allies. This attack is always critical if the number of buffs on the target is equal to or less than this Champion's. Will ignore [Stone Skin] buff and 50% of the target's DEF if the number of buffs on the target is equal to or less than this Champion's. If this attack kills the target, decreases the Turn Meters of all other enemies by an amount equal to the Turn Meter that the target had. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: 4.7*DEF; Rating: Godlike - View Breakdown",
+    "Sky-Father's Boon: Places a 30% [Increase C. RATE] buff, a [Block Damage] buff, and a [Counterattack] buff on a target ally for 2 turns. Fills the Turn Meters of all allies by 25%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Boltmaster [P]: Whenever an ally under a [Stormcall] stack placed by this Champion lands a critical hit, this Champion deals additional pure damage to the target. If the target is not a Boss or a minion, the pure damage dealt is equal to 2% of the target's MAX HP for each buff on this Champion (stacks up to 10%). If the target is a Boss or a minion, the pure damage dealt is equal to 3% of the target's MAX HP. This damage cannot be critical. Occurs once per skill and once per target. Does not count as an extra hit. This pure damage ignores [Shield] , [Block Damage] , and [Strengthen] buffs. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Multiplier: Boss/Minion: 3%*Enemy Max HP or Champion: (2%*Active Buff Count)*Target Max HP"
   ]
 }

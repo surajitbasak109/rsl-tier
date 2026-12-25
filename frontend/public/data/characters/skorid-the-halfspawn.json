@@ -533,5 +533,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hexpyre",
+      "description": "Attacks 1 enemy. Has a 50% chance of applying a [Debuff Spread] effect, taking a [Hex] debuff and placing it on all enemies. If the target isn’t under a [Hex] debuff, will spread one other random debuff instead.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Anathema Burst",
+      "description": "Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Repeats the attack on all enemies under a [Hex] debuff. This attack will ignore [Shield] buffs against targets under a [Hex] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Infernal Malediction",
+      "description": "Attacks all enemies. Before attacking, places a [Hex] debuff on all enemies for 2 turns. The damage inflicted by this skill increases by 20% for each [Hex] debuff placed. Stacks up to 100%. Heals this Champion by 20% of their MAX HP for each [Hex] debuff resisted or blocked.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Halfspawn [P]",
+      "description": "Fills this Champion’s Turn Meter by 10% when attacking targets without a [Hex] debuff. Will ignore 15% of a target’s DEF when they are under a [Hex] debuff."
+    }
+  ],
+  "skills_text": [
+    "Hexpyre: Attacks 1 enemy. Has a 50% chance of applying a [Debuff Spread] effect, taking a [Hex] debuff and placing it on all enemies. If the target isn’t under a [Hex] debuff, will spread one other random debuff instead. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Anathema Burst: Attacks 1 enemy. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Repeats the attack on all enemies under a [Hex] debuff. This attack will ignore [Shield] buffs against targets under a [Hex] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.8*ATK; Rating: Godlike - View Breakdown",
+    "Infernal Malediction: Attacks all enemies. Before attacking, places a [Hex] debuff on all enemies for 2 turns. The damage inflicted by this skill increases by 20% for each [Hex] debuff placed. Stacks up to 100%. Heals this Champion by 20% of their MAX HP for each [Hex] debuff resisted or blocked. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown; Heal Multiplier: 0.2*HP",
+    "Halfspawn [P]: Fills this Champion’s Turn Meter by 10% when attacking targets without a [Hex] debuff. Will ignore 15% of a target’s DEF when they are under a [Hex] debuff."
   ]
 }

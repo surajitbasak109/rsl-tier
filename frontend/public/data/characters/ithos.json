@@ -3,7 +3,7 @@
   "name": "Ithos",
   "source_url": "https://hellhades.com/raid/champions/ithos/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Ithos.jpg",
+  "image_url": "/assets/images/ithos.png",
   "faction": "High Elves",
   "affinity": "Void",
   "overall_rating": 4.0,
@@ -514,5 +514,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gouge",
+      "description": "Attacks 1 enemy. Has a 20% chance of granting an Extra Turn. Destroys enemy MAX HP by 15% of damage dealt.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Outburst",
+      "description": "Attacks all enemies 3 times. Places a 25% [Weaken] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.35*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Extinguish Life",
+      "description": "Attacks all enemies. This attack is always critical.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Gouge: Attacks 1 enemy. Has a 20% chance of granting an Extra Turn. Destroys enemy MAX HP by 15% of damage dealt. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Outburst: Attacks all enemies 3 times. Places a 25% [Weaken] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 1.35*ATK; Rating: Legendary - View Breakdown",
+    "Extinguish Life: Attacks all enemies. This attack is always critical. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 4.4*ATK; Rating: Legendary - View Breakdown"
   ]
 }

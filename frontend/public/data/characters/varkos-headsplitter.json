@@ -506,5 +506,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hulking Killer",
+      "description": "Attacks 1 enemy 2 times. Will ignore [Unkillable] buffs. When counterattacking, will attack 3 times instead.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Murderous Fighter",
+      "description": "Attacks 1 enemy 2 times. Will ignore [Block Damage] and [Shield] buffs. Whenever this Champion teams up with an ally to attack an enemy, they will use this skill. When joining an ally’s attack, will attack 3 times instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brutish Dominance",
+      "description": "Places a 60% [Increase DEF] buff, a [Counterattack] buff, and a 15% [Shatter] buff on this Champion for 3 turns. Then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence",
+        "Counterattack",
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Instrument of Power [P]",
+      "description": "Whenever an ally attacks, this Champion has a 15% chance to.activate the Murderous Fighter skill against the same target. The chance increases to 25% when an ally from the Dark Elves Faction attacks. Enemies killed by this Champion whenever they counterattack, join in an ally’s attack, or have their default skill activated cannot be revived.",
+      "effects": [
+        "Block Revive"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hulking Killer: Attacks 1 enemy 2 times. Will ignore [Unkillable] buffs. When counterattacking, will attack 3 times instead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 2*DEF; Rating: Legendary - View Breakdown",
+    "Murderous Fighter: Attacks 1 enemy 2 times. Will ignore [Block Damage] and [Shield] buffs. Whenever this Champion teams up with an ally to attack an enemy, they will use this skill. When joining an ally’s attack, will attack 3 times instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 2.8*DEF; Rating: Godlike - View Breakdown",
+    "Brutish Dominance: Places a 60% [Increase DEF] buff, a [Counterattack] buff, and a 15% [Shatter] buff on this Champion for 3 turns. Then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Instrument of Power [P]: Whenever an ally attacks, this Champion has a 15% chance to.activate the Murderous Fighter skill against the same target. The chance increases to 25% when an ally from the Dark Elves Faction attacks. Enemies killed by this Champion whenever they counterattack, join in an ally’s attack, or have their default skill activated cannot be revived."
   ]
 }

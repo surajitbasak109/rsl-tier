@@ -502,5 +502,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Festering Caress",
+      "description": "Attacks 1 enemy 2 times. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mire of Misery",
+      "description": "Attacks all enemies 3 times. Each hit has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 75% chance of decreasing the enemy’s Turn Meter by 10%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.15*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Time Dilation",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. Also decreases the cooldowns of all ally skills, except this Champion's, by 1 turn.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unredeemed [P]",
+      "description": "Removes one random debuff from Astralon and this Champion at the start of each turn. Only available if Astralon is on the team."
+    },
+    {
+      "name": "Channel Woe [P]",
+      "description": "Fills this Champion’s Turn Meter by 5% each time an ally receives a debuff."
+    }
+  ],
+  "skills_text": [
+    "Festering Caress: Attacks 1 enemy 2 times. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.6*ATK; Rating: Weak - View Breakdown",
+    "Mire of Misery: Attacks all enemies 3 times. Each hit has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Each hit also has a 75% chance of decreasing the enemy’s Turn Meter by 10%. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 1.15*ATK; Rating: Average - View Breakdown",
+    "Time Dilation: Attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns. Also decreases the cooldowns of all ally skills, except this Champion's, by 1 turn. (7 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Unredeemed [P]: Removes one random debuff from Astralon and this Champion at the start of each turn. Only available if Astralon is on the team.",
+    "Channel Woe [P]: Fills this Champion’s Turn Meter by 5% each time an ally receives a debuff."
   ]
 }

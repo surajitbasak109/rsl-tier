@@ -513,5 +513,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pure Iceblade",
+      "description": "Attacks 1 enemy. Fills this Champion's Turn Meter by 25% if the target is not under a [Freeze] debuff. Places an [Unkillable] buff on this Champion for 1 turn if the target is under a [Freeze] debuff.",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cold Saturation",
+      "description": "Attacks 1 enemy 2 times. Before attacking, swaps HP and Turn Meter with the target. Each hit will ignore 50% of the target's DEF. Places a [Freeze] debuff on all enemies for 1 turn. This debuff cannot be resisted by enemies with fewer buffs than this Champion.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.16*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Frozen Fury",
+      "description": "Attacks all enemies. Before attacking, destroys 10% of each enemy's MAX HP (stacks up to 30%) and decreases their DEF and RES by 10% (stacks up to 30%). Will ignore [Unkillable] buffs and 25% of each target's DEF. Will ignore 50% of a target's DEF instead if they are under a [Freeze] debuff. Grants an Extra Turn if this attack kills at least 1 enemy.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Master Cryomancer [P]",
+      "description": "Enemies under [Freeze] debuffs cannot receive buffs. Any buffs that would be placed on an enemy under a [Freeze] debuff are placed on this Champion instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever a [Freeze] debuff is removed from or expires on an enemy, has a 25% chance of placing another [Freeze] debuff on that enemy for 1 turn. Occurs once per turn for each enemy. This debuff cannot be resisted by enemies with fewer buffs than this Champion.",
+      "effects": [
+        "Freeze"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Pure Iceblade: Attacks 1 enemy. Fills this Champion's Turn Meter by 25% if the target is not under a [Freeze] debuff. Places an [Unkillable] buff on this Champion for 1 turn if the target is under a [Freeze] debuff. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 0.25*HP; Rating: Weak - View Breakdown",
+    "Cold Saturation: Attacks 1 enemy 2 times. Before attacking, swaps HP and Turn Meter with the target. Each hit will ignore 50% of the target's DEF. Places a [Freeze] debuff on all enemies for 1 turn. This debuff cannot be resisted by enemies with fewer buffs than this Champion. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.16*HP; Rating: Godlike - View Breakdown",
+    "Frozen Fury: Attacks all enemies. Before attacking, destroys 10% of each enemy's MAX HP (stacks up to 30%) and decreases their DEF and RES by 10% (stacks up to 30%). Will ignore [Unkillable] buffs and 25% of each target's DEF. Will ignore 50% of a target's DEF instead if they are under a [Freeze] debuff. Grants an Extra Turn if this attack kills at least 1 enemy. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.28*HP; Rating: Legendary - View Breakdown",
+    "Master Cryomancer [P]: Enemies under [Freeze] debuffs cannot receive buffs. Any buffs that would be placed on an enemy under a [Freeze] debuff are placed on this Champion instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever a [Freeze] debuff is removed from or expires on an enemy, has a 25% chance of placing another [Freeze] debuff on that enemy for 1 turn. Occurs once per turn for each enemy. This debuff cannot be resisted by enemies with fewer buffs than this Champion."
   ]
 }

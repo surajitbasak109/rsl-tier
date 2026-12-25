@@ -535,6 +535,63 @@
       "name": "crushing rend"
     }
   ],
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Auric Talons",
+      "description": "Attacks 1 enemy 2 times. If the target is under a [Shield] buff, each hit has a 25% chance of decreasing the value of the [Shield] by 10%. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance. If the target is not under any [Shield] buffs, each hit will ignore 10% of the target’s DEF instead.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Intercept The Threat",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 100% chance of removing 2 random buffs from the target. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance. This skill deals more damage equal to the value of the target's current Turn Meter (stacks up to 100%).",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Venerated Warrior",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. The second hit has a 50% chance of placing a [Block Buffs] debuff for 2 turns. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Heal Reduction",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scourge of Evil [P]",
+      "description": "Receives 15% less damage from enemies under [Heal Reduction] debuffs. Fills this Champion’s Turn Meter by 5% whenever an enemy receives a [Shield] buff or is healed."
+    }
+  ],
+  "skills_text": [
+    "Auric Talons: Attacks 1 enemy 2 times. If the target is under a [Shield] buff, each hit has a 25% chance of decreasing the value of the [Shield] by 10%. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance. If the target is not under any [Shield] buffs, each hit will ignore 10% of the target’s DEF instead. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.1*ATK; Rating: Strong - View Breakdown",
+    "Intercept The Threat: Attacks 1 enemy 2 times. Each hit has a 100% chance of removing 2 random buffs from the target. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance. This skill deals more damage equal to the value of the target's current Turn Meter (stacks up to 100%). (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Venerated Warrior: Attacks all enemies 2 times. The first hit has a 75% chance of placing a 100% [Heal Reduction] debuff for 2 turns. The second hit has a 50% chance of placing a [Block Buffs] debuff for 2 turns. Will also ignore 50% of the target’s RES if the target is from the Corrupted Alliance. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2*ATK; Rating: Strong - View Breakdown",
+    "Scourge of Evil [P]: Receives 15% less damage from enemies under [Heal Reduction] debuffs. Fills this Champion’s Turn Meter by 5% whenever an enemy receives a [Shield] buff or is healed."
+  ]
 }

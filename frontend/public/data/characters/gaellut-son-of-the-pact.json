@@ -522,5 +522,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Beheading Strike",
+      "description": "Attacks 1 enemy. Before attacking, decreases the duration of all buffs on the target by 1 turn. Also has a 75% chance of placing a [Block Buffs] debuff for 2 turns. This debuff is protected when placed on Bosses.",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Gaellen Fury",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn and a 60% [Decrease DEF] debuff for 2 turns. Decreases the Turn Meters of enemies without a [Stun] debuff by 30%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.28*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blood Of The Pact",
+      "description": "Removes all debuffs from all allies, then heals them by 25% of this Champion’s MAX HP. Places a [Shield] buff, equal to 25% of this Champion’s MAX HP, and a 25% [Fortify] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Shield",
+        "Fortify"
+      ],
+      "books": [
+        "Level 1: Shield +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP",
+        "Shield Multiplier: 0.25*HP"
+      ]
+    },
+    {
+      "name": "Freedom Or Death [P]",
+      "description": "For every 10 debuffs this Champion's team receives, activates the Blood Of The Pact skill. When activated in this way, the buffs placed by the Blood Of The Pact skill are protected. Does not set the Blood Of The Pact skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Beheading Strike: Attacks 1 enemy. Before attacking, decreases the duration of all buffs on the target by 1 turn. Also has a 75% chance of placing a [Block Buffs] debuff for 2 turns. This debuff is protected when placed on Bosses. | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Gaellen Fury: Attacks all enemies. Has a 75% chance of placing a [Stun] debuff for 1 turn and a 60% [Decrease DEF] debuff for 2 turns. Decreases the Turn Meters of enemies without a [Stun] debuff by 30%. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 0.28*HP; Rating: Weak - View Breakdown",
+    "Blood Of The Pact: Removes all debuffs from all allies, then heals them by 25% of this Champion’s MAX HP. Places a [Shield] buff, equal to 25% of this Champion’s MAX HP, and a 25% [Fortify] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Shield +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Heal Multiplier: 0.25*HP; Shield Multiplier: 0.25*HP",
+    "Freedom Or Death [P]: For every 10 debuffs this Champion's team receives, activates the Blood Of The Pact skill. When activated in this way, the buffs placed by the Blood Of The Pact skill are protected. Does not set the Blood Of The Pact skill on cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

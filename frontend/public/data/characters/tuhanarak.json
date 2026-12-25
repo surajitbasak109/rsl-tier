@@ -542,5 +542,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sun's Kiss",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Places a 15% [Continuous Heal] buff on this Champion for 1 turn. Also places a 15% [Continuous Heal] buff for 1 turn on the ally with the lowest HP.",
+      "effects": [
+        "Decrease Speed",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Radiant Suffering",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a [Block Buffs] debuff for 2 turns. Also applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.6*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Desert Fitness",
+      "description": "Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Inviolable [P]",
+      "description": "Removes 1 random debuff from all allies at the start of each turn. Removes 2 random debuffs instead from allies under [Continuous Heal] buffs."
+    }
+  ],
+  "skills_text": [
+    "Sun's Kiss: Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. Places a 15% [Continuous Heal] buff on this Champion for 1 turn. Also places a 15% [Continuous Heal] buff for 1 turn on the ally with the lowest HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4.1*DEF; Rating: Average - View Breakdown",
+    "Radiant Suffering: Attacks 1 enemy. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a [Block Buffs] debuff for 2 turns. Also applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.6*DEF; Rating: Legendary - View Breakdown",
+    "Desert Fitness: Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Inviolable [P]: Removes 1 random debuff from all allies at the start of each turn. Removes 2 random debuffs instead from allies under [Continuous Heal] buffs."
   ]
 }

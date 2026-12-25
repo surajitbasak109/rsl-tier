@@ -520,5 +520,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Towering Inferno",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 15% chance of increasing the duration of [HP Burn] debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.05*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flame Eruption",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. Also has an 80% chance of placing a 60% [Decrease DEF] debuff for 2 turns if there are at least 2 enemies under [HP Burn] debuffs. Then instantly activates one tick of all [HP Burn] debuffs on all enemies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Firestorm Rite",
+      "description": "Places a [HP Burn] debuff on this Champion for 3 turns, then attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff on all enemies for 3 turns. Grants an Extra Turn if a [HP Burn] debuff is placed on all enemies.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metaphysics [P]",
+      "description": "Increases this Champion’s SPD by 3 and damage inflicted by 3% for each ally and enemy under a [HP Burn] debuff. If Cardiel is on the team, all allies will heal by 3% of their MAX HP from [HP Burn] debuffs instead of receiving damage and losing HP.",
+      "multipliers": [
+        "Heal Multiplier: 0.03*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Towering Inferno: Attacks 1 enemy 3 times. Each hit has a 15% chance of increasing the duration of [HP Burn] debuffs on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.05*ATK; Rating: Strong - View Breakdown",
+    "Flame Eruption: Attacks all enemies. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. Also has an 80% chance of placing a 60% [Decrease DEF] debuff for 2 turns if there are at least 2 enemies under [HP Burn] debuffs. Then instantly activates one tick of all [HP Burn] debuffs on all enemies. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Firestorm Rite: Places a [HP Burn] debuff on this Champion for 3 turns, then attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff on all enemies for 3 turns. Grants an Extra Turn if a [HP Burn] debuff is placed on all enemies. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +15%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Strong - View Breakdown",
+    "Metaphysics [P]: Increases this Champion’s SPD by 3 and damage inflicted by 3% for each ally and enemy under a [HP Burn] debuff. If Cardiel is on the team, all allies will heal by 3% of their MAX HP from [HP Burn] debuffs instead of receiving damage and losing HP. | Heal Multiplier: 0.03*Target Max HP"
   ]
 }

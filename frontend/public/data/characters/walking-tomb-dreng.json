@@ -493,5 +493,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Corpsefire",
+      "description": "Attacks 1 enemy 2 times. Instantly activates any [HP Burn] debuffs on the target after attacking.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.11*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Exalted Pyre",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. This debuff cannot be resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death's Balance",
+      "description": "Equalizes the HP of all allies, then attacks 1 enemy. The HP levels of all allies will be brought up to the level of the ally with the highest HP. The attack will ignore 30% of the target's DEF if the target's current HP is equal to or lower than this Champion's current HP. Will decrease the cooldown of the Exalted Pyre skill by 1 turn if the target's current HP is higher than this Champion's current HP.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fortress [P]",
+      "description": "Reflects 30% of the damage this Champion receives back to the attacker if this Champion has 50% HP or more. Deals 30% more damage instead if this Champion has less than 50% HP."
+    }
+  ],
+  "skills_text": [
+    "Corpsefire: Attacks 1 enemy 2 times. Instantly activates any [HP Burn] debuffs on the target after attacking. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 0.11*HP; Rating: Weak - View Breakdown",
+    "Exalted Pyre: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff on all enemies for 2 turns. This debuff cannot be resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Death's Balance: Equalizes the HP of all allies, then attacks 1 enemy. The HP levels of all allies will be brought up to the level of the ally with the highest HP. The attack will ignore 30% of the target's DEF if the target's current HP is equal to or lower than this Champion's current HP. Will decrease the cooldown of the Exalted Pyre skill by 1 turn if the target's current HP is higher than this Champion's current HP. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.35*HP; Rating: Strong - View Breakdown",
+    "Fortress [P]: Reflects 30% of the damage this Champion receives back to the attacker if this Champion has 50% HP or more. Deals 30% more damage instead if this Champion has less than 50% HP."
   ]
 }

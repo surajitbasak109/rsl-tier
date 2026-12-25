@@ -549,5 +549,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Swordspear Slash",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 50% chance of increasing the duration of all debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Doom Lantern",
+      "description": "Places a 50% [Decrease RES] debuff and a [Block Buffs] debuff on all enemies for 2 turns. Also decreases each target’s Turn Meter by 20%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Resistance",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Deathly Apparition",
+      "description": "Attacks all enemies. Removes all buffs from all enemies. Also increases the cooldowns of all enemy skills by 3 turns.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Ignore RES +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Shadowvigil [P]",
+      "description": "Immune to [Stun] debuffs. Increases this Champion’s ACC by 1 for every 2 RES they have."
+    }
+  ],
+  "skills_text": [
+    "Swordspear Slash: Attacks 1 enemy 2 times. Each hit has a 50% chance of increasing the duration of all debuffs on the target by 1 turn. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 2*ATK; Rating: Average - View Breakdown",
+    "Doom Lantern: Places a 50% [Decrease RES] debuff and a [Block Buffs] debuff on all enemies for 2 turns. Also decreases each target’s Turn Meter by 20%. (4 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1",
+    "Deathly Apparition: Attacks all enemies. Removes all buffs from all enemies. Also increases the cooldowns of all enemy skills by 3 turns. (5 Turns) | Books: Level 1: Ignore RES +20%; Level 2: Cooldown -1 | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Shadowvigil [P]: Immune to [Stun] debuffs. Increases this Champion’s ACC by 1 for every 2 RES they have."
   ]
 }

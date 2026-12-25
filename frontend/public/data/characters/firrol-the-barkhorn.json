@@ -503,5 +503,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Clobbertrunk",
+      "description": "Attacks 1 enemy. Has an 80% chance of placing a 30% [Decrease SPD] debuff for 2 turns. If the target is a Boss, will ignore 20% of the target’s RES.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Boreal Growth",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a [Block Buffs] debuff for 2 turns. If the target is a Boss, will ignore 20% of the target’s RES.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Aurora Cloak",
+      "description": "Places a 50% [Increase RES] buff on all allies for 3 turns. Also places a [Perfect Veil] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Resistance",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Spirit of the North [P]",
+      "description": "If an ally is under 2 or more buffs, increases their RES by 50. If an ally is under 3 or more buffs, also increases their ACC by 50. If an ally is under 4 or more buffs, also increases their damage dealt by 20%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Clobbertrunk: Attacks 1 enemy. Has an 80% chance of placing a 30% [Decrease SPD] debuff for 2 turns. If the target is a Boss, will ignore 20% of the target’s RES. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Boreal Growth: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a [Block Buffs] debuff for 2 turns. If the target is a Boss, will ignore 20% of the target’s RES. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.6*DEF; Rating: Strong - View Breakdown",
+    "Aurora Cloak: Places a 50% [Increase RES] buff on all allies for 3 turns. Also places a [Perfect Veil] buff on all allies except this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Spirit of the North [P]: If an ally is under 2 or more buffs, increases their RES by 50. If an ally is under 3 or more buffs, also increases their ACC by 50. If an ally is under 4 or more buffs, also increases their damage dealt by 20%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

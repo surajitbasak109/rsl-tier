@@ -559,5 +559,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Abyssal Invocation",
+      "description": "Attacks 1 enemy 2 times, then places a [Shield] buff equal to 10% of this Champion’s MAX HP for 2 turns on this Champion and the ally with the lowest HP.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Shield +10%",
+        "Level 4: Shield +10%",
+        "Level 5: Shield +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*DEF",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Shroud of Souls",
+      "description": "Places a [Block Debuffs] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Increase Attack",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Spectral Rebirth",
+      "description": "Revives all dead allies with 70% HP. Places a [Veil] buff on all allies except this Champion for 1 turn. Places a 15% [Continuous Heal] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Veil",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Ethereal Ways [P]",
+      "description": "Decreases the damage taken by all allies from AoE attacks by 25% (15% from Bosses)."
+    }
+  ],
+  "skills_text": [
+    "Abyssal Invocation: Attacks 1 enemy 2 times, then places a [Shield] buff equal to 10% of this Champion’s MAX HP for 2 turns on this Champion and the ally with the lowest HP. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Shield +10%; Level 4: Shield +10%; Level 5: Shield +10% | Multiplier: 1.7*DEF; Rating: Average - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Shroud of Souls: Places a [Block Debuffs] buff and a 50% [Increase ATK] buff on all allies for 2 turns. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Spectral Rebirth: Revives all dead allies with 70% HP. Places a [Veil] buff on all allies except this Champion for 1 turn. Places a 15% [Continuous Heal] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Ethereal Ways [P]: Decreases the damage taken by all allies from AoE attacks by 25% (15% from Bosses)."
   ]
 }

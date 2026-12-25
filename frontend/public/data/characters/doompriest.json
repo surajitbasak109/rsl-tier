@@ -3,7 +3,7 @@
   "name": "Doompriest",
   "source_url": "https://hellhades.com/raid/champions/doompriest/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Doompriest.jpg",
+  "image_url": "/assets/images/doompriest.png",
   "faction": "Knight Revenant",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -524,5 +524,47 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fate Weave",
+      "description": "Attacks 1 enemy. If the hit is critical, places a 15% [Increase C. RATE] buff on a random ally for 2 turns.",
+      "effects": [
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mass Possession",
+      "description": "Places a 50% [Increase ATK] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Bolster [P]",
+      "description": "Heals all allies by 7.5% of their HP and removes 1 random debuff from them at the start of this Champion's turn.",
+      "multipliers": [
+        "Heal Multiplier: 0.075*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fate Weave: Attacks 1 enemy. If the hit is critical, places a 15% [Increase C. RATE] buff on a random ally for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 4.1*ATK; Rating: Average - View Breakdown",
+    "Mass Possession: Places a 50% [Increase ATK] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Bolster [P]: Heals all allies by 7.5% of their HP and removes 1 random debuff from them at the start of this Champion's turn. | Heal Multiplier: 0.075*Target Max HP"
   ]
 }

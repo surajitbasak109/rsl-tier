@@ -506,5 +506,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gigantic Cleavers",
+      "description": "Attacks 1 enemy 2 times. Has a 50% chance of placing a [Stun] debuff for 1 turn. The chance increases to 75% if the target's Turn Meter is equal to or higher than 50%.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hack to Bits",
+      "description": "Attacks 1 enemy 4 times. Each hit will ignore 20% of the target's DEF. Each critical hit has a 50% chance to decrease the cooldown of the Gore Maker skill by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Gore Maker",
+      "description": "Attacks all enemies. Will ignore 20% of each target's DEF. Will ignore a further 5% of DEF for each buff on this Champion.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "War Machine [P]",
+      "description": "Increases this Champion's SPD by 6 (stacks up to 30) and C. DMG by 7% (stacks up to 35%) for each enemy this Champion kills in a Round. Will not reset if this Champion is killed. Whenever an enemy Champion is revived, fills this Champion's Turn Meter by 30% for each revived enemy, then places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 1 turn.",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Gigantic Cleavers: Attacks 1 enemy 2 times. Has a 50% chance of placing a [Stun] debuff for 1 turn. The chance increases to 75% if the target's Turn Meter is equal to or higher than 50%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*ATK; Rating: Strong - View Breakdown",
+    "Hack to Bits: Attacks 1 enemy 4 times. Each hit will ignore 20% of the target's DEF. Each critical hit has a 50% chance to decrease the cooldown of the Gore Maker skill by 1 turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 1.5*ATK; Rating: Godlike - View Breakdown",
+    "Gore Maker: Attacks all enemies. Will ignore 20% of each target's DEF. Will ignore a further 5% of DEF for each buff on this Champion. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Godlike - View Breakdown",
+    "War Machine [P]: Increases this Champion's SPD by 6 (stacks up to 30) and C. DMG by 7% (stacks up to 35%) for each enemy this Champion kills in a Round. Will not reset if this Champion is killed. Whenever an enemy Champion is revived, fills this Champion's Turn Meter by 30% for each revived enemy, then places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 1 turn."
   ]
 }

@@ -79,8 +79,70 @@
     "pvp_stats": "ACC, SPD, HP%, DEF%",
     "pvp_sets": "Stoneskin, Feral, Pinpoint, Perception"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Service in Death",
+      "description": "Attacks 1 enemy 2 times. Each hit steals 10% of the target's Turn Meter. Places a [True Fear] debuff for 2 turns if the target’s Turn Meter is fully depleted.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unwelcome Guest",
+      "description": "Attacks 1 enemy. Places a [Petrification] debuff for 1 turn. Has a 75% chance of placing a [True Fear] debuff for 2 turns on all other enemies who are not under a [Fear] or [True Fear] debuff. [Passive Effect] Activates this skill whenever an enemy under a [Fear] or [True Fear] debuff successfully uses a skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Petrification",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spectral Flourish",
+      "description": "Attacks all enemies. Before attacking, has a 75% chance of decreasing the duration of all enemy buffs by 3 turns. Will grant an Extra Turn if there are no buffs on the enemy team before the attack. Also has a 75% chance of increasing the cooldowns of all enemy skills by 3 turns.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Ghost With The Most [P]",
+      "description": "Whenever an enemy is revived, places a [True Fear] debuff on that enemy for 2 turns. If there are multiple Champions on the team with this skill, this effect will only activate once. Removes any [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs from this Champion before the start of their turn.",
+      "effects": [
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Service in Death: Attacks 1 enemy 2 times. Each hit steals 10% of the target's Turn Meter. Places a [True Fear] debuff for 2 turns if the target’s Turn Meter is fully depleted. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 2*ATK; Rating: Average - View Breakdown",
+    "Unwelcome Guest: Attacks 1 enemy. Places a [Petrification] debuff for 1 turn. Has a 75% chance of placing a [True Fear] debuff for 2 turns on all other enemies who are not under a [Fear] or [True Fear] debuff. [Passive Effect] Activates this skill whenever an enemy under a [Fear] or [True Fear] debuff successfully uses a skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Strong - View Breakdown",
+    "Spectral Flourish: Attacks all enemies. Before attacking, has a 75% chance of decreasing the duration of all enemy buffs by 3 turns. Will grant an Extra Turn if there are no buffs on the enemy team before the attack. Also has a 75% chance of increasing the cooldowns of all enemy skills by 3 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Ghost With The Most [P]: Whenever an enemy is revived, places a [True Fear] debuff on that enemy for 2 turns. If there are multiple Champions on the team with this skill, this effect will only activate once. Removes any [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , and [Petrification] debuffs from this Champion before the start of their turn."
+  ],
   "tip": null,
   "ratings": [
     {

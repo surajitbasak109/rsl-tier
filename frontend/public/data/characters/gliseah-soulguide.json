@@ -534,5 +534,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Glittering Slash",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Freeze] debuff for 1 turn. Also applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies under [Freeze] debuffs.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Breath of Rime",
+      "description": "Attacks all enemies. Steals all buffs from all enemies. Places a 25% [Weaken] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Everwinter",
+      "description": "Places a [Block Debuffs] buff on all allies for 2 turns. Has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. Fills the Turn Meters of all allies by 15%. Fills the Turn Meters of each ally by an extra 5% for each [Freeze] debuff placed by this skill.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Timeless [P]",
+      "description": "This Champion's skills cannot be put on cooldown. Whenever an enemy tries to put either this Champion's skills or an ally's skills on cooldown, places a [Freeze] debuff on that enemy. The [Freeze] debuff cannot be blocked or resisted. Also has a 50% chance of denying the cooldown increase effect. That chance increases by 25% for each enemy under a [Freeze] debuff. Will not deny cooldown increasing effects from Bosses. Whenever an enemy tries to put either this Champion's skills or an ally's skills on cooldown, activates an [Instant Turn] effect on this Champion. Occurs once per turn.",
+      "effects": [
+        "Freeze"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Glittering Slash: Attacks 1 enemy. Has a 50% chance of placing a [Freeze] debuff for 1 turn. Also applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all enemies under [Freeze] debuffs. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.2*DEF; Rating: Average - View Breakdown",
+    "Breath of Rime: Attacks all enemies. Steals all buffs from all enemies. Places a 25% [Weaken] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 3.3*DEF; Rating: Average - View Breakdown",
+    "Everwinter: Places a [Block Debuffs] buff on all allies for 2 turns. Has a 75% chance of placing a [Freeze] debuff on all enemies for 1 turn. Fills the Turn Meters of all allies by 15%. Fills the Turn Meters of each ally by an extra 5% for each [Freeze] debuff placed by this skill. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Timeless [P]: This Champion's skills cannot be put on cooldown. Whenever an enemy tries to put either this Champion's skills or an ally's skills on cooldown, places a [Freeze] debuff on that enemy. The [Freeze] debuff cannot be blocked or resisted. Also has a 50% chance of denying the cooldown increase effect. That chance increases by 25% for each enemy under a [Freeze] debuff. Will not deny cooldown increasing effects from Bosses. Whenever an enemy tries to put either this Champion's skills or an ally's skills on cooldown, activates an [Instant Turn] effect on this Champion. Occurs once per turn."
   ]
 }

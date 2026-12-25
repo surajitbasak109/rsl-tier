@@ -3,7 +3,7 @@
   "name": "Candraphon",
   "source_url": "https://hellhades.com/raid/champions/candraphon/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Candraphon.jpg",
+  "image_url": "/assets/images/candraphon.png",
   "faction": "Demonspawn",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -520,5 +520,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Punish Hubris",
+      "description": "Attacks 1 enemy. Places an extra hit if the target is under any buff.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Butcher's Glee",
+      "description": "Attacks all enemies. Grants an Extra Turn and resets the cooldown of On the Hunt skill if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "On the Hunt",
+      "description": "Places a [Perfect Veil] buff, a 50% [Increase ATK] buff, a 30% [Increase SPD] buff, and a 30% [Increase C. DMG] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil",
+        "Increase Attack",
+        "Increase Critical Damage",
+        "Increase Speed"
+      ]
+    },
+    {
+      "name": "From the Shadows [P]",
+      "description": "[Passive Effect] Damage increases by 40% while attacking under a [Veil] or [Perfect Veil] buff. Receives 40% less damage while under a [Veil] or [Perfect Veil] buff. Also boosts this Champion's Turn Meter by 15% each time this Champion receives damage under a [Veil] or [Perfect Veil] buff. Does not work if this Champion is the only alive ally on the team. [Active Effect] Places a [Perfect Veil] buff on this Champion for 1 turn each time an enemy's Turn Meter is filled. This buff cannot be removed.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Punish Hubris: Attacks 1 enemy. Places an extra hit if the target is under any buff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 3*ATK; Rating: Godlike - View Breakdown",
+    "Butcher's Glee: Attacks all enemies. Grants an Extra Turn and resets the cooldown of On the Hunt skill if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 3.7*ATK; Rating: Legendary - View Breakdown",
+    "On the Hunt: Places a [Perfect Veil] buff, a 50% [Increase ATK] buff, a 30% [Increase SPD] buff, and a 30% [Increase C. DMG] buff on this Champion for 2 turns. (5 Turns)",
+    "From the Shadows [P]: [Passive Effect] Damage increases by 40% while attacking under a [Veil] or [Perfect Veil] buff. Receives 40% less damage while under a [Veil] or [Perfect Veil] buff. Also boosts this Champion's Turn Meter by 15% each time this Champion receives damage under a [Veil] or [Perfect Veil] buff. Does not work if this Champion is the only alive ally on the team. [Active Effect] Places a [Perfect Veil] buff on this Champion for 1 turn each time an enemy's Turn Meter is filled. This buff cannot be removed. (3 Turns)"
   ]
 }

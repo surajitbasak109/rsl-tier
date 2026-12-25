@@ -3,7 +3,7 @@
   "name": "Helicath",
   "source_url": "https://hellhades.com/raid/champions/helicath/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/06/helicath-splash-art.png",
+  "image_url": "/assets/images/helicath.png",
   "faction": "Demonspawn",
   "affinity": "Spirit",
   "overall_rating": 4.5,
@@ -520,5 +520,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pyroclastic Claw",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. Will ignore [Shield] and [Block Damage] buffs.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Winds of the Pit",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Shield +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 3.5*DEF"
+      ]
+    },
+    {
+      "name": "Devoted Servants",
+      "description": "[Active Effect] Places a [Block Damage] buff on all allies for 2 turns. [Passive Effect] Whenever a [Block Damage] buff placed on an ally by this Champion is removed, stolen, or expires, places a 60% [Increase DEF] buff on that ally for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Feast of Agony [P]",
+      "description": "Increases this Champion's DEF by 5% for each ally under a [Block Damage] buff. Counterattacks with the default skill whenever an ally is hit while under a [Block Damage] buff. Can occur once per enemy turn."
+    }
+  ],
+  "skills_text": [
+    "Pyroclastic Claw: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. Will ignore [Shield] and [Block Damage] buffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.8*DEF; Rating: Average - View Breakdown",
+    "Winds of the Pit: Attacks all enemies. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Shield +10%; Level 5: Cooldown -1 | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown; Shield Multiplier: 3.5*DEF",
+    "Devoted Servants: [Active Effect] Places a [Block Damage] buff on all allies for 2 turns. [Passive Effect] Whenever a [Block Damage] buff placed on an ally by this Champion is removed, stolen, or expires, places a 60% [Increase DEF] buff on that ally for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Feast of Agony [P]: Increases this Champion's DEF by 5% for each ally under a [Block Damage] buff. Counterattacks with the default skill whenever an ally is hit while under a [Block Damage] buff. Can occur once per enemy turn."
   ]
 }

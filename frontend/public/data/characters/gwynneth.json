@@ -3,7 +3,7 @@
   "name": "Gwynneth",
   "source_url": "https://hellhades.com/raid/champions/gwynneth/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/08/gwynneth.png",
+  "image_url": "/assets/images/gwynneth.png",
   "faction": "Dark Elves",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -520,5 +520,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Infiltrator",
+      "description": "Attacks all enemies. This attack will not trigger counterattacks.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Apathy",
+      "description": "Attacks 1 enemy. Before attacking, has an 80% chance of placing a 25% [Weaken] debuff on the target for 2 turns. Heals this Champion by 30% of the damage inflicted, then heals all allies with any surplus heal.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Flow of Malaise",
+      "description": "Transfers all debuffs from this Champion to 1 target enemy, then attacks that enemy. Will ignore 10% of the target’s DEF for each debuff they are under.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Infiltrator: Attacks all enemies. This attack will not trigger counterattacks. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Apathy: Attacks 1 enemy. Before attacking, has an 80% chance of placing a 25% [Weaken] debuff on the target for 2 turns. Heals this Champion by 30% of the damage inflicted, then heals all allies with any surplus heal. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 6*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Flow of Malaise: Transfers all debuffs from this Champion to 1 target enemy, then attacks that enemy. Will ignore 10% of the target’s DEF for each debuff they are under. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 4.8*ATK; Rating: Godlike - View Breakdown"
   ]
 }

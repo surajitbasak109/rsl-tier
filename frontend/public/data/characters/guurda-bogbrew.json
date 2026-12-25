@@ -517,5 +517,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Brew Mama",
+      "description": "Attacks 1 enemy. Has a 60% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under [Weaken] debuffs. Decreases the target’s Turn Meter by 10% if they are not under any debuffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rotlimb Decoction",
+      "description": "Attacks all enemies. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. After attacking, has an 80% chance of placing two 5% [Poison] debuffs for 2 turns on all enemies without [Weaken] debuffs. These [Poison] debuffs cannot be blocked or resisted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hemlock Surprise",
+      "description": "Has an 80% chance of removing 1 random buff from all enemies, then has an 80% chance of placing two 5% [Poison] debuffs on all enemies for 2 turns. Also removes 2 random debuffs from all allies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Malign Tendrils [P]",
+      "description": "Whenever an enemy receives a debuff, their Turn Meter is decreased by 3%."
+    }
+  ],
+  "skills_text": [
+    "Brew Mama: Attacks 1 enemy. Has a 60% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies under [Weaken] debuffs. Decreases the target’s Turn Meter by 10% if they are not under any debuffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Rotlimb Decoction: Attacks all enemies. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. After attacking, has an 80% chance of placing two 5% [Poison] debuffs for 2 turns on all enemies without [Weaken] debuffs. These [Poison] debuffs cannot be blocked or resisted. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Weak - View Breakdown",
+    "Hemlock Surprise: Has an 80% chance of removing 1 random buff from all enemies, then has an 80% chance of placing two 5% [Poison] debuffs on all enemies for 2 turns. Also removes 2 random debuffs from all allies. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1",
+    "Malign Tendrils [P]: Whenever an enemy receives a debuff, their Turn Meter is decreased by 3%."
   ]
 }

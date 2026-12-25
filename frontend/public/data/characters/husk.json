@@ -3,7 +3,7 @@
   "name": "Husk",
   "source_url": "https://hellhades.com/raid/champions/husk/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/HUsk.jpg",
+  "image_url": "/assets/images/husk.png",
   "faction": "Undead Hordes",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -534,5 +534,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Burning Iron",
+      "description": "Attacks 1 enemy 2 times. Has a 20% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Despair",
+      "description": "Attacks all enemies. Has a 35% chance of placing a [Stun] debuff for 1 turn. Damage inflicted is proportional to enemy MAX HP.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*Target Max HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Retaliate",
+      "description": "Attacks 1 enemy. Damage increases according to this Champion's current HP.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.33*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Burning Iron: Attacks 1 enemy 2 times. Has a 20% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Damage +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 2.8*ATK; Rating: Strong - View Breakdown",
+    "Despair: Attacks all enemies. Has a 35% chance of placing a [Stun] debuff for 1 turn. Damage inflicted is proportional to enemy MAX HP. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 0.1*Target Max HP; Rating: Weak - View Breakdown",
+    "Retaliate: Attacks 1 enemy. Damage increases according to this Champion's current HP. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.33*HP; Rating: Weak - View Breakdown"
   ]
 }

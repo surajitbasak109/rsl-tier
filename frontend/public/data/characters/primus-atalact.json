@@ -517,5 +517,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Primus' Promise",
+      "description": "Attacks 1 enemy. Has a 25% chance of placing a [Stun] debuff on the target for 1 turn. Places a [Perfect Veil] buff on the ally with the lowest DEF for 1 turn.",
+      "effects": [
+        "Stun",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Steadfastly Loyal",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff on all enemies for 1 turn. Places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Phalanx of Scales",
+      "description": "Places a 60% [Increase DEF] buff on all allies for 2 turns. Then, teams up with 3 random allies to attack a single enemy.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Duty Until Death [P]",
+      "description": "Steals 1 random buff from the target whenever this Champion counterattacks."
+    }
+  ],
+  "skills_text": [
+    "Primus' Promise: Attacks 1 enemy. Has a 25% chance of placing a [Stun] debuff on the target for 1 turn. Places a [Perfect Veil] buff on the ally with the lowest DEF for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.8*DEF; Rating: Average - View Breakdown",
+    "Steadfastly Loyal: Attacks all enemies. Has a 75% chance of placing a [Provoke] debuff on all enemies for 1 turn. Places a [Counterattack] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.8*DEF; Rating: Strong - View Breakdown",
+    "Phalanx of Scales: Places a 60% [Increase DEF] buff on all allies for 2 turns. Then, teams up with 3 random allies to attack a single enemy. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Duty Until Death [P]: Steals 1 random buff from the target whenever this Champion counterattacks."
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Burangiri",
   "source_url": "https://hellhades.com/raid/champions/burangiri/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/05/Burangiri.jpg",
+  "image_url": "/assets/images/burangiri.png",
   "faction": "Shadowkin",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -528,5 +528,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Battering Skull",
+      "description": "Attacks 1 enemy. Has a 20% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bakemono Charge",
+      "description": "Attacks all enemies. Has a 40% chance of placing a [Stun] debuff for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Frightful Warcry",
+      "description": "Places a 25% [Strengthen] buff on all allies for 2 turns. Also places a [Shield] buff for 2 turns on all allies with less than 50% HP. The [Shield] buff is equal to 15% of the target’s MAX HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Strengthen",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.15*Target Max HP"
+      ]
+    },
+    {
+      "name": "Soulmonger [P]",
+      "description": "Heals this Champion by 50% of their MAX HP whenever an ally or an enemy dies.",
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Battering Skull: Attacks 1 enemy. Has a 20% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 3.1*DEF; Rating: Average - View Breakdown",
+    "Bakemono Charge: Attacks all enemies. Has a 40% chance of placing a [Stun] debuff for 1 turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Average - View Breakdown",
+    "Frightful Warcry: Places a 25% [Strengthen] buff on all allies for 2 turns. Also places a [Shield] buff for 2 turns on all allies with less than 50% HP. The [Shield] buff is equal to 15% of the target’s MAX HP. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.15*Target Max HP",
+    "Soulmonger [P]: Heals this Champion by 50% of their MAX HP whenever an ally or an enemy dies. | Heal Multiplier: 0.5*HP"
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Predator",
   "source_url": "https://hellhades.com/raid/champions/predator/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2025/11/Predator-Splash-Artwork.jpg",
+  "image_url": "/assets/images/predator.png",
   "faction": "Lizardmen",
   "affinity": "Force",
   "overall_rating": 4.5,
@@ -528,5 +528,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wrist Blades",
+      "description": "Attacks 1 enemy. Heals this Champion by 30% of the damage dealt. [Passive Effect] Whenever this Champion successfully Evades an enemy skill and all of its accompanying effects, counterattacks with this skill. Occurs once per turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Smart Disc",
+      "description": "Attacks all enemies 2 times. After hitting the initially selected enemy, all other enemies will be hit in a random order. For the first hit, the damage received by the initially selected enemy will be increased by 75%. Each subsequent enemy hit following the initial hit will receive 15% less bonus damage (reduces to 15% bonus damage). Also destroys each enemy's MAX HP by 30% of the damage dealt (stacks up to 50%). For the second hit, the damage received by the initially selected enemy will be increased by 15%. Each subsequent enemy hit following the initial hit will receive 15% more bonus damage (stacks up to 75% bonus damage). This attack ignores 15% of each target's DEF if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.19*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Combistick Throw",
+      "description": "Attacks 1 enemy. Before attacking, places a [Hunter's Gaze] debuff for 1 turn. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If this attack kills an enemy, places a [Block Revive] debuff on the target and a [Hunter's Gaze] debuff on a random alive enemy for 1 turn. The [Hunter's Gaze] debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If this attack does not kill an enemy, places a [Perfect Veil] buff on this Champion for 2 turns and fills their Turn Meter by 50%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Hunters Gaze",
+        "Block Revive",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.38*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Yautja Cloak [P]",
+      "description": "At the start of each Round, places a [Perfect Veil] buff on this Champion for 1 turn. Before this Champion takes a turn, also has an initial 50% chance to Evade an enemy skill and all of its accompanying effects. This initial chance reduces to 0% after this Champion's first turn in a Round. Whenever this Champion kills an enemy, grants this Champion a 20% chance to Evade enemy skills and accompanying effects (stacks up to 60%).",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wrist Blades: Attacks 1 enemy. Heals this Champion by 30% of the damage dealt. [Passive Effect] Whenever this Champion successfully Evades an enemy skill and all of its accompanying effects, counterattacks with this skill. Occurs once per turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 0.26*HP; Rating: Average - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Smart Disc: Attacks all enemies 2 times. After hitting the initially selected enemy, all other enemies will be hit in a random order. For the first hit, the damage received by the initially selected enemy will be increased by 75%. Each subsequent enemy hit following the initial hit will receive 15% less bonus damage (reduces to 15% bonus damage). Also destroys each enemy's MAX HP by 30% of the damage dealt (stacks up to 50%). For the second hit, the damage received by the initially selected enemy will be increased by 15%. Each subsequent enemy hit following the initial hit will receive 15% more bonus damage (stacks up to 75% bonus damage). This attack ignores 15% of each target's DEF if this Champion is under a [Veil] or [Perfect Veil] buff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.19*HP; Rating: Godlike - View Breakdown",
+    "Combistick Throw: Attacks 1 enemy. Before attacking, places a [Hunter's Gaze] debuff for 1 turn. This debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If this attack kills an enemy, places a [Block Revive] debuff on the target and a [Hunter's Gaze] debuff on a random alive enemy for 1 turn. The [Hunter's Gaze] debuff cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If this attack does not kill an enemy, places a [Perfect Veil] buff on this Champion for 2 turns and fills their Turn Meter by 50%. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.38*HP; Rating: Strong - View Breakdown",
+    "Yautja Cloak [P]: At the start of each Round, places a [Perfect Veil] buff on this Champion for 1 turn. Before this Champion takes a turn, also has an initial 50% chance to Evade an enemy skill and all of its accompanying effects. This initial chance reduces to 0% after this Champion's first turn in a Round. Whenever this Champion kills an enemy, grants this Champion a 20% chance to Evade enemy skills and accompanying effects (stacks up to 60%)."
   ]
 }

@@ -566,5 +566,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Stoke Anguish",
+      "description": "Attacks 1 enemy 2 times. Each hit decreases the target's DEF by 2% (stacks up to 20%). Each hit also steals 10% of the target's Turn Meter.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.11*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Agony Overwhelming",
+      "description": "Attacks all enemies. Removes all buffs from all enemies and places a [Block Active Skills] debuff on them for 2 turns. Also steals 20% of the Turn Meter from each enemy under a [Block Active Skills] debuff.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thief of Joy",
+      "description": "Attacks 1 enemy. Steals 100% of the target’s Turn Meter. Also, puts the target's skills on cooldown.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Dramatis Miserae [P]",
+      "description": "Whenever this Champion loses 30% HP or more in a single turn, deals damage to the attacker equal to 30% of this Champion’s MAX HP. Occurs once per turn. Also when this Champion loses 30% HP or more in a single turn, places a [Shield] buff on them, equal to 30% of this Champion’s MAX HP, for 2 turns.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP",
+        "Shield Multiplier: 0.3*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Stoke Anguish: Attacks 1 enemy 2 times. Each hit decreases the target's DEF by 2% (stacks up to 20%). Each hit also steals 10% of the target's Turn Meter. | Books: Level 1: Damage +10%; Level 2: Ignore RES +20% | Multiplier: 0.11*HP; Rating: Weak - View Breakdown",
+    "Agony Overwhelming: Attacks all enemies. Removes all buffs from all enemies and places a [Block Active Skills] debuff on them for 2 turns. Also steals 20% of the Turn Meter from each enemy under a [Block Active Skills] debuff. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 0.22*HP; Rating: Weak - View Breakdown",
+    "Thief of Joy: Attacks 1 enemy. Steals 100% of the target’s Turn Meter. Also, puts the target's skills on cooldown. (4 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20%; Level 3: Cooldown -1 | Multiplier: 0.3*HP; Rating: Average - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Dramatis Miserae [P]: Whenever this Champion loses 30% HP or more in a single turn, deals damage to the attacker equal to 30% of this Champion’s MAX HP. Occurs once per turn. Also when this Champion loses 30% HP or more in a single turn, places a [Shield] buff on them, equal to 30% of this Champion’s MAX HP, for 2 turns. | Multiplier: 0.3*HP; Shield Multiplier: 0.3*HP"
   ]
 }

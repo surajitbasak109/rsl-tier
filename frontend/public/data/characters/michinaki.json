@@ -3,7 +3,7 @@
   "name": "Michinaki",
   "source_url": "https://hellhades.com/raid/champions/michinaki/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/10/michinaki-splash-art.png",
+  "image_url": "/assets/images/michinaki.png",
   "faction": "Shadowkin",
   "affinity": "Magic",
   "overall_rating": 4.5,
@@ -541,5 +541,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Burning Bonds",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns.",
+      "effects": [
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dire Whorl",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns on enemies under [Hex] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Doubled Degeneracy",
+      "description": "Attacks all enemies 2 times. The first hit removes all buffs from each target. The second hit places a [Hex] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.1*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Courser of Curses [P]",
+      "description": "Whenever an ally attacks an enemy under a [Hex] debuff, this Champion has a 50% chance to activate their default skill against the same target."
+    }
+  ],
+  "skills_text": [
+    "Burning Bonds: Attacks 1 enemy. Has a 50% chance of placing a [HP Burn] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Dire Whorl: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Also has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns on enemies under [Hex] debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Strong - View Breakdown",
+    "Doubled Degeneracy: Attacks all enemies 2 times. The first hit removes all buffs from each target. The second hit places a [Hex] debuff for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: 2.1*DEF; Rating: Strong - View Breakdown",
+    "Courser of Curses [P]: Whenever an ally attacks an enemy under a [Hex] debuff, this Champion has a 50% chance to activate their default skill against the same target."
   ]
 }

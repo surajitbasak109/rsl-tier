@@ -533,5 +533,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fiery Battleaxe",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Has a 100% chance of placing a 60% [Decrease DEF] debuff for 2 turns on the target before attacking if the target is under a [HP Burn] debuff.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cunning Chaos",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 3 turns. Has a 75% chance of placing a [Stun] debuff for 1 turn on targets with 50% Turn Meter or more. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 3 turns on targets with less than 50% Turn Meter.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun",
+        "Decrease Speed",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Burning Regret",
+      "description": "Attacks 1 enemy. Damage increases by 40% for each active [HP Burn] debuff in the battle (up to 400%). Also has a 75% chance of decreasing the target’s Turn Meter by 15%. Decreases the target’s Turn Meter by an additional 15% for each active [HP Burn] debuff in the battle.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Inner Heat [P]",
+      "description": "Whenever an ally receives a [Freeze] debuff, has a 50% chance of replacing it with a [HP Burn] for 2 turns instead. This debuff cannot be blocked or removed. Whenever any ally or enemy is under a [HP Burn] debuff, this Champion is immune to [Stun] , [Sleep] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] debuffs.",
+      "effects": [
+        "HP Burn"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fiery Battleaxe: Attacks 1 enemy. Has a 50% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Has a 100% chance of placing a 60% [Decrease DEF] debuff for 2 turns on the target before attacking if the target is under a [HP Burn] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 3.7*ATK; Rating: Strong - View Breakdown",
+    "Cunning Chaos: Attacks all enemies. Has a 75% chance of placing a [HP Burn] debuff for 3 turns. Has a 75% chance of placing a [Stun] debuff for 1 turn on targets with 50% Turn Meter or more. Has a 75% chance of placing a 30% [Decrease SPD] debuff for 3 turns on targets with less than 50% Turn Meter. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Burning Regret: Attacks 1 enemy. Damage increases by 40% for each active [HP Burn] debuff in the battle (up to 400%). Also has a 75% chance of decreasing the target’s Turn Meter by 15%. Decreases the target’s Turn Meter by an additional 15% for each active [HP Burn] debuff in the battle. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Godlike - View Breakdown",
+    "Inner Heat [P]: Whenever an ally receives a [Freeze] debuff, has a 50% chance of replacing it with a [HP Burn] for 2 turns instead. This debuff cannot be blocked or removed. Whenever any ally or enemy is under a [HP Burn] debuff, this Champion is immune to [Stun] , [Sleep] , [Freeze] , [Fear] , [True Fear] , [Provoke] , [Petrification] debuffs."
   ]
 }

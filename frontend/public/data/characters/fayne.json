@@ -3,7 +3,7 @@
   "name": "Fayne",
   "source_url": "https://hellhades.com/raid/champions/fayne/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Fayne.jpg",
+  "image_url": "/assets/images/fayne.png",
   "faction": "Skinwalkers",
   "affinity": "Spirit",
   "overall_rating": 3.5,
@@ -537,5 +537,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exotic Blades",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 35% chance of stealing 5% of the target’s current Turn Meter.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.55*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flower's Tears",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing two 5% [Poison] debuffs and a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flowing Style",
+      "description": "Attacks 1 enemy 3 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 3 turns. The second hit has a 75% chance of placing a 25% [Weaken] debuff for 3 turns. The third hit heals this Champion by 4% of their MAX HP for every debuff on the target.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.04*HP*Target Debuffs"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Exotic Blades: Attacks 1 enemy 2 times. Each hit has a 35% chance of stealing 5% of the target’s current Turn Meter. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 1.55*ATK; Rating: Average - View Breakdown",
+    "Flower's Tears: Attacks 1 enemy. Has a 75% chance of placing two 5% [Poison] debuffs and a 50% [Decrease ATK] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.8*ATK; Rating: Legendary - View Breakdown",
+    "Flowing Style: Attacks 1 enemy 3 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 3 turns. The second hit has a 75% chance of placing a 25% [Weaken] debuff for 3 turns. The third hit heals this Champion by 4% of their MAX HP for every debuff on the target. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.8*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.04*HP*Target Debuffs"
   ]
 }

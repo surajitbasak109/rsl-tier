@@ -541,5 +541,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Restorative Violence",
+      "description": "Attacks 1 enemy 4 times. Each hit heals the ally with the lowest HP by 2% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +5%",
+        "Level 4: Heal +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.07*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.02*HP"
+      ]
+    },
+    {
+      "name": "Shaman's Gift",
+      "description": "Heals all allies by 10% of this Champion’s MAX HP. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Tusked Protection",
+      "description": "Places a 30% [Reflect Damage] buff and a [Shield] buff equal to 20% of this Champion’s MAX HP on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Shield",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Ogryn Restoration [P]",
+      "description": "Restores destroyed MAX HP whenever this Champion heals themselves or an ally. The amount of HP restored is equal to 30% of the heal."
+    }
+  ],
+  "skills_text": [
+    "Restorative Violence: Attacks 1 enemy 4 times. Each hit heals the ally with the lowest HP by 2% of this Champion’s MAX HP. | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +5%; Level 4: Heal +5% | Multiplier: 0.07*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.02*HP",
+    "Shaman's Gift: Heals all allies by 10% of this Champion’s MAX HP. Also places a [Counterattack] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1 | Heal Multiplier: 0.1*HP",
+    "Tusked Protection: Places a 30% [Reflect Damage] buff and a [Shield] buff equal to 20% of this Champion’s MAX HP on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Ogryn Restoration [P]: Restores destroyed MAX HP whenever this Champion heals themselves or an ally. The amount of HP restored is equal to 30% of the heal."
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Fylja",
   "source_url": "https://hellhades.com/raid/champions/fylja/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/02/fylja-splash.png",
+  "image_url": "/assets/images/fylja.png",
   "faction": "Dwarves",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -519,5 +519,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Elders' Judgment",
+      "description": "Attacks 1 enemy 2 times. Destroys the target’s MAX HP by 10% of the damage inflicted. Cannot destroy a single enemy’s MAX HP by more than 50%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crushing Eternity",
+      "description": "Attacks 1 enemy. Has a 75% chance of fully depleting the target’s Turn Meter.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Righteous Evocation",
+      "description": "Attacks all enemies. Fills this Champion’s Turn Meter by 15% and heals them by 15% of the damage inflicted if this attack is critical.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Average - View Breakdown",
+        "Heal Multiplier: 0.15*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Boonchant [P]",
+      "description": "If this Champion has 2 or fewer buffs at the start of the turn, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 1 turn.",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Elders' Judgment: Attacks 1 enemy 2 times. Destroys the target’s MAX HP by 10% of the damage inflicted. Cannot destroy a single enemy’s MAX HP by more than 50%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10% | Multiplier: 1.7*ATK; Rating: Average - View Breakdown",
+    "Crushing Eternity: Attacks 1 enemy. Has a 75% chance of fully depleting the target’s Turn Meter. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Legendary - View Breakdown",
+    "Righteous Evocation: Attacks all enemies. Fills this Champion’s Turn Meter by 15% and heals them by 15% of the damage inflicted if this attack is critical. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10%; Level 5: Cooldown -1 | Multiplier: 3.5*ATK; Rating: Average - View Breakdown; Heal Multiplier: 0.15*Damage Dealt",
+    "Boonchant [P]: If this Champion has 2 or fewer buffs at the start of the turn, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 1 turn."
   ]
 }

@@ -96,8 +96,67 @@
     "pvp_stats": "C.RATE, C.DMG, DEF%, SPD",
     "pvp_sets": "Lethal/Savage, Merciless, Stoneskin, Zeal"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Snakebiter",
+      "description": "Attacks 1 enemy. Places a [True Fear] debuff on the target for 1 turn. This debuff cannot be resisted or blocked if this Champion is dead. If this Champion is dead, also heals all allies by 20% of their MAX HP.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.2*Target Max HP"
+      ]
+    },
+    {
+      "name": "Battle Resurrection",
+      "description": "Attacks 1 enemy. Will ignore 100% of the target’s DEF. If the target was killed, revives a random dead ally with 50% HP and 50% Turn Meter. If the target was killed and there are no dead allies, resets the cooldown of this skill instead.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "For Valdemar!",
+      "description": "Attack all enemies. Destroys the MAX HP of all enemies by 10%. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to the total amount of all enemies’ destroyed MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Godlike - View Breakdown",
+        "Shield Multiplier: Not Boss: Enemy Destroyed HP or Boss: Enemy Destroyed HP*0.015"
+      ]
+    },
+    {
+      "name": "Immortal Oath [P]",
+      "description": "Whenever this Champion is revived, increases the damage inflicted by this Champion by 20% (stacks up to 200%)."
+    }
+  ],
+  "skills_text": [
+    "Snakebiter: Attacks 1 enemy. Places a [True Fear] debuff on the target for 1 turn. This debuff cannot be resisted or blocked if this Champion is dead. If this Champion is dead, also heals all allies by 20% of their MAX HP. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 3.5*DEF; Rating: Legendary - View Breakdown; Heal Multiplier: 0.2*Target Max HP",
+    "Battle Resurrection: Attacks 1 enemy. Will ignore 100% of the target’s DEF. If the target was killed, revives a random dead ally with 50% HP and 50% Turn Meter. If the target was killed and there are no dead allies, resets the cooldown of this skill instead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 5*DEF; Rating: Godlike - View Breakdown",
+    "For Valdemar!: Attack all enemies. Destroys the MAX HP of all enemies by 10%. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to the total amount of all enemies’ destroyed MAX HP. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Godlike - View Breakdown; Shield Multiplier: Not Boss: Enemy Destroyed HP or Boss: Enemy Destroyed HP*0.015",
+    "Immortal Oath [P]: Whenever this Champion is revived, increases the damage inflicted by this Champion by 20% (stacks up to 200%)."
+  ],
   "tip": null,
   "ratings": [
     {

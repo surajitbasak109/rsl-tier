@@ -3,7 +3,7 @@
   "name": "Lyssandra",
   "source_url": "https://hellhades.com/raid/champions/lyssandra/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Lyssandra.jpg",
+  "image_url": "/assets/images/lyssandra.png",
   "faction": "High Elves",
   "affinity": "Spirit",
   "overall_rating": 4.5,
@@ -513,5 +513,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Transference",
+      "description": "Attacks 1 enemy. Transfers all debuffs from this Champion to the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Exhaustion",
+      "description": "Attacks 1 enemy. Fully depletes the target's Turn Meter.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Energize",
+      "description": "Places a 30% [Increase SPD] buff on all allies for 2 turns. Fills the Turn Meter of all allies by 30%. Decreases the Turn Meter of all enemies by 30%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Transference: Attacks 1 enemy. Transfers all debuffs from this Champion to the target. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Exhaustion: Attacks 1 enemy. Fully depletes the target's Turn Meter. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 6*ATK; Rating: Legendary - View Breakdown",
+    "Energize: Places a 30% [Increase SPD] buff on all allies for 2 turns. Fills the Turn Meter of all allies by 30%. Decreases the Turn Meter of all enemies by 30%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

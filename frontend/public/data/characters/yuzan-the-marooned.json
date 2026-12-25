@@ -538,5 +538,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hammerhorn",
+      "description": "Attacks 1 enemy. Transfers a random debuff from this Champion to the target. Heals this Champion by 10% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Thundering Charge",
+      "description": "Attacks all enemies. Has a 75% chance of removing 2 random buffs from all enemies. Heals this Champion by 10% of their MAX HP for each buff removed by this skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.1*HP*Removed Debuffs"
+      ]
+    },
+    {
+      "name": "Good Luck Charm",
+      "description": "Removes 1 random debuff from all allies. Heals all allies by 20% of this Champion’s MAX HP, and places a [Block Debuffs] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Kind Soul [P]",
+      "description": "Whenever this Champion heals themselves using one of their own skills, also heals all allies by 20% of any surplus heal.",
+      "multipliers": [
+        "Heal Multiplier: 0.2*Remaining Heal Amount"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hammerhorn: Attacks 1 enemy. Transfers a random debuff from this Champion to the target. Heals this Champion by 10% of their MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.24*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Thundering Charge: Attacks all enemies. Has a 75% chance of removing 2 random buffs from all enemies. Heals this Champion by 10% of their MAX HP for each buff removed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.1*HP*Removed Debuffs",
+    "Good Luck Charm: Removes 1 random debuff from all allies. Heals all allies by 20% of this Champion’s MAX HP, and places a [Block Debuffs] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.2*HP",
+    "Kind Soul [P]: Whenever this Champion heals themselves using one of their own skills, also heals all allies by 20% of any surplus heal. | Heal Multiplier: 0.2*Remaining Heal Amount"
   ]
 }

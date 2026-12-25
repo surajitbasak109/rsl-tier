@@ -538,5 +538,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dark Restoration",
+      "description": "Attacks 1 enemy 2 times. Each hit restores all allies’ destroyed MAX HP by an amount equal to 5% of the total destroyed MAX HP. Each hit also heals all allies by 5% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Gloom-Powered",
+      "description": "Fills the Turn Meters of all allies by 25%. Places a 50% [Increase ATK] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Death Is Weakness",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. Places a 60% [Increase DEF] buff and a [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Murderous Zeal [P]",
+      "description": "Whenever an ally is killed, heals this Champion by 25% of his MAX HP and fills this Champion’s Turn Meter by 25%. Also heals all allies by 10% of this Champion’s MAX HP and fills their Turn Meters by 10%.",
+      "multipliers": [
+        "Heal Multiplier: 0.25*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Dark Restoration: Attacks 1 enemy 2 times. Each hit restores all allies’ destroyed MAX HP by an amount equal to 5% of the total destroyed MAX HP. Each hit also heals all allies by 5% of this Champion’s MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 5.5*ATK; Rating: Godlike - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Gloom-Powered: Fills the Turn Meters of all allies by 25%. Places a 50% [Increase ATK] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Death Is Weakness: Revives all dead allies with 50% HP and 50% Turn Meter. Places a 60% [Increase DEF] buff and a [Strengthen] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Murderous Zeal [P]: Whenever an ally is killed, heals this Champion by 25% of his MAX HP and fills this Champion’s Turn Meter by 25%. Also heals all allies by 10% of this Champion’s MAX HP and fills their Turn Meters by 10%. | Heal Multiplier: 0.25*HP"
   ]
 }

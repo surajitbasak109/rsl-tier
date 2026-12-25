@@ -3,7 +3,7 @@
   "name": "Minaya",
   "source_url": "https://hellhades.com/raid/champions/minaya/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Minaya.jpg",
+  "image_url": "/assets/images/minaya.png",
   "faction": "Bannerlords",
   "affinity": "Force",
   "overall_rating": 4.0,
@@ -513,5 +513,83 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Graceful Guide",
+      "description": "Attacks 1 enemy. Places a 15% [Continuous Heal] buff on the ally with the lowest HP for 2 turns.",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mending Ways",
+      "description": "Attacks 1 enemy. Heals this Champion and the ally with the lowest HP by 30% of this Champion's MAX HP. Has a 75% chance of placing a 100% [Heal Reduction] debuff and a [Leech] debuff on all enemies for 2 turns. These debuffs cannot be resisted if Khoronar is on the same team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Heal Reduction",
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +15%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Beauty's Allure",
+      "description": "Heals all allies by 40% of their MAX HP. Places a [Block Debuffs] buff on all allies for 2 turns. If a Champion is fully healed by this skill, also places a [Shield] buff on them for 2 turns equal to 25% of the Champion's HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Shield",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.4*Target Max HP",
+        "Shield Multiplier: 0.25*Target Max HP"
+      ]
+    },
+    {
+      "name": "Lover's Sacrifice [P]",
+      "description": "Fills the Turn Meters of all allies by 20% and heals them by 20% of this Champion's MAX HP when this Champion is killed. Revives this Champion with 75% HP when killed if Khoronar is on the same team.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Graceful Guide: Attacks 1 enemy. Places a 15% [Continuous Heal] buff on the ally with the lowest HP for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Mending Ways: Attacks 1 enemy. Heals this Champion and the ally with the lowest HP by 30% of this Champion's MAX HP. Has a 75% chance of placing a 100% [Heal Reduction] debuff and a [Leech] debuff on all enemies for 2 turns. These debuffs cannot be resisted if Khoronar is on the same team. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +15%; Level 6: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.3*HP",
+    "Beauty's Allure: Heals all allies by 40% of their MAX HP. Places a [Block Debuffs] buff on all allies for 2 turns. If a Champion is fully healed by this skill, also places a [Shield] buff on them for 2 turns equal to 25% of the Champion's HP. (6 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Heal Multiplier: 0.4*Target Max HP; Shield Multiplier: 0.25*Target Max HP",
+    "Lover's Sacrifice [P]: Fills the Turn Meters of all allies by 20% and heals them by 20% of this Champion's MAX HP when this Champion is killed. Revives this Champion with 75% HP when killed if Khoronar is on the same team. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.2*HP"
   ]
 }

@@ -507,5 +507,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fae Bolt",
+      "description": "Attacks 1 enemy. Instantly activates one random [Continuous Heal] buff on all allies with less than 85% HP.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mistwood Healing",
+      "description": "Removes all debuffs from a target ally, then heals that ally by 50% of this Champion's MAX HP. This heal can be critical. If the target ally is not fully healed, places a [Block Damage] buff on them for 2 turns. If the ally is fully healed, fills their Turn Meter by 50% and heals all allies equal to 50% of the surplus heal.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Rhythmic Strength",
+      "description": "Places a 25% [Strengthen] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. Also decreases the cooldown of all ally skills, except this Champion's, by 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Strengthen",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Aegis of the Forest [P]",
+      "description": "Places a [Shield] buff equal to 15% of this Champion’s MAX HP on the ally with the lowest HP for 2 turns at the start of this Champion's turn.",
+      "cooldown": "2 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +20%",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.15*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fae Bolt: Attacks 1 enemy. Instantly activates one random [Continuous Heal] buff on all allies with less than 85% HP. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Mistwood Healing: Removes all debuffs from a target ally, then heals that ally by 50% of this Champion's MAX HP. This heal can be critical. If the target ally is not fully healed, places a [Block Damage] buff on them for 2 turns. If the ally is fully healed, fills their Turn Meter by 50% and heals all allies equal to 50% of the surplus heal. (4 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Cooldown -1 | Heal Multiplier: 0.5*HP",
+    "Rhythmic Strength: Places a 25% [Strengthen] buff and a 15% [Continuous Heal] buff on all allies for 2 turns. Also decreases the cooldown of all ally skills, except this Champion's, by 1 turn. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Aegis of the Forest [P]: Places a [Shield] buff equal to 15% of this Champion’s MAX HP on the ally with the lowest HP for 2 turns at the start of this Champion's turn. (2 Turns) | Books: Level 1: Shield +20%; Level 2: Cooldown -1 | Shield Multiplier: 0.15*HP"
   ]
 }

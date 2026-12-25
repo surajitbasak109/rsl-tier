@@ -513,5 +513,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sap Swiftness",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unbound Anger",
+      "description": "Attacks all enemies. Will ignore 10% of each target’s DEF. Ignores an additional 10% DEF against targets whose Turn Meter is 50% or less, and against Bosses. Places a [Block Active Skills] debuff for 2 turns. Each hit fills this Champion's Turn Meter by 25%.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lord of War",
+      "description": "Attacks 1 enemy. Before attacking, steals 100% of the target’s Turn Meter and places a 25% [Weaken] debuff for 2 turns. If the target has 50% or less Turn Meter, or if the target is a Boss, this skill deals 150% more damage.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Orcish Fury [P]",
+      "description": "This Champion receives 10% less damage and deals 10% more damage for each ally from the Orcs Faction. At the start of this Champion's turn, decreases the Turn Meter of the enemy with the highest C. DMG by 10%. At the end of this Champion's turn, decreases the Turn Meter of the enemy with the highest Turn Meter by 10%."
+    }
+  ],
+  "skills_text": [
+    "Sap Swiftness: Attacks all enemies. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3*ATK; Rating: Average - View Breakdown",
+    "Unbound Anger: Attacks all enemies. Will ignore 10% of each target’s DEF. Ignores an additional 10% DEF against targets whose Turn Meter is 50% or less, and against Bosses. Places a [Block Active Skills] debuff for 2 turns. Each hit fills this Champion's Turn Meter by 25%. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 4.2*ATK; Rating: Legendary - View Breakdown",
+    "Lord of War: Attacks 1 enemy. Before attacking, steals 100% of the target’s Turn Meter and places a 25% [Weaken] debuff for 2 turns. If the target has 50% or less Turn Meter, or if the target is a Boss, this skill deals 150% more damage. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 6.2*ATK; Rating: Legendary - View Breakdown",
+    "Orcish Fury [P]: This Champion receives 10% less damage and deals 10% more damage for each ally from the Orcs Faction. At the start of this Champion's turn, decreases the Turn Meter of the enemy with the highest C. DMG by 10%. At the end of this Champion's turn, decreases the Turn Meter of the enemy with the highest Turn Meter by 10%."
   ]
 }

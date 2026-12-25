@@ -3,7 +3,7 @@
   "name": "Arbiter",
   "source_url": "https://hellhades.com/raid/champions/arbiter/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2020/11/Arbiter.jpg",
+  "image_url": "/assets/images/arbiter.png",
   "faction": "High Elves",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -521,5 +521,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gaze of Justice",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Enforced Humility",
+      "description": "Attacks all enemies 1 time. Has a 75% chance of decreasing the duration of all enemy buffs by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mentor of Heroes",
+      "description": "Places a 50% [Increase ATK] buff on all allies for 2 turns, then fills the Turn Meters of all allies by 30%. Heals all allies by 25% of their MAX HP if they have less than 50% HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*Target Max HP"
+      ]
+    },
+    {
+      "name": "Destiny's Call",
+      "description": "Revives all dead allies to 30% HP, then fills the Turn Meters of all allies by 20%. Grants an Extra Turn to this Champion if an ally was successfully revived.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Gaze of Justice: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Enforced Humility: Attacks all enemies 1 time. Has a 75% chance of decreasing the duration of all enemy buffs by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 2.2*ATK; Rating: Weak - View Breakdown",
+    "Mentor of Heroes: Places a 50% [Increase ATK] buff on all allies for 2 turns, then fills the Turn Meters of all allies by 30%. Heals all allies by 25% of their MAX HP if they have less than 50% HP. (4 Turns) | Books: Level 1: Cooldown -1 | Heal Multiplier: 0.25*Target Max HP",
+    "Destiny's Call: Revives all dead allies to 30% HP, then fills the Turn Meters of all allies by 20%. Grants an Extra Turn to this Champion if an ally was successfully revived. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

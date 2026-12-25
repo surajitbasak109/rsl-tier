@@ -585,6 +585,65 @@
       "name": "cruelty"
     }
   ],
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Flames of Mischief",
+      "description": "Attacks all enemies. Has a 30% chance of increasing the duration of all enemy debuffs by 1 turn. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 50%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Deceiver's Gambit",
+      "description": "Select a target. If the target is an enemy, has a 75% chance of placing a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns. If the Champion using this skill is under a [Veil] or [Perfect Veil] buff, also applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies. If the target is an ally or this Champion, heals them by 50% of this Champion's MAX HP and places a [Perfect Veil] buff on them for 2 turns. If this Champion is under a [Veil] or [Perfect Veil] buff, also applies a [Buff Spread] effect, taking a random buff from the target and placing it on all allies.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Active Skills",
+        "Block Buffs",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Bandit Flash",
+      "description": "Has a 75% chance of stealing all buffs from a target enemy and 100% of their Turn Meter. These effects cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If the target’s Turn Meter was not stolen, fills the Turn Meters of all allies by 15% instead. Also places a 50% [Increase ATK] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Mist Step [P]",
+      "description": "[Passive Effect] Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. Also places a [Perfect Veil] buff on this Champion for 1 turn whenever their HP drops below 50%. Has a 15% chance to Evade an enemy skill and all of its accompanying effects. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance to Evade increases to 30%. [Active Effect] If this Champion’s HP is below 50% when targeted by an enemy skill, has a 100% chance to Evade that skill and all of its accompanying effects. This guaranteed Evade then goes on cooldown.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Veil"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flames of Mischief: Attacks all enemies. Has a 30% chance of increasing the duration of all enemy debuffs by 1 turn. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance increases to 50%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.6*ATK; Rating: Weak - View Breakdown",
+    "Deceiver's Gambit: Select a target. If the target is an enemy, has a 75% chance of placing a [Block Active Skills] debuff and a [Block Buffs] debuff for 2 turns. If the Champion using this skill is under a [Veil] or [Perfect Veil] buff, also applies a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies. If the target is an ally or this Champion, heals them by 50% of this Champion's MAX HP and places a [Perfect Veil] buff on them for 2 turns. If this Champion is under a [Veil] or [Perfect Veil] buff, also applies a [Buff Spread] effect, taking a random buff from the target and placing it on all allies. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1 | Heal Multiplier: 0.5*HP",
+    "Bandit Flash: Has a 75% chance of stealing all buffs from a target enemy and 100% of their Turn Meter. These effects cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. If the target’s Turn Meter was not stolen, fills the Turn Meters of all allies by 15% instead. Also places a 50% [Increase ATK] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Mist Step [P]: [Passive Effect] Places a [Perfect Veil] buff on this Champion for 2 turns at the start of each Round. Also places a [Perfect Veil] buff on this Champion for 1 turn whenever their HP drops below 50%. Has a 15% chance to Evade an enemy skill and all of its accompanying effects. If this Champion is under a [Veil] or [Perfect Veil] buff, the chance to Evade increases to 30%. [Active Effect] If this Champion’s HP is below 50% when targeted by an enemy skill, has a 100% chance to Evade that skill and all of its accompanying effects. This guaranteed Evade then goes on cooldown. (4 Turns)"
+  ]
 }

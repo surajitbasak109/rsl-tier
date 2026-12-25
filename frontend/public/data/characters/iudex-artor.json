@@ -517,5 +517,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Censer Whirl",
+      "description": "Attacks all enemies. Heals all allies by 5% of this Champion’s MAX HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.4*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Incense of Inspiration",
+      "description": "Places a 50% [Increase ATK] buff and a 25% [Strengthen] buff on all allies for 2 turns. Fills the Turn Meters of all allies by 15%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Revival Mandate",
+      "description": "Revives an ally with 50% HP and 50% Turn Meter. Also places a 50% [Increase ATK] buff on that ally for 1 turn. Then activates the revived ally’s default skill, targeting the enemy with the lowest HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Sentenced to Life [P]",
+      "description": "If an enemy is killed by an ally’s default skill after being revived by the [Revival Mandate] skill, resets the cooldown of the [Revival Mandate] skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Censer Whirl: Attacks all enemies. Heals all allies by 5% of this Champion’s MAX HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3.4*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Incense of Inspiration: Places a 50% [Increase ATK] buff and a 25% [Strengthen] buff on all allies for 2 turns. Fills the Turn Meters of all allies by 15%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Revival Mandate: Revives an ally with 50% HP and 50% Turn Meter. Also places a 50% [Increase ATK] buff on that ally for 1 turn. Then activates the revived ally’s default skill, targeting the enemy with the lowest HP. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Sentenced to Life [P]: If an enemy is killed by an ally’s default skill after being revived by the [Revival Mandate] skill, resets the cooldown of the [Revival Mandate] skill. (4 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

@@ -588,5 +588,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Thirsting Sword",
+      "description": "Attacks 1 enemy. Heals all allies by 5% of their MAX HP. Heals all allies by an additional 5% of their MAX HP if this Champion attacks a target under a [Leech] debuff.",
+      "books": [
+        "Level 1: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Deathplunge",
+      "description": "Attacks all enemies. Heals all allies by 15% of this Champion’s MAX HP. The value of the heal increases by 5% for each [Leech] debuff on the enemy team. If a Champion receives any surplus heal, places a [Shield] buff on that Champion for 2 turns. The value of the [Shield] is equal to the amount of surplus heal received, up to 30% of the Champion’s MAX HP.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Heal +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.15*HP + 5% Per Leech",
+        "Shield Multiplier: Remaining Heal Amount"
+      ]
+    },
+    {
+      "name": "All-Consuming Roar",
+      "description": "Attacks all enemies. Places a [Leech] debuff for 2 turns and a [Provoke] debuff for 1 turn on all enemies. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Leech",
+        "Provoke",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Battle Revelry [P]",
+      "description": "Each time this Champion hits an enemy under a [Leech] debuff, increases this Champion’s DEF and HP by 5% (stacks up to 50%). When attacked by enemies whose ATK is higher than or equal to their DEF, has a 100% chance to place a 50% [Decrease ATK] debuff for 2 turns. When attacked by enemies whose DEF is higher than their ATK, has a 100% chance to place a 60% [Decrease DEF] debuff for 2 turns instead. When attacked by enemies under a [Leech] debuff, has a 50% chance to place a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke",
+        "Decrease Attack",
+        "Decrease Defense"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Thirsting Sword: Attacks 1 enemy. Heals all allies by 5% of their MAX HP. Heals all allies by an additional 5% of their MAX HP if this Champion attacks a target under a [Leech] debuff. | Books: Level 1: Damage +20% | Multiplier: 4*DEF; Rating: Legendary - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Deathplunge: Attacks all enemies. Heals all allies by 15% of this Champion’s MAX HP. The value of the heal increases by 5% for each [Leech] debuff on the enemy team. If a Champion receives any surplus heal, places a [Shield] buff on that Champion for 2 turns. The value of the [Shield] is equal to the amount of surplus heal received, up to 30% of the Champion’s MAX HP. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Heal +20% | Multiplier: 3.7*DEF; Rating: Legendary - View Breakdown; Heal Multiplier: 0.15*HP + 5% Per Leech; Shield Multiplier: Remaining Heal Amount",
+    "All-Consuming Roar: Attacks all enemies. Places a [Leech] debuff for 2 turns and a [Provoke] debuff for 1 turn on all enemies. Also places a [Counterattack] buff on this Champion for 2 turns. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 4*DEF; Rating: Legendary - View Breakdown",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Battle Revelry [P]: Each time this Champion hits an enemy under a [Leech] debuff, increases this Champion’s DEF and HP by 5% (stacks up to 50%). When attacked by enemies whose ATK is higher than or equal to their DEF, has a 100% chance to place a 50% [Decrease ATK] debuff for 2 turns. When attacked by enemies whose DEF is higher than their ATK, has a 100% chance to place a 60% [Decrease DEF] debuff for 2 turns instead. When attacked by enemies under a [Leech] debuff, has a 50% chance to place a [Provoke] debuff for 1 turn."
   ]
 }

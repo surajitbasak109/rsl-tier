@@ -517,5 +517,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Eyes Of Granite",
+      "description": "Attacks 1 enemy. Has a 25% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Steals 10% of the target’s Turn Meter.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.95*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fangs Of Quartz",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a [Block Buffs] debuff on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Heart Of Flint",
+      "description": "Decreases the duration of all ally debuffs by 1 turn. Heals all allies by 15% of their MAX HP. Fills the Turn Meters of all allies by 20%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.15*Target Max HP"
+      ]
+    },
+    {
+      "name": "Heir Of The Gorgoa [P]",
+      "description": "Allies deal 10% more damage to enemies under debuffs placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Eyes Of Granite: Attacks 1 enemy. Has a 25% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Steals 10% of the target’s Turn Meter. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4.95*ATK; Rating: Strong - View Breakdown",
+    "Fangs Of Quartz: Attacks all enemies. Has a 75% chance of placing a [Hex] debuff and a [Block Buffs] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 4.6*ATK; Rating: Average - View Breakdown",
+    "Heart Of Flint: Decreases the duration of all ally debuffs by 1 turn. Heals all allies by 15% of their MAX HP. Fills the Turn Meters of all allies by 20%. (5 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Heal Multiplier: 0.15*Target Max HP",
+    "Heir Of The Gorgoa [P]: Allies deal 10% more damage to enemies under debuffs placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

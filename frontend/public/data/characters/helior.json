@@ -3,7 +3,7 @@
   "name": "Helior",
   "source_url": "https://hellhades.com/raid/champions/helior/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/05/Helinor.jpg",
+  "image_url": "/assets/images/helior.png",
   "faction": "Bannerlords",
   "affinity": "Force",
   "overall_rating": 3.5,
@@ -545,5 +545,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sunshine Halberd",
+      "description": "Attacks 1 enemy. Increases this Champion’s DEF by 5% if this attack is critical (Stacks up to 20%). Will also heal this Champion by 75% of their DEF after attacking if their DEF has already been increased by 20%.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*DEF",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.75*DEF"
+      ]
+    },
+    {
+      "name": "Solar Blessing",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies for 2 turns equal to 20% of the damage inflicted.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.2*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Harsh Light",
+      "description": "Transfers all debuffs from all allies to a target enemy, then attacks that enemy with the default skill. Converts this Champion’s RES into additional ACC when using this skill.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Intercessor [P]",
+      "description": "Whenever an ally that has 2 or more debuffs is attacked, this Champion will absorb 30% of the damage inflicted on that ally."
+    }
+  ],
+  "skills_text": [
+    "Sunshine Halberd: Attacks 1 enemy. Increases this Champion’s DEF by 5% if this attack is critical (Stacks up to 20%). Will also heal this Champion by 75% of their DEF after attacking if their DEF has already been increased by 20%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 3.2*DEF; Rating: Strong - View Breakdown; Heal Multiplier: 0.75*DEF",
+    "Solar Blessing: Attacks all enemies. Places a [Shield] buff on all allies for 2 turns equal to 20% of the damage inflicted. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 3*DEF; Rating: Strong - View Breakdown; Shield Multiplier: 0.2*Damage Dealt",
+    "Harsh Light: Transfers all debuffs from all allies to a target enemy, then attacks that enemy with the default skill. Converts this Champion’s RES into additional ACC when using this skill. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Intercessor [P]: Whenever an ally that has 2 or more debuffs is attacked, this Champion will absorb 30% of the damage inflicted on that ally."
   ]
 }

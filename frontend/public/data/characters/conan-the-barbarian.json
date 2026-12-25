@@ -506,5 +506,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Atlantean Sword",
+      "description": "Attacks 1 enemy. Heals this Champion to 75% of their MAX HP, if their current HP is between 50% and 75%; 50% of their MAX HP if their current HP is between 25% and 50%, or 25% of their MAX HP if their current HP is below 25%. Counterattacks with this skill whenever an enemy reduces this Champion’s HP below or equal to 75%, 50%, and 25%. Occurs once per skill.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP+DEF",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.75*HP-Current HP %"
+      ]
+    },
+    {
+      "name": "Warrior Philosophy",
+      "description": "Attacks 1 enemy 3 times. Destroys the target’s ATK, DEF and MAX HP by 5% (10% if Valeria is on the same team). Stacks up to 30%. Also destroys the target’s ACC and RES by 10% (stacks up to 30%), and SPD by 5% (stacks up to 15%), if Valeria is on the same team. These effects do not work against Bosses. Then grants an Extra Turn. Also places a [Taunt] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP+0.5*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crom's Power",
+      "description": "Attacks all enemies. Before attacking, sacrifices HP equal to 25% of this Champion’s HP and places a [Keen Sight] buff on this Champion for 1 turn. This Champion cannot be killed by this skill. Deals double damage against enemies who have already taken damage from the Warrior Philosophy skill. Places a [Block Revive] debuff on enemies killed by this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Keen Sight",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP+0.9*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cimmerian Connection [P]",
+      "description": "[Active Effect] Revives this Champion with 50% HP and places an [Unkillable] buff for 1 turn on them, if Valeria is on the same team. [Passive Effect] This Champion is immune to [Block Revive] debuffs.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Unkillable"
+      ]
+    },
+    {
+      "name": "Grant Me Revenge [P]",
+      "description": "[Active Effect] Activates an [Instant Turn] effect on this Champion whenever they are hit by an enemy who has taken damage from the Warrior Philosophy skill. [Passive Effect] Increases this Champion’s DEF by 0.5% per 1% of MAX HP lost (stacks up to 25%). This Champion ignores [Block Damage] buffs when their HP is equal to or below 75%; [Unkillable] buffs when their HP is equal to or below 50%; passive effects that decrease incoming damage when their HP is equal to or below 25%. [Does not work against Bosses]",
+      "cooldown": "2 Turns"
+    }
+  ],
+  "skills_text": [
+    "Atlantean Sword: Attacks 1 enemy. Heals this Champion to 75% of their MAX HP, if their current HP is between 50% and 75%; 50% of their MAX HP if their current HP is between 25% and 50%, or 25% of their MAX HP if their current HP is below 25%. Counterattacks with this skill whenever an enemy reduces this Champion’s HP below or equal to 75%, 50%, and 25%. Occurs once per skill. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 0.22*HP+DEF; Rating: Strong - View Breakdown; Heal Multiplier: 0.75*HP-Current HP %",
+    "Warrior Philosophy: Attacks 1 enemy 3 times. Destroys the target’s ATK, DEF and MAX HP by 5% (10% if Valeria is on the same team). Stacks up to 30%. Also destroys the target’s ACC and RES by 10% (stacks up to 30%), and SPD by 5% (stacks up to 15%), if Valeria is on the same team. These effects do not work against Bosses. Then grants an Extra Turn. Also places a [Taunt] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.1*HP+0.5*DEF; Rating: Legendary - View Breakdown",
+    "Crom's Power: Attacks all enemies. Before attacking, sacrifices HP equal to 25% of this Champion’s HP and places a [Keen Sight] buff on this Champion for 1 turn. This Champion cannot be killed by this skill. Deals double damage against enemies who have already taken damage from the Warrior Philosophy skill. Places a [Block Revive] debuff on enemies killed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.25*HP+0.9*DEF; Rating: Strong - View Breakdown",
+    "Cimmerian Connection [P]: [Active Effect] Revives this Champion with 50% HP and places an [Unkillable] buff for 1 turn on them, if Valeria is on the same team. [Passive Effect] This Champion is immune to [Block Revive] debuffs. (3 Turns)",
+    "Grant Me Revenge [P]: [Active Effect] Activates an [Instant Turn] effect on this Champion whenever they are hit by an enemy who has taken damage from the Warrior Philosophy skill. [Passive Effect] Increases this Champion’s DEF by 0.5% per 1% of MAX HP lost (stacks up to 25%). This Champion ignores [Block Damage] buffs when their HP is equal to or below 75%; [Unkillable] buffs when their HP is equal to or below 50%; passive effects that decrease incoming damage when their HP is equal to or below 25%. [Does not work against Bosses] (2 Turns)"
   ]
 }

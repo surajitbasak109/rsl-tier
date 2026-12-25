@@ -3,7 +3,7 @@
   "name": "Demytha",
   "source_url": "https://hellhades.com/raid/champions/demytha/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/09/demytha.png",
+  "image_url": "/assets/images/demytha.png",
   "faction": "Dwarves",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -563,5 +563,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fires of Old",
+      "description": "Attacks 1 enemy 2 times. Each hit places a [Shield] buff for 2 turns, equal to 10% of this Champion's MAX HP, on the ally with the lowest HP (except this Champion).",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Shield +5%",
+        "Level 5: Damage +5%",
+        "Level 6: Shield +5%",
+        "Level 7: Damage +5%",
+        "Level 8: Shield +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Light of the Deep",
+      "description": "Increases the duration of all ally buffs by 1 turn, then decreases the duration of all ally debuffs by 1 turn. Also heals all allies by 2.5% of their MAX HP. Heals by a further 2.5% MAX HP for each turn added to or removed from the duration of buffs and debuffs by this skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +5%",
+        "Level 3: Heal +5%",
+        "Level 4: Heal +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: (0.025*Target Max HP)+((0.025*Target Max HP)*(Total Duration Increased+Total Duration Decreased))"
+      ]
+    },
+    {
+      "name": "Channel the Bloodline",
+      "description": "Places a [Block Damage] buff on all allies for 1 turn, and a 15% [Continuous Heal] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Damage",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fires of Old: Attacks 1 enemy 2 times. Each hit places a [Shield] buff for 2 turns, equal to 10% of this Champion's MAX HP, on the ally with the lowest HP (except this Champion). | Books: Level 1: Damage +5%; Level 2: Shield +5%; Level 3: Damage +5%; Level 4: Shield +5%; Level 5: Damage +5%; Level 6: Shield +5%; Level 7: Damage +5%; Level 8: Shield +5% | Multiplier: 3.2*ATK; Rating: Strong - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Light of the Deep: Increases the duration of all ally buffs by 1 turn, then decreases the duration of all ally debuffs by 1 turn. Also heals all allies by 2.5% of their MAX HP. Heals by a further 2.5% MAX HP for each turn added to or removed from the duration of buffs and debuffs by this skill. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +5%; Level 3: Heal +5%; Level 4: Heal +5%; Level 5: Cooldown -1 | Heal Multiplier: (0.025*Target Max HP)+((0.025*Target Max HP)*(Total Duration Increased+Total Duration Decreased))",
+    "Channel the Bloodline: Places a [Block Damage] buff on all allies for 1 turn, and a 15% [Continuous Heal] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

@@ -516,5 +516,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Gleeful Ripping",
+      "description": "Attacks 1 enemy 2 times. Each hit fills this Champion's Turn Meter by 5%. Has a 30% chance to repeat the attack. Each hit places a 100% [Heal Reduction] debuff on the target for 2 turns. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team.",
+      "effects": [
+        "Heal Reduction"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.35*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Skull Claim",
+      "description": "Has a 75% chance of placing a [Provoke] debuff on a target enemy for 1 turn. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team. Places a 25% [Strengthen] buff on all allies for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Provoke",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Abyssal Clutch",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.85*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Horrific Foe [P]",
+      "description": "When attacked, destroys the attacker's MAX HP by 5%. Destroys the MAX HP of Bosses by 2.5% instead (except the Scarab King, whose MAX HP will be destroyed by 5%). Cannot destroy a single enemy's MAX HP by more than 50%. Occurs once per attack. Has a 50% chance of placing a [True Fear] debuff on targets with any destroyed MAX HP.",
+      "effects": [
+        "Fear"
+      ]
+    },
+    {
+      "name": "Skull Brood [P]",
+      "description": "At the start of this Champion's turn, revives a random ally from the Lizardmen Faction with 50% HP and 50% Turn Meter.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Gleeful Ripping: Attacks 1 enemy 2 times. Each hit fills this Champion's Turn Meter by 5%. Has a 30% chance to repeat the attack. Each hit places a 100% [Heal Reduction] debuff on the target for 2 turns. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5% | Multiplier: 1.35*DEF; Rating: Weak - View Breakdown",
+    "Skull Claim: Has a 75% chance of placing a [Provoke] debuff on a target enemy for 1 turn. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team. Places a 25% [Strengthen] buff on all allies for 2 turns. (3 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Cooldown -1",
+    "Abyssal Clutch: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. This debuff cannot be resisted if there is at least 1 ally Champion from the Lizardmen Faction on your team. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 3.85*DEF; Rating: Average - View Breakdown",
+    "Horrific Foe [P]: When attacked, destroys the attacker's MAX HP by 5%. Destroys the MAX HP of Bosses by 2.5% instead (except the Scarab King, whose MAX HP will be destroyed by 5%). Cannot destroy a single enemy's MAX HP by more than 50%. Occurs once per attack. Has a 50% chance of placing a [True Fear] debuff on targets with any destroyed MAX HP.",
+    "Skull Brood [P]: At the start of this Champion's turn, revives a random ally from the Lizardmen Faction with 50% HP and 50% Turn Meter. (3 Turns)"
   ]
 }

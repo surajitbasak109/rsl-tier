@@ -559,5 +559,75 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Harvest of Fear",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of stealing 1 random buff from the target. Each hit also has a 50% chance of placing a [Fear] debuff for 1 turn. This chance increases to 100% if the target has no active buffs.",
+      "effects": [
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.06*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Dreams to Ash",
+      "description": "Attacks all enemies. Removes all buffs from each target. Then places a 50% [Decrease ATK] debuff and a [Block Buffs] debuff on all enemies for 2 turns. Then grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.16*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lord of Terror",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [True Fear] debuff for 2 turns. Also places a 30% [Decrease SPD] debuff for 2 turns and decreases each target's Turn Meter by 30% if the [True Fear] debuff is placed. Has a 75% chance of placing an unresistable [Sleep] debuff for 1 turn if the [True Fear] debuff is not placed. Also decreases each target’s Turn Meter by 30%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear",
+        "Decrease Speed",
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.21*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Leering Grin [P]",
+      "description": "Whenever an ally is attacked, has a 50% chance of decreasing the duration of all buffs on the attacker by 1 turn. Whenever this Champion is attacked, the chance increases to 100%. This Champion is immune to [Fear] debuffs."
+    }
+  ],
+  "skills_text": [
+    "Harvest of Fear: Attacks 1 enemy 3 times. Each hit has a 50% chance of stealing 1 random buff from the target. Each hit also has a 50% chance of placing a [Fear] debuff for 1 turn. This chance increases to 100% if the target has no active buffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.06*HP; Rating: Weak - View Breakdown",
+    "Dreams to Ash: Attacks all enemies. Removes all buffs from each target. Then places a 50% [Decrease ATK] debuff and a [Block Buffs] debuff on all enemies for 2 turns. Then grants an Extra Turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Cooldown -1 | Multiplier: 0.16*HP; Rating: Weak - View Breakdown",
+    "Lord of Terror: Attacks all enemies. Has a 75% chance of placing a [True Fear] debuff for 2 turns. Also places a 30% [Decrease SPD] debuff for 2 turns and decreases each target's Turn Meter by 30% if the [True Fear] debuff is placed. Has a 75% chance of placing an unresistable [Sleep] debuff for 1 turn if the [True Fear] debuff is not placed. Also decreases each target’s Turn Meter by 30%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.21*HP; Rating: Weak - View Breakdown",
+    "Leering Grin [P]: Whenever an ally is attacked, has a 50% chance of decreasing the duration of all buffs on the attacker by 1 turn. Whenever this Champion is attacked, the chance increases to 100%. This Champion is immune to [Fear] debuffs."
   ]
 }

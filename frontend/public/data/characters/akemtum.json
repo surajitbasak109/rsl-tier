@@ -3,7 +3,7 @@
   "name": "Akemtum",
   "source_url": "https://hellhades.com/raid/champions/akemtum/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/01/akemtum-splash-art.png",
+  "image_url": "/assets/images/akemtum.png",
   "faction": "Skinwalkers",
   "affinity": "Void",
   "overall_rating": 4.5,
@@ -541,5 +541,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Noxious Claws",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 40% chance of placing a 5% [Poison] debuff for 2 turns. If the target is under a [Hex] debuff, each hit also has a 40% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Immortal Malison",
+      "description": "Attacks all enemies 3 times. Each hit has a 60% chance of increasing the duration of any [Hex] debuffs on enemies by 1 turn. If enemies are not under a [Hex] debuff, each hit has a 60% chance of placing a [Hex] debuff for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hex Blood [P]",
+      "description": "Has an 80% chance of inflicting damage from one [Poison] debuff to enemies under a [Hex] debuff whenever their allies receive damage from [Poison] debuffs.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Noxious Claws: Attacks 1 enemy 3 times. Each hit has a 40% chance of placing a 5% [Poison] debuff for 2 turns. If the target is under a [Hex] debuff, each hit also has a 40% chance of applying a [Debuff Spread] effect, taking 1 random debuff from the target and placing it on all enemies. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 1.1*ATK; Rating: Weak - View Breakdown",
+    "Immortal Malison: Attacks all enemies 3 times. Each hit has a 60% chance of increasing the duration of any [Hex] debuffs on enemies by 1 turn. If enemies are not under a [Hex] debuff, each hit has a 60% chance of placing a [Hex] debuff for 2 turns. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 1*ATK; Rating: Weak - View Breakdown",
+    "Hex Blood [P]: Has an 80% chance of inflicting damage from one [Poison] debuff to enemies under a [Hex] debuff whenever their allies receive damage from [Poison] debuffs. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10% | Multiplier: Damage Dealt"
   ]
 }

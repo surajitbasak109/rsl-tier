@@ -542,5 +542,55 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Phantom Fire",
+      "description": "Attacks all enemies. Places a 5% [Poison] debuff for 1 turn if this attack is critical.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Abyssal Gaze",
+      "description": "Attacks all enemies. Removes all buffs. Places a [Sleep] debuff for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Seal of Magic",
+      "description": "Resets the cooldowns of all ally skills. Fills the Turn Meter of all allies except this Champion by 20%. Will not reset or reduce the cooldowns of this Champion's skills. This skill's cooldown cannot be reduced or reset.",
+      "cooldown": "7 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Phantom Fire: Attacks all enemies. Places a 5% [Poison] debuff for 1 turn if this attack is critical. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 3*ATK; Rating: Weak - View Breakdown",
+    "Abyssal Gaze: Attacks all enemies. Removes all buffs. Places a [Sleep] debuff for 1 turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 3.6*ATK; Rating: Weak - View Breakdown",
+    "Seal of Magic: Resets the cooldowns of all ally skills. Fills the Turn Meter of all allies except this Champion by 20%. Will not reset or reduce the cooldowns of this Champion's skills. This skill's cooldown cannot be reduced or reset. (7 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

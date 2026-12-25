@@ -541,5 +541,78 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Thirsting Blade",
+      "description": "Attacks 1 enemy. Destroys the target’s MAX HP by 30% of the damage inflicted. Also heals this Champion by 30% of the damage inflicted.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Exsanguinate",
+      "description": "Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. Also has a 75% chance of stealing 50% of the Turn Meter from Champions from the Banner Lord, Sacred Order, or High Elf Factions. Has a 75% chance of decreasing the Turn Meter by 50% instead against targets not from those Factions.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Leech"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Mind Shroud",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a [Block Active Skills] debuff for 2 turns. Places a [Perfect Veil] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Block Active Skills",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Notorious [P]",
+      "description": "Places a [Revive On Death] buff on this Champion for 2 turns every time this Champion kills an enemy. Also fully heals this Champion and fills their Turn Meter by 50% every time they kill an enemy. [Will only heal and fill this Champion’s Turn Meter when Konstantin the Dayborn is on the same team.]",
+      "effects": [
+        "Revive on Death"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 1*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Thirsting Blade: Attacks 1 enemy. Destroys the target’s MAX HP by 30% of the damage inflicted. Also heals this Champion by 30% of the damage inflicted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 4*ATK; Rating: Strong - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "Exsanguinate: Attacks all enemies. Has a 75% chance of placing a [Leech] debuff for 2 turns. Also has a 75% chance of stealing 50% of the Turn Meter from Champions from the Banner Lord, Sacred Order, or High Elf Factions. Has a 75% chance of decreasing the Turn Meter by 50% instead against targets not from those Factions. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.7*ATK; Rating: Legendary - View Breakdown",
+    "Mind Shroud: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a [Block Active Skills] debuff for 2 turns. Places a [Perfect Veil] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Notorious [P]: Places a [Revive On Death] buff on this Champion for 2 turns every time this Champion kills an enemy. Also fully heals this Champion and fills their Turn Meter by 50% every time they kill an enemy. [Will only heal and fill this Champion’s Turn Meter when Konstantin the Dayborn is on the same team.] | Heal Multiplier: 1*HP"
   ]
 }

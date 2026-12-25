@@ -3,7 +3,7 @@
   "name": "Cleopterix",
   "source_url": "https://hellhades.com/raid/champions/cleopterix/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/06/cleopterix.png",
+  "image_url": "/assets/images/cleopterix.png",
   "faction": "Skinwalkers",
   "affinity": "Spirit",
   "overall_rating": 4.0,
@@ -512,5 +512,76 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Death Dive",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. The chance increases to 50% if the target is under a [Hex] debuff. Places a [Perfect Veil] buff on this Champion for 1 turn if this attack kills an enemy under a [Hex] debuff.",
+      "effects": [
+        "Weaken",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Feather Barrage",
+      "description": "Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns on targets under [Hex] debuffs.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Critical Damage",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sky Punishment",
+      "description": "Places a 50% [Increase ACC] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a [Hex] debuff for 3 turns. Has a 100% chance of placing a [Fear] debuff for 1 turn instead on enemies under [Hex] debuffs.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Fear",
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Countermand [P]",
+      "description": "Counterattacks with the default skill every time this Champion loses 30% HP or more in a single turn. Always counterattacks when attacked if 2 or more allies are dead."
+    }
+  ],
+  "skills_text": [
+    "Death Dive: Attacks 1 enemy. Has a 30% chance of placing a 25% [Weaken] debuff for 2 turns. The chance increases to 50% if the target is under a [Hex] debuff. Places a [Perfect Veil] buff on this Champion for 1 turn if this attack kills an enemy under a [Hex] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Average - View Breakdown",
+    "Feather Barrage: Places a 30% [Increase C. RATE] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a [Block Active Skills] debuff for 2 turns on targets under [Hex] debuffs. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Strong - View Breakdown",
+    "Sky Punishment: Places a 50% [Increase ACC] buff on this Champion for 2 turns, then attacks all enemies. Has a 75% chance of placing a [Hex] debuff for 3 turns. Has a 100% chance of placing a [Fear] debuff for 1 turn instead on enemies under [Hex] debuffs. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4.7*ATK; Rating: Legendary - View Breakdown",
+    "Countermand [P]: Counterattacks with the default skill every time this Champion loses 30% HP or more in a single turn. Always counterattacks when attacked if 2 or more allies are dead."
   ]
 }

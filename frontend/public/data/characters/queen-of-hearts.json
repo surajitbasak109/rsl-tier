@@ -79,8 +79,61 @@
     "pvp_stats": "SPD, HP%, DEF%, ACC, RES",
     "pvp_sets": "Speed, Perception, Stoneskin, Feral, Pinpoint"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Heartburst",
+      "description": "Attacks all enemies. Places a 60% [Decrease DEF] debuff for 2 turns. Also fills the Turn Meters of all allies by 5%.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.77*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Off With Their Heads!",
+      "description": "Removes all buffs from all enemies. Then places a [Deathbrand] debuff on the initial target for 2 turns. Also places a [True Fear] debuff on all enemies for 1 turn. Fills this Champion’s Turn Meter by 5% for each buff removed by this skill.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Deathbrand",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Queenly Command",
+      "description": "Teams up with all allies to attack a single enemy. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Decreases the cooldown of this Champion's Off With Their Heads! skill by 2 turns if the target is killed.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Hail To The Queen [P]",
+      "description": "For every 10 buffs the enemy team receives, grants this Champion an Extra Turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Heartburst: Attacks all enemies. Places a 60% [Decrease DEF] debuff for 2 turns. Also fills the Turn Meters of all allies by 5%. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2.77*ATK; Rating: Weak - View Breakdown",
+    "Off With Their Heads!: Removes all buffs from all enemies. Then places a [Deathbrand] debuff on the initial target for 2 turns. Also places a [True Fear] debuff on all enemies for 1 turn. Fills this Champion’s Turn Meter by 5% for each buff removed by this skill. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Queenly Command: Teams up with all allies to attack a single enemy. Before attacking, places a 50% [Increase ATK] buff on all allies for 2 turns. Decreases the cooldown of this Champion's Off With Their Heads! skill by 2 turns if the target is killed. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Hail To The Queen [P]: For every 10 buffs the enemy team receives, grants this Champion an Extra Turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+  ],
   "tip": null,
   "ratings": [
     {

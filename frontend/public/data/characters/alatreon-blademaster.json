@@ -545,5 +545,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Foresight Slash",
+      "description": "Attacks 1 enemy. Has a 40% chance of increasing the duration of 2 random buffs on each individual ally by 1 turn.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Reaping Slash",
+      "description": "Attacks all enemies. Places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The [Shield] is equal to 30% of this Champion’s MAX HP. If the target is a Boss, these buffs are protected.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Shield +10%",
+        "Level 3: Shield +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.22*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Cleanser Booster",
+      "description": "Removes all debuffs from all allies, and places a [Block Debuffs] buff on all allies for 2 turns. If a Boss is present in the current Round, this buff is protected.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Alatreon Divinity [P]",
+      "description": "Fills this Champion’s Turn Meter by 5% every time a debuff is placed on them. Also heals this Champion by 5% of their MAX HP whenever a debuff placed on them expires or is removed.",
+      "multipliers": [
+        "Heal Multiplier: 0.05*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Foresight Slash: Attacks 1 enemy. Has a 40% chance of increasing the duration of 2 random buffs on each individual ally by 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown",
+    "Reaping Slash: Attacks all enemies. Places a 60% [Increase DEF] buff and a [Shield] buff on all allies for 2 turns. The [Shield] is equal to 30% of this Champion’s MAX HP. If the target is a Boss, these buffs are protected. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Shield +10%; Level 3: Shield +10%; Level 4: Cooldown -1 | Multiplier: 0.22*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.3*HP",
+    "Cleanser Booster: Removes all debuffs from all allies, and places a [Block Debuffs] buff on all allies for 2 turns. If a Boss is present in the current Round, this buff is protected. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Alatreon Divinity [P]: Fills this Champion’s Turn Meter by 5% every time a debuff is placed on them. Also heals this Champion by 5% of their MAX HP whenever a debuff placed on them expires or is removed. | Heal Multiplier: 0.05*HP"
   ]
 }

@@ -507,5 +507,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sunburst Hail",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn. After attacking, transfers all debuffs from the ally with the most debuffs to the target. Will not transfer [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , [Petrification] , and [Sheep] debuffs.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shining Blitz",
+      "description": "Attacks 1 enemy. Before attacking, removes all buffs from the target. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill and ignore 35% of the target’s DEF. If the enemy is killed by the ally joining this attack, activates an [Instant Turn] effect on that ally.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Revival Radiance",
+      "description": "Revives a dead ally with 75% HP and 75% Turn Meter. Places a 50% [Increase ATK] buff and a [Perfect Veil] buff on that ally for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Attack",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Lightmarked [P]",
+      "description": "At the start of this Champion’s turn, has a 40% chance to remove any [Block Debuffs] buffs from each enemy and replace them with [Block Buffs] debuffs. Also has a 40% chance to remove any buffs positively affecting stats, and replace them with their mirrored debuff equivalent, such as [Increase ATK] being replaced with [Decrease ATK] . Buffs such as [Continuous Heal] and [Strengthen] will be replaced with [Heal Reduction] and [Weaken] debuffs respectively."
+    }
+  ],
+  "skills_text": [
+    "Sunburst Hail: Attacks 1 enemy 2 times. Each hit has a 35% chance of placing a [Stun] debuff for 1 turn. After attacking, transfers all debuffs from the ally with the most debuffs to the target. Will not transfer [Stun] , [Freeze] , [Sleep] , [Fear] , [True Fear] , [Provoke] , [Petrification] , and [Sheep] debuffs. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.5*ATK; Rating: Strong - View Breakdown",
+    "Shining Blitz: Attacks 1 enemy. Before attacking, removes all buffs from the target. The ally with the highest C. DMG will team up and join the attack. The ally joining the attack will use their default skill and ignore 35% of the target’s DEF. If the enemy is killed by the ally joining this attack, activates an [Instant Turn] effect on that ally. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 6.5*ATK; Rating: Legendary - View Breakdown",
+    "Revival Radiance: Revives a dead ally with 75% HP and 75% Turn Meter. Places a 50% [Increase ATK] buff and a [Perfect Veil] buff on that ally for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Lightmarked [P]: At the start of this Champion’s turn, has a 40% chance to remove any [Block Debuffs] buffs from each enemy and replace them with [Block Buffs] debuffs. Also has a 40% chance to remove any buffs positively affecting stats, and replace them with their mirrored debuff equivalent, such as [Increase ATK] being replaced with [Decrease ATK] . Buffs such as [Continuous Heal] and [Strengthen] will be replaced with [Heal Reduction] and [Weaken] debuffs respectively."
   ]
 }

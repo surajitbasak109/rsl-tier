@@ -517,5 +517,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Knee-Smasher",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Means To An End",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Ally Protect",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Bullish Fighter",
+      "description": "Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. This debuff cannot be resisted, if this Champion's DEF is lower than the target’s. Places a 30% [Reflect Damage] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Provoke",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Loathed Pariah [P]",
+      "description": "Whenever an enemy attacks an ally under an [Ally Protection] buff, has a 15% chance of placing a [Provoke] debuff on the attacker for 1 turn.",
+      "effects": [
+        "Provoke"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Knee-Smasher: Attacks 1 enemy 2 times. Each hit has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 1.7*DEF; Rating: Average - View Breakdown",
+    "Means To An End: Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Bullish Fighter: Attacks all enemies. Has a 50% chance of placing a [Provoke] debuff for 1 turn. This debuff cannot be resisted, if this Champion's DEF is lower than the target’s. Places a 30% [Reflect Damage] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 4*DEF; Rating: Strong - View Breakdown",
+    "Loathed Pariah [P]: Whenever an enemy attacks an ally under an [Ally Protection] buff, has a 15% chance of placing a [Provoke] debuff on the attacker for 1 turn."
   ]
 }

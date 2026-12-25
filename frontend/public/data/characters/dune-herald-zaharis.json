@@ -538,5 +538,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hawkstrike",
+      "description": "Attacks 1 enemy. Has a 75% chance of stealing 15% of the target’s Turn Meter. Also has a 75% chance of applying a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "The Herald Speaks",
+      "description": "Attacks 1 enemy. Before attacking, has a 75% chance of stealing all buffs from the target enemy. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies. Places a [Block Buffs] debuff and a [Block Active Skills] debuff on the target for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Block Buffs",
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Booming Voice",
+      "description": "Places 1 [Intercept] stack on a target ally. Also places a [Block Debuffs] buff and a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Intercept",
+        "Block Debuffs",
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Wings of Victory [P]",
+      "description": "At the start of the round, places a 50% [Increase ACC] buff on all allies for 3 turns. Whenever a debuff on an enemy is removed, expires, or has its duration decreased, fills this Champion’s Turn Meter by 5%.",
+      "effects": [
+        "Increase Accuracy"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hawkstrike: Attacks 1 enemy. Has a 75% chance of stealing 15% of the target’s Turn Meter. Also has a 75% chance of applying a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4.7*ATK; Rating: Strong - View Breakdown",
+    "The Herald Speaks: Attacks 1 enemy. Before attacking, has a 75% chance of stealing all buffs from the target enemy. Then applies a [Buff Spread] effect, taking all buffs from this Champion and placing them on all allies. Places a [Block Buffs] debuff and a [Block Active Skills] debuff on the target for 2 turns. (5 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 6.4*ATK; Rating: Legendary - View Breakdown",
+    "Booming Voice: Places 1 [Intercept] stack on a target ally. Also places a [Block Debuffs] buff and a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Wings of Victory [P]: At the start of the round, places a 50% [Increase ACC] buff on all allies for 3 turns. Whenever a debuff on an enemy is removed, expires, or has its duration decreased, fills this Champion’s Turn Meter by 5%."
   ]
 }

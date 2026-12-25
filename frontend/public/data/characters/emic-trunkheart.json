@@ -524,5 +524,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Earthroot Tendril",
+      "description": "Attacks 1 enemy. Increases the value of all [Shield] buffs on this Champion by 25%. Also increases the value of any [Shield] buffs on the ally with the lowest HP by 25%. The increased value of the [Shield] buffs cannot exceed 10,000 HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Vinequake",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Decreases the cooldown of all ally skills, except this Champion’s, by 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown",
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Trunkheart's Sanctuary",
+      "description": "Places an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff and a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 30% of this Champion’s MAX HP.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable",
+        "Taunt",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Entanglement [P]",
+      "description": "When attacked while under a [Shield] buff, has a 50% chance of increasing the cooldown of a random skill on the attacker by 2 turns. Occurs once per attack. Whenever an ally’s HP drops below 20%, increases the damage dealt by that ally by 20%.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Earthroot Tendril: Attacks 1 enemy. Increases the value of all [Shield] buffs on this Champion by 25%. Also increases the value of any [Shield] buffs on the ally with the lowest HP by 25%. The increased value of the [Shield] buffs cannot exceed 10,000 HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Vinequake: Attacks all enemies. Places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Decreases the cooldown of all ally skills, except this Champion’s, by 1 turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown; Shield Multiplier: 0.3*HP",
+    "Trunkheart's Sanctuary: Places an [Unkillable] buff on all allies for 2 turns. Also places a [Taunt] buff and a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 30% of this Champion’s MAX HP. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Entanglement [P]: When attacked while under a [Shield] buff, has a 50% chance of increasing the cooldown of a random skill on the attacker by 2 turns. Occurs once per attack. Whenever an ally’s HP drops below 20%, increases the damage dealt by that ally by 20%. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%"
   ]
 }

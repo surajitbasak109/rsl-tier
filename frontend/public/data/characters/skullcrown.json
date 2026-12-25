@@ -549,5 +549,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wave of Souls",
+      "description": "Attacks all enemies. Places an extra hit if the target has more than 50% HP.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Corrupting Touch",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Resilient [P]",
+      "description": "Places an [Unkillable] buff on this Champion for 1 turn every time their HP drops below 20%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "From Beyond [P]",
+      "description": "Revives this Champion with 30% HP. [Only available when Sinesha is on the same team.]",
+      "cooldown": "8 Turns",
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wave of Souls: Attacks all enemies. Places an extra hit if the target has more than 50% HP. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "Corrupting Touch: Attacks all enemies. Has a 50% chance of placing a 25% [Weaken] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.3*ATK; Rating: Strong - View Breakdown",
+    "Resilient [P]: Places an [Unkillable] buff on this Champion for 1 turn every time their HP drops below 20%. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "From Beyond [P]: Revives this Champion with 30% HP. [Only available when Sinesha is on the same team.] (8 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1"
   ]
 }

@@ -534,5 +534,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Strong Booze",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn. Places a 50% [Decrease RES] debuff for 2 turns instead if the [Stun] debuff is not placed.",
+      "effects": [
+        "Stun",
+        "Decrease Resistance"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flaming Spirits",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a [HP Burn] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Accuracy",
+        "HP Burn"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +15%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.6*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Battle Toast",
+      "description": "Places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 2 turns, and fills the Turn Meters of all allies by 20%. Also has a 75% chance of placing a [True Fear] debuff on all enemies for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Accuracy",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Partier [P]",
+      "description": "Fills this Champion's Turn Meter by 5% each time an enemy receives a buff."
+    }
+  ],
+  "skills_text": [
+    "Strong Booze: Attacks 1 enemy. Has a 40% chance of placing a [Stun] debuff for 1 turn. Places a 50% [Decrease RES] debuff for 2 turns instead if the [Stun] debuff is not placed. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 4.1*ATK; Rating: Average - View Breakdown",
+    "Flaming Spirits: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ACC] debuff and a [HP Burn] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +15%; Level 6: Cooldown -1 | Multiplier: 2.6*ATK; Rating: Weak - View Breakdown",
+    "Battle Toast: Places a 50% [Increase ATK] buff and a 50% [Increase ACC] buff on all allies for 2 turns, and fills the Turn Meters of all allies by 20%. Also has a 75% chance of placing a [True Fear] debuff on all enemies for 1 turn. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1",
+    "Partier [P]: Fills this Champion's Turn Meter by 5% each time an enemy receives a buff."
   ]
 }

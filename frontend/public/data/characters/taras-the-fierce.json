@@ -520,5 +520,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Shatter Upon Us",
+      "description": "Attacks 1 enemy 2 times. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Each critical hit fills the Turn Meters of all allies by 5%.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.12*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hero's Intercession",
+      "description": "Attacks 1 enemy. Places a [Stun] debuff for 2 turns. Deals double damage to enemies whose ATK is equal to or higher than this Champion’s ATK. [Passive Effect] Whenever an enemy attacks Marichka the Unbreakable, attack that enemy using this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: HP or 2*HP (ATK 35%-70% of Target ATK)",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Constant Pressure",
+      "description": "Attacks all enemies. Damage increases by 15% for each buff on allies. Then increases the duration of all ally buffs by 1 turn. Heals this Champion by 5% for every buff that had its duration increased. Restores decreased MAX HP equal to the amount of any surplus heal.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.26*HP",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.05*HP*Total Duration Increased"
+      ]
+    },
+    {
+      "name": "Fierce Battler [P]",
+      "description": "[Passive Effect] When attacked, decreases the enemy's ATK by 10% (up to 50%; 25% against Bosses). Occurs once per skill. ATK reduction resets after each Round. [Active Effect] Places a [Fear] debuff on all enemies from the Orcs, Ogryn Tribes, Undead Hordes, and Demonspawn Factions at the beginning of each Round for 1 turn. This debuff cannot be resisted.",
+      "effects": [
+        "Fear"
+      ]
+    },
+    {
+      "name": "Poise [P]",
+      "description": "All incoming damage from skills is reduced by 50%. When attacked, this Champion's MAX HP will be decreased by 25% of the attack's initial damage (before the damage reduction)."
+    }
+  ],
+  "skills_text": [
+    "Shatter Upon Us: Attacks 1 enemy 2 times. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. Each critical hit fills the Turn Meters of all allies by 5%. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +15% | Multiplier: 0.12*HP; Rating: Weak - View Breakdown",
+    "Hero's Intercession: Attacks 1 enemy. Places a [Stun] debuff for 2 turns. Deals double damage to enemies whose ATK is equal to or higher than this Champion’s ATK. [Passive Effect] Whenever an enemy attacks Marichka the Unbreakable, attack that enemy using this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +15%; Level 4: Cooldown -1 | Multiplier: HP or 2*HP (ATK 35%-70% of Target ATK); Rating: Godlike - View Breakdown",
+    "Constant Pressure: Attacks all enemies. Damage increases by 15% for each buff on allies. Then increases the duration of all ally buffs by 1 turn. Heals this Champion by 5% for every buff that had its duration increased. Restores decreased MAX HP equal to the amount of any surplus heal. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.26*HP; Rating: Legendary - View Breakdown; Heal Multiplier: 0.05*HP*Total Duration Increased",
+    "Fierce Battler [P]: [Passive Effect] When attacked, decreases the enemy's ATK by 10% (up to 50%; 25% against Bosses). Occurs once per skill. ATK reduction resets after each Round. [Active Effect] Places a [Fear] debuff on all enemies from the Orcs, Ogryn Tribes, Undead Hordes, and Demonspawn Factions at the beginning of each Round for 1 turn. This debuff cannot be resisted.",
+    "Poise [P]: All incoming damage from skills is reduced by 50%. When attacked, this Champion's MAX HP will be decreased by 25% of the attack's initial damage (before the damage reduction)."
   ]
 }

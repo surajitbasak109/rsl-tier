@@ -549,5 +549,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Solar Surge",
+      "description": "Attacks all enemies. This attack is always critical if Noldua the Gloaming is on the same team. Has a 60% chance of placing a [Fatigue] debuff on all enemies for 1 turn. [Passive Effect] Has an 80% chance to counterattack with this skill whenever an enemy gets an Extra Turn, has an [Instant Turn] effect activated, or whenever an enemy changes Form. Has a 15% chance to counterattack with this skill whenever an enemy has their Turn Meter increased.",
+      "effects": [
+        "Fatigue"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blazing Force",
+      "description": "Attacks 1 enemy. This attack is always critical if Noldua the Gloaming is in the same team. Will ignore 10% of the target's DEF for each buff on this Champion. This Champion is immune to all debuffs while this skill is not on cooldown. Whenever an enemy attempts to place a debuff on this Champion while this skill is not on cooldown, this Champion gains a random buff instead. This effect does not work against Bosses.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unfettered Radiance",
+      "description": "Attacks 1 enemy. Before attacking, steals all buffs and 100% Turn Meter from the target if they are not under a [Stone Skin] buff. This effect cannot be resisted. This attack is always critical if Noldua the Gloaming is on the same team. Will ignore [Stone Skin] buffs. This Champion receives 75% less damage on enemy Extra Turns or [Instant Turn] s while this skill is not on cooldown. While this skill is on cooldown, reduces the cooldown by 1 turn whenever an enemy receives an Extra Turn, has an [Instant Turn] activated on them, or has their Turn Meter increased. Occurs once per turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scholar Of Sun [P]",
+      "description": "Whenever an enemy receives healing, has a 100% chance to reduce the amount of healing received to zero. This Champion will receive that healing instead. If Noldua the Gloaming is on the same team, enemies will receive damage equal to the amount of healing instead. This effect does not work against Bosses. Once per Round, if this Champion is dead, revives this Champion with 100% HP and 100% Turn Meter when their last living ally is killed. Then places a [Magma Shield] buff on this Champion for 2 turns. The value of the [Magma Shield] is equal to 300% of this Champion’s MAX HP. If Noldua the Gloaming is on the same team, this buff is protected.",
+      "effects": [
+        "Magma Shield"
+      ],
+      "multipliers": [
+        "Multiplier: 0.5*Enemy Heal Amount"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Solar Surge: Attacks all enemies. This attack is always critical if Noldua the Gloaming is on the same team. Has a 60% chance of placing a [Fatigue] debuff on all enemies for 1 turn. [Passive Effect] Has an 80% chance to counterattack with this skill whenever an enemy gets an Extra Turn, has an [Instant Turn] effect activated, or whenever an enemy changes Form. Has a 15% chance to counterattack with this skill whenever an enemy has their Turn Meter increased. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 2.5*ATK; Rating: Weak - View Breakdown",
+    "Blazing Force: Attacks 1 enemy. This attack is always critical if Noldua the Gloaming is in the same team. Will ignore 10% of the target's DEF for each buff on this Champion. This Champion is immune to all debuffs while this skill is not on cooldown. Whenever an enemy attempts to place a debuff on this Champion while this skill is not on cooldown, this Champion gains a random buff instead. This effect does not work against Bosses. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Cooldown -1 | Multiplier: 6*ATK; Rating: Godlike - View Breakdown",
+    "Unfettered Radiance: Attacks 1 enemy. Before attacking, steals all buffs and 100% Turn Meter from the target if they are not under a [Stone Skin] buff. This effect cannot be resisted. This attack is always critical if Noldua the Gloaming is on the same team. Will ignore [Stone Skin] buffs. This Champion receives 75% less damage on enemy Extra Turns or [Instant Turn] s while this skill is not on cooldown. While this skill is on cooldown, reduces the cooldown by 1 turn whenever an enemy receives an Extra Turn, has an [Instant Turn] activated on them, or has their Turn Meter increased. Occurs once per turn. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +20% | Multiplier: 6*ATK; Rating: Godlike - View Breakdown",
+    "Scholar Of Sun [P]: Whenever an enemy receives healing, has a 100% chance to reduce the amount of healing received to zero. This Champion will receive that healing instead. If Noldua the Gloaming is on the same team, enemies will receive damage equal to the amount of healing instead. This effect does not work against Bosses. Once per Round, if this Champion is dead, revives this Champion with 100% HP and 100% Turn Meter when their last living ally is killed. Then places a [Magma Shield] buff on this Champion for 2 turns. The value of the [Magma Shield] is equal to 300% of this Champion’s MAX HP. If Noldua the Gloaming is on the same team, this buff is protected. | Multiplier: 0.5*Enemy Heal Amount"
   ]
 }

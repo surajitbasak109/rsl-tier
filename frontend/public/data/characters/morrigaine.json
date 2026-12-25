@@ -3,7 +3,7 @@
   "name": "Morrigaine",
   "source_url": "https://hellhades.com/raid/champions/morrigaine/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2022/10/morrigaine-splash-art.png",
+  "image_url": "/assets/images/morrigaine.png",
   "faction": "Undead Hordes",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -541,5 +541,64 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Haunt With Hesitation",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shriek of the Banshee",
+      "description": "Has a 75% chance of stealing all buffs from a target enemy. Also has a 75% chance of placing a [True Fear] debuff on all enemies for 1 turn. Will place a 50% [Decrease ACC] debuff for 2 turns instead if the target is a Boss.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Fear",
+        "Decrease Accuracy"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Velocimancy",
+      "description": "Has a 75% chance of decreasing the Turn Meters of all enemies by 20%. Fills the Turn Meters of all allies by 20% and places a 30% [Increase SPD] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "She Who Is Death [P]",
+      "description": "At the start of each turn, places a 100% [Heal Reduction] debuff for 2 turns on the enemy with the lowest HP. This debuff cannot be removed, transferred, spread, or have its duration increased or decreased by enemies or allies.",
+      "effects": [
+        "Heal Reduction"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Haunt With Hesitation: Attacks 1 enemy. Has a 50% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4.9*ATK; Rating: Strong - View Breakdown",
+    "Shriek of the Banshee: Has a 75% chance of stealing all buffs from a target enemy. Also has a 75% chance of placing a [True Fear] debuff on all enemies for 1 turn. Will place a 50% [Decrease ACC] debuff for 2 turns instead if the target is a Boss. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "Velocimancy: Has a 75% chance of decreasing the Turn Meters of all enemies by 20%. Fills the Turn Meters of all allies by 20% and places a 30% [Increase SPD] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1",
+    "She Who Is Death [P]: At the start of each turn, places a 100% [Heal Reduction] debuff for 2 turns on the enemy with the lowest HP. This debuff cannot be removed, transferred, spread, or have its duration increased or decreased by enemies or allies."
   ]
 }

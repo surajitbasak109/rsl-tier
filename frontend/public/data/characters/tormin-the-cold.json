@@ -541,5 +541,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Rimefire",
+      "description": "Attacks all enemies. Has a 15% chance of placing a [Freeze] debuff for 1 turn. Instantly activates this Skill whenever an enemy under both a [Freeze] and a [HP Burn] debuff takes damage from the [HP Burn] debuff.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Iceberg Crush",
+      "description": "Removes all buffs from a target enemy, then attacks the target 2 times. Steals all buffs instead if the target is under a [Freeze] debuff. Will ignore DEF if the target is under both a [Freeze] and a [HP Burn] debuff.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blizzard Rage",
+      "description": "Attacks all enemies. Places a [Block Buffs] debuff and a 100% [Heal Reduction] debuff for 2 turns on enemies under [Freeze] debuffs. Has a 60% chance of placing a [Provoke] debuff for 1 turn on enemies not under [Freeze] debuffs. Decreases the cooldown of 1 random Skill of each ally by 1 turn for every enemy attacked under both a [Freeze] and a [HP Burn] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Provoke",
+        "Heal Reduction",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wintry Wind [P]",
+      "description": "[Passive Effect] Has a 20% chance of placing a [Freeze] debuff on the enemy each time they receive a buff or have their Turn Meter filled. The 20% chance applies up to twice per enemy turn (once for buffs, once for Turn Meter fills) in cases where an enemy receives multiple of these effects at the same time. Does not work with effects from Artifact Sets, Turn Meter filling effects from Masteries, healing, or those buffs or effects that take place at the start of a Round. [Active Effect] Revives this Champion to 100% HP when killed and places a [Freeze] debuff on this Champion for 1 turn.",
+      "cooldown": "8 Turns",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Rimefire: Attacks all enemies. Has a 15% chance of placing a [Freeze] debuff for 1 turn. Instantly activates this Skill whenever an enemy under both a [Freeze] and a [HP Burn] debuff takes damage from the [HP Burn] debuff. | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5% | Multiplier: 2*DEF; Rating: Weak - View Breakdown",
+    "Iceberg Crush: Removes all buffs from a target enemy, then attacks the target 2 times. Steals all buffs instead if the target is under a [Freeze] debuff. Will ignore DEF if the target is under both a [Freeze] and a [HP Burn] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3*DEF; Rating: Godlike - View Breakdown",
+    "Blizzard Rage: Attacks all enemies. Places a [Block Buffs] debuff and a 100% [Heal Reduction] debuff for 2 turns on enemies under [Freeze] debuffs. Has a 60% chance of placing a [Provoke] debuff for 1 turn on enemies not under [Freeze] debuffs. Decreases the cooldown of 1 random Skill of each ally by 1 turn for every enemy attacked under both a [Freeze] and a [HP Burn] debuff. (4 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10% | Multiplier: 3.8*DEF; Rating: Average - View Breakdown",
+    "Wintry Wind [P]: [Passive Effect] Has a 20% chance of placing a [Freeze] debuff on the enemy each time they receive a buff or have their Turn Meter filled. The 20% chance applies up to twice per enemy turn (once for buffs, once for Turn Meter fills) in cases where an enemy receives multiple of these effects at the same time. Does not work with effects from Artifact Sets, Turn Meter filling effects from Masteries, healing, or those buffs or effects that take place at the start of a Round. [Active Effect] Revives this Champion to 100% HP when killed and places a [Freeze] debuff on this Champion for 1 turn. (8 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5%"
   ]
 }

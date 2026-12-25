@@ -520,5 +520,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Lion's Twinclaws",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 60% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Damage increases by 20% if the target has less than 60% HP.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.65*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Rage of the Pride",
+      "description": "Attacks all enemies 2 times. [Passive Effect] This Champion is immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , [Petrification] debuffs when this Skill is not on cooldown.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Awesome Roar",
+      "description": "Attacks all enemies. Has an 80% chance of placing a [True Fear] debuff for 1 turn. Before attacking, has an 80% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Weaken",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.85*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "True Grit [P]",
+      "description": "[Active Effect] Instantly places an [Unkillable] buff on this Champion for 1 turn before receiving a fatal hit. [Passive Effect] Damage increases as the Champion's HP decreases (by 1% for every 1% of HP lost).",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Unkillable"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Lion's Twinclaws: Attacks 1 enemy 2 times. Each hit has a 60% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Damage increases by 20% if the target has less than 60% HP. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 1.65*ATK; Rating: Legendary - View Breakdown",
+    "Rage of the Pride: Attacks all enemies 2 times. [Passive Effect] This Champion is immune to [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , [Petrification] debuffs when this Skill is not on cooldown. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Awesome Roar: Attacks all enemies. Has an 80% chance of placing a [True Fear] debuff for 1 turn. Before attacking, has an 80% chance of placing a 25% [Weaken] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.85*ATK; Rating: Legendary - View Breakdown",
+    "True Grit [P]: [Active Effect] Instantly places an [Unkillable] buff on this Champion for 1 turn before receiving a fatal hit. [Passive Effect] Damage increases as the Champion's HP decreases (by 1% for every 1% of HP lost). (4 Turns)"
   ]
 }

@@ -555,5 +555,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bone Sword",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 25% chance of removing 1 random buff from the target. Each hit also decreases the target's Turn Meter by 5%. These effects cannot be resisted if the target is a Boss.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: DEF*1.5",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shear",
+      "description": "Attacks 1 enemy. One random ally will team up to join in the attack. The ally joining the attack will use their default skill. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. If the initial target is killed, places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. These debuffs cannot be resisted if the target is a Boss.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: DEF*6",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bog Down",
+      "description": "Attacks all enemies. Decreases each target's Turn Meter by 100%. Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. These effects cannot be resisted if the target is a Boss.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: DEF*4.3",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Scale-Strength [P]",
+      "description": "All allies receive 15% less damage from Bosses."
+    }
+  ],
+  "skills_text": [
+    "Bone Sword: Attacks 1 enemy 3 times. Each hit has a 25% chance of removing 1 random buff from the target. Each hit also decreases the target's Turn Meter by 5%. These effects cannot be resisted if the target is a Boss. | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: DEF*1.5; Rating: Legendary - View Breakdown",
+    "Shear: Attacks 1 enemy. One random ally will team up to join in the attack. The ally joining the attack will use their default skill. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. If the initial target is killed, places a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. These debuffs cannot be resisted if the target is a Boss. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: DEF*6; Rating: Legendary - View Breakdown",
+    "Bog Down: Attacks all enemies. Decreases each target's Turn Meter by 100%. Places a 30% [Decrease SPD] debuff on all enemies for 2 turns. These effects cannot be resisted if the target is a Boss. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Cooldown -1 | Multiplier: DEF*4.3; Rating: Strong - View Breakdown",
+    "Scale-Strength [P]: All allies receive 15% less damage from Bosses."
   ]
 }

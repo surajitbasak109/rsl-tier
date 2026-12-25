@@ -3,7 +3,7 @@
   "name": "Armanz the Magnificent",
   "source_url": "https://hellhades.com/raid/champions/armanz-the-magnificent/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2024/03/Armanz-the-Magnificent-Artwork.jpg",
+  "image_url": "/assets/images/armanz-the-magnificent.jpg",
   "faction": "Barbarians",
   "affinity": "Magic",
   "overall_rating": 5.0,
@@ -521,5 +521,59 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wyrd Blade",
+      "description": "Attacks 1 enemy. Has a 35% chance of increasing the cooldown of a random active skill by 2 turns. Fills this Champion’s Turn Meter by 10% for each turn added to the cooldown.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Greatest Hits",
+      "description": "Attacks all enemies. Steals all the Turn Meter of each target, except enemies under [Sheep] debuffs. Also places a [Stun] debuff for 1 turn on all enemies not under a [Sheep] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "For My Next Trick!",
+      "description": "Places a [Sheep] debuff on an enemy for 1 turn. This debuff cannot be blocked. Then, has a 75% chance of removing all buffs from all enemies. Fills this Champion’s Turn Meter by 5% for each buff removed.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Master of Ceremonies [P]",
+      "description": "Whenever a [Sheep] debuff is removed or expires on an enemy, increase the cooldown of a random active skill on that enemy to its max. Fills this Champion’s Turn Meter by 10% for each turn added to the cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Wyrd Blade: Attacks 1 enemy. Has a 35% chance of increasing the cooldown of a random active skill by 2 turns. Fills this Champion’s Turn Meter by 10% for each turn added to the cooldown. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Greatest Hits: Attacks all enemies. Steals all the Turn Meter of each target, except enemies under [Sheep] debuffs. Also places a [Stun] debuff for 1 turn on all enemies not under a [Sheep] debuff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.2*ATK; Rating: Strong - View Breakdown",
+    "For My Next Trick!: Places a [Sheep] debuff on an enemy for 1 turn. This debuff cannot be blocked. Then, has a 75% chance of removing all buffs from all enemies. Fills this Champion’s Turn Meter by 5% for each buff removed. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Cooldown -1; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1",
+    "Master of Ceremonies [P]: Whenever a [Sheep] debuff is removed or expires on an enemy, increase the cooldown of a random active skill on that enemy to its max. Fills this Champion’s Turn Meter by 10% for each turn added to the cooldown. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

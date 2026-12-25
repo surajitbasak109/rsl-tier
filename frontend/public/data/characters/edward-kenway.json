@@ -541,5 +541,78 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Privateer Blitz",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target’s Turn Meter by 15%. Each hit will decrease the target’s Turn Meter by 25% instead if the attack is critical. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*1.35",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fan The Hammer",
+      "description": "Attacks all enemies 2 times. The first hit steals all buffs from all enemies and decreases each enemy's Turn Meter by 20%. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. The second hit has a 75% chance of placing a [Sleep] debuff on all enemies for 1 turn. This debuff will ignore any [Block Debuffs] buffs if the attack is critical. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*2.15",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Between The Eyes",
+      "description": "Attacks 1 enemy. Before attacking, places a [Perfect Veil] buff on this Champion, as well as any other Assassins on the team for 2 turns. Will ignore [Shield] , [Stone Skin] , and [Block Damage] buffs. Places a [Block Revive] debuff if the target is killed.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil",
+        "Block Revive"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*6.5",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Everything Is Permitted [P]",
+      "description": "Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical.",
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Keelhaul [P]",
+      "description": "Each hit inflicted by this Champion has a 50% chance of placing a 100% [Ensnare] debuff on their target for 2 turns. Whenever this Champion kills an enemy, places a 100% [Ensnare] debuff on all other enemies for 2 turns and decreases their Turn Meter by 20%. These effects cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. This Champion inflicts 20% more damage against targets under [Ensnare] debuffs.",
+      "effects": [
+        "Ensnare"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Privateer Blitz: Attacks 1 enemy 3 times. Each hit has a 75% chance of decreasing the target’s Turn Meter by 15%. Each hit will decrease the target’s Turn Meter by 25% instead if the attack is critical. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: ATK*1.35; Rating: Legendary - View Breakdown",
+    "Fan The Hammer: Attacks all enemies 2 times. The first hit steals all buffs from all enemies and decreases each enemy's Turn Meter by 20%. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. The second hit has a 75% chance of placing a [Sleep] debuff on all enemies for 1 turn. This debuff will ignore any [Block Debuffs] buffs if the attack is critical. This effect cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: ATK*2.15; Rating: Legendary - View Breakdown",
+    "Between The Eyes: Attacks 1 enemy. Before attacking, places a [Perfect Veil] buff on this Champion, as well as any other Assassins on the team for 2 turns. Will ignore [Shield] , [Stone Skin] , and [Block Damage] buffs. Places a [Block Revive] debuff if the target is killed. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Multiplier: ATK*6.5; Rating: Godlike - View Breakdown",
+    "Everything Is Permitted [P]: Whenever an enemy’s HP drops below 25% after receiving damage from any Assassin, they receive additional bonus damage proportional to this Champion’s ATK. This bonus damage will ignore 100% of the target’s DEF and cannot be critical. | Multiplier: 2*ATK; Rating: Weak - View Breakdown",
+    "Keelhaul [P]: Each hit inflicted by this Champion has a 50% chance of placing a 100% [Ensnare] debuff on their target for 2 turns. Whenever this Champion kills an enemy, places a 100% [Ensnare] debuff on all other enemies for 2 turns and decreases their Turn Meter by 20%. These effects cannot be resisted if this Champion is under a [Veil] or [Perfect Veil] buff. This Champion inflicts 20% more damage against targets under [Ensnare] debuffs."
   ]
 }

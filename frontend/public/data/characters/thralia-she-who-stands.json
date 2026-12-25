@@ -528,5 +528,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Crystalline Fury",
+      "description": "Attacks 1 enemy. Will ignore [Shield] buffs, as well as 1% of the target’s DEF for every 1% of the target’s destroyed MAX HP. Resets the cooldown of the Stand With Me! skill if this attack kills an enemy.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stand With Me!",
+      "description": "Attacks all enemies 2 times. Each hit will ignore [Unkillable] buffs, as well as 15% of each target’s DEF. Will ignore an additional 1% of each target’s DEF for every 1% of their destroyed MAX HP. Resets the cooldown of the Unflinching Bulwark skill if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unflinching Bulwark",
+      "description": "[Active Effect] Places a 30% [Increase C. RATE] buff, a 30% [Increase C. DMG] buff, and a [Shield] buff on this Champion for 3 turns. The value of the [Shield] is equal to 30% of this Champion's MAX HP. Then grants an Extra Turn. [Passive Effect] This Champion is immune to Ignore DEF effects used against them while they are under a [Shield] buff placed by this skill.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Critical Damage",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "For Runegarden! [P]",
+      "description": "Whenever this Champion attacks, destroys the target’s MAX HP by 2.5%. Whenever this Champion is attacked, destroys the attacker’s MAX HP by 5% (2.5% for Bosses). Stacks up to 50% (25% for Bosses). Whenever this Champion attacks, increases this Champion’s MAX HP by 2.5%. Whenever this Champion is attacked, increases this Champion’s MAX HP by 5%. Stacks up to 50%. This Champion deals 1% more damage for every 1% of the target’s destroyed MAX HP."
+    }
+  ],
+  "skills_text": [
+    "Crystalline Fury: Attacks 1 enemy. Will ignore [Shield] buffs, as well as 1% of the target’s DEF for every 1% of the target’s destroyed MAX HP. Resets the cooldown of the Stand With Me! skill if this attack kills an enemy. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.25*HP; Rating: Average - View Breakdown",
+    "Stand With Me!: Attacks all enemies 2 times. Each hit will ignore [Unkillable] buffs, as well as 15% of each target’s DEF. Will ignore an additional 1% of each target’s DEF for every 1% of their destroyed MAX HP. Resets the cooldown of the Unflinching Bulwark skill if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.15*HP; Rating: Legendary - View Breakdown",
+    "Unflinching Bulwark: [Active Effect] Places a 30% [Increase C. RATE] buff, a 30% [Increase C. DMG] buff, and a [Shield] buff on this Champion for 3 turns. The value of the [Shield] is equal to 30% of this Champion's MAX HP. Then grants an Extra Turn. [Passive Effect] This Champion is immune to Ignore DEF effects used against them while they are under a [Shield] buff placed by this skill. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "For Runegarden! [P]: Whenever this Champion attacks, destroys the target’s MAX HP by 2.5%. Whenever this Champion is attacked, destroys the attacker’s MAX HP by 5% (2.5% for Bosses). Stacks up to 50% (25% for Bosses). Whenever this Champion attacks, increases this Champion’s MAX HP by 2.5%. Whenever this Champion is attacked, increases this Champion’s MAX HP by 5%. Stacks up to 50%. This Champion deals 1% more damage for every 1% of the target’s destroyed MAX HP."
   ]
 }

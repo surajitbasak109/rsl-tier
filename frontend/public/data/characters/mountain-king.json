@@ -493,5 +493,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Thunder Cleave",
+      "description": "Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Fills by an additional 2% for each buff on the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP+1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Enchanted Axe",
+      "description": "Attacks 1 enemy. Will ignore 50% of the target's DEF. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.3*HP+1.8*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Regal Force",
+      "description": "Attacks 1 enemy. Will ignore [Shield] , [Strengthen] , [Unkillable] , [Ally Protection] , and [Block Damage] buffs. Decreases the cooldown of the Enchanted Axe skill by 2 turns if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP+1.8*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fabled Skill [P]",
+      "description": "Increases this Champion's ATK by 50% each time this Champion kills an enemy. Stacks up to 100%. Immune to [Decrease ATK] and [Block Active Skills] debuffs."
+    }
+  ],
+  "skills_text": [
+    "Thunder Cleave: Attacks 1 enemy. Fills this Champion's Turn Meter by 10%. Fills by an additional 2% for each buff on the target. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 0.27*HP+1*ATK; Rating: Strong - View Breakdown",
+    "Enchanted Axe: Attacks 1 enemy. Will ignore 50% of the target's DEF. Grants an Extra Turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.3*HP+1.8*ATK; Rating: Godlike - View Breakdown",
+    "Regal Force: Attacks 1 enemy. Will ignore [Shield] , [Strengthen] , [Unkillable] , [Ally Protection] , and [Block Damage] buffs. Decreases the cooldown of the Enchanted Axe skill by 2 turns if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Cooldown -1 | Multiplier: 0.35*HP+1.8*ATK; Rating: Legendary - View Breakdown",
+    "Fabled Skill [P]: Increases this Champion's ATK by 50% each time this Champion kills an enemy. Stacks up to 100%. Immune to [Decrease ATK] and [Block Active Skills] debuffs."
   ]
 }

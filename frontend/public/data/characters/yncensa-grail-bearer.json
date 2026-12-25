@@ -507,5 +507,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Battle Catalyst",
+      "description": "Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns. The ally with the highest C. DMG also joins to attack the enemy with the lowest HP. The ally joining the attack will use their default skill.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fumes of the Grail",
+      "description": "Places a [Poison Cloud] buff, a 30% [Increase SPD] buff and two 15% [Continuous Heal] buffs on a target ally for 2 turns. Also fills the target’s Turn Meter by 50%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison Cloud",
+        "Increase Speed",
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Malignant Growth",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. Will ignore [Block Debuffs] buffs.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Yncensed [P]",
+      "description": "Increases this Champion’s ACC by 10 for each buff on each enemy. Whenever an enemy receives a buff, their Turn Meter is decreased by 10%."
+    }
+  ],
+  "skills_text": [
+    "Battle Catalyst: Attacks all enemies. Has a 50% chance of placing a 50% [Decrease ATK] debuff for 2 turns. The ally with the highest C. DMG also joins to attack the enemy with the lowest HP. The ally joining the attack will use their default skill. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3*ATK; Rating: Weak - View Breakdown",
+    "Fumes of the Grail: Places a [Poison Cloud] buff, a 30% [Increase SPD] buff and two 15% [Continuous Heal] buffs on a target ally for 2 turns. Also fills the target’s Turn Meter by 50%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Malignant Growth: Attacks all enemies. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a 25% [Weaken] debuff for 2 turns. Will ignore [Block Debuffs] buffs. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Yncensed [P]: Increases this Champion’s ACC by 10 for each buff on each enemy. Whenever an enemy receives a buff, their Turn Meter is decreased by 10%."
   ]
 }

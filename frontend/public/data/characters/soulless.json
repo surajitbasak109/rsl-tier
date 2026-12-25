@@ -576,5 +576,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bewildering Blow",
+      "description": "Attacks 1 enemy. Has a 35% chance of placing a [Stun] debuff for 1 turn. Will ignore 30% of the target’s DEF if the target is under a [Provoke] debuff.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Wave of Despair",
+      "description": "Attacks all enemies. Has a 75% chance to remove all buffs. Also has a 75% chance to place a 50% [Decrease ATK] debuff and a [Hex] debuff for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Reign of Terror",
+      "description": "Attacks all enemies. Increases the duration of all debuffs on each target by 1 turn, then places a [Provoke] debuff on all enemies for 1 turn. Places a [Shield] buff on all allies for 2 turns equal to 30% of damage inflicted, and a [Counterattack] buff on this Champion for 2 turns. Damage increases by 10% for each debuff on the target.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Provoke",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Shield +10%",
+        "Level 3: Shield +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Shield Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Foul Provocation [P]",
+      "description": "Will ignore 30% of a target’s RES if the target's DEF is lower than this Champion's. Allies deal 25% more damage to targets under a [Provoke] debuff placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Bewildering Blow: Attacks 1 enemy. Has a 35% chance of placing a [Stun] debuff for 1 turn. Will ignore 30% of the target’s DEF if the target is under a [Provoke] debuff. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.6*DEF; Rating: Godlike - View Breakdown",
+    "Wave of Despair: Attacks all enemies. Has a 75% chance to remove all buffs. Also has a 75% chance to place a 50% [Decrease ATK] debuff and a [Hex] debuff for 2 turns. (3 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.9*DEF; Rating: Legendary - View Breakdown",
+    "Reign of Terror: Attacks all enemies. Increases the duration of all debuffs on each target by 1 turn, then places a [Provoke] debuff on all enemies for 1 turn. Places a [Shield] buff on all allies for 2 turns equal to 30% of damage inflicted, and a [Counterattack] buff on this Champion for 2 turns. Damage increases by 10% for each debuff on the target. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Shield +10%; Level 3: Shield +10%; Level 4: Cooldown -1 | Multiplier: 4.9*DEF; Rating: Legendary - View Breakdown; Shield Multiplier: 0.3*Damage Dealt",
+    "Foul Provocation [P]: Will ignore 30% of a target’s RES if the target's DEF is lower than this Champion's. Allies deal 25% more damage to targets under a [Provoke] debuff placed by this Champion. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

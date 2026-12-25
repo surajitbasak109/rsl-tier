@@ -563,5 +563,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bludgeon",
+      "description": "Attacks 1 enemy. Has a 25% chance of increasing the duration of all debuffs on the target by 1 turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Protection of Gods",
+      "description": "Places a [Block Debuffs] buff on all allies for 1 turn, then places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Heals all allies by 25% of their MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: Target Max HP*0.25",
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Orcish Rituals",
+      "description": "Attacks all enemies. Has a 70% chance to put each target's Skills on cooldown. Has a 30% chance to fully deplete each target's Turn Meter.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Buff/Debuff Chance +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Bludgeon: Attacks 1 enemy. Has a 25% chance of increasing the duration of all debuffs on the target by 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 5*ATK; Rating: Average - View Breakdown",
+    "Protection of Gods: Places a [Block Debuffs] buff on all allies for 1 turn, then places a [Shield] buff on all allies equal to 30% of this Champion's MAX HP for 2 turns. Heals all allies by 25% of their MAX HP. (4 Turns) | Books: Level 1: Cooldown -1 | Heal Multiplier: Target Max HP*0.25; Shield Multiplier: 0.3*HP",
+    "Orcish Rituals: Attacks all enemies. Has a 70% chance to put each target's Skills on cooldown. Has a 30% chance to fully deplete each target's Turn Meter. (5 Turns) | Books: Level 1: Buff/Debuff Chance +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Average - View Breakdown"
   ]
 }

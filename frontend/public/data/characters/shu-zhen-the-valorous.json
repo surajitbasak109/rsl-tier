@@ -528,5 +528,62 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Spear of Providence",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a [Block Active Skills] debuff for 2 turns. Also has an 80% chance to steal 20% of the target's Turn Meter if the target is already under a [Block Active Skills] debuff.",
+      "effects": [
+        "Block Active Skills"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Purging Petals",
+      "description": "Target an ally. If the target ally is not under a [Sheep] debuff, places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, and a 30% [Increase C. DMG] buff on them for 2 turns. Then activates an [Instant Turn] effect on the target ally. If the target ally is under a [Sheep] debuff, removes it from them.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Charge of the Valorous",
+      "description": "Fills the Turn Meters of all allies by 20%, and places a 30% [Increase SPD] buff on them for 2 turns. Also has a 100% chance of decreasing the Turn Meter of all enemies by 20% and placing a 30% [Decrease SPD] debuff on them for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Speed",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Sovereign Sight [P]",
+      "description": "Increases this Champion’s ACC equal to the amount of SPD they have."
+    }
+  ],
+  "skills_text": [
+    "Spear of Providence: Attacks 1 enemy. Has a 30% chance of placing a [Block Active Skills] debuff for 2 turns. Also has an 80% chance to steal 20% of the target's Turn Meter if the target is already under a [Block Active Skills] debuff. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Buff/Debuff Chance +10% | Multiplier: 3.5*ATK; Rating: Weak - View Breakdown",
+    "Purging Petals: Target an ally. If the target ally is not under a [Sheep] debuff, places a 50% [Increase ATK] buff, a 30% [Increase C. RATE] buff, and a 30% [Increase C. DMG] buff on them for 2 turns. Then activates an [Instant Turn] effect on the target ally. If the target ally is under a [Sheep] debuff, removes it from them. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Charge of the Valorous: Fills the Turn Meters of all allies by 20%, and places a 30% [Increase SPD] buff on them for 2 turns. Also has a 100% chance of decreasing the Turn Meter of all enemies by 20% and placing a 30% [Decrease SPD] debuff on them for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Sovereign Sight [P]: Increases this Champion’s ACC equal to the amount of SPD they have."
   ]
 }

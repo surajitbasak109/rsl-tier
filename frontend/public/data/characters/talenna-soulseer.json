@@ -521,5 +521,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Withering Invocation",
+      "description": "Attacks 1 enemy. Has a 30% chance of instantly activating one tick of two [Poison] debuffs on the target. Instantly activates one tick of all [Poison] debuffs on the target, if the target has any of their skills on cooldown.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 5.2*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "I See Your Evil",
+      "description": "Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs on all enemies for 3 turns. Then increases all allies’ Turn Meters by 20%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Quell The Darkness",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of decreasing the duration of all enemy buffs by 2 turns. Also has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.9*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Evil Wanes Before Her [P]",
+      "description": "Increases all allies’ Turn Meters by 2% whenever a [Poison] debuff is activated on an enemy. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Decreases enemies’ C. RATE by 5% and C. DMG by 10% for each [Poison] debuff on them. This effect does not work against Bosses."
+    }
+  ],
+  "skills_text": [
+    "Withering Invocation: Attacks 1 enemy. Has a 30% chance of instantly activating one tick of two [Poison] debuffs on the target. Instantly activates one tick of all [Poison] debuffs on the target, if the target has any of their skills on cooldown. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 5.2*ATK; Rating: Strong - View Breakdown",
+    "I See Your Evil: Attacks all enemies. Has a 75% chance of placing two 5% [Poison] debuffs on all enemies for 3 turns. Then increases all allies’ Turn Meters by 20%. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.7*ATK; Rating: Average - View Breakdown",
+    "Quell The Darkness: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of decreasing the duration of all enemy buffs by 2 turns. Also has a 75% chance of increasing the cooldowns of all enemy skills by 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 4.9*ATK; Rating: Average - View Breakdown",
+    "Evil Wanes Before Her [P]: Increases all allies’ Turn Meters by 2% whenever a [Poison] debuff is activated on an enemy. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Decreases enemies’ C. RATE by 5% and C. DMG by 10% for each [Poison] debuff on them. This effect does not work against Bosses."
   ]
 }

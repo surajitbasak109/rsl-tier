@@ -558,5 +558,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Don't Be Boring!",
+      "description": "Attacks all enemies 2 times. Each hit has a 15% chance of placing a [Provoke] debuff for 1 turn.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "What's Your Poison?",
+      "description": "Attacks all enemies. Has a 75% chance of removing all buffs from all enemies. Then has a 75% chance of placing three 5% [Poison] debuffs on all enemies for 2 turns. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 10% of this Champion’s MAX HP, and additional 5% of this Champion’s MAX HP for each debuff not placed by this skill (stacks up to 50%).",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.1*HP+0.05*HP*Debuffs Not Placed"
+      ]
+    },
+    {
+      "name": "Potent Libation",
+      "description": "Places a 50% [Increase ACC] buff and a [Perfect Veil] buff on all allies except this Champion for 2 turns. Places a 50% [Increase ACC] buff on this Champion for 3 turns. Then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Life Of The Party [P]",
+      "description": "Has a 15% chance to Evade an enemy skill and all of its accompanying effects. The chance to Evade increases by 5% for each [Poison] debuff on the enemy team (stacks up to 65%). Whenever this Champion successfully Evades an enemy skill, instantly activates one tick of all [Poison] debuffs on the attacker. Increases the duration of all [Poison] debuffs on the attacker by 1 turn if this Champion does not Evade an enemy’s skill."
+    }
+  ],
+  "skills_text": [
+    "Don't Be Boring!: Attacks all enemies 2 times. Each hit has a 15% chance of placing a [Provoke] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 1.8*ATK; Rating: Weak - View Breakdown",
+    "What's Your Poison?: Attacks all enemies. Has a 75% chance of removing all buffs from all enemies. Then has a 75% chance of placing three 5% [Poison] debuffs on all enemies for 2 turns. Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to 10% of this Champion’s MAX HP, and additional 5% of this Champion’s MAX HP for each debuff not placed by this skill (stacks up to 50%). (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 5*ATK; Rating: Strong - View Breakdown; Shield Multiplier: 0.1*HP+0.05*HP*Debuffs Not Placed",
+    "Potent Libation: Places a 50% [Increase ACC] buff and a [Perfect Veil] buff on all allies except this Champion for 2 turns. Places a 50% [Increase ACC] buff on this Champion for 3 turns. Then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Life Of The Party [P]: Has a 15% chance to Evade an enemy skill and all of its accompanying effects. The chance to Evade increases by 5% for each [Poison] debuff on the enemy team (stacks up to 65%). Whenever this Champion successfully Evades an enemy skill, instantly activates one tick of all [Poison] debuffs on the attacker. Increases the duration of all [Poison] debuffs on the attacker by 1 turn if this Champion does not Evade an enemy’s skill."
   ]
 }

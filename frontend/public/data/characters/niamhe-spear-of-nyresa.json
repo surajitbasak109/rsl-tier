@@ -560,5 +560,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Woodspear",
+      "description": "Attacks 1 enemy. Places a 50% [Decrease ATK] debuff and a 30% [Decrease C. RATE] debuff on the target for 2 turns. Has a 50% chance that these debuffs cannot be resisted or blocked.",
+      "effects": [
+        "Decrease Attack",
+        "Decrease Critical Rate"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.1*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cerulean Guard",
+      "description": "Attacks 1 enemy. If the target has 50% HP or less, this attack is always critical and will ignore 50% of the target’s DEF. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to the difference between the target's current HP and the target's MAX HP. If target is a Boss, the value of the [Shield] is proportional to this Champion’s DEF instead. If the target is killed, also reduces the cooldowns of all ally skills by 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.4*DEF",
+        "Rating: Godlike - View Breakdown",
+        "Shield Multiplier: Champion: Target Max HP-Target Current HP or Boss/Minion: 4*DEF"
+      ]
+    },
+    {
+      "name": "Jeweled Leaf",
+      "description": "Heals all allies. The value of the heal is proportional to this Champion’s DEF. Also places a [Block Debuffs] buff and a 50% [Ally Protection] buff on all allies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Debuffs",
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Heal +15%",
+        "Level 2: Heal +15%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 4*DEF"
+      ]
+    },
+    {
+      "name": "Shield-Mistress [P]",
+      "description": "Places a [Block Damage] buff on all allies for 1 turn at the start of the Round, and each time this Champion’s HP drops below 50%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Block Damage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Woodspear: Attacks 1 enemy. Places a 50% [Decrease ATK] debuff and a 30% [Decrease C. RATE] debuff on the target for 2 turns. Has a 50% chance that these debuffs cannot be resisted or blocked. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Damage +15%; Level 3: Buff/Debuff Chance +15% | Multiplier: 4.1*DEF; Rating: Strong - View Breakdown",
+    "Cerulean Guard: Attacks 1 enemy. If the target has 50% HP or less, this attack is always critical and will ignore 50% of the target’s DEF. Places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is equal to the difference between the target's current HP and the target's MAX HP. If target is a Boss, the value of the [Shield] is proportional to this Champion’s DEF instead. If the target is killed, also reduces the cooldowns of all ally skills by 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +15%; Level 3: Cooldown -1 | Multiplier: 5.4*DEF; Rating: Godlike - View Breakdown; Shield Multiplier: Champion: Target Max HP-Target Current HP or Boss/Minion: 4*DEF",
+    "Jeweled Leaf: Heals all allies. The value of the heal is proportional to this Champion’s DEF. Also places a [Block Debuffs] buff and a 50% [Ally Protection] buff on all allies for 2 turns. (4 Turns) | Books: Level 1: Heal +15%; Level 2: Heal +15%; Level 3: Cooldown -1 | Heal Multiplier: 4*DEF",
+    "Shield-Mistress [P]: Places a [Block Damage] buff on all allies for 1 turn at the start of the Round, and each time this Champion’s HP drops below 50%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

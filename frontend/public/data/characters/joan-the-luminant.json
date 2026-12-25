@@ -558,5 +558,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Sacred Lance",
+      "description": "Attacks 1 enemy. Heals all allies. The value of the heal is proportional to their RES, and 5% of their MAX HP. Has a 35% chance of applying a [Buff Spread] effect, taking 1 random buff from each ally and placing it on all allies.",
+      "books": [
+        "Level 1: Heal +20%",
+        "Level 2: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: ATK*(6+RES/1000)",
+        "Rating: Strong - View Breakdown",
+        "Heal Multiplier: ((0.05*Target Max HP)+(10*Target RES))"
+      ]
+    },
+    {
+      "name": "Symbol of Hope",
+      "description": "Removes all debuffs from all allies. Then places a 50% [Increase ATK] buff and a 50% [Increase RES] buff on all allies for 3 turns. Also fills the Turn Meters of all allies by 15%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Resistance"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Faith Restored",
+      "description": "Revives a single ally with 75% HP, and places an [Unkillable] buff on that ally for 2 turns. Then activates an [Instant Turn] effect on the revived ally.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Unkillable"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Eternally Adored [P]",
+      "description": "[Passive Effect] Increases all allies’ damage against enemies whose RES is lower than theirs by 15%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever an enemy is revived, instantly activates the Faith Restored skill on a random dead ally. If no allies are dead, instantly activates the Symbol of Hope skill instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "3 Turns"
+    }
+  ],
+  "skills_text": [
+    "Sacred Lance: Attacks 1 enemy. Heals all allies. The value of the heal is proportional to their RES, and 5% of their MAX HP. Has a 35% chance of applying a [Buff Spread] effect, taking 1 random buff from each ally and placing it on all allies. | Books: Level 1: Heal +20%; Level 2: Buff/Debuff Chance +15% | Multiplier: ATK*(6+RES/1000); Rating: Strong - View Breakdown; Heal Multiplier: ((0.05*Target Max HP)+(10*Target RES))",
+    "Symbol of Hope: Removes all debuffs from all allies. Then places a 50% [Increase ATK] buff and a 50% [Increase RES] buff on all allies for 3 turns. Also fills the Turn Meters of all allies by 15%. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Faith Restored: Revives a single ally with 75% HP, and places an [Unkillable] buff on that ally for 2 turns. Then activates an [Instant Turn] effect on the revived ally. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Eternally Adored [P]: [Passive Effect] Increases all allies’ damage against enemies whose RES is lower than theirs by 15%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever an enemy is revived, instantly activates the Faith Restored skill on a random dead ally. If no allies are dead, instantly activates the Symbol of Hope skill instead. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (3 Turns)"
   ]
 }

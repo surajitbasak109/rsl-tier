@@ -534,5 +534,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "You're Barred!",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 75% chance of removing 1 random buff from the target. Each hit will ignore 20% of the target’s DEF.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: HP*0.1",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Geode Haymaker",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a [Block Buffs] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Accuracy",
+        "Decrease Defense",
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Demolisher Blow",
+      "description": "Attacks 1 enemy. Before attacking, removes all debuffs from this Champion and places a 15% [Shatter] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns. Will ignore [Unkillable] , [Stone Skin] and [Block Damage] buffs. If the target is not under any [Unkillable] , [Stone Skin] or [Block Damage] buffs, this attack will deal 100% more damage. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shatter",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.35*HP",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stonefaced [P]",
+      "description": "At the start of this Champion's turn, removes any [Fear] , [True Fear] , [Provoke] , [Stun] , [Freeze] , [Sleep] , and [Petrification] debuffs from this Champion. Increases this Champion's damage inflicted against targets with no buffs on them by 20%."
+    }
+  ],
+  "skills_text": [
+    "You're Barred!: Attacks 1 enemy 3 times. Each hit has a 75% chance of removing 1 random buff from the target. Each hit will ignore 20% of the target’s DEF. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: HP*0.1; Rating: Strong - View Breakdown",
+    "Geode Haymaker: Attacks all enemies. Before attacking, places a 50% [Increase ACC] buff on all allies for 2 turns. Has a 75% chance of placing a 60% [Decrease DEF] debuff and a [Block Buffs] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Demolisher Blow: Attacks 1 enemy. Before attacking, removes all debuffs from this Champion and places a 15% [Shatter] buff and a 30% [Increase C. DMG] buff on all allies for 2 turns. Will ignore [Unkillable] , [Stone Skin] and [Block Damage] buffs. If the target is not under any [Unkillable] , [Stone Skin] or [Block Damage] buffs, this attack will deal 100% more damage. Grants an Extra Turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.35*HP; Rating: Godlike - View Breakdown",
+    "Stonefaced [P]: At the start of this Champion's turn, removes any [Fear] , [True Fear] , [Provoke] , [Stun] , [Freeze] , [Sleep] , and [Petrification] debuffs from this Champion. Increases this Champion's damage inflicted against targets with no buffs on them by 20%."
   ]
 }

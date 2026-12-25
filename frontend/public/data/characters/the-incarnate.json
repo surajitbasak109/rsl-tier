@@ -558,5 +558,80 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Attack Intruder",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 45% chance of placing a [Provoke] debuff for 1 turn. Has a 30% chance of counterattacking whenever an ally is hit. If the ally is from the High Elves Faction and not this Champion, the chance increases to 100%. Occurs once per hit.",
+      "effects": [
+        "Provoke"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.8*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Formation: Phalanx",
+      "description": "Attacks all enemies. Has a 75% chance of removing all [Shield] buffs and 2 random buffs from all enemies. Then, places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 4*DEF"
+      ]
+    },
+    {
+      "name": "Defensive Measures",
+      "description": "Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a 25% [Strengthen] buff on all allies for 2 turns. Heals any ally Arbiters by 100% of their MAX HP. Instantly activates this skill whenever this Champion is revived. This will not set this skill on cooldown.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Ally Protect",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 1*(Target Max HP-Target Current HP)"
+      ]
+    },
+    {
+      "name": "Crisis Response [P]",
+      "description": "Increases all allies' ACC by 20 for each ally under an [Ally Protection] buff. When killed, resets the cooldown of the Destiny's Call skill for any ally Arbiters. If there are multiple Champions on the team with this skill, this effect will only activate once. All ally Arbiters receive 30% less damage.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Ultimate Purpose [P]",
+      "description": "Increases all allies' RES by 20 for each ally under an [Ally Protection] buff. This Champion will also receive 20% of the damage of any ally Arbiters. If there are multiple Champions on the team with this skill, this effect will only activate once. If any ally Arbiter is about to get killed by a fatal hit, places an [Unkillable] buff on her for 1 turn. If there are multiple Champions on the team with this skill, this effect will only activate once.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Unkillable"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Attack Intruder: Attacks 1 enemy 2 times. Each hit has a 45% chance of placing a [Provoke] debuff for 1 turn. Has a 30% chance of counterattacking whenever an ally is hit. If the ally is from the High Elves Faction and not this Champion, the chance increases to 100%. Occurs once per hit. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.8*DEF; Rating: Average - View Breakdown",
+    "Formation: Phalanx: Attacks all enemies. Has a 75% chance of removing all [Shield] buffs and 2 random buffs from all enemies. Then, places a [Shield] buff on all allies for 2 turns. The value of the [Shield] is proportional to this Champion's DEF. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.6*DEF; Rating: Strong - View Breakdown; Shield Multiplier: 4*DEF",
+    "Defensive Measures: Places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. Also places a 25% [Strengthen] buff on all allies for 2 turns. Heals any ally Arbiters by 100% of their MAX HP. Instantly activates this skill whenever this Champion is revived. This will not set this skill on cooldown. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 1*(Target Max HP-Target Current HP)",
+    "Crisis Response [P]: Increases all allies' ACC by 20 for each ally under an [Ally Protection] buff. When killed, resets the cooldown of the Destiny's Call skill for any ally Arbiters. If there are multiple Champions on the team with this skill, this effect will only activate once. All ally Arbiters receive 30% less damage. (4 Turns)",
+    "Ultimate Purpose [P]: Increases all allies' RES by 20 for each ally under an [Ally Protection] buff. This Champion will also receive 20% of the damage of any ally Arbiters. If there are multiple Champions on the team with this skill, this effect will only activate once. If any ally Arbiter is about to get killed by a fatal hit, places an [Unkillable] buff on her for 1 turn. If there are multiple Champions on the team with this skill, this effect will only activate once. (4 Turns)"
   ]
 }

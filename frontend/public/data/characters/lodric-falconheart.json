@@ -497,5 +497,61 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Strike of Dismay",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +5%",
+        "Level 5: Damage +10%",
+        "Level 6: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.23*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hold Out",
+      "description": "Removes all debuffs from one ally, then places a 50% [Ally Protection] buff on that ally for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Falcon's Wings",
+      "description": "Places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +5%",
+        "Level 2: Shield +5%",
+        "Level 3: Shield +5%",
+        "Level 4: Shield +5%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Strike of Dismay: Attacks 1 enemy. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +5%; Level 5: Damage +10%; Level 6: Buff/Debuff Chance +10% | Multiplier: 0.23*HP; Rating: Weak - View Breakdown",
+    "Hold Out: Removes all debuffs from one ally, then places a 50% [Ally Protection] buff on that ally for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Falcon's Wings: Places a [Shield] buff on all allies for 2 turns equal to 20% of this Champion’s MAX HP. (4 Turns) | Books: Level 1: Shield +5%; Level 2: Shield +5%; Level 3: Shield +5%; Level 4: Shield +5%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Shield Multiplier: 0.2*HP"
   ]
 }

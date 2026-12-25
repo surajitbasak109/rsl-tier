@@ -563,5 +563,71 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wing Clip",
+      "description": "Attacks 1 enemy. Places a 30% [Decrease SPD] debuff for 2 turns. When counterattacking, the damage inflicted by this skill is based on this Champion's DEF and the enemy's MAX HP.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cutting Jibe",
+      "description": "Attacks all enemies. Places a [Provoke] debuff for 1 turn. If the target is a Boss, places a [Provoke] debuff for 2 turns instead. Also places an [Unkillable] buff on this Champion for 1 turn and a [Counterattack] buff on them for 2 turns.",
+      "cooldown": "3 Turns",
+      "effects": [
+        "Provoke",
+        "Unkillable",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Ignore RES +20%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.7*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloodcrest's Call",
+      "description": "Fully restores all allies' destroyed MAX HP. Also places a [Revive On Death] buff and a 60% [Increase DEF] buff on all allies for 2 turns. Then, grants an Extra Turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Metamorph",
+      "description": "Transforms this Champion into their Alternate Form. Then grants an Extra Turn.",
+      "cooldown": "4 Turns"
+    },
+    {
+      "name": "Rule the Roost [P]",
+      "description": "Reflects 50% of the damage this Champion receives back to the attacker. If the attacker is a Boss, reflects 100% of the damage this Champion receives. Also heals this Champion by 50% of the damage received.",
+      "multipliers": [
+        "Heal Multiplier: 0.5*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wing Clip: Attacks 1 enemy. Places a 30% [Decrease SPD] debuff for 2 turns. When counterattacking, the damage inflicted by this skill is based on this Champion's DEF and the enemy's MAX HP. | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 3.6*DEF; Rating: Strong - View Breakdown",
+    "Cutting Jibe: Attacks all enemies. Places a [Provoke] debuff for 1 turn. If the target is a Boss, places a [Provoke] debuff for 2 turns instead. Also places an [Unkillable] buff on this Champion for 1 turn and a [Counterattack] buff on them for 2 turns. (3 Turns) | Books: Level 1: Damage +20%; Level 2: Ignore RES +20% | Multiplier: 4.7*DEF; Rating: Legendary - View Breakdown",
+    "Bloodcrest's Call: Fully restores all allies' destroyed MAX HP. Also places a [Revive On Death] buff and a 60% [Increase DEF] buff on all allies for 2 turns. Then, grants an Extra Turn. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Metamorph: Transforms this Champion into their Alternate Form. Then grants an Extra Turn. (4 Turns)",
+    "Rule the Roost [P]: Reflects 50% of the damage this Champion receives back to the attacker. If the attacker is a Boss, reflects 100% of the damage this Champion receives. Also heals this Champion by 50% of the damage received. | Heal Multiplier: 0.5*Damage Dealt"
   ]
 }

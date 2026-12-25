@@ -517,5 +517,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fierce Friend",
+      "description": "Attacks 1 enemy. Places one 15% [Continuous Heal] buff on this Champion and the ally with the lowest HP, excluding this Champion, for 1 turn.",
+      "effects": [
+        "Continuous Heal"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Thieving Axeman",
+      "description": "Attacks 1 enemy 3 times. The first hit has a 75% chance of stealing all buffs from the target. The second hit transfers all debuffs from this Champion to the target. The third hit applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all other enemies.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bucklan's Strength",
+      "description": "Attacks all enemies. Places a [Provoke] debuff on all enemies for 1 turn. Has 75% chance to place a [Pain Link] debuff on all enemies for 2 turns. The [Pain Link] debuff reflects 45% of the inflicted damage. Also places a [Counterattack] buff on this Champion and the ally with the highest C. DMG for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Provoke",
+        "Pain Link",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +15%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.8*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Disciple of Padraig [P]",
+      "description": "Heals all allies by 40% of any damage dealt to this Champion. At the end of this Champion’s turn, places a 60% [Increase DEF] buff on this Champion for 1 turn.",
+      "effects": [
+        "Increase Defence"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.4*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fierce Friend: Attacks 1 enemy. Places one 15% [Continuous Heal] buff on this Champion and the ally with the lowest HP, excluding this Champion, for 1 turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10% | Multiplier: 4*DEF; Rating: Strong - View Breakdown",
+    "Thieving Axeman: Attacks 1 enemy 3 times. The first hit has a 75% chance of stealing all buffs from the target. The second hit transfers all debuffs from this Champion to the target. The third hit applies a [Debuff Spread] effect, taking all debuffs from the target and placing them on all other enemies. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2*DEF; Rating: Legendary - View Breakdown",
+    "Bucklan's Strength: Attacks all enemies. Places a [Provoke] debuff on all enemies for 1 turn. Has 75% chance to place a [Pain Link] debuff on all enemies for 2 turns. The [Pain Link] debuff reflects 45% of the inflicted damage. Also places a [Counterattack] buff on this Champion and the ally with the highest C. DMG for 2 turns. (5 Turns) | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +15%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4.8*DEF; Rating: Strong - View Breakdown",
+    "Disciple of Padraig [P]: Heals all allies by 40% of any damage dealt to this Champion. At the end of this Champion’s turn, places a 60% [Increase DEF] buff on this Champion for 1 turn. | Heal Multiplier: 0.4*Damage Dealt"
   ]
 }

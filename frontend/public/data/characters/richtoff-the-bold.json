@@ -493,5 +493,58 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Ruination",
+      "description": "Attacks all enemies. Destroys each target's MAX HP by 30% of the damage inflicted.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloodletting",
+      "description": "Attacks 1 enemy 3 times. Each hit places a 5% [Poison] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Cursehold",
+      "description": "Attacks 1 enemy. Critical damage increases by 20% for each Poison debuff on the target. Stacks up to 100%.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Ruination: Attacks all enemies. Destroys each target's MAX HP by 30% of the damage inflicted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 1.7*ATK; Rating: Weak - View Breakdown",
+    "Bloodletting: Attacks 1 enemy 3 times. Each hit places a 5% [Poison] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Cooldown -1 | Multiplier: 1.9*ATK; Rating: Legendary - View Breakdown",
+    "Cursehold: Attacks 1 enemy. Critical damage increases by 20% for each Poison debuff on the target. Stacks up to 100%. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Cooldown -1 | Multiplier: 6.2*ATK; Rating: Godlike - View Breakdown"
   ]
 }

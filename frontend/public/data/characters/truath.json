@@ -498,5 +498,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Staff of Liferip",
+      "description": "Attacks 1 enemy. Heals this Champion by 5% of their MAX HP. Heals this Champion by 10% of their MAX HP instead if they have 50% HP or less.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "Gaze Upon Me",
+      "description": "Attacks all enemies. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff and a 25% [Strengthen] buff on this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Veil",
+        "Counterattack",
+        "Strengthen"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.27*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Animus Infusion",
+      "description": "Heals a target ally by 20% of this Champion's MAX HP, then balances the HP of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. After balancing HP, places a 50% [Ally Protection] buff on the initial target for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Heal +10%",
+        "Level 4: Heal +10%"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Transmute Pain [P]",
+      "description": "Decreases the cooldown of the Animus Infusion skill by 1 turn for every 10% of HP this Champion loses.",
+      "cooldown": "1 Turns"
+    }
+  ],
+  "skills_text": [
+    "Staff of Liferip: Attacks 1 enemy. Heals this Champion by 5% of their MAX HP. Heals this Champion by 10% of their MAX HP instead if they have 50% HP or less. | Books: Level 1: Damage +10%; Level 2: Heal +10%; Level 3: Damage +10%; Level 4: Heal +10% | Multiplier: 0.2*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "Gaze Upon Me: Attacks all enemies. Places a [Perfect Veil] buff on all allies except this Champion for 2 turns. Also places a [Counterattack] buff and a 25% [Strengthen] buff on this Champion for 2 turns. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 0.27*HP; Rating: Weak - View Breakdown",
+    "Animus Infusion: Heals a target ally by 20% of this Champion's MAX HP, then balances the HP of all allies. The HP levels of all allies will be brought up to the level of the ally with the highest HP. After balancing HP, places a 50% [Ally Protection] buff on the initial target for 2 turns. (4 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Heal +10%; Level 4: Heal +10% | Heal Multiplier: 0.2*HP",
+    "Transmute Pain [P]: Decreases the cooldown of the Animus Infusion skill by 1 turn for every 10% of HP this Champion loses. (1 Turns)"
   ]
 }

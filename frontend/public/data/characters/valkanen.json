@@ -524,5 +524,88 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dread Scythe",
+      "description": "Attacks 1 enemy. This attack ignores [Shield] buffs. Has a 60% chance of increasing the duration of all debuffs on the target by 1 turn. Also has an 80% chance of applying a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies under a [Hex] debuff.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.6*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hex of Blades",
+      "description": "Attacks all enemies. This attack deals single-target damage to each target individually, rather than AoE damage. Before attacking, has an 80% chance of placing a [Hex] debuff on all enemies for 2 turns. Will ignore 20% of each enemy's RES for each dead ally. Damage of this skill increases by 10% for each debuff on each enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Hex"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.2*ATK+((4.2*ATK)*0.1*Target Debuffs)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death's Bargain",
+      "description": "Target an ally. If the ally is alive, kills them and unlocks a secret skill, Malice Unleashed . Also places a 25% [Weaken] debuff for 2 turns and [True Fear] debuff for 1 turn on all enemies. These debuffs cannot be resisted or blocked. Then, fills this Champion's Turn Meter by 75%. If the ally is dead, heals this Champion by 50% of the dead ally's MAX HP. If all allies are dead, also unlocks a secret skill, Malice Unleashed . Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to any surplus heal. If this Champion already has a [Shield] buff, the value of the [Shield] is increased by any surplus heal. Then, fills this Champion's Turn Meter by 75%.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield",
+        "Weaken",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.5*Target Max HP",
+        "Shield Multiplier: Remaining Heal Amount"
+      ]
+    },
+    {
+      "name": "Malice Unleashed",
+      "description": "Attacks 1 enemy. Before attacking, steals all buffs from the target. This effect cannot be resisted. If the target has ATK equal to or higher than this Champion's ATK, this attack gains a bonus damage multiplier, equal to the target's ATK. Not applicable to Bosses. If the target's ATK is less than this Champion's ATK, this attack will ignore 50% of the target's DEF. This attack will also ignore [Block Damage] , [Unkillable] , [Shield] and [Ally Protection] buffs. Places a [Block Revive] debuff if the target is killed.",
+      "effects": [
+        "Block Revive"
+      ],
+      "multipliers": [
+        "Multiplier: Boss: 7.5*ATK or Not Boss & Target ATK ≥ ATK: 7.5*(ATK+Target ATK) or Not Boss & Target ATK < ATK: 7.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Phantom Bulwark [P]",
+      "description": "[Active Effect] Places a [Shield] buff on this Champion each time an ally or enemy Champion dies. The value of the [Shield] buff is equal to 50% of the dead Champion's MAX HP. This [Shield] buff cannot be removed, stolen, or transferred. If this Champion is already under a [Shield] buff, the value of the [Shield] is increased by 50% of the dead Champion's MAX HP. Does not activate when a Boss or minion dies. [Passive Effect] Whenever an enemy hits this Champion while they are under a [Shield] buff, places a random debuff on the attacking enemy. [True Fear] , [Freeze] , [Provoke] , [Petrification] , [Sleep] , and [Stun] debuffs are placed for 1 turn. Any other debuffs are placed for 2 turns. Will ignore 20% of enemy RES for each dead ally. Cannot place Boss-exclusive debuffs, [Sheep] or [Smite] debuffs.",
+      "cooldown": "1 Turns",
+      "effects": [
+        "Shield",
+        "Stun"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.5*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Dread Scythe: Attacks 1 enemy. This attack ignores [Shield] buffs. Has a 60% chance of increasing the duration of all debuffs on the target by 1 turn. Also has an 80% chance of applying a [Debuff Spread] effect, taking 2 random debuffs from the target and placing them on all enemies under a [Hex] debuff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.6*ATK; Rating: Strong - View Breakdown",
+    "Hex of Blades: Attacks all enemies. This attack deals single-target damage to each target individually, rather than AoE damage. Before attacking, has an 80% chance of placing a [Hex] debuff on all enemies for 2 turns. Will ignore 20% of each enemy's RES for each dead ally. Damage of this skill increases by 10% for each debuff on each enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 4.2*ATK+((4.2*ATK)*0.1*Target Debuffs); Rating: Legendary - View Breakdown",
+    "Death's Bargain: Target an ally. If the ally is alive, kills them and unlocks a secret skill, Malice Unleashed . Also places a 25% [Weaken] debuff for 2 turns and [True Fear] debuff for 1 turn on all enemies. These debuffs cannot be resisted or blocked. Then, fills this Champion's Turn Meter by 75%. If the ally is dead, heals this Champion by 50% of the dead ally's MAX HP. If all allies are dead, also unlocks a secret skill, Malice Unleashed . Places a [Shield] buff on this Champion for 2 turns. The value of the [Shield] is equal to any surplus heal. If this Champion already has a [Shield] buff, the value of the [Shield] is increased by any surplus heal. Then, fills this Champion's Turn Meter by 75%. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Heal Multiplier: 0.5*Target Max HP; Shield Multiplier: Remaining Heal Amount",
+    "Malice Unleashed: Attacks 1 enemy. Before attacking, steals all buffs from the target. This effect cannot be resisted. If the target has ATK equal to or higher than this Champion's ATK, this attack gains a bonus damage multiplier, equal to the target's ATK. Not applicable to Bosses. If the target's ATK is less than this Champion's ATK, this attack will ignore 50% of the target's DEF. This attack will also ignore [Block Damage] , [Unkillable] , [Shield] and [Ally Protection] buffs. Places a [Block Revive] debuff if the target is killed. | Multiplier: Boss: 7.5*ATK or Not Boss & Target ATK ≥ ATK: 7.5*(ATK+Target ATK) or Not Boss & Target ATK < ATK: 7.5*ATK; Rating: Godlike - View Breakdown",
+    "Phantom Bulwark [P]: [Active Effect] Places a [Shield] buff on this Champion each time an ally or enemy Champion dies. The value of the [Shield] buff is equal to 50% of the dead Champion's MAX HP. This [Shield] buff cannot be removed, stolen, or transferred. If this Champion is already under a [Shield] buff, the value of the [Shield] is increased by 50% of the dead Champion's MAX HP. Does not activate when a Boss or minion dies. [Passive Effect] Whenever an enemy hits this Champion while they are under a [Shield] buff, places a random debuff on the attacking enemy. [True Fear] , [Freeze] , [Provoke] , [Petrification] , [Sleep] , and [Stun] debuffs are placed for 1 turn. Any other debuffs are placed for 2 turns. Will ignore 20% of enemy RES for each dead ally. Cannot place Boss-exclusive debuffs, [Sheep] or [Smite] debuffs. (1 Turns) | Shield Multiplier: 0.5*Target Max HP"
   ]
 }

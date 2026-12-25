@@ -537,5 +537,65 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Leonine Pounce",
+      "description": "Attacks 1 enemy 3 times. The damage inflicted by this skill increases by 10% for each skill successfully activated by allies and enemies under [Fear] or [True Fear] debuffs (stacks up to 100%). Each hit steals 5% of the target’s Turn Meter.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.3*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Primal Roar",
+      "description": "Attacks all enemies. Before attacking, places a 60% [Increase DEF] buff and a [Fervor] buff on all allies for 2 turns. Will ignore 20% of each target’s DEF. Has a 75% chance of placing a [True Fear] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Defence",
+        "Fervor",
+        "Fear"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Strength In The Pack",
+      "description": "Places a [Counterattack] buff and a 30% [Reflect Damage] buff on all allies for 2 turns. [Passive Effect] While under these buffs from this Champion, allies will ignore [Shield] and [Strengthen] buffs when counterattacking. Allies will also ignore [Shield] buffs when reflecting damage.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Counterattack",
+        "Reflect Damage"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "True Courage [P]",
+      "description": "[Active Effect] Whenever a [Fear] or [True Fear] is placed on this Champion, removes all debuffs from this Champion, resets all cooldowns and activates an [Instant Turn] effect on this Champion. [Passive Effect] Whenever this Champion is under [Fear] or [True Fear] debuffs, their skills will always activate. Increases the chance of enemy skills not activating when they are under [Fear] or [True Fear] debuffs by 15%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "4 Turns"
+    }
+  ],
+  "skills_text": [
+    "Leonine Pounce: Attacks 1 enemy 3 times. The damage inflicted by this skill increases by 10% for each skill successfully activated by allies and enemies under [Fear] or [True Fear] debuffs (stacks up to 100%). Each hit steals 5% of the target’s Turn Meter. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Damage +10% | Multiplier: 1.3*DEF; Rating: Legendary - View Breakdown",
+    "Primal Roar: Attacks all enemies. Before attacking, places a 60% [Increase DEF] buff and a [Fervor] buff on all allies for 2 turns. Will ignore 20% of each target’s DEF. Has a 75% chance of placing a [True Fear] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*DEF; Rating: Legendary - View Breakdown",
+    "Strength In The Pack: Places a [Counterattack] buff and a 30% [Reflect Damage] buff on all allies for 2 turns. [Passive Effect] While under these buffs from this Champion, allies will ignore [Shield] and [Strengthen] buffs when counterattacking. Allies will also ignore [Shield] buffs when reflecting damage. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "True Courage [P]: [Active Effect] Whenever a [Fear] or [True Fear] is placed on this Champion, removes all debuffs from this Champion, resets all cooldowns and activates an [Instant Turn] effect on this Champion. [Passive Effect] Whenever this Champion is under [Fear] or [True Fear] debuffs, their skills will always activate. Increases the chance of enemy skills not activating when they are under [Fear] or [True Fear] debuffs by 15%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (4 Turns)"
   ]
 }

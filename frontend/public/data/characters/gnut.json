@@ -3,7 +3,7 @@
   "name": "Gnut",
   "source_url": "https://hellhades.com/raid/champions/gnut/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/06/gnut-splash-artwork.png",
+  "image_url": "/assets/images/gnut.png",
   "faction": "Dwarves",
   "affinity": "Spirit",
   "overall_rating": 5.0,
@@ -560,6 +560,69 @@
       "score": 3.0
     }
   ],
-  "skills": null,
-  "skills_text": null
+  "skills": [
+    {
+      "name": "Dwarven Might",
+      "description": "Attacks 1 enemy 3 times. Each hit has an 80% chance of decreasing the target’s Turn Meter by 15%. If the target’s Turn Meter is not decreased, each hit has an 80% chance of placing a [Freeze] debuff on the target for 1 turn instead.",
+      "effects": [
+        "Freeze"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.1*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fury of the King",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack",
+        "Weaken",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Blessed Bash",
+      "description": "Attacks 1 enemy 3 times. Each hit decreases the target’s DEF by 3% (Stacks up to 30%). Each hit also heals this Champion by 30% of the damage dealt.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*DEF+0.1*Target Max HP",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.3*Damage Dealt"
+      ]
+    },
+    {
+      "name": "No Holding Back [P]",
+      "description": "When counterattacking, deals 100% of damage instead of 75%."
+    }
+  ],
+  "skills_text": [
+    "Dwarven Might: Attacks 1 enemy 3 times. Each hit has an 80% chance of decreasing the target’s Turn Meter by 15%. If the target’s Turn Meter is not decreased, each hit has an 80% chance of placing a [Freeze] debuff on the target for 1 turn instead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.1*DEF; Rating: Average - View Breakdown",
+    "Fury of the King: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff and a 25% [Weaken] debuff on all enemies for 2 turns. Also places a [Counterattack] buff on this Champion for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Blessed Bash: Attacks 1 enemy 3 times. Each hit decreases the target’s DEF by 3% (Stacks up to 30%). Each hit also heals this Champion by 30% of the damage dealt. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 1.5*DEF+0.1*Target Max HP; Rating: Legendary - View Breakdown; Heal Multiplier: 0.3*Damage Dealt",
+    "No Holding Back [P]: When counterattacking, deals 100% of damage instead of 75%."
+  ]
 }

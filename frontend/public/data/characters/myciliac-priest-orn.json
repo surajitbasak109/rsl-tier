@@ -511,5 +511,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Spore Stick",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 15% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.1*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Erupting Growths",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 75% chance of instantly activating one 5% [Poison] debuff on the target.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.2*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "The Colony Expands",
+      "description": "Attacks all enemies. Has a 50% chance of placing two 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff for 2 turns. Heals this Champion by 1% of their MAX HP for each [Poison] debuff placed by this skill.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Poison",
+        "Poison Sensitivity"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.25*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.01*HP"
+      ]
+    },
+    {
+      "name": "Mycelium [P]",
+      "description": "Whenever a [Poison] debuff is activated on an enemy, increases this Champion’s HP and DEF by 5%. Stacks up to 25%. Resets each round."
+    }
+  ],
+  "skills_text": [
+    "Spore Stick: Attacks 1 enemy 2 times. Each hit has a 15% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.1*HP; Rating: Weak - View Breakdown",
+    "Erupting Growths: Attacks 1 enemy 2 times. Each hit has a 75% chance of instantly activating one 5% [Poison] debuff on the target. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 0.2*HP; Rating: Strong - View Breakdown",
+    "The Colony Expands: Attacks all enemies. Has a 50% chance of placing two 5% [Poison] debuffs and a 25% [Poison Sensitivity] debuff for 2 turns. Heals this Champion by 1% of their MAX HP for each [Poison] debuff placed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.25*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.01*HP",
+    "Mycelium [P]: Whenever a [Poison] debuff is activated on an enemy, increases this Champion’s HP and DEF by 5%. Stacks up to 25%. Resets each round."
   ]
 }

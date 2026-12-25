@@ -534,5 +534,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Reductive Process",
+      "description": "Attacks 1 enemy. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.1*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Medical Miracle",
+      "description": "Attacks all enemies 2 times. The first hit increases the duration of all enemy debuffs by 1 turn. The second hit increases the duration of all ally buffs by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Field Research",
+      "description": "Attacks all enemies 2 times. Each hit has a 75% chance of placing two 5% [Poison] debuffs for 2 turns. After attacking, places a 25% [Poison Sensitivity] debuff on enemies under 2 or more [Poison] debuffs.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Poison",
+        "Poison Sensitivity"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Curious Draught [P]",
+      "description": "Decreases the damage enemies under [Poison] debuffs inflict (5% less damage per [Poison] debuff, stacks up to 25%)."
+    }
+  ],
+  "skills_text": [
+    "Reductive Process: Attacks 1 enemy. Has a 40% chance of placing a 50% [Decrease ATK] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.1*DEF; Rating: Average - View Breakdown",
+    "Medical Miracle: Attacks all enemies 2 times. The first hit increases the duration of all enemy debuffs by 1 turn. The second hit increases the duration of all ally buffs by 1 turn. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 1.9*DEF; Rating: Strong - View Breakdown",
+    "Field Research: Attacks all enemies 2 times. Each hit has a 75% chance of placing two 5% [Poison] debuffs for 2 turns. After attacking, places a 25% [Poison Sensitivity] debuff on enemies under 2 or more [Poison] debuffs. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1 | Multiplier: 2*DEF; Rating: Strong - View Breakdown",
+    "Curious Draught [P]: Decreases the damage enemies under [Poison] debuffs inflict (5% less damage per [Poison] debuff, stacks up to 25%)."
   ]
 }

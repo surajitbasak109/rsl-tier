@@ -3,7 +3,7 @@
   "name": "Astralon",
   "source_url": "https://hellhades.com/raid/champions/astralon/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2021/02/astralon-1.jpg",
+  "image_url": "/assets/images/astralon.png",
   "faction": "Sacred Order",
   "affinity": "Magic",
   "overall_rating": 3.5,
@@ -533,5 +533,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hellbinder",
+      "description": "Attacks 1 enemy 2 times. Has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Countess Lix will team up and join the attack if they are on the same team. Countess Lix will use their default skill. Countess Lix will not team up on this attack if this skill is used when counterattacking or when teaming up to attack with another Champion.",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Divine Immanence",
+      "description": "Attacks 1 enemy. Will ignore [Increase DEF] , [Strengthen] , and [Ally Protection] buffs. Revives a random ally with 40% HP and places a [Shield] buff on them equal to 20% of their MAX HP for 2 turns if this attack kills an enemy. Also places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.8*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Shield Multiplier: 0.2*Target Max HP"
+      ]
+    },
+    {
+      "name": "Light of Sanctity",
+      "description": "Removes all buffs from targets under [Veil] or [Perfect Veil] buffs, then places a 25% [Weaken] debuff on enemies who have [Veil] or [Perfect Veil] buffs removed, then attacks all enemies. Also has a 75% chance of placing a [Stun] debuff on all enemies for 1 turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Weaken",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Emissary [P]",
+      "description": "Fills this Champion’s Turn Meter by 3% every time an ally is hit. Decreases incoming damage by 25% if the attacker’s ATK is lower than this Champion’s."
+    }
+  ],
+  "skills_text": [
+    "Hellbinder: Attacks 1 enemy 2 times. Has a 30% chance of placing a 60% [Decrease DEF] debuff for 2 turns. Countess Lix will team up and join the attack if they are on the same team. Countess Lix will use their default skill. Countess Lix will not team up on this attack if this skill is used when counterattacking or when teaming up to attack with another Champion. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +5%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.7*ATK; Rating: Average - View Breakdown",
+    "Divine Immanence: Attacks 1 enemy. Will ignore [Increase DEF] , [Strengthen] , and [Ally Protection] buffs. Revives a random ally with 40% HP and places a [Shield] buff on them equal to 20% of their MAX HP for 2 turns if this attack kills an enemy. Also places a [Shield] buff on this Champion equal to 20% of their MAX HP for 2 turns if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 5.8*ATK; Rating: Legendary - View Breakdown; Shield Multiplier: 0.2*Target Max HP",
+    "Light of Sanctity: Removes all buffs from targets under [Veil] or [Perfect Veil] buffs, then places a 25% [Weaken] debuff on enemies who have [Veil] or [Perfect Veil] buffs removed, then attacks all enemies. Also has a 75% chance of placing a [Stun] debuff on all enemies for 1 turn. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Strong - View Breakdown",
+    "Emissary [P]: Fills this Champion’s Turn Meter by 3% every time an ally is hit. Decreases incoming damage by 25% if the attacker’s ATK is lower than this Champion’s."
   ]
 }

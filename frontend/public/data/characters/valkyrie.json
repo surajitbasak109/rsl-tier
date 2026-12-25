@@ -580,5 +580,53 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Denigration",
+      "description": "Attacks 1 enemy 2 times. Decreases Turn Meter by 10% on each hit if the target has any buffs.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%",
+        "Level 5: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.7*ATK+0.6*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Stand Firm",
+      "description": "Attacks all enemies. Places a [Shield] buff on all allies for 3 turns and a [Counterattack] buff on all allies for 2 turns. The value of the [Shield] and the damage inflicted are proportional to this Champion's DEF.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield",
+        "Counterattack"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Shield +10%",
+        "Level 3: Damage +5%",
+        "Level 4: Shield +10%",
+        "Level 5: Damage +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3*DEF",
+        "Rating: Average - View Breakdown",
+        "Shield Multiplier: 4*DEF"
+      ]
+    },
+    {
+      "name": "Jealousy [P]",
+      "description": "This Champion's Turn Meter will be increased by 10% each time an enemy Champion places a buff. Enemy Champions will have their Turn Meters decreased by 10% for each buff they receive."
+    }
+  ],
+  "skills_text": [
+    "Denigration: Attacks 1 enemy 2 times. Decreases Turn Meter by 10% on each hit if the target has any buffs. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5%; Level 5: Damage +5% | Multiplier: 1.7*ATK+0.6*DEF; Rating: Strong - View Breakdown",
+    "Stand Firm: Attacks all enemies. Places a [Shield] buff on all allies for 3 turns and a [Counterattack] buff on all allies for 2 turns. The value of the [Shield] and the damage inflicted are proportional to this Champion's DEF. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Shield +10%; Level 3: Damage +5%; Level 4: Shield +10%; Level 5: Damage +10%; Level 6: Cooldown -1 | Multiplier: 3*DEF; Rating: Average - View Breakdown; Shield Multiplier: 4*DEF",
+    "Jealousy [P]: This Champion's Turn Meter will be increased by 10% each time an enemy Champion places a buff. Enemy Champions will have their Turn Meters decreased by 10% for each buff they receive."
   ]
 }

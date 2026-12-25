@@ -549,5 +549,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hammer of Kaerok",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. Will ignore 25% of the target’s RES if this Champion is under a [Shield] buff.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.5*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Shield Crush",
+      "description": "Heals all allies by the total value of all [Shield] s on all allies. Then removes all [Shield] s from all allies and attacks all enemies. The damage dealt by this attack is equal to the total value of the [Shield] s removed (damage cannot exceed 1,000% of this Champion’s DEF).",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: DEF+Shield Value",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: DEF+Target Shield Value"
+      ]
+    },
+    {
+      "name": "Behold the Banner",
+      "description": "Places a [Shield] buff equal to 30% of this Champion's HP on all allies for 2 turns, and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Shield",
+        "Ally Protect",
+        "Block Damage"
+      ],
+      "books": [
+        "Level 1: Shield +10%",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Knight of Knights [P]",
+      "description": "Allies under [Shield] buffs receive 10% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Hammer of Kaerok: Attacks 1 enemy. Has a 50% chance of placing a [Stun] debuff for 1 turn. Will ignore 25% of the target’s RES if this Champion is under a [Shield] buff. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.5*DEF; Rating: Strong - View Breakdown",
+    "Shield Crush: Heals all allies by the total value of all [Shield] s on all allies. Then removes all [Shield] s from all allies and attacks all enemies. The damage dealt by this attack is equal to the total value of the [Shield] s removed (damage cannot exceed 1,000% of this Champion’s DEF). (4 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Cooldown -1 | Multiplier: DEF+Shield Value; Rating: Legendary - View Breakdown; Heal Multiplier: DEF+Target Shield Value",
+    "Behold the Banner: Places a [Shield] buff equal to 30% of this Champion's HP on all allies for 2 turns, and a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Shield +10%; Level 2: Cooldown -1; Level 3: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Knight of Knights [P]: Allies under [Shield] buffs receive 10% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

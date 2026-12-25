@@ -533,5 +533,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "If Looks Could Kill",
+      "description": "Attacks all enemies. Places an extra hit on targets whose ATK is less than or equal to this Champion’s.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.2*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Siroth's Favoured",
+      "description": "Attacks all enemies. Before attacking, equalizes the HP of all enemies. The HP levels of all enemies will be set to the average of the enemy team. Will ignore 30% of each target's DEF if the average HP of the enemy team is above 50%. Places an extra hit if the average HP of the enemy team is equal to or below 50%. Increases this Champion’s ATK by 10% per each enemy killed by this skill.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bloody Poleax",
+      "description": "Attacks all enemies 2 times. Before attacking, places a 30% [Increase C. DMG] buff and a 15% [Shatter] buff on this Champion for 2 turns. The first hit decreases each target’s DEF by 10% (stacks up to 30%). The second hit destroys each target's MAX HP by 10% (stacks up to 60%). Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Damage",
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lover Of Slaughter [P]",
+      "description": "Whenever this Champion lands a critical hit, heals them by 5% of their MAX HP. If this Champion’s HP is full, critical hits fill their Turn Meter by 5% instead. Whenever this Champion receives any surplus healing from this skill, places a [Shield] buff on this Champion for 2 turns, equal to the value of the surplus heal. The value of the [Shield] cannot exceed 30% of this Champion’s MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.05*HP",
+        "Shield Multiplier: Overheal Heal Amount"
+      ]
+    }
+  ],
+  "skills_text": [
+    "If Looks Could Kill: Attacks all enemies. Places an extra hit on targets whose ATK is less than or equal to this Champion’s. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 3.2*ATK; Rating: Godlike - View Breakdown",
+    "Siroth's Favoured: Attacks all enemies. Before attacking, equalizes the HP of all enemies. The HP levels of all enemies will be set to the average of the enemy team. Will ignore 30% of each target's DEF if the average HP of the enemy team is above 50%. Places an extra hit if the average HP of the enemy team is equal to or below 50%. Increases this Champion’s ATK by 10% per each enemy killed by this skill. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4.5*ATK; Rating: Godlike - View Breakdown",
+    "Bloody Poleax: Attacks all enemies 2 times. Before attacking, places a 30% [Increase C. DMG] buff and a 15% [Shatter] buff on this Champion for 2 turns. The first hit decreases each target’s DEF by 10% (stacks up to 30%). The second hit destroys each target's MAX HP by 10% (stacks up to 60%). Grants an Extra Turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 2.4*ATK; Rating: Legendary - View Breakdown",
+    "Lover Of Slaughter [P]: Whenever this Champion lands a critical hit, heals them by 5% of their MAX HP. If this Champion’s HP is full, critical hits fill their Turn Meter by 5% instead. Whenever this Champion receives any surplus healing from this skill, places a [Shield] buff on this Champion for 2 turns, equal to the value of the surplus heal. The value of the [Shield] cannot exceed 30% of this Champion’s MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Heal Multiplier: 0.05*HP; Shield Multiplier: Overheal Heal Amount"
   ]
 }

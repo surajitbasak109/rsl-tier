@@ -567,5 +567,45 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Dark Sphere",
+      "description": "Attacks all enemies. Heals this Champion and all allies by 20% of the damage inflicted.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Heal +10%",
+        "Level 4: Damage +10%",
+        "Level 5: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.2*Damage Dealt"
+      ]
+    },
+    {
+      "name": "Malice",
+      "description": "Removes all debuffs from all allies. Places two 15% [Continuous Heal] buffs on all allies for 2 turns. Places two 5% [Poison] debuffs on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Continuous Heal",
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Prey Upon [P]",
+      "description": "All allies inflict 20% more damage against targets under [Poison] debuffs."
+    }
+  ],
+  "skills_text": [
+    "Dark Sphere: Attacks all enemies. Heals this Champion and all allies by 20% of the damage inflicted. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Heal +10%; Level 4: Damage +10%; Level 5: Heal +10% | Multiplier: 2.8*ATK; Rating: Weak - View Breakdown; Heal Multiplier: 0.2*Damage Dealt",
+    "Malice: Removes all debuffs from all allies. Places two 15% [Continuous Heal] buffs on all allies for 2 turns. Places two 5% [Poison] debuffs on all enemies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Prey Upon [P]: All allies inflict 20% more damage against targets under [Poison] debuffs."
   ]
 }

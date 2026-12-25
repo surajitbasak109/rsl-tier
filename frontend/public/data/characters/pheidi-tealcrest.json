@@ -525,5 +525,72 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Zephyr Lance",
+      "description": "Attacks 1 enemy 2 times. Each hit heals all allies by 5% of this Champion’s MAX HP. Each hit also has a 75% chance to fill the Turn Meter of the ally with the lowest Turn Meter by 10%.",
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Heal +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.13*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.05*HP"
+      ]
+    },
+    {
+      "name": "On Teal Wings",
+      "description": "Attacks all enemies. Before attacking, removes all buffs from all enemies. Then has a 75% chance of placing a [Block Buffs] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. Also fills the Turn Meters of all allies by 15%.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Block Buffs",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.21*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sky Mirage",
+      "description": "Places a 50% [Increase RES] buff and a [Perfect Veil] buff on all allies, except this Champion, for 2 turns. Decreases the cooldown of all ally active skills, except this Champion's, by 3 turns. The cooldown of this skill cannot be decreased or reset.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Resistance",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Dracospeed [P]",
+      "description": "Turn Meter fill effects on allies under [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , [Petrification] , or [Sheep] debuffs are 30% more effective. Whenever a [Sheep] debuff is removed or expires on an ally, heals that ally by 25% of their MAX HP and places a 30% [Increase SPD] buff on them for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "effects": [
+        "Increase Speed"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.25*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Zephyr Lance: Attacks 1 enemy 2 times. Each hit heals all allies by 5% of this Champion’s MAX HP. Each hit also has a 75% chance to fill the Turn Meter of the ally with the lowest Turn Meter by 10%. | Books: Level 1: Heal +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Heal +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 0.13*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.05*HP",
+    "On Teal Wings: Attacks all enemies. Before attacking, removes all buffs from all enemies. Then has a 75% chance of placing a [Block Buffs] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. Also fills the Turn Meters of all allies by 15%. (6 Turns) | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Cooldown -1; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1; Level 6: Cooldown -1 | Multiplier: 0.21*HP; Rating: Weak - View Breakdown",
+    "Sky Mirage: Places a 50% [Increase RES] buff and a [Perfect Veil] buff on all allies, except this Champion, for 2 turns. Decreases the cooldown of all ally active skills, except this Champion's, by 3 turns. The cooldown of this skill cannot be decreased or reset. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Dracospeed [P]: Turn Meter fill effects on allies under [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , [Petrification] , or [Sheep] debuffs are 30% more effective. Whenever a [Sheep] debuff is removed or expires on an ally, heals that ally by 25% of their MAX HP and places a 30% [Increase SPD] buff on them for 1 turn. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. | Heal Multiplier: 0.25*Target Max HP"
   ]
 }

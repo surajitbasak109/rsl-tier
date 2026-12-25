@@ -513,5 +513,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Oar Pummel",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted if any ally or enemy is dead.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Deemed Unworthy",
+      "description": "Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns and a [Taunt] buff on this Champion for 2 turns. Will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Shield] buffs. Will ignore 50% of the target’s DEF instead and places an extra hit, if any ally or enemy is dead.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Unfit To Live",
+      "description": "Attacks 1 enemy. Before attacking, places a [Keen Sight] buff on this Champion for 2 turns. Will ignore 50% of the target’s DEF, as well as any [Stone Skin] and [Unkillable] buffs. Will ignore 100% of the target’s DEF instead, if any ally or enemy is dead. This skill can target enemies under [Veil] or [Perfect Veil] buffs. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Keen Sight"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Death Hath No Hold [P]",
+      "description": "[Passive Effect] This Champion cannot die until an enemy kills at least 1 ally. Occurs once per Round. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Denies 1 enemy revival attempt. If multiple enemies are revived at once, will deny 1 random enemy revival attempt. Activates an [Instant Turn] effect on this Champion and places a [Berserk] debuff on this Champion for 1 turn after denying an enemy revival attempt. This debuff cannot be removed, resisted, or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Rage"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Oar Pummel: Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted if any ally or enemy is dead. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 3.7*DEF; Rating: Strong - View Breakdown",
+    "Deemed Unworthy: Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns and a [Taunt] buff on this Champion for 2 turns. Will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Shield] buffs. Will ignore 50% of the target’s DEF instead and places an extra hit, if any ally or enemy is dead. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 4.5*DEF; Rating: Godlike - View Breakdown",
+    "Unfit To Live: Attacks 1 enemy. Before attacking, places a [Keen Sight] buff on this Champion for 2 turns. Will ignore 50% of the target’s DEF, as well as any [Stone Skin] and [Unkillable] buffs. Will ignore 100% of the target’s DEF instead, if any ally or enemy is dead. This skill can target enemies under [Veil] or [Perfect Veil] buffs. Grants an Extra Turn if this attack kills an enemy. (5 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*DEF; Rating: Godlike - View Breakdown",
+    "Death Hath No Hold [P]: [Passive Effect] This Champion cannot die until an enemy kills at least 1 ally. Occurs once per Round. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Denies 1 enemy revival attempt. If multiple enemies are revived at once, will deny 1 random enemy revival attempt. Activates an [Instant Turn] effect on this Champion and places a [Berserk] debuff on this Champion for 1 turn after denying an enemy revival attempt. This debuff cannot be removed, resisted, or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (4 Turns)"
   ]
 }

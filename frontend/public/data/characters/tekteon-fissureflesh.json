@@ -517,5 +517,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fissureblades",
+      "description": "Attacks all enemies 2 times. Has a 25% chance of placing a [Stun] debuff for 1 turn.",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.11*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Volcanic Presence",
+      "description": "Attacks all enemies 2 times. Before attacking, places a 15% [Shatter] buff on this Champion for 2 turns. Will ignore [Shield] , [Strengthen] , and [Increase DEF] buffs. Each hit increases the cooldown of all enemy skills by 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shatter"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.15*HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Flaming Bulwark",
+      "description": "Places a [Taunt] buff and a [Poison Cloud] buff on this Champion for 3 turns. Also places a protected [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns. Then grants an Extra Turn.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Taunt",
+        "Poison Cloud",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.3*HP"
+      ]
+    },
+    {
+      "name": "Sulfurous Breath [P]",
+      "description": "At the start of each Round, places a [Poison Cloud] buff on this Champion for 1 turn. Decreases the damage this Champion receives from critical hits by 50%. Whenever an enemy hits this Champion, increases this Champion's MAX HP by 5%. Weak hits increase this Champion's MAX HP by 10% instead. Stacks up to 100%.",
+      "effects": [
+        "Poison Cloud"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Fissureblades: Attacks all enemies 2 times. Has a 25% chance of placing a [Stun] debuff for 1 turn. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 0.11*HP; Rating: Weak - View Breakdown",
+    "Volcanic Presence: Attacks all enemies 2 times. Before attacking, places a 15% [Shatter] buff on this Champion for 2 turns. Will ignore [Shield] , [Strengthen] , and [Increase DEF] buffs. Each hit increases the cooldown of all enemy skills by 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 0.15*HP; Rating: Strong - View Breakdown",
+    "Flaming Bulwark: Places a [Taunt] buff and a [Poison Cloud] buff on this Champion for 3 turns. Also places a protected [Shield] buff equal to 30% of this Champion’s MAX HP on all allies for 2 turns. Then grants an Extra Turn. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.3*HP",
+    "Sulfurous Breath [P]: At the start of each Round, places a [Poison Cloud] buff on this Champion for 1 turn. Decreases the damage this Champion receives from critical hits by 50%. Whenever an enemy hits this Champion, increases this Champion's MAX HP by 5%. Weak hits increase this Champion's MAX HP by 10% instead. Stacks up to 100%."
   ]
 }

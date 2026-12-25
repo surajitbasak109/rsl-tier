@@ -520,5 +520,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bane Hatchet",
+      "description": "Attacks 1 enemy 2 times. Each hit has a 40% chance of stealing 1 random buff from the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.6*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Chaos Tempest",
+      "description": "Attacks all enemies 3 times. Each hit has a 50% chance of placing one of the following debuffs for 2 turns: a [Block Buffs] debuff, a 50% [Decrease ATK] debuff, a 30% [Decrease SPD] debuff, a 25% [Weaken] debuff, a 50% [Decrease ACC] debuff, or a 100% [Heal Reduction] debuff.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Buff/Debuff Chance +10%",
+        "Level 6: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1*DEF",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "No Escape [P]",
+      "description": "Decreases each enemy's ACC by 10 for each debuff they are under. This Champion will receive 4% less damage for each debuff on the attacker. Heals this Champion by 1,250 HP each time a debuff expires on an enemy. Has a 75% chance of placing a Provoke debuff for 1 turn on enemies under 5 or more debuffs at the start of this Champion's turn. This Champion can place debuffs on weak hits .",
+      "effects": [
+        "Provoke"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 1250"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Bane Hatchet: Attacks 1 enemy 2 times. Each hit has a 40% chance of stealing 1 random buff from the target. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.6*DEF; Rating: Average - View Breakdown",
+    "Chaos Tempest: Attacks all enemies 3 times. Each hit has a 50% chance of placing one of the following debuffs for 2 turns: a [Block Buffs] debuff, a 50% [Decrease ATK] debuff, a 30% [Decrease SPD] debuff, a 25% [Weaken] debuff, a 50% [Decrease ACC] debuff, or a 100% [Heal Reduction] debuff. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +10%; Level 5: Buff/Debuff Chance +10%; Level 6: Cooldown -1 | Multiplier: 1*DEF; Rating: Average - View Breakdown",
+    "No Escape [P]: Decreases each enemy's ACC by 10 for each debuff they are under. This Champion will receive 4% less damage for each debuff on the attacker. Heals this Champion by 1,250 HP each time a debuff expires on an enemy. Has a 75% chance of placing a Provoke debuff for 1 turn on enemies under 5 or more debuffs at the start of this Champion's turn. This Champion can place debuffs on weak hits . | Heal Multiplier: 1250"
   ]
 }

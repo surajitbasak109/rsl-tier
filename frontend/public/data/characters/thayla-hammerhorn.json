@@ -542,5 +542,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Skullbreak Swing",
+      "description": "Attacks 1 enemy. Has a 75% chance of placing a [Block Buffs] debuff for 2 turns. Heals all allies by 10% of this Champion’s MAX HP.",
+      "effects": [
+        "Block Buffs"
+      ],
+      "books": [
+        "Level 1: Damage +15%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 6.15*ATK",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Devastating Ram",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of removing all buffs from all enemies. The second hit places a 60% [Decrease DEF] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +20%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Herald Of Loriaca",
+      "description": "Revives all dead allies with 50% HP and 50% Turn Meter. Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Places a [Stun] debuff on all enemies for 1 turn. This skill can be used even if there are no dead allies.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Defence",
+        "Increase Speed",
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "For The Herd [P]",
+      "description": "Enemies under any debuff placed by this Champion receive 15% more damage and deal 15% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+    }
+  ],
+  "skills_text": [
+    "Skullbreak Swing: Attacks 1 enemy. Has a 75% chance of placing a [Block Buffs] debuff for 2 turns. Heals all allies by 10% of this Champion’s MAX HP. | Books: Level 1: Damage +15%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15% | Multiplier: 6.15*ATK; Rating: Legendary - View Breakdown; Heal Multiplier: 0.1*HP",
+    "Devastating Ram: Attacks all enemies 2 times. The first hit has a 75% chance of removing all buffs from all enemies. The second hit places a 60% [Decrease DEF] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. (5 Turns) | Books: Level 1: Damage +20%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 2.8*ATK; Rating: Strong - View Breakdown",
+    "Herald Of Loriaca: Revives all dead allies with 50% HP and 50% Turn Meter. Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Places a [Stun] debuff on all enemies for 1 turn. This skill can be used even if there are no dead allies. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "For The Herd [P]: Enemies under any debuff placed by this Champion receive 15% more damage and deal 15% less damage. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
   ]
 }

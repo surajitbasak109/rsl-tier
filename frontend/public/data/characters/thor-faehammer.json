@@ -534,5 +534,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Wrath of Mjolnir",
+      "description": "Attacks 1 enemy 2 times. Has a 20% chance of repeating the attack. Each hit decreases the target’s Turn Meter by 10%.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Fulminous Ricochet",
+      "description": "Attacks all enemies. After hitting the initially selected enemy, all other enemies will be hit in a random order. Each subsequent hit following the initial hit will increase the damage inflicted by 25% (stacks up to 100%). Will ignore [Block Damage] and [Unkillable] buffs. This effect does not work against Bosses.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hammer of Heaven",
+      "description": "Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Has a 75% chance of permanently decreasing the RES of each enemy by 10% (stacks up to 50%). Also has a 75% chance of placing a 30% [Decrease SPD] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +15%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Sky Rupture [P]",
+      "description": "Every time this Champion deals damage, increases the Thunder counter by 1 (stacks up to 10). Each Thunder stack increases this Champion’s DMG by 3% (stacks up to 30%). Once the Thunder counter reaches 10, attacks all enemies and places a [Stun] debuff for 1 turn. After the attack, the Thunder counter resets to 0.",
+      "effects": [
+        "Stun"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Wrath of Mjolnir: Attacks 1 enemy 2 times. Has a 20% chance of repeating the attack. Each hit decreases the target’s Turn Meter by 10%. | Books: Level 1: Damage +10%; Level 2: Damage +10% | Multiplier: 1.9*ATK; Rating: Legendary - View Breakdown",
+    "Fulminous Ricochet: Attacks all enemies. After hitting the initially selected enemy, all other enemies will be hit in a random order. Each subsequent hit following the initial hit will increase the damage inflicted by 25% (stacks up to 100%). Will ignore [Block Damage] and [Unkillable] buffs. This effect does not work against Bosses. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5*ATK; Rating: Godlike - View Breakdown",
+    "Hammer of Heaven: Attacks all enemies. Before attacking, places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 2 turns. Has a 75% chance of permanently decreasing the RES of each enemy by 10% (stacks up to 50%). Also has a 75% chance of placing a 30% [Decrease SPD] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +15%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 4*ATK; Rating: Legendary - View Breakdown",
+    "Sky Rupture [P]: Every time this Champion deals damage, increases the Thunder counter by 1 (stacks up to 10). Each Thunder stack increases this Champion’s DMG by 3% (stacks up to 30%). Once the Thunder counter reaches 10, attacks all enemies and places a [Stun] debuff for 1 turn. After the attack, the Thunder counter resets to 0. | Multiplier: 3.8*ATK"
   ]
 }

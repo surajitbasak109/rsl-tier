@@ -517,5 +517,70 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Breaking Story",
+      "description": "Attacks 1 enemy. Has a 50% chance of placing a [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , or [Petrification] on the target for 1 turn. Then places a [Perfect Veil] buff on this Champion for 2 turns.",
+      "effects": [
+        "Stun",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Explosive Scoop",
+      "description": "Attacks 1 enemy. Has a 75% chance of stealing all buffs from the target. Also has a 75% chance of stealing 100% of the target's current Turn Meter. Then has a 75% chance of placing a [Nullify] debuff and a [Seal] debuff on the target for 2 turns. [Passive Effect] Has a 25% chance of activating the Explosive Scoop skill on an enemy when they gain an Extra Turn or Instant Turn effect. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Nullify",
+        "Seal"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Live on the Scene!",
+      "description": "Places a 50% [Increase ACC] buff on all allies for 2 turns. Also decreases the Turn Meters of all enemies by 20%. Then grants an Extra Turn.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Ace Reporter [P]",
+      "description": "[Passive Effect] Decreases all enemies' Turn Meters by 10% whenever an enemy has their skill activated, teams up with allies to attack, gains an Extra Turn or an Instant Turn, has their skills' cooldowns decreased, gets their Shield's value increased, gets their destroyed HP restored, has their HP swapped by allies or by themselves, Evades an enemy effect or skill, has their Turn Meter equalized, or has their HP balanced from a skill. Occurs once per skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever enemies remove, transfer, or decrease the duration of any debuff to 0, decreases the Turn Meters of all enemies by 25%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+      "cooldown": "3 Turns",
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Breaking Story: Attacks 1 enemy. Has a 50% chance of placing a [Stun] , [Freeze] , [Sleep] , [Provoke] , [Fear] , [True Fear] , or [Petrification] on the target for 1 turn. Then places a [Perfect Veil] buff on this Champion for 2 turns. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15% | Multiplier: 4*ATK; Rating: Average - View Breakdown",
+    "Explosive Scoop: Attacks 1 enemy. Has a 75% chance of stealing all buffs from the target. Also has a 75% chance of stealing 100% of the target's current Turn Meter. Then has a 75% chance of placing a [Nullify] debuff and a [Seal] debuff on the target for 2 turns. [Passive Effect] Has a 25% chance of activating the Explosive Scoop skill on an enemy when they gain an Extra Turn or Instant Turn effect. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Strong - View Breakdown",
+    "Live on the Scene!: Places a 50% [Increase ACC] buff on all allies for 2 turns. Also decreases the Turn Meters of all enemies by 20%. Then grants an Extra Turn. (5 Turns) | Books: Level 1: Cooldown -1",
+    "Ace Reporter [P]: [Passive Effect] Decreases all enemies' Turn Meters by 10% whenever an enemy has their skill activated, teams up with allies to attack, gains an Extra Turn or an Instant Turn, has their skills' cooldowns decreased, gets their Shield's value increased, gets their destroyed HP restored, has their HP swapped by allies or by themselves, Evades an enemy effect or skill, has their Turn Meter equalized, or has their HP balanced from a skill. Occurs once per skill. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Whenever enemies remove, transfer, or decrease the duration of any debuff to 0, decreases the Turn Meters of all enemies by 25%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. (3 Turns) | Books: Level 1: Cooldown -1"
   ]
 }

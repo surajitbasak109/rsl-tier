@@ -3,7 +3,7 @@
   "name": "Delaaja",
   "source_url": "https://hellhades.com/raid/champions/delaaja/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/04/delaaja-splash-art.jpg",
+  "image_url": "/assets/images/delaaja.png",
   "faction": "Lizardmen",
   "affinity": "Spirit",
   "overall_rating": 3.5,
@@ -526,5 +526,74 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Bath of Azoth",
+      "description": "Attacks 1 enemy 2 times. Each hit heals this Champion by 2% of their MAX HP. Each hit also has a 20% chance of placing a 5% [Poison] debuff for 2 turns.",
+      "effects": [
+        "Poison"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +5%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.12*HP",
+        "Rating: Weak - View Breakdown",
+        "Heal Multiplier: 0.02*HP"
+      ]
+    },
+    {
+      "name": "Blades Dissolved",
+      "description": "Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Attack"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Restorative Froth",
+      "description": "Places a 15% [Continuous Heal] buff on all allies for 1 turn. Also places a [Shield] buff equal to 20% of this Champion's MAX HP on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Continuous Heal",
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Instincts [P]",
+      "description": "Has a 30% chance of counterattacking when ally Lizardmen except this Champion are attacked.",
+      "books": [
+        "Level 1: Buff/Debuff Chance +10%",
+        "Level 2: Buff/Debuff Chance +10%"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Bath of Azoth: Attacks 1 enemy 2 times. Each hit heals this Champion by 2% of their MAX HP. Each hit also has a 20% chance of placing a 5% [Poison] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +5%; Level 4: Buff/Debuff Chance +5% | Multiplier: 0.12*HP; Rating: Weak - View Breakdown; Heal Multiplier: 0.02*HP",
+    "Blades Dissolved: Attacks all enemies. Has a 75% chance of placing a 50% [Decrease ATK] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Restorative Froth: Places a 15% [Continuous Heal] buff on all allies for 1 turn. Also places a [Shield] buff equal to 20% of this Champion's MAX HP on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Instincts [P]: Has a 30% chance of counterattacking when ally Lizardmen except this Champion are attacked. | Books: Level 1: Buff/Debuff Chance +10%; Level 2: Buff/Debuff Chance +10%"
   ]
 }

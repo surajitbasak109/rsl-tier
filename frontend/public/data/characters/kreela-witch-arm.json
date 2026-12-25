@@ -548,5 +548,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Witchlight Barrier",
+      "description": "Attacks 1 enemy. Places a [Shield] buff equal to 10% of this Champion’s MAX HP on the ally with the lowest HP for 2 turns.",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Shield +5%",
+        "Level 5: Shield +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Strong - View Breakdown",
+        "Shield Multiplier: 0.1*HP"
+      ]
+    },
+    {
+      "name": "Blinding Glow",
+      "description": "Attacks 1 enemy. Places a [Stun] debuff for 1 turn. Has an 80% chance of teaming up with 3 random allies to attack a random enemy. Allies joining the attack will use their default skills.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Stun"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.1*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "War Weirding",
+      "description": "Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on all allies for 3 turns, then attacks all enemies.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Rate"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4.4*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Witchlight Barrier: Attacks 1 enemy. Places a [Shield] buff equal to 10% of this Champion’s MAX HP on the ally with the lowest HP for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Shield +5%; Level 5: Shield +10% | Multiplier: 4.6*ATK; Rating: Strong - View Breakdown; Shield Multiplier: 0.1*HP",
+    "Blinding Glow: Attacks 1 enemy. Places a [Stun] debuff for 1 turn. Has an 80% chance of teaming up with 3 random allies to attack a random enemy. Allies joining the attack will use their default skills. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10%; Level 5: Cooldown -1 | Multiplier: 5.1*ATK; Rating: Strong - View Breakdown",
+    "War Weirding: Places a 50% [Increase ATK] buff and a 30% [Increase C. RATE] buff on all allies for 3 turns, then attacks all enemies. (5 Turns) | Books: Level 1: Cooldown -1 | Multiplier: 4.4*ATK; Rating: Average - View Breakdown"
   ]
 }

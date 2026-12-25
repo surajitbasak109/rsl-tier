@@ -538,5 +538,66 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Atrophic Ax",
+      "description": "Attacks 1 enemy. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. This debuff cannot be resisted if the target has attacked this Champion before this turn.",
+      "effects": [
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.3*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Spirit Calculus",
+      "description": "The HP levels of all allies will be brought up to the level of the ally with the highest HP. The Turn Meter levels of all allies will be brought up to the level of the ally with the highest Turn Meter. The HP levels of all enemies will be brought down to the level of the enemy with the lowest HP. The Turn Meter levels of all enemies will be brought down to the level of the enemy with the lowest Turn Meter. Then places a [Taunt] buff on this Champion for 2 turns.",
+      "cooldown": "7 Turns",
+      "effects": [
+        "Taunt"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Finality Disc",
+      "description": "Attacks 1 enemy. Before attacking, transfers all debuffs from this Champion to the target and heals this Champion by 10% of their MAX HP. Heals by an additional 10% of their MAX HP for each debuff transferred. Will always use this skill instead of the default skill when counterattacking.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5*DEF",
+        "Multiplier: Target Current HP",
+        "Rating: Godlike - View Breakdown",
+        "Heal Multiplier: (0.1+(0.1*Debuffs Transffered))*HP"
+      ]
+    },
+    {
+      "name": "The Representation [P]",
+      "description": "Every time this Champion loses 25% HP or more from a single hit, places a [Block Damage] buff on this Champion for 1 turn.",
+      "effects": [
+        "Block Damage",
+        "Fear"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Atrophic Ax: Attacks 1 enemy. Has an 80% chance of placing a 25% [Weaken] debuff for 2 turns. This debuff cannot be resisted if the target has attacked this Champion before this turn. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.3*DEF; Rating: Strong - View Breakdown",
+    "Spirit Calculus: The HP levels of all allies will be brought up to the level of the ally with the highest HP. The Turn Meter levels of all allies will be brought up to the level of the ally with the highest Turn Meter. The HP levels of all enemies will be brought down to the level of the enemy with the lowest HP. The Turn Meter levels of all enemies will be brought down to the level of the enemy with the lowest Turn Meter. Then places a [Taunt] buff on this Champion for 2 turns. (7 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Finality Disc: Attacks 1 enemy. Before attacking, transfers all debuffs from this Champion to the target and heals this Champion by 10% of their MAX HP. Heals by an additional 10% of their MAX HP for each debuff transferred. Will always use this skill instead of the default skill when counterattacking. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 5*DEF; Multiplier: Target Current HP; Rating: Godlike - View Breakdown; Heal Multiplier: (0.1+(0.1*Debuffs Transffered))*HP",
+    "The Representation [P]: Every time this Champion loses 25% HP or more from a single hit, places a [Block Damage] buff on this Champion for 1 turn."
   ]
 }

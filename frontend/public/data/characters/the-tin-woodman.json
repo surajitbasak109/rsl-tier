@@ -528,5 +528,68 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Hewing Ax",
+      "description": "Attacks 1 enemy. Heals this Champion by 15% of their MAX HP.",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Heal +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Legendary - View Breakdown",
+        "Heal Multiplier: 0.15*HP"
+      ]
+    },
+    {
+      "name": "Fell It Now!",
+      "description": "Attacks 1 enemy. Inflicts 10% more damage & ignores 10% DEF for each buff on this Champion. Then, directs all other allies to team up and attack the same target. The allies joining the attack will use their default skills. Increases the damage inflicted by allies teaming up to attack the target and their Ignore DEF effects by 5% (10% for Dorothy Gale, The Tin Woodman, The Scarecrow, and The Cowardly Lion) for each buff on this Champion. Resets the cooldown of the Lumber Machine skill if the target is killed.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.7*DEF",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Lumber Machine",
+      "description": "Attacks all enemies. Before attacking, places a 30% [Increase C. DMG] buff and a 15% [Shatter] buff on all allies for 2 turns. Will ignore 5% of each target’s DEF for each buff on this Champion. Places a [Revive On Death] buff on this Champion for 1 turn if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Damage",
+        "Shatter",
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "True Heart [P]",
+      "description": "Decreases the damage all allies receive by 15% (30% for Dorothy Gale, The Tin Woodman, The Scarecrow, and The Cowardly Lion). This Champion receives that damage instead. If the damage received in this way exceeds 50% of this Champion’s MAX HP, places a [Revive on Death] buff on this Champion for 2 turns. If the damage received in this way exceeds 50% of this Champion’s MAX HP, activates the Hewing Ax skill against the enemy with the lowest HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever this Champion receives damage via this skill, increases this Champion’s DEF by 10% (stacks up to 100%).",
+      "effects": [
+        "Revive on Death"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Hewing Ax: Attacks 1 enemy. Heals this Champion by 15% of their MAX HP. | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Heal +10% | Multiplier: 3.7*DEF; Rating: Legendary - View Breakdown; Heal Multiplier: 0.15*HP",
+    "Fell It Now!: Attacks 1 enemy. Inflicts 10% more damage & ignores 10% DEF for each buff on this Champion. Then, directs all other allies to team up and attack the same target. The allies joining the attack will use their default skills. Increases the damage inflicted by allies teaming up to attack the target and their Ignore DEF effects by 5% (10% for Dorothy Gale, The Tin Woodman, The Scarecrow, and The Cowardly Lion) for each buff on this Champion. Resets the cooldown of the Lumber Machine skill if the target is killed. (5 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Cooldown -1 | Multiplier: 3.7*DEF; Rating: Godlike - View Breakdown",
+    "Lumber Machine: Attacks all enemies. Before attacking, places a 30% [Increase C. DMG] buff and a 15% [Shatter] buff on all allies for 2 turns. Will ignore 5% of each target’s DEF for each buff on this Champion. Places a [Revive On Death] buff on this Champion for 1 turn if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 3.9*DEF; Rating: Legendary - View Breakdown",
+    "True Heart [P]: Decreases the damage all allies receive by 15% (30% for Dorothy Gale, The Tin Woodman, The Scarecrow, and The Cowardly Lion). This Champion receives that damage instead. If the damage received in this way exceeds 50% of this Champion’s MAX HP, places a [Revive on Death] buff on this Champion for 2 turns. If the damage received in this way exceeds 50% of this Champion’s MAX HP, activates the Hewing Ax skill against the enemy with the lowest HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. Whenever this Champion receives damage via this skill, increases this Champion’s DEF by 10% (stacks up to 100%)."
   ]
 }

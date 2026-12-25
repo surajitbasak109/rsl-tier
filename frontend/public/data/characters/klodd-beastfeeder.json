@@ -516,5 +516,67 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "New Stabby Hand",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease C. RATE] debuff for 2 turns.",
+      "effects": [
+        "Decrease Critical Rate"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 0.24*HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    },
+    {
+      "name": "Get Behind Me",
+      "description": "Places a [Shield] buff on all allies equal to 20% of this Champion’s MAX HP for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Shield"
+      ],
+      "books": [
+        "Level 1: Shield +5%",
+        "Level 2: Shield +10%",
+        "Level 3: Shield +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.2*HP"
+      ]
+    },
+    {
+      "name": "Beast Escape",
+      "description": "Places a 30% [Increase SPD] buff and a 50% [Increase ACC] buff on all allies for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Speed",
+        "Increase Accuracy"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Delicious Giblets [P]",
+      "description": "Heals the ally with the lowest HP by 10% of their MAX HP at the start of this Champion’s turn.",
+      "multipliers": [
+        "Heal Multiplier: 0.1*Target Max HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "New Stabby Hand: Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease C. RATE] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Buff/Debuff Chance +10%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 0.24*HP; Rating: Weak - View Breakdown",
+    "Get Behind Me: Places a [Shield] buff on all allies equal to 20% of this Champion’s MAX HP for 2 turns. (4 Turns) | Books: Level 1: Shield +5%; Level 2: Shield +10%; Level 3: Shield +10%; Level 4: Cooldown -1 | Shield Multiplier: 0.2*HP",
+    "Beast Escape: Places a 30% [Increase SPD] buff and a 50% [Increase ACC] buff on all allies for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Delicious Giblets [P]: Heals the ally with the lowest HP by 10% of their MAX HP at the start of this Champion’s turn. | Heal Multiplier: 0.1*Target Max HP"
   ]
 }

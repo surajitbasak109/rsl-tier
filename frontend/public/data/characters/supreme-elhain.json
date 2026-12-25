@@ -507,5 +507,60 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Exemplar of Strikes",
+      "description": "Attacks 1 enemy 2 times. Each hit transfers a random debuff from this Champion to the target.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 2*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Let None Live",
+      "description": "Attacks all enemies. Damage increases by 10% for each debuff on each target. Resets the cooldown of the [Crack Shot] skill if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 4*ATK*(1+0.1*Target Debuffs)",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crack Shot",
+      "description": "Attacks 1 enemy. Will ignore [Ally Protection] , [Strengthen] , and [Shield] buffs. Grants an Extra Turn if this attack kills an enemy.",
+      "cooldown": "6 Turns",
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 6*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Implacable [P]",
+      "description": "Immune to [Decrease ATK] debuffs. Inflicts 20% more damage against targets whose ATK is lower than this Champion’s ATK."
+    }
+  ],
+  "skills_text": [
+    "Exemplar of Strikes: Attacks 1 enemy 2 times. Each hit transfers a random debuff from this Champion to the target. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +5% | Multiplier: 2*ATK; Rating: Legendary - View Breakdown",
+    "Let None Live: Attacks all enemies. Damage increases by 10% for each debuff on each target. Resets the cooldown of the [Crack Shot] skill if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1 | Multiplier: 4*ATK*(1+0.1*Target Debuffs); Rating: Legendary - View Breakdown",
+    "Crack Shot: Attacks 1 enemy. Will ignore [Ally Protection] , [Strengthen] , and [Shield] buffs. Grants an Extra Turn if this attack kills an enemy. (6 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 6*ATK; Rating: Godlike - View Breakdown",
+    "Implacable [P]: Immune to [Decrease ATK] debuffs. Inflicts 20% more damage against targets whose ATK is lower than this Champion’s ATK."
   ]
 }

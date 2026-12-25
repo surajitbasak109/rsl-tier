@@ -535,5 +535,73 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Encore Performance",
+      "description": "Attacks 1 enemy. Places an extra hit if the target has no buffs. If this attack is critical, repeats the attack once.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.9*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Strip Away",
+      "description": "Attacks 1 enemy. Removes all buffs, then places a 60% [Decrease DEF] debuff on the target for 2 turns before attacking. These effects cannot be resisted or blocked. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. Resets the cooldown of the [Crowd Favorite] skill if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.5*ATK",
+        "Rating: Legendary - View Breakdown"
+      ]
+    },
+    {
+      "name": "Crowd Favorite",
+      "description": "Attacks all enemies. Places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 3 turns before attacking. Resets the cooldown of the [Strip Away] skill if this attack kills an enemy.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Increase Critical Damage"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +5%",
+        "Level 4: Damage +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Percussion [P]",
+      "description": "Each of this Champion’s skills deals additional pure damage. The amount of pure damage dealt is equal to 10% of the target’s MAX HP for each buff on them. The additional pure damage dealt will ignore [Shield] buffs.",
+      "multipliers": [
+        "Multiplier: (0.1*Target Buffs)*Target HP",
+        "Rating: Weak - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Encore Performance: Attacks 1 enemy. Places an extra hit if the target has no buffs. If this attack is critical, repeats the attack once. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 1.9*ATK; Rating: Strong - View Breakdown",
+    "Strip Away: Attacks 1 enemy. Removes all buffs, then places a 60% [Decrease DEF] debuff on the target for 2 turns before attacking. These effects cannot be resisted or blocked. Damage inflicted by this skill cannot be decreased by enemy Passive skills or Masteries, except by the Passive skills of Bosses. Damage inflicted by this skill cannot be increased by either this Champion's Masteries or ally Passive skills, except when attacking Bosses. Resets the cooldown of the [Crowd Favorite] skill if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10%; Level 5: Cooldown -1 | Multiplier: 5.5*ATK; Rating: Legendary - View Breakdown",
+    "Crowd Favorite: Attacks all enemies. Places a 50% [Increase ATK] buff and a 30% [Increase C. DMG] buff on this Champion for 3 turns before attacking. Resets the cooldown of the [Strip Away] skill if this attack kills an enemy. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +5%; Level 4: Damage +10% | Multiplier: 3.8*ATK; Rating: Strong - View Breakdown",
+    "Percussion [P]: Each of this Champion’s skills deals additional pure damage. The amount of pure damage dealt is equal to 10% of the target’s MAX HP for each buff on them. The additional pure damage dealt will ignore [Shield] buffs. | Multiplier: (0.1*Target Buffs)*Target HP; Rating: Weak - View Breakdown"
   ]
 }

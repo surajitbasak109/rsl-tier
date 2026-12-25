@@ -506,5 +506,56 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Soul Manacles",
+      "description": "Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.6*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Might of Undeath",
+      "description": "Places a 30% [Increase C. RATE] buff and a 60% [Increase DEF] on all allies for 2 turns. Also places a [Block Debuffs] buff on all allies for 1 turn.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Increase Defence",
+        "Block Debuffs"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Winds of Purging",
+      "description": "Removes all debuffs from all allies, then heals all allies by 10% of this Champion's MAX HP. Heals each ally by a further 10% if 1 or more debuffs are removed from that ally. Fills each ally’s Turn Meter by 15% if 2 or more debuffs are removed from that ally.",
+      "cooldown": "5 Turns",
+      "books": [
+        "Level 1: Heal +10%",
+        "Level 2: Heal +10%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.1*HP"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Soul Manacles: Attacks 1 enemy. Has a 30% chance of placing a 30% [Decrease SPD] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 4.6*ATK; Rating: Average - View Breakdown",
+    "Might of Undeath: Places a 30% [Increase C. RATE] buff and a 60% [Increase DEF] on all allies for 2 turns. Also places a [Block Debuffs] buff on all allies for 1 turn. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Winds of Purging: Removes all debuffs from all allies, then heals all allies by 10% of this Champion's MAX HP. Heals each ally by a further 10% if 1 or more debuffs are removed from that ally. Fills each ally’s Turn Meter by 15% if 2 or more debuffs are removed from that ally. (5 Turns) | Books: Level 1: Heal +10%; Level 2: Heal +10%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: 0.1*HP"
   ]
 }

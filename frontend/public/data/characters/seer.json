@@ -96,8 +96,55 @@
     "pvp_stats": "SPD, HP%, C.RATE, C.DMG, ACC, ATK%",
     "pvp_sets": "Savage/Lethal, Merciless, Cruel, Stoneskin"
   },
-  "skills": null,
-  "skills_text": null,
+  "skills": [
+    {
+      "name": "Knock Out",
+      "description": "Attacks 1 enemy. Has a 15% chance of granting an Extra Turn.",
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Damage +10%",
+        "Level 4: Buff/Debuff Chance +5%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.8*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Clan Banner",
+      "description": "Places a 30% [Increase C. RATE] buff on all allies for 2 turns. Places a 25% [Weaken] debuff on all enemies for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Critical Rate",
+        "Weaken"
+      ],
+      "books": [
+        "Level 1: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Karma Burn",
+      "description": "Removes all buffs from all allies and enemies, then attacks all enemies. Damage increases according to the number of removed buffs. Has a 50% chance of placing a [Sleep] debuff on all enemies for 1 turn. The chance of placing a [Sleep] debuff increases by 5% for each buff removed. Inflicts less damage to Bosses.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Sleep"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: Non-Boss: Enemy Max HP * (0.1+0.03*Buffs) OR Boss: Enemy Max HP * (0.1+0.005*Buffs)",
+        "Rating: Average - View Breakdown"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Knock Out: Attacks 1 enemy. Has a 15% chance of granting an Extra Turn. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Damage +10%; Level 4: Buff/Debuff Chance +5% | Multiplier: 3.8*ATK; Rating: Average - View Breakdown",
+    "Clan Banner: Places a 30% [Increase C. RATE] buff on all allies for 2 turns. Places a 25% [Weaken] debuff on all enemies for 2 turns. (4 Turns) | Books: Level 1: Cooldown -1",
+    "Karma Burn: Removes all buffs from all allies and enemies, then attacks all enemies. Damage increases according to the number of removed buffs. Has a 50% chance of placing a [Sleep] debuff on all enemies for 1 turn. The chance of placing a [Sleep] debuff increases by 5% for each buff removed. Inflicts less damage to Bosses. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1 | Multiplier: Non-Boss: Enemy Max HP * (0.1+0.03*Buffs) OR Boss: Enemy Max HP * (0.1+0.005*Buffs); Rating: Average - View Breakdown"
+  ],
   "tip": null,
   "ratings": [
     {

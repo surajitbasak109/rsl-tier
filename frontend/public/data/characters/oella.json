@@ -3,7 +3,7 @@
   "name": "Oella",
   "source_url": "https://hellhades.com/raid/champions/oella/",
   "scrape_ids": {},
-  "image_url": "https://hellhades.com/wp-content/uploads/2023/02/oella-portrait.png",
+  "image_url": "/assets/images/oella.png",
   "faction": "Sylvan Watchers",
   "affinity": "Magic",
   "overall_rating": 4.0,
@@ -524,5 +524,63 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Flutter Fluster",
+      "description": "Attacks 1 enemy. Has a 80% chance of placing a 30% [Decrease SPD] debuff for 2 turns. This debuff cannot be resisted if Ultan of the Shell is on the same team.",
+      "effects": [
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +10%",
+        "Level 3: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 4.5*ATK",
+        "Rating: Average - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hand of Spring",
+      "description": "Heals all allies by 30% of their MAX HP. Increases the duration of all ally buffs by 1 turn.",
+      "cooldown": "4 Turns",
+      "books": [
+        "Level 1: Heal +5%",
+        "Level 2: Heal +10%",
+        "Level 3: Heal +10%",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Heal Multiplier: 0.3*Target Max HP"
+      ]
+    },
+    {
+      "name": "Morphosis",
+      "description": "Fills the Turn Meters of all allies by 30%. Also places a 50% [Increase RES] buff on all allies for 2 turns.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Increase Resistance"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1",
+        "Level 3: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Untrammeled [P]",
+      "description": "Whenever an ally loses 15% or more of their MAX HP from a single hit, places a 15% [Continuous Heal] buff on that ally for 1 turn. Places a 15% [Continuous Heal] buff for 2 turns on that ally and then instantly activates it if Ultan of the Shell is on the same team. Can occur only once to an ally per turn.",
+      "effects": [
+        "Continuous Heal"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Flutter Fluster: Attacks 1 enemy. Has a 80% chance of placing a 30% [Decrease SPD] debuff for 2 turns. This debuff cannot be resisted if Ultan of the Shell is on the same team. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +10%; Level 3: Buff/Debuff Chance +10% | Multiplier: 4.5*ATK; Rating: Average - View Breakdown",
+    "Hand of Spring: Heals all allies by 30% of their MAX HP. Increases the duration of all ally buffs by 1 turn. (4 Turns) | Books: Level 1: Heal +5%; Level 2: Heal +10%; Level 3: Heal +10%; Level 4: Cooldown -1 | Heal Multiplier: 0.3*Target Max HP",
+    "Morphosis: Fills the Turn Meters of all allies by 30%. Also places a 50% [Increase RES] buff on all allies for 2 turns. (6 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1; Level 3: Cooldown -1",
+    "Untrammeled [P]: Whenever an ally loses 15% or more of their MAX HP from a single hit, places a 15% [Continuous Heal] buff on that ally for 1 turn. Places a 15% [Continuous Heal] buff for 2 turns on that ally and then instantly activates it if Ultan of the Shell is on the same team. Can occur only once to an ally per turn."
   ]
 }

@@ -559,5 +559,69 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Fleshcleaver",
+      "description": "Attacks 1 enemy. Has a 80% chance of placing a 50% [Decrease ATK] debuff and a [Pain Link] debuff for 2 turns.",
+      "effects": [
+        "Decrease Attack",
+        "Pain Link"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 3.9*DEF",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Brutal Decapitator",
+      "description": "Attacks all enemies 2 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Decrease Defense",
+        "Decrease Speed"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Damage +10%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +15%",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 1.5*DEF+0.035*Target Max HP",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Bond Of The Enslaved",
+      "description": "Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns.",
+      "cooldown": "5 Turns",
+      "effects": [
+        "Increase Defence",
+        "Increase Speed",
+        "Ally Protect"
+      ],
+      "books": [
+        "Level 1: Cooldown -1",
+        "Level 2: Cooldown -1"
+      ]
+    },
+    {
+      "name": "Earned Resilience [P]",
+      "description": "Decreases the damage this Champion receives by 10% for each ally under an [Ally Protection] buff. This Champion is immune to [Pain Link] debuffs, as well as any damage from [Reflect Damage] buffs or passive Reflect Damage effects."
+    }
+  ],
+  "skills_text": [
+    "Fleshcleaver: Attacks 1 enemy. Has a 80% chance of placing a 50% [Decrease ATK] debuff and a [Pain Link] debuff for 2 turns. | Books: Level 1: Damage +5%; Level 2: Damage +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 3.9*DEF; Rating: Strong - View Breakdown",
+    "Brutal Decapitator: Attacks all enemies 2 times. The first hit has a 75% chance of placing a 60% [Decrease DEF] debuff for 2 turns. The second hit has a 75% chance of placing a 30% [Decrease SPD] debuff for 2 turns. (4 Turns) | Books: Level 1: Damage +10%; Level 2: Damage +10%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +15%; Level 5: Cooldown -1 | Multiplier: 1.5*DEF+0.035*Target Max HP; Rating: Strong - View Breakdown",
+    "Bond Of The Enslaved: Places a 60% [Increase DEF] buff and a 30% [Increase SPD] buff on all allies for 2 turns. Also places a 50% [Ally Protection] buff on all allies except this Champion for 2 turns. (5 Turns) | Books: Level 1: Cooldown -1; Level 2: Cooldown -1",
+    "Earned Resilience [P]: Decreases the damage this Champion receives by 10% for each ally under an [Ally Protection] buff. This Champion is immune to [Pain Link] debuffs, as well as any damage from [Reflect Damage] buffs or passive Reflect Damage effects."
   ]
 }

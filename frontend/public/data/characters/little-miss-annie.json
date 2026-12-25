@@ -514,5 +514,87 @@
       "category": "Hard Mode",
       "display_name": "Hard Mode: Ice Golem"
     }
+  ],
+  "skills": [
+    {
+      "name": "Pretty Nails",
+      "description": "Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 100% [Heal Reduction] debuff and a 60% [Decrease DEF] debuff for 2 turns.",
+      "effects": [
+        "Heal Reduction",
+        "Decrease Defense"
+      ],
+      "books": [
+        "Level 1: Damage +10%",
+        "Level 2: Buff/Debuff Chance +5%",
+        "Level 3: Buff/Debuff Chance +10%",
+        "Level 4: Buff/Debuff Chance +10%"
+      ],
+      "multipliers": [
+        "Multiplier: 1.3*ATK",
+        "Rating: Strong - View Breakdown"
+      ]
+    },
+    {
+      "name": "Hollow Doll",
+      "description": "Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Will ignore 25% of the target's DEF. Also places a [Perfect Veil] buff on this Champion for 2 turns. Then, fills this Champion's Turn Meter by 30%.",
+      "cooldown": "4 Turns",
+      "effects": [
+        "Increase Attack",
+        "Veil"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Cooldown -1",
+        "Level 4: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 2.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Playdate",
+      "description": "Attacks 1 enemy. Will ignore 25% of the target's DEF. Destroys the target's MAX HP by 25% of the damage inflicted. Will repeat the attack if the target has both higher DEF and higher MAX HP than this Champion. Places a [Revive On Death] buff on this Champion for 2 turns if this attack kills an enemy.",
+      "cooldown": "6 Turns",
+      "effects": [
+        "Revive on Death"
+      ],
+      "books": [
+        "Level 1: Damage +5%",
+        "Level 2: Damage +10%",
+        "Level 3: Damage +10%",
+        "Level 4: Cooldown -1",
+        "Level 5: Cooldown -1"
+      ],
+      "multipliers": [
+        "Multiplier: 5.7*ATK",
+        "Rating: Godlike - View Breakdown"
+      ]
+    },
+    {
+      "name": "Toys Don't Die [P]",
+      "description": "When revived, attacks the enemy that killed this Champion with the default Skill. Also fills this Champion's Turn Meter by 25% and places a [Shield] buff on this Champion equal to 50% of their MAX HP for 2 turns.",
+      "effects": [
+        "Shield"
+      ],
+      "multipliers": [
+        "Shield Multiplier: 0.5*HP"
+      ]
+    },
+    {
+      "name": "Magical Heart [P]",
+      "description": "Each hit has a 50% chance of decreasing the target's Turn Meter by 10% and a 100% chance of destroying the target's MAX HP by 10% of the damage inflicted when attacking enemies under [Heal Reduction] or [Decrease DEF] debuffs. Also heals this Champion by 10% of the damage inflicted when attacking enemies under [Heal Reduction] or [Decrease DEF] debuffs. [Will not heal from damage inflicted by Masteries.]",
+      "multipliers": [
+        "Heal Multiplier: 0.1*Damage Dealt"
+      ]
+    }
+  ],
+  "skills_text": [
+    "Pretty Nails: Attacks 1 enemy 3 times. Each hit has a 50% chance of placing a 100% [Heal Reduction] debuff and a 60% [Decrease DEF] debuff for 2 turns. | Books: Level 1: Damage +10%; Level 2: Buff/Debuff Chance +5%; Level 3: Buff/Debuff Chance +10%; Level 4: Buff/Debuff Chance +10% | Multiplier: 1.3*ATK; Rating: Strong - View Breakdown",
+    "Hollow Doll: Attacks 1 enemy 2 times. Before attacking, places a 50% [Increase ATK] buff on this Champion for 2 turns. Will ignore 25% of the target's DEF. Also places a [Perfect Veil] buff on this Champion for 2 turns. Then, fills this Champion's Turn Meter by 30%. (4 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Cooldown -1; Level 4: Cooldown -1 | Multiplier: 2.7*ATK; Rating: Godlike - View Breakdown",
+    "Playdate: Attacks 1 enemy. Will ignore 25% of the target's DEF. Destroys the target's MAX HP by 25% of the damage inflicted. Will repeat the attack if the target has both higher DEF and higher MAX HP than this Champion. Places a [Revive On Death] buff on this Champion for 2 turns if this attack kills an enemy. (6 Turns) | Books: Level 1: Damage +5%; Level 2: Damage +10%; Level 3: Damage +10%; Level 4: Cooldown -1; Level 5: Cooldown -1 | Multiplier: 5.7*ATK; Rating: Godlike - View Breakdown",
+    "Toys Don't Die [P]: When revived, attacks the enemy that killed this Champion with the default Skill. Also fills this Champion's Turn Meter by 25% and places a [Shield] buff on this Champion equal to 50% of their MAX HP for 2 turns. | Shield Multiplier: 0.5*HP",
+    "Magical Heart [P]: Each hit has a 50% chance of decreasing the target's Turn Meter by 10% and a 100% chance of destroying the target's MAX HP by 10% of the damage inflicted when attacking enemies under [Heal Reduction] or [Decrease DEF] debuffs. Also heals this Champion by 10% of the damage inflicted when attacking enemies under [Heal Reduction] or [Decrease DEF] debuffs. [Will not heal from damage inflicted by Masteries.] | Heal Multiplier: 0.1*Damage Dealt"
   ]
 }
